@@ -1,10 +1,6 @@
-// Builds README.md, README_zh-CN.md, README_zh-TW.md and README_ko.md (and, for large
+// Builds README.md, README_zh-CN.md, README_zh-TW.md, README_ko.md and README_ja.md (and, for large
 // collections, one page per category under prompts/) from data/.
 // Usage: node scripts/build-readme.mjs
-//
-// data/library.json  cards, featured ids and page copy, exported from the APIKO prompt library page
-// data/repo.json     this repository: name, model, quick-start request, sibling repositories
-// data/videos.json   optional: file name -> github.com/user-attachments URL (only those videos play inside a README)
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 
 const root = new URL('..', import.meta.url);
@@ -12,7 +8,6 @@ const read = (path) => JSON.parse(readFileSync(new URL(path, root), 'utf8'));
 const { config, featured, page, cards } = read('data/library.json');
 const repo = read('data/repo.json');
 const videos = existsSync(new URL('data/videos.json', root)) ? read('data/videos.json') : {};
-// Videos cut to their first minutes to fit GitHub's 10 MB attachment limit.
 const trimmed = new Set(repo.trimmed ?? []);
 const gifs = new Set(existsSync(new URL('assets/gif', root)) ? (repo.gifs ?? []) : []);
 
@@ -20,7 +15,7 @@ const SITE = 'https://apiko.app';
 const MEDIA = `https://media.apiko.app/prompts/${config.slug}/`;
 const REPO = repo.name;
 const OWNER = 'tong0619453646-dev';
-const ORDER = ['en', 'zh', 'zh-TW', 'ko'];
+const ORDER = ['en', 'zh', 'zh-TW', 'ko', 'ja'];
 const EMOJI = {
   cinematic: '🎬', documentary: '📹', action: '🥊', animation: '🧸', dialogue: '💬', product: '👟', 'long-form': '⏱️', reference: '🖼️',
   'gif-animation': '🔁', 'characters-stickers': '🧩', 'image-editing': '✏️', 'posters-typography': '🔤', 'portrait-photography': '📷',
@@ -29,6 +24,8 @@ const EMOJI = {
   'ad-creative': '📣', character: '🧩', ecommerce: '🛍️', portrait: '📷', poster: '🪧', ui: '🖥️', comparison: '🆚',
   'motion-graphics': '✨', 'product-launch': '🚀', explainer: '🧑‍🏫', 'storyboard-to-video': '🗂️', 'music-video': '🎵', 'short-film': '🎞️',
   '3d-blender': '🧊', 'video-editing': '✂️', 'fantasy-scifi': '🐉', 'vlog-ugc': '🤳', 'reference-edit': '🔁',
+  '3d-scenes': '🧊', games: '🎮', music: '🎵', photography: '📷', 'text-design': '🔤', 'transparent-assets': '🧩', 'illustration-characters': '🎨',
+  drama: '🎭', 'vlog-lifestyle': '🤳', 'craft-timelapse': '⏳',
 };
 
 const LOCALES = {
@@ -136,15 +133,39 @@ const LOCALES = {
     license: (credit, notices) => `${credit} 제목, 설명, 번역, 빌드 스크립트는 [CC BY 4.0](LICENSE)으로 배포합니다.${notices ? ' 출처 저장소의 라이선스는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 있습니다.' : ''}`,
     star: '이 목록이 도움이 됐다면 ⭐ 를 눌러 다른 사람도 찾을 수 있게 해 주세요.',
   },
+  ja: {
+    file: 'README_ja.md', suffix: '_ja', prefix: '/ja', docsPrefix: '/ja', badge: ['🇯🇵 日本語', '見る'],
+    title: (h1) => `Awesome ${h1}`,
+    playsHere: { video: 'すべての生成動画は GitHub ページ上でそのまま再生できます。', gif: 'GIF の生成結果は GitHub ページ上でそのままループ再生されます。', image: '' },
+    browse: 'オンラインでの検索・絞り込み：',
+    note: 'プロンプトは作成者が投稿した原文のまま掲載しているため、多くは英語です。タイトルと解説は私たちが執筆しました。すべての事例に作成者と元の投稿へのリンクを記載しています。',
+    h: { intro: 'はじめに', quick: 'クイックスタート', write: (t) => t, menu: '目次', featured: 'おすすめ', faq: 'よくある質問', related: '関連リンク', license: 'ライセンスと出典' },
+    quickBrowser: (link) => `**ブラウザで使う：** 各事例の **APIKO で実行** リンクから ${link} の該当ページを開き、**使う** を押すと ${config.modelLabel} プレイグラウンドにプロンプトが入力されます。`,
+    quickApi: { video: (key) => `**API で使う：** ${key} を作成し、タスクを作成して動画が完成するまでステータスをポーリングします。`, image: (key) => `**API で使う：** ${key} を作成し、非同期タスクを作成して画像が完成するまでステータスをポーリングします。`, text: (key) => `**API で使う：** ${key} を作成し、プロンプトを Messages API に送ります。Claude が返したコードを手元で実行して動画をレンダリングします。` },
+    apiKey: 'APIKO API キー',
+    endpoints: 'エンドポイント',
+    ep: { create: 'タスク作成', poll: 'ステータスと結果を取得', messages: 'プロンプトを送信' },
+    cases: (n) => `${n} 件`,
+    run: 'APIKO で実行', source: '元の投稿', by: '作成者', output: '生成結果', prompt: 'プロンプト', method: '作り方（プロンプト非公開）',
+    needsRef: { video: 'この事例では参照用の画像または動画を自分でアップロードする必要があります。', image: 'この事例では参照用の画像を自分でアップロードする必要があります。', text: '' },
+    sec: ' 秒',
+    openCategory: (name, n) => `「${name}」の全 ${n} 件を見る`,
+    trimmed: '最初の4分間のみ収録しています。完全版は',
+    backToTop: 'README に戻る', pages: 'ページ', next: '次のページ',
+    categoryPage: (n) => `このページには ${n} 件掲載しています。プロンプトは翻訳せず原文のままです。`,
+    sameAs: '他言語版',
+    otherRepos: 'その他のプロンプト集',
+    examples: 'APIKO API コード例',
+    license: (credit, notices) => `${credit} タイトル・解説・翻訳およびビルドスクリプトは [CC BY 4.0](LICENSE) で公開しています。${notices ? '出典リポジトリのライセンスは [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) をご覧ください。' : ''}`,
+    star: 'この一覧が役に立ったら、⭐ を付けてもらえると他の人にも届きやすくなります。',
+  },
 };
 
 const fill = (text, n) => String(text).replaceAll('{n}', String(n));
 const utm = (medium, content) => `utm_source=github&utm_medium=${medium}&utm_campaign=${REPO}${content ? `&utm_content=${encodeURIComponent(content)}` : ''}`;
 const isDocs = (path) => path.startsWith('/docs');
-// shields.io static badge: "-" and "_" must be doubled, spaces become "_".
 const shield = (label, message, color) => `https://img.shields.io/badge/${[label, message].map((s) => encodeURIComponent(s.replace(/-/g, '--').replace(/_/g, '__').replace(/ /g, '_'))).join('-')}-${color}`;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-// Markdown link text: keep brackets from closing the link early.
 const linkText = (s) => String(s).replace(/([\[\]])/g, '\\$1');
 
 function fence(text) {
@@ -157,11 +178,9 @@ const byCategory = config.categories.map((c) => [c, cards.filter((card) => card.
 const numberOf = new Map();
 byCategory.flatMap(([, list]) => list).forEach((card, i) => numberOf.set(card.id, i + 1));
 const featuredCards = featured.map((id) => cards.find((c) => c.id === id)).filter(Boolean);
-// FAQ items about the site's Use button, found by the English question (same order in every locale).
 const useFaq = new Set(page.en.faq.items.flatMap((item, i) => (/What does (the )?Use\b|Use button/.test(item.question) ? [i] : [])));
-// Category pages: prompts/<category>.md, then prompts/<category>-2.md and so on when a category is too big for one page.
 const fileFor = (locale, category, part = 1) => (category ? `prompts/${category}${part > 1 ? `-${part}` : ''}${LOCALES[locale].suffix}.md` : LOCALES[locale].file);
-let PARTS = new Map(); // category -> cards[][] (the same split in every locale)
+let PARTS = new Map();
 
 function helpers(locale) {
   const L = LOCALES[locale];
@@ -169,13 +188,10 @@ function helpers(locale) {
   const n = cards.length;
   const site = (path, medium, content) => `${SITE}${isDocs(path) ? L.docsPrefix : L.prefix}${path}?${utm(medium, content)}`;
   const library = (medium, content, hash) => `${site(config.path, medium, content)}${hash ? `#${hash}` : ''}`;
-  // Say results play on GitHub only once they really do (uploaded videos, committed GIFs).
   const mediaKind = config.media === 'video' ? (Object.keys(videos).length ? 'video' : 'image') : gifs.size ? 'gif' : 'image';
 
   function media(card, file, width, alt, link, up) {
     const name = file;
-    // A bare attachment URL on its own line is the form GitHub turns into a player in any repository;
-    // a <video src> tag was not rewritten to a playable URL for attachments uploaded on 2026-11-09.
     if (videos[name]) return `${videos[name]}${trimmed.has(name) ? `\n\n<sub>${L.trimmed} [apiko.app](${link})</sub>` : ''}`;
     if (gifs.has(card.id) && file === card.media.files[0]) return `<a href="${link}"><img src="${up}assets/gif/${card.id}.gif" width="${width}" alt="${esc(alt)}"></a>`;
     const src = file.endsWith('.mp4') ? card.media.poster : file;
@@ -225,7 +241,6 @@ function helpers(locale) {
 
 function build(locale, split) {
   const { L, P, n, library, site, mediaKind, renderCase, header } = helpers(locale);
-  // ---------- README ----------
   const out = [];
   const push = (...lines) => out.push(...lines);
   header(push, '')(null);
@@ -275,7 +290,6 @@ function build(locale, split) {
     }
   }
 
-  // FAQ: the page's FAQ minus the item about the site's Use button (covered in Quick start).
   push(`<a id="faq"></a>`, `## ❓ ${L.h.faq}`, '');
   P.faq.items.forEach((item, i) => {
     if (useFaq.has(i)) return;
@@ -285,7 +299,6 @@ function build(locale, split) {
 
   push(`<a id="related"></a>`, `## 🔗 ${L.h.related}`, '');
   push(`- [${linkText(P.h1)} · apiko.app](${library('related')})`);
-  // The site's own link back to GitHub collections is left out: the sibling list below covers them.
   for (const item of P.links.items) if (!item.href.startsWith('https://github.com/')) push(`- [${linkText(item.label)}](${site(item.href, 'related')})`);
   push(`- [${L.examples}](https://github.com/${OWNER}/apiko-ai-api-examples)`, '');
   push(`**${L.otherRepos}**`, '');
@@ -295,7 +308,6 @@ function build(locale, split) {
   push(`<a id="license"></a>`, `## 📄 ${L.h.license}`, '', L.license(P.credit, repo.notices), '', L.star, '');
   const files = { [L.file]: out.join('\n') };
 
-  // ---------- one page per category (split into parts when large) ----------
   if (split) {
     for (const [c, list] of byCategory) {
       const parts = PARTS.get(c);
@@ -320,8 +332,6 @@ function build(locale, split) {
   return files;
 }
 
-// Inline every case unless the README would get too big for GitHub to render comfortably;
-// then each category gets its own page, split into parts that stay under the same budget.
 const LIMIT = 400_000;
 const PART_BUDGET = 350_000;
 const bytes = (s) => Buffer.byteLength(s);

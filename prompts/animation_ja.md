@@ -1,0 +1,1582 @@
+<div align="center">
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 プロンプト集" width="100%"></a>
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
+[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ja.md#menu)
+[![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
+[![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
+
+[![🇺🇸 English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8_English-Default-4F46E5)](animation.md)
+[![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](animation_zh-CN.md)
+[![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](animation_zh-TW.md)
+[![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](animation_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-Current-111111)](animation_ja.md)
+
+</div>
+
+# 🧸 アニメ · Awesome Seedance 2.5 プロンプト集
+
+[← README に戻る](../README_ja.md) · このページには 25 件掲載しています。プロンプトは翻訳せず原文のままです。
+
+> フラットな 2D からファミリー映画風まで、アニメ、手描き、3D カートゥーンのルックです。
+
+- [流れるようにつながる手描きアニメ、ハードカットなし](#animation-01)
+- [カットごとにレンズを変えるアニメ映画風](#animation-02)
+- [ネオレトロなフラット 2D アニメ、環境音のみ](#animation-03)
+- [頭の大きいファミリー向けアニメ風](#animation-04)
+- [一続きのフライスルーで見せるアニメのオープニング](#animation-05)
+- [ドラゴンの目が開く、ショットごとの秒数指定](#animation-06)
+- [頭の大きいファミリー向けアニメ風、別テイク](#animation-07)
+- [神作画級のアニメアクション](#animation-08)
+- [日本の漁村で津波に挑む30秒の救出劇](#animation-09)
+- [中世の小屋先でターキーを炙る淡ピンクのドラゴン](#animation-10)
+- [1/5スケールのミニチュア女性が駆ける巨大コンビニ](#animation-11)
+- [石造りの小屋の暖炉脇で幼竜にそっと餌をやる](#animation-12)
+- [廃墟のゴシック大聖堂で悪魔と対峙する黄金騎士](#animation-13)
+- [雨のソウル路地裏で繰り広げる1対3の実戦格闘スリラー](#animation-14)
+- [大聖堂でセーラー戦士に変身する髭のマッチョ男](#animation-15)
+- [チェスト視点の一人称マス釣り・捌き・焚き火グリル](#animation-16)
+- [紫電をまとって学校の廊下で戦う女子高生の超能力アクション](#animation-17)
+- [崖から海面へ急降下する一人称ドラゴン騎乗POV](#animation-18)
+- [暖炉の灯りで秘密の幼竜に餌をやる25秒の親密シーン](#animation-19)
+- [50秒の縦型3D知育アニメ：草原に次々登場する8匹の動物](#animation-20)
+- [霧の森でハロウィンのカボチャをバットで粉砕するピエロ](#animation-21)
+- [パスタにケチャップをかけてイタリア人シェフを驚愕させる3Dコメディ](#animation-22)
+- [ピンクの風船ガム40cm後ろを追うNYワンカット追跡](#animation-23)
+- [怪物を0.5秒でぷるぷるの南瓜ゼリーに変えるVHS風チェイス](#animation-24)
+- [夜のピンクコートでスケボーに乗りながら打つファッションテニス](#animation-25)
+
+<a id="animation-01"></a>
+### 76. 流れるようにつながる手描きアニメ、ハードカットなし
+
+作成者 [@Ciri_ai](https://x.com/Ciri_ai) · 106 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-01#animation-01)** · [元の投稿](https://x.com/ciri_ai/status/2083956213113639013)
+
+先にスタイルの規則を決めて硬いカットを禁止し、すべての転換を変形でつなぎます。
+
+https://github.com/user-attachments/assets/421e4c80-194d-4bf4-b766-3e49ba0e3b27
+
+> 📎 この事例では参照用の画像または動画を自分でアップロードする必要があります。
+
+**プロンプト:**
+
+```text
+Core Style: Fast, vivid, unstable. Fully hand-drawn with rich organic textures. Every transition is fluid and natural—never rigid or mechanically cut. The entire frame, including the background, remains in constant motion, driven simultaneously by emotion, gravity, and heat. Every frame should feel alive, unpredictable, and physically reactive.
+
+[0–7.5s: Origin and Chain Reaction]
+
+[0–1.5s]
+
+A central abstract figure erupts into violent motion. Its emotional color core radiates outward as irregular pulsating waves while its silhouette tears apart in multiple directions. The background bends around the figure like compressed soft paper. Fine hand-drawn textures crawl rapidly across the entire frame, moving significantly faster than the figure itself, creating intense tension between body, skin, and surface.
+
+[1.5–3s]
+
+The separated contours accelerate into nervous linear forms. The figure's colorful core stretches into sharp ribbons and liquid stains. Some ribbons snap backward while others whip violently forward, leaving trembling trails behind. Empty spaces between movements ignite into new forms that emerge to fill emotional voids.
+
+[3–4.5s]
+
+Every shape surges diagonally across the composition. One massive form folds like fabric, revealing layered textures of grain, chalk, wet ink, scratched paint, and rough pigment beneath its surface. The background folds together with it, twisting into entirely new color fields. Smaller forms are dragged into constantly evolving speed lines.
+
+[4.5–6s]
+
+The image fractures into four emotional forces: calm, violence, vulnerability, and ecstasy. Each absorbs color from the others. Shadows appear before their objects, behaving like prophecies. The original forms chase these shadows, but the shadows mutate faster—becoming brighter, thicker, and more dominant until they surpass the objects themselves.
+
+[6–7.5s]
+
+A rapid chain reaction begins. Colliding forms generate visual motifs derived from the reference imagery: fragments, symbols, silhouettes, stains, and expressive linework. These newly born motifs accelerate in different directions. Frozen traces solidify into new entities before melting again and splitting into tiny emotional echoes.
+
+---
+
+[7.5–15s: Compression and Extreme Transformation]
+
+[7.5–9s]
+
+The entire frame collapses toward an invisible point beneath the center. Every visual layer compresses inward at a different speed. Maximum compression lasts for only one frame before exploding upward and outward with vertical smears, shaking outlines, and exaggerated overshoot motion. Every element vibrates before settling into a completely new position.
+
+[9–10.5s]
+
+Textures migrate between forms. Dry rough textures sharpen previously fluid shapes into angular structures. Liquid textures soften rigid forms until they sag and drip. Luminous colorful textures dissolve into the background, causing the environment itself to pulse rhythmically. Every object changes behavior according to the texture it inherits.
+
+[10.5–12s]
+
+A massive rotational force sweeps across the frame. Every form flips, inverts, or turns inside out, exposing hidden reverse sides possessing qualities of hands, hooks, flames, or waves. Every collision triggers escalating chain reactions, transforming the entire visual world into an entirely new emotional reality.
+
+[12–13.5s]
+
+All boundaries dissolve. Forms merge, repel, and merge again, generating hybrid entities that inherit the colors and movement of their predecessors while becoming completely different beings. The background pushes forward into the foreground, becoming part of the forms themselves while releasing new shapes from within.
+
+[13.5–15s]
+
+Every previous process returns simultaneously at maximum intensity: contour separation, color bleeding, texture migration, and shadow-leading motion. Every frame is densely packed with intentional visual impact, fully absorbing and reinterpreting every reference element introduced earlier.
+
+---
+
+[15–22.5s: Fragmentation and Neurotic Storm]
+
+[15–16.5s]
+
+The storm collides with an invisible barrier. The center explodes into countless shards of water-covered broken glass. Within each fragment, glowing spiral irises rotate violently, generating centrifugal force that stretches and tears at the shard edges. Neon magenta and electric blue leak through every crack.
+
+[16.5–18s]
+
+The fragments fuse into overlapping collaged human faces. The faces are composed of purple stains, scratched paint, and rough pigment. Their expressions oscillate continuously between terror and ecstasy. Jagged lightning-like lines pierce through them like exposed nerve fibers, violently stitching the faces together.
+
+[18–19.5s]
+
+Color saturation reaches its peak. Electric blue lines solidify into physical cables stretching throughout space, twitching uncontrollably while releasing neon magenta sparks. The compressed paper background burns away, transforming into a charred, granular carbon-black surface.
+
+[19.5–21s]
+
+Gravity reverses. Liquid elements such as water droplets and wet ink surge upward while broken glass continues falling downward, producing intense visual tearing. Vertical smears appear along the edges of the frame as though an unseen force is physically wiping the entire animation off the canvas.
+
+[21–22.5s]
+
+Every form is pulled into countless miniature spiral-iris black holes. The irises rapidly expand until they dominate the entire screen, spinning at an increasingly suffocating speed. The rough tactile quality of chalk and dry brush textures contrasts violently against the brilliant electrical center, creating overwhelming sensory overload.
+
+---
+
+[22.5–30s: Aftershock and Eternal Echo]
+
+[22.5–24s]
+
+The giant iris evolves into pulsating biological tissue. The image breathes with a neurotic rhythm. Hidden symbols and textures appear and disappear beneath muscular contractions. Paint seepage creates convincing depth, as though layered across multiple transparent sheets of film.
+
+[24–25.5s]
+
+The animation enters an intense high-frequency vibration. Every object freezes in place while its edges oscillate violently like strings stretched to their breaking point. Violet shadows crawl across every surface, attempting to consume the remaining light.
+
+[25.5–27s]
+
+Rainbow-colored glass fragments and water droplets sweep across the frame like rain, refracting and distorting everything behind them through lens-like optical effects. Colors become heavy fluid masses that sink downward, leaving behind anxious, restless linear marks.
+
+[27–28.5s]
+
+The entire composition collapses into a single glowing horizontal jagged line. The background becomes a dark neon field filled with coarse grain. The line contains all accumulated energy, twisting violently while alternating flashes of electric blue and neon magenta pulse across it.
+
+[28.5–30s]
+
+The glowing line disintegrates into hand-drawn dust particles that drift rhythmically across the screen before gradually reassembling into one enormous blurred luminous silhouette. The final frame ends with tiny blocks of color continuing to vibrate subtly, leaving behind an everlasting emotional aftershock.
+```
+
+<a id="animation-02"></a>
+### 77. カットごとにレンズを変えるアニメ映画風
+
+作成者 [@studio_oneroom](https://x.com/studio_oneroom) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [元の投稿](https://x.com/studio_oneroom/status/2083544722996686991)
+
+冒頭で焦点距離と絞りを指定し、カットごとに別のレンズを割り当てます。
+
+https://github.com/user-attachments/assets/657fdadc-d06f-4de6-9b9d-c6b8579039d5
+
+**プロンプト:**
+
+```text
+日本のフルカラーアニメ映画、シネマティック高品質映像。
+BGMなし、セリフなし、字幕なし、文字なし、環境音あり。
+フルサイズ換算24mm F1.4の広角レンズで撮ったような浅い被写界深度とボケ感。
+手前の前ボケは大きく柔らかく、背景は自然に溶ける。
+
+# 制約
+すべてのカットで画角・アングル・焦点距離を変えて単調にしない。
+各カットの角括弧内の数値は、そのカットの開始時刻と終了時刻を秒で示す。
+この時刻配分に従って全カットを描き、最後のカットまで到達すること。
+姿勢の定義：彼女は全カットを通してキッチンに立って調理している。
+屈む動作、座る動作、部屋を出る動作は映さない。
+配置の定義：シンクは画面左、コンロは画面右。作業は画面左から右へ移っていく。
+カメラは常にカウンターの手前側にあり、この左右関係を全カットで維持すること。
+光の定義：唯一の光源は暖かいアンバーの室内灯。
+光の状態は全カット通して一定に保ち、時間帯は変えない。
+奥行きの定義：すべてのカットで前景・中景・遠景を明確に分離する。
+前景には湯気・水の筋・カウンターの縁などを大きくボカして配置し、
+被写体を手前から覗き込むような奥行きを作る。
+パララックスの定義：カメラが移動するカットでは、
+前景を最も速く、中景を中程度、遠景を最も遅く動かし、三層の速度差を明確につけること。
+
+# 登場人物
+## 女性
+成人女性。
+ショートパンツ、裸足、黒いネイル。
+人に見せることを意識していない、深夜の部屋着姿。
+
+# 情景
+深夜のモダンなキッチン。大きな窓越しに夜景が広がる。
+暖かいアンバーの室内灯だけが空間を照らし、
+光と影が肌の輪郭をやわらかく浮き上がらせる。
+調理の湯気と熱気が空気をわずかに揺らしている。
+誰にも見られていない、静かで親密な深夜。
+小物の定義：アサリは大量にあり、ステンレスの大きなボウルの中で
+底一面に幾重にも重なって水に沈んでいる。
+オリーブオイルは細長い透明なガラス瓶に入っており、
+口には細い金属の注ぎ口が差してある。傾けて注ぐ。
+白ワインは濃い緑のガラス瓶で、ラベルには文字が入っていない。
+刻んだパセリはカウンターの小皿に用意されている。
+皿は白い浅いパスタ皿が1枚だけ。
+奥行き構成：前景に湯気とカウンターの縁、中景に彼女と調理器具、遠景に窓の夜景。
+
+# シーン
+深夜、女性が一人でボンゴレを作る。
+貝を洗うところから盛り付けまで、料理の手順と彼女の仕草を交互に見せる。
+湯気・貝の艶・素肌・何気ない動作が自然にシーンに溶け込んでいく。
+
+cut1: [0.0-1.9]
+ワイドショット、斜め後方から。カメラが画面左へゆっくり横移動する。
+画面左のシンクの前に立つ彼女の後ろ姿。流水が細く落ちている。
+手前を湯気の立つ大鍋の輪郭が大きくボケて速く横切り、
+中景の彼女はゆっくりと相対的に流れ、
+遠景の窓の夜景はほとんど動かない。三層の速度差を明確につける。
+室内灯が背中を暖かく縁取っている。
+環境音：流水の音、遠い街のざわめき。
+
+cut2: [1.9-3.2]
+クローズアップ、正面のやや上から見下ろす。
+流水の下、ネイルを施した両手が山盛りのアサリを掻き混ぜている。
+指の間で無数の黒い殻がこすれ合い、表面から細かい砂が流れ落ちていく。
+シンクの中にはまだ大量のアサリが積み重なったままになっている。
+指先が冷水でわずかに赤らんでいる。
+環境音：貝殻がこすれ合う連続した音、水がステンレスを叩く音。
+
+cut3: [3.2-5.4]
+クローズアップ、正面のローアングル。
+あおりの構図で、前屈みになった上体を下から見上げる。
+手前で流水の筋が大きくボケて画面の右端を縦に横切っている。
+紺色のくせ毛が重力で前に垂れている。
+目線は手元の水に落ち、表情はクールで集中している。
+前屈みの姿勢で襟元の布が体から離れて前に垂れ、
+鎖骨から胸元へ続くラインが自然に見える。
+跳ねた冷水の粒が首から鎖骨に散り、
+一粒が鎖骨のくぼみをゆっくりと滑り落ちていく。
+水面の反射光が下から顎と首をゆらゆらと照らす。
+環境音：流水の音。
+
+cut4: [5.4-6.4]
+マクロ、斜め上から。
+木のまな板。ネイルを施した指がにんにくを押さえ、
+包丁が薄い断面を次々と落としていく。
+にんにくの汁が刃に薄く光る。
+手前にまな板の木目の縁が大きくボケて入る。
+環境音：包丁がまな板を叩くリズミカルな音。
+
+cut5: [6.4-7.6]
+クローズアップ、湯面すれすれの水平から。
+大きな鍋が激しく沸騰している。
+パスタが束になって湯の中へ落ち、白い泡と湯気が勢いよく立ち上がる。
+手前を立ちのぼる湯気が厚くボケて流れる。
+環境音：激しい沸騰音、パスタが湯に入る音。
+
+cut6: [7.6-8.6]
+マクロ、フライパンの縁スレスレの真横から。
+まだ冷たいオリーブオイルの中に、にんにくの薄切りと赤唐辛子が沈んでいる。
+オイルがゆっくりと温まり、にんにくの縁から細かい泡が立ちはじめる。
+環境音：オイルが温まりはじめる微かな音。
+
+cut7: [8.6-9.8]
+クローズアップ、右斜め上から。
+熱したフライパンの上でボウルが大きく傾けられ、
+大量のアサリが一斉に滑り落ちていく。
+無数の黒い殻が次々と熱した金属に当たって跳ね、フライパンを埋め尽くす。
+油が細かく飛び散る。
+手前を薄い湯気がボケて流れる。
+環境音：貝が金属に当たる連続した硬い音、油が跳ねる音。
+
+cut8: [9.8-11.2]
+クローズアップ、真上からの俯瞰。
+緑のガラス瓶の口だけがフレームに入り、ゆっくりと傾けられる。
+透明な白ワインが細い一筋の弧を描いて熱したフライパンへ落ちていく。
+液体が熱面に触れた瞬間、白い湯気が勢いよく立ち上がり、フレームの上へ抜けていく。
+画面に入るのは瓶の口と液体の筋だけで、貝は湯気の下に隠れている。
+環境音：液体が熱面で沸き立つ音、湯気が噴き上がる音。
+
+cut9: [11.2-12.3]
+クローズアップ、正面の目線の高さ。
+ガラス蓋がフライパンにかぶせられる。
+蓋の内側が白く曇っていき、その向こうで貝の輪郭がぼやけて見えなくなる。
+環境音：ガラスが金属の縁に置かれる音、蓋の中でこもった沸騰音。
+
+cut10: [12.3-15.0]
+超クローズアップ、斜め後方のやや低い位置から。
+浅い被写界深度で、うなじだけに焦点が合い、
+手前の湯気と奥のキッチンは完全に溶ける。
+蓋の中の沸騰を待つ間、彼女がわずかに顔を伏せる。
+髪が前へ流れて左右に分かれ、うなじが下から順に露わになっていく。
+短い産毛が湯気の水分を吸って濡れ、細い束になって肌に張り付いている。
+首の付け根から肩へ続くくぼみに影が落ち、その縁を室内灯の光が細く縁取る。
+呼吸に合わせて肩がゆっくりと上下し、うなじの肌がわずかに伸び縮みする。
+横顔の輪郭と耳の下端だけがフレームの端にわずかに入る。
+カメラ固定。
+環境音：蓋の中でこもった沸騰音、静かな呼吸。
+
+cut11: [15.0-16.3]
+ミディアムクローズアップ、斜め前方のやや低い位置から。
+ガラス蓋が持ち上がり、抑えられていた白い蒸気が一斉に噴き上がる。
+蒸気が画面の手前を厚く覆い、フライパンの中身が一瞬見えなくなる。
+環境音：蓋が外れる音、蒸気が解放される音。
+
+cut12: [16.3-18.6]
+クローズアップ、顔アップ、正面やや斜め上から。
+立ちのぼった蒸気が彼女の顔をゆっくりと包む。
+目がゆっくりと閉じられ、顔がわずかに後ろへ引かれる。
+前髪と首筋の産毛が湯気の水分を吸って濡れ、肌に張り付いている。
+頬に薄く水滴が浮き、光を受けて細かく光る。
+湯気が顎の線に沿って流れ、一筋の雫が首筋をゆっくりと下りていく。
+唇がわずかに開き、細い吐息がこぼれる。
+カメラ固定。
+環境音：蒸気の音、微かな吐息。
+
+cut13: [18.6-19.9]
+クローズアップ、左斜め上からの浅い俯瞰。
+蒸気が薄れた先で、フライパンを埋め尽くしたアサリが一斉に口を開いている。
+無数の殻の内側から乳白色の身が現れ、
+白濁した汁が貝の間で細かく泡立って揺れている。
+環境音：汁が煮立つ音、殻が開く硬い音。
+
+cut14: [19.9-22.1]
+超クローズアップ、真横から。
+木の小さなスプーンがすでに唇に触れている。
+白濁した汁がゆっくりと口の中へ流れ込み、唇が閉じる。
+喉がわずかに動いて汁を飲み下す。
+目が細くなり、視線がどこかへ漂う。
+スプーンがゆっくりと離れ、下唇に薄く汁の艶が残る。
+舌先が下唇をゆっくりとなぞる。
+カメラ固定。
+環境音：遠くの沸騰音だけが続く静かな間。
+
+cut15: [22.1-23.5]
+クローズアップ、背後の高角度から肩越し。
+彼女の肩から後頭部がフレーム上部に入り、その先にフライパンが見下ろせる構図。
+肩の布と肩甲骨が手前に大きくボケて見える。
+トングが湯を纏った麺を持ち上げ、口を開いた貝と白濁した汁の中へ静かに下ろす。
+麺が汁を吸い込み、フライパンの中が満たされていく。
+環境音：麺が汁に落ちる音、汁が煮立つ音。
+
+cut16: [23.5-25.4]
+ミディアムクローズアップ、真後ろのやや高角度から。
+フライパンの柄を握った腕が手前に引かれ、フライパンが煽られる。
+腰から肩へ力が伝わり、肩甲骨と背中の筋肉が波打つように連動する。
+湯気を吸って湿った薄い生地が背中の動きに素直に沿い、
+肩のあたりで肌に張り付いたまま揺れる。
+肩にかかった布の縁が動きのたびにわずかに位置を変える。
+奥で麺と貝がフライパンの中を舞い上がり、
+落ちてくるたびに汁が白くとろみを増していく。
+環境音：フライパンが振られる金属音、汁が跳ねる音。
+
+cut17: [25.4-27.4]
+クローズアップ、右斜め前方から。
+熱気の中、汗の細い雫が首筋をゆっくりと伝い、
+鎖骨のくぼみに小さく溜まってから、そこを越えて胸元へ滑り落ちていく。
+手首の甲がゆっくりと額をなぞる。
+目がゆっくりと細くなり、細い吐息が唇からこぼれる。
+カメラ固定。
+環境音：微かな吐息、遠くで汁が跳ねる音。
+
+cut18: [27.4-28.5]
+クローズアップ、皿の高さの水平やや斜めから。
+トングが麺を白い浅い皿の上に巻き上げ、
+その周りに口を開いたアサリが放射状に置かれていく。
+麺の艶と貝の内側の光沢が浮かび上がる。
+環境音：盛り付けの音。
+
+cut19: [28.5-29.3]
+クローズアップ、皿のすぐ上、斜め上からの浅い俯瞰。
+フレーム上部から指先だけが入り、刻んだ緑のパセリを摘まんで開く。
+細かい葉が指の間からこぼれ、ゆっくりと舞いながら皿の上へ降りていく。
+白濁したソースと貝の上に緑が点々と散っていく。
+指先がゆっくりとフレームから消える。
+環境音：パセリが落ちる微かな音、湯気の音。
+
+cut20: [29.3-30.0]
+クローズアップ、浅い被写界深度、真横から。
+完成したボンゴレの皿。フレーム上部から、
+細長い透明なガラス瓶を握った黒いネイルの手が入る。
+瓶の口には細い金属の注ぎ口が差してある。
+瓶がゆっくりと傾けられ、注ぎ口から緑がかった黄金色のオイルが
+細い一筋になって落ち、皿の上を横切るように回しかけられる。
+瓶が起こされてオイルの筋が途切れると、
+手と瓶がゆっくりとフレームから消え、皿だけが暖かい光の中に残る。
+湯気が細く立ちのぼり続ける。
+カメラ固定。静かに余韻が漂う。
+環境音：オイルが落ちる微かな音がやみ、夜の静寂へ。
+----------
+
+@capcutapp_jp
+capcutcpp & capcutseedance25
+```
+
+<a id="animation-03"></a>
+### 78. ネオレトロなフラット 2D アニメ、環境音のみ
+
+作成者 [@aiehon_aya](https://x.com/aiehon_aya) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-03#animation-03)** · [元の投稿](https://x.com/aiehon_aya/status/2083175095133237600)
+
+音楽、セリフ、文字を除外し、線の色と配色を描写します。
+
+https://github.com/user-attachments/assets/ab805c13-0354-49bb-89ab-9d49189127ca
+
+**プロンプト:**
+
+```text
+日本のフルカラーアニメ映画風、シネマティックな高品質映像。
+BGMなし、セリフなし、字幕なし、文字なし、環境音のみ。
+
+# 映像スタイル
+添付イラストのキャラクター本人感を最優先。
+ネオレトロでフラットな2Dアニメ調。鮮やかなシアンブルーの輪郭線、ピンク系の髪と肌、やさしいパステルカラー。
+ベタ塗り寄りで、過度な写実化・厚塗り・複雑な陰影は禁止。
+キャラクターの顔立ち、髪型、体型、衣装、耳風アクセは変えない。
+
+# 制約
+全カットで画角とアングルを変えて単調にしない。
+文字・ロゴは入れない。
+過度にセクシーにせず、自然な生活感のある仕草にする。
+
+# 登場人物
+## 女性
+添付イラストの成人女性。
+細身でしなやか、丸みのあるかわいいシルエット。
+ピンクの短めボブ、丸いサイドの髪房、短い前髪。
+左右に大きなクリーム色の丸い耳風ヘッドアクセ。
+大きな青い瞳。
+白いキャミソール、水色と白のボーダーショートパンツ、裸足。
+深夜の部屋着姿。
+
+# 情景
+深夜のモダンなキッチン。大きな窓の外に夜景。
+暖かい室内灯とコンロの弱火の灯りが混ざる。
+湯気と甘い香りがただよう、静かで親密な深夜。
+
+# シーン
+深夜、女性が一人でとろとろの半熟スフレパンケーキを焼く。
+Seedance2.5検証用に、料理の手順を30カットの密なマルチカットで見せる。
+生地の膨らみ、ふるふる揺れる質感、粉砂糖とシロップの艶を丁寧に描く。
+
+cut1:
+ワイド、斜め後方。冷蔵庫を開け、青白い光が白いキャミとピンク髪を照らす。卵を取り出す。
+環境音：冷蔵庫のモーター音、夜の静けさ。
+
+cut2:
+クローズアップ、俯瞰。卵を割り、白身と黄身を2つのボウルに分ける。
+環境音：卵が割れる乾いた音。
+
+cut3:
+クローズアップ、斜め上。黄身のボウルに薄力粉と牛乳を加え、泡立て器で混ぜる。
+環境音：泡立て器がボウルを打つ軽やかな音。
+
+cut4:
+クローズアップ、俯瞰。ハンドミキサーで白身を泡立て、真っ白なメレンゲが立ち上がる。
+環境音：ミキサーの高い駆動音。
+
+cut5:
+超クローズアップ。泡立て器を持ち上げると、メレンゲの角がツンと立つ。
+環境音：モーター音が止まり、静けさが戻る。
+
+cut6:
+クローズアップ、斜め後方。髪を耳の横に整える。丸い耳風アクセが揺れる。
+環境音：夜の静けさ、遠くの換気扇の音。
+
+cut7:
+クローズアップ、俯瞰。メレンゲを黄身生地に3回に分けてさっくり混ぜ込む。
+環境音：ゴムベラがボウルをこする音。
+
+cut8:
+超クローズアップ、床すれすれ。裸足がキッチンの床を歩く。
+環境音：足音、夜の静けさ。
+
+cut9:
+クローズアップ、斜め上。弱火のフライパンに生地をこんもりと落とす。
+環境音：生地がフライパンに落ちるとろりとした音。
+
+cut10:
+クローズアップ。フライパンに蓋をして、隙間から蒸気がふわりと立ちのぼる。
+環境音：蓋を閉じる音、弱火のジリジリという音。
+
+cut11:
+ミディアム、真後ろ。蒸し焼きを待つ後ろ姿。キャミの肩紐、ピンクのボブ、耳風アクセが見える。
+環境音：フライパンの弱火の音。
+
+cut12:
+クローズアップ、顔アップ。蓋の隙間から中をのぞき込み、頬が緩む。
+環境音：かすかな蒸気の音。
+
+cut13:
+クローズアップ、斜め上。生地の側面がぷっくりと膨らんでいく様子。
+環境音：じわじわと膨らむ弱い蒸気音。
+
+cut14:
+クローズアップ。フライ返しをそっと差し込み、生地を優しくひっくり返す。
+環境音：フライ返しが生地の下に入る音。
+
+cut15:
+クローズアップ、俯瞰。ひっくり返した瞬間、生地がふるんと大きく揺れる。
+環境音：静かな余韻、ふるんと揺れる気配。
+
+cut16:
+クローズアップ、斜め上。再び蓋をして、もう片面を蒸し焼きにする。
+環境音：蓋を閉じる音、弱火の音。
+
+cut17:
+ミディアム、正面やや斜め上。暑そうにキャミの裾を軽くつまんで空気を入れる。
+環境音：遠くのフライパンの音。
+
+cut18:
+クローズアップ、高角度。蓋を開けて出来上がりを確認し、満足げに微笑む。
+環境音：蓋を開ける音、蒸気の抜ける音。
+
+cut19:
+クローズアップ。フライ返しでそっとパンケーキを持ち上げ、皿へ滑らせる。
+環境音：パンケーキが皿に触れる柔らかい音。
+
+cut20:
+クローズアップ、俯瞰。2枚目、3枚目と同じ手順を早回しのように重ねて積み上げる。
+環境音：フライパンの音がリズミカルに数回繰り返される。
+
+cut21:
+クローズアップ。積み上がったパンケーキの高さに、目を丸くする。
+環境音：夜の静けさ。
+
+cut22:
+クローズアップ、斜め上。粉砂糖の缶を振り、雪のように振りかける。
+環境音：粉砂糖がさらさらと落ちる音。
+
+cut23:
+クローズアップ、俯瞰。バターの塊をパンケーキの頂上にちょこんとのせる。
+環境音：バターが生地に触れる小さな音。
+
+cut24:
+クローズアップ。溶けたバターがつやつやと側面を伝い落ちる。
+環境音：静かな滴る音。
+
+cut25:
+クローズアップ、斜め上。メープルシロップの瓶を傾け、とろりと円を描いて注ぐ。
+環境音：シロップがとろりと流れる粘度のある音。
+
+cut26:
+クローズアップ、顔アップ。垂れたシロップを指先でぬぐい、小さく舐める。
+環境音：夜の静けさ。
+
+cut27:
+ミディアム、正面。完成した皿を両手で持ち上げ、窓辺の夜景を背に掲げる。
+環境音：遠くの夜景の静けさ。
+
+cut28:
+クローズアップ。フォークで断面を切ると、ふるふると大きく揺れて沈み込む。
+環境音：フォークが柔らかい生地に沈む音。
+
+cut29:
+クローズアップ、顔アップ。一口食べて、目を閉じてとろけるような表情になる。
+環境音：かすかな咀嚼音。
+
+cut30:
+クローズアップ、浅い被写界深度。フォークを置き、満足げな吐息をこぼす。手が引き、皿だけが暖かい光の中に残る。
+環境音：吐息が夜の静寂へフェードしていく。
+────────────────
+capcutseedance25　capcutcpp　@capcutapp
+```
+
+<a id="animation-04"></a>
+### 79. 頭の大きいファミリー向けアニメ風
+
+作成者 [@jaynwabueze](https://x.com/jaynwabueze) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-04#animation-04)** · [元の投稿](https://x.com/jaynwabueze/status/2083166430522921048)
+
+大きな頭、大きな目、誇張したポーズなど、カートゥーンの頭身を言葉で列挙します。
+
+https://github.com/user-attachments/assets/42e45c9d-77cb-4121-978e-ef72e4190f5e
+
+**プロンプト:**
+
+```text
+High-quality 3D animated cartoon, stylized modern family-animation film
+look, oversized heads, huge expressive eyes, exaggerated proportions,
+smooth rounded clay-like 3D surfaces, subsurface scattering skin, vibrant
+saturated colors, warm cinematic animated lighting. NOT realistic, NOT
+live action. 30 seconds, snappy comedic pacing.
+
+LOCATION: a bright office break room, cheerful cartoon kitchen counter,
+a small round table, an open fridge door behind them. On the table sits a
+white plate holding nothing but crumbs and a smear of chocolate frosting.
+
+CHARACTERS (locked, no drift):
+MAYA — woman, oversized round head, curly dark hair, green blazer, huge
+suspicious eyes, arms folded. Speaks English.
+DIEGO — tall skinny man, light blue shirt, enormous eyebrows, very
+dramatic hand gestures. Speaks Spanish.
+LUC — short round man, grey knit sweater, sweet innocent face, a tiny
+smear of chocolate frosting on his cheek that he never notices. Speaks
+French.
+
+COLOR 60:30:10 — 60% bright clean office whites and warm wood / 30% soft
+mint-green wall / 10% accent of Maya's green blazer and the chocolate
+frosting.
+
+0–4s: wide shot. All three stand around the table staring down at the
+empty plate in dramatic silence. Slow push-in on the crumbs like a crime
+scene. Tense low strings.
+
+4–8s: MAYA leans in, eyes narrowing, and says in English: "Okay. Which
+one of you ate the last slice?" Cut to her suspicious glare.
+
+8–13s: DIEGO throws both hands up theatrically, offended, and says in
+Spanish: "¿Yo? ¡Yo ni siquiera como azúcar!" He clutches his chest,
+scandalised.
+
+13–18s: LUC blinks innocently, shrugs with total sincerity, and says in
+French: "Moi non plus. Je suis complètement innocent." The frosting is
+clearly visible on his cheek. Diego slowly turns and stares at him.
+
+18–23s: MAYA points at Luc's face without a word. Beat of silence. LUC
+touches his cheek, looks at his finger, and freezes, eyes going enormous.
+
+23–27s: LUC, quietly, in French: "...Bon. J'ai peut-être goûté un petit
+morceau." Maya and Diego both explode in overlapping outrage.
+
+27–30s: Luc slowly licks the frosting off his finger anyway, completely
+unrepentant, as the other two throw their arms up. Freeze on his guilty
+little smile.
+
+CAMERA: slow push-in on the plate, then natural shot-reverse-shot coverage
+cutting to whoever speaks, a wide two-shot on the accusation, tight
+close-up on Luc's frozen face, wide comedic final shot on all three.
+
+AUDIO: tense low comedic strings during the standoff, a dramatic sting on
+Maya's question, cartoon gasp from Diego, dead silence during the pointing
+beat, overlapping outraged shouting at the end, one cheeky little
+xylophone note on the final lick. Each character's lips match their own
+line and language precisely. No background music over the dialogue.
+
+FORBIDDEN: no auto-generated subtitles, no background music bed, no voice
+crossing to the wrong character, no design drift, no realistic or
+live-action rendering, no named studio references, no readable text or
+logos.
+```
+
+<a id="animation-05"></a>
+### 80. 一続きのフライスルーで見せるアニメのオープニング
+
+作成者 [@yachimat_manga](https://x.com/yachimat_manga) · 24 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-05#animation-05)** · [元の投稿](https://x.com/yachimat_manga/status/2083477858337591666)
+
+キーと値の構造化レイアウトを使い、カットの羅列ではなくカメラの経路を書きます。
+
+https://github.com/user-attachments/assets/b8dd65c5-833d-4167-91e0-ef7a3a40ac64
+
+**プロンプト:**
+
+```text
+type: anime_opening_continuous_camera_flythrough style: visual: dark fantasy anime, cel-shaded 2D, high contrast, full-color Japanese anime motion_quality: 24fps, 作画枚数多め, メリハリのあるスピードランプ tone: stylish, dramatic, kinetic, elegant, ominous direction: \u003e 日本のフルカラーアニメのオープニング。 高速なカット割りの代わりに、一筆書きのような連続カメラワークで、 複数のキャラクターを次々と捉えていく。 カメラは右へ左へ、上下へ、奥へ手前へと飛び回るローラーコースターPOVで、 一切止まらず、各キャラクターの最も映える瞬間を連続的につないでいく。 各キャラクターのポーズ・表情・背景・空間演出は、 そのキャラクターの性格、武器、属性、感情の核、物語上の役割から 最も魅力的に見える形をAIが自律的に判断して構成すること。 camera: motion: fast forward dolly with lateral drifts, rollercoaster POV, fluid aerial movement core_rule: \u003e no hard cuts, no static frames, no fades. 全編を通して一続きのワンカットとして成立させること。 speed_ramps: \u003e キャラクターのリビール直前に減速し、決めの瞬間で一瞬だけ視認性を確保し、 通過と同時に再加速する。 lens_feel: dynamic anime cinematography, dramatic perspective shifts, strong parallax final_exception: \u003e ラストのクライマックスキャラクター、または集合決めカットの直前のみ、 重みを出すために初めてカメラの運動を極端に緩める、 もしくは短く静止してもよい。 environment_logic: base_space: 無限に広がる異空間ヴォイド variation_rule: \u003e 各キャラクターのリビール区間ごとに、そのキャラクターの属性、感情、 象徴、戦闘スタイル、役割に最も合う環境要素をAIが選んで構成すること。 同じ空間を繰り返さず、毎回異なる空間的印象をつくること。 ただし全体としてはひとつの連続した異空間を飛行している感覚を保つこと。 palette_options: - deep crimson (#5A0000–#8B0000) + cyan mint accents + black shadows - midnight blue void + white petals + silver light - blood red mist + black feathers + gold rim light - violet smoke + shattered glass + cold cyan - 上記をベースに、各キャラクターに合わせて自由に再解釈してよい floating_elements_pool: - petals - feathers - blades - ribbons - chains - shattered glass - ash - sparks - torn paper - ink splashes - crystals - smoke - water droplets - leaves lighting: \u003e dramatic rim light, deep shadows。 光源設計はキャラクターの性格や役割に応じて変えること。 支配的なキャラには逆光や王者のような縁光、 儚いキャラには拡散光、 狂気のあるキャラには不安定な明滅光など、 感情の印象を光で補強すること。 input_characters: description: \u003e 以下にキャラクターのリストを与える。 人数は固定しない。2人でも10人以上でも対応可能。 各キャラクターについて、名前・性格・武器・属性・役割・感情の核・象徴モチーフなどを参照し、 そのキャラらしさが最大化する一瞬を構成すること。 format_example: - name: Character Name role: protagonist / rival / villain / mentor / key figure / support personality: "" weapon_or_power: "" attribute_or_theme: "" emotional_core: "" symbolism: "" priority: high / medium / low reveal_planning: global_rule: \u003e 入力された全キャラクターを、物語の高まりが自然に増していく順に並べ替えてよい。 基本的には、軽め・不穏・謎めいた導入から始まり、 中盤で躍動感と情報量を増し、 終盤で主人公・対立軸・ラスボス・最重要人物へ向けて熱量を上げること。 per_character_rule: \u003e 各キャラクターごとに以下を自動で設計すること： 1. pose: 静止ではなく「動きの最中の一瞬」 2. expression: 感情の核が伝わる表情 3. framing: 最も映えるカメラ距離・角度 4. background_variant: そのキャラに対応した空間演出 5. foreground_wipe: 次のキャラへつなぐ前景通過物 6. motion_relation: カメラに対して向かってくる / すれ違う / 見下ろす / 落下する / 回転する 等 uniqueness_rule: \u003e 各キャラクターで、体勢、シルエット、画面構図、視線方向、背景モチーフ、 前景の抜け、動きのベクトルを被らせないこと。 連続して似た演出を使わないこと。 duration_rule: \u003e 各キャラクターの見せ尺は均一でなくてよい。 priority が高いキャラクターほど、わずかに長く、印象的に見せること。 低優先キャラは短く鋭く見せ、高優先キャラは減速を強めて存在感を出すこと。 character_processing_loop: instruction: \u003e 入力されたキャラクター配列を上から順に機械的に処理するのではなく、 オープニング映像として最も気持ちよく流れる順番に再構成してよい。 それぞれについて以下を判断して映像化すること。 for_each_character: decide: - このキャラは支配的か受動的か - 攻撃 / 防御 / 逃走 / 佇み / 観察 / 詠唱 / 指揮 のどれが最も似合うか - 武器や能力をどう一瞬で象徴的に見せるか - 視線、手、指、髪、衣装、武器のどこを強調すべきか - カメラがそのキャラに向かうべきか、横切るべきか、追い抜くべきか - そのキャラに最も合う背景と前景モチーフは何か output: - pose - expression - framing - background_variant - foreground_wipe - transition_vector transitions: between_reveals: \u003e 花弁、羽根、刃、リボン、鎖、ガラス片、煙、灰、インクなどが 必ずレンズ手前を至近距離で横切り、それをワイプ代わりにして次のキャラへつなぐこと。 rule: \u003e 必ず「前景がレンズを横切る → 空間が変化する → 次のキャラが現れる」 という流れを守ること。 continuity: \u003e 前景ワイプは単なる切り替えではなく、 カメラが本当に次の空間へ飛び込んでいく感覚を生むように使うこと。 climax_logic: final_focus_rule: \u003e 最後の区間では、最重要キャラクター （主人公 / ラスボス / キーパーソン / 物語の中心人物）に到達すること。 そのキャラは他よりも重く、強く、象徴的に見せること。 ending_options: - 最重要キャラクター単体でカメラが初めて止まり、一枚絵として決まる - 主人公の先に最大の敵が現れ、緊張感のある静止に入る - 最重要キャラのあと、短く複数人の集合構図へ流れ込み、一枚絵で締める final_image_rule: \u003e ラストはポスターのように成立する構図にすること。 それまでの流動性と対比して、最後にだけ「止まる意味」があるように演出すること。 output_goal: \u003e 結果として、全体が一本の連続したアニメOPショットとして成立し、 各キャラクターが短時間でも明確に識別でき、 しかも一人ずつ違う魅力で刻み込まれること。 単なる紹介映像ではなく、「この作品世界の熱量と因縁」が伝わること。 negative: - hard cuts - static camera (except final climax hold) - fades - text - logos - subtitles - photorealism - 3DCG look - repetitive poses - repeated environments - flat staging
+```
+
+<a id="animation-06"></a>
+### 81. ドラゴンの目が開く、ショットごとの秒数指定
+
+作成者 [@huyanimation](https://x.com/huyanimation) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-06#animation-06)** · [元の投稿](https://x.com/huyanimation/status/2083374858529120567)
+
+各ショットに秒数を付け、超クローズアップから始めます。
+
+https://github.com/user-attachments/assets/0ad89423-c85e-44f4-9599-1098fa03f520
+
+**プロンプト:**
+
+```text
+Shot 1 (2.0s): An extreme close-up on @Dragon's closed eye as it suddenly snaps open, the golden iris contracting sharply. The camera holds tight and still, dust particles drifting past in the beam of light. Sharp, sudden shift in tension with a subtle lighting flicker.
+
+Shot 2 (2.5s): A quick, reactive medium shot as @Boy stumbles backward in fear, nearly tripping over rubble, his expression panicked. The camera shakes handheld, following his frantic retreat. Lighting shifts to a colder, harsher tone as shadows stretch across the hall.
+
+Shot 3 (3.0s): A powerful low-angle wide shot as @Dragon rises up, wings spreading and casting a massive shadow over the hall. It lets out a thunderous roar. The camera tilts up rapidly to capture its full towering height, dust and debris shaking loose from the ceiling. Dramatic high-contrast lighting with the beam from above now cutting harshly across the scene.
+
+Shot 4 (2.5s): A fast-paced action shot as @Dragon swipes its massive claws toward @Boy, who dives and rolls out of the way across the stone floor. The camera whip-pans to follow the motion, adding kinetic energy. Debris scatters, lighting flickers with dust kicked into the air.
+
+Shot 10 (2.5s): A dynamic tracking shot as @Boy scrambles behind a fallen pillar for cover, breathing heavily. @Dragon rears back, preparing to attack. The camera circles quickly around the pillar, low to the ground, building tension. Cold blue-white lighting dominates the frame.
+
+Shot 11 (3.0s): A dramatic wide shot as @Dragon unleashes a burst of icy breath across the hall, frost spreading rapidly over the stone floor and pillars. @Boy sprints and slides across the ground to dodge the blast, ice crystals forming in the air around him. The camera tracks low and fast alongside his movement, capturing the chaos.
+
+Shot 12 (2.0s): A final tense close-up as @Boy presses his back against a frozen pillar, chest heaving, staring up at @Dragon towering above him. The camera holds still, slowly pushing in. Cold light reflects off the newly formed ice, creating a striking, high-contrast final frame.
+```
+
+<a id="animation-07"></a>
+### 82. 頭の大きいファミリー向けアニメ風、別テイク
+
+作成者 [@jaynwabueze](https://x.com/jaynwabueze) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-07#animation-07)** · [元の投稿](https://x.com/jaynwabueze/status/2083137457000775828)
+
+同じカートゥーン頭身の設定に、別の場面を入れたものです。
+
+https://github.com/user-attachments/assets/64d0b360-52cd-4354-8971-8d1d132bd388
+
+**プロンプト:**
+
+```text
+High-quality 3D animated cartoon, stylized modern family-animation film
+
+look, oversized heads, big expressive eyes, exaggerated proportions,
+
+smooth rounded clay-like 3D surfaces, subsurface scattering skin, vibrant
+
+saturated colors, cinematic animated lighting. NOT realistic, NOT live
+
+action.
+
+Single continuous 30-second shot, no cuts, one flowing camera move.
+
+SUBJECT: a young woman with an oversized round head, huge expressive
+
+eyes, dark hair in a messy bun, a long mustard-yellow raincoat, boots, a
+
+small satchel. Same design, hair, and outfit throughout, no drift.
+
+LOCATION: a cozy stylized night market in the rain, narrow covered lane,
+
+strings of warm hanging bulbs, steaming food stalls with rounded cartoon
+
+awnings, friendly cartoon vendors and shoppers moving around her, glossy
+
+wet cobblestones reflecting the lights, puddles everywhere.
+
+COLOR 60:30:10 — 60% deep blue rainy night and wet stone / 30% warm
+
+golden bulb and stall light / 10% accent of her mustard-yellow raincoat.
+
+0–8s: the camera tracks backward ahead of her as she walks through the
+
+market with a small bounce in her step, dodging puddles, steam curling
+
+from stalls, vendors waving as she passes.
+
+8–16s: the camera arcs smoothly around to her side, revealing the full
+
+depth of the market behind her, then rises to follow just over her
+
+shoulder as she stops to smile at a stall of glowing paper lanterns.
+
+16–24s: she turns down a quieter narrow alley, the camera following, the
+
+crowd noise falling away, single bulbs swinging gently overhead, her
+
+reflection rippling through a puddle as she steps over it.
+
+24–30s: the camera cranes up and pulls back into a wide as she reaches a
+
+warmly lit doorway at the alley's end, pauses, shakes the rain off her
+
+coat, and steps inside. Hold on the glowing doorway.
+
+PHYSICS: raindrops bounce and splash with cartoon weight, her coat swings
+
+and ripples as she walks, puddles ripple outward from each step, steam
+
+rises and curls, hanging bulbs sway gently.
+
+AUDIO: rain pattering on awnings, cheerful market chatter, sizzling food,
+
+her boots splashing, the noise thinning to soft rain in the alley, a warm
+
+door chime at the end.
+
+FORBIDDEN: no cuts, no design drift in face, hair, or coat, no realistic
+
+or live-action rendering, no auto-generated subtitles, no background
+
+music, no readable text or logos, no named studio references, no warping
+
+geometry.
+```
+
+<a id="animation-08"></a>
+### 83. 神作画級のアニメアクション
+
+作成者 [@Artedeingenio](https://x.com/Artedeingenio) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-08#animation-08)** · [元の投稿](https://x.com/artedeingenio/status/2083119776058970157)
+
+滑らかな作画（sakuga）と速い編集を、アクションの目標として指定します。
+
+https://github.com/user-attachments/assets/a4b7f7d7-4234-4872-8464-ef44aacae450
+
+**プロンプト:**
+
+```text
+30-second cinematic anime action sequence, breathtaking high-budget anime film, ultra-dynamic editing, fluid sakuga animation, spectacular fight choreography, seamless kinetic camera movement, aggressive speed ramps, rapid match cuts, whip pans, rotating camera moves, dramatic perspective shifts, cinematic lens distortion, volumetric lighting, dust, sparks, debris, explosive impacts, emotionally intense, premium animation quality, no dialogue.
+
+0–5s
+
+A ruined futuristic city stands silent beneath storm clouds.
+
+Two lone warriors face each other hundreds of meters apart.
+
+The camera rapidly alternates between extreme wide shots, close-ups of determined eyes, hands tightening around weapons, feet scraping broken concrete, fluttering coats and drifting dust.
+
+A heartbeat.
+
+Absolute silence.
+
+5–10s
+
+Both fighters explode forward simultaneously.
+
+The camera races alongside them before instantly switching to overhead drone views, impossible low angles beneath their feet, first-person perspectives, and ultra-fast lateral tracking shots.
+
+Shockwaves ripple across the ground as they collide.
+
+The first impact sends debris flying in every direction.
+
+10–15s
+
+An overwhelming combat montage.
+
+Lightning-fast sword strikes.
+
+Acrobatic flips.
+
+Mid-air clashes.
+
+Wall running.
+
+Buildings collapse around them.
+
+The camera never stays still: continuous orbit shots, rapid whip pans, rotating 360-degree movements, crash zooms, Dutch angles, seamless transitions through clouds of dust and sparks.
+
+Constant speed ramps amplify every decisive strike.
+
+15–20s
+
+The battle escalates.
+
+Energy erupts with every collision.
+
+One fighter launches the other through multiple rooftops.
+
+The camera follows in a single uninterrupted shot before cutting to an extreme close-up as both instantly reappear, colliding again in mid-air.
+
+Fragments of glass, steel and concrete freeze momentarily before exploding outward.
+
+20–25s
+
+The choreography becomes almost impossible to follow.
+
+Dozens of rapid exchanges.
+
+The camera jumps between ultra-wide cinematic compositions, intimate facial close-ups, spinning aerial shots, slow-motion impacts, handheld ground-level tracking, and impossible anime-style perspective shifts.
+
+Every cut increases the intensity.
+
+The music reaches its peak.
+
+25–30s
+
+Everything suddenly slows.
+
+The two warriors cross paths one final time.
+
+Silence.
+
+A single decisive strike.
+
+The camera follows the blade in extreme slow motion before rapidly pulling back into an enormous aerial shot revealing the devastated city beneath dark skies.
+
+Dust slowly settles.
+
+Hard cut to black.
+
+Sound design: colossal cinematic orchestra blended with modern hybrid percussion, taiko drums, distorted synth pulses, thunderous impacts, rushing wind, metallic blade clashes, explosive shockwaves, collapsing buildings, debris showers, aggressive cinematic whooshes, deep bass hits, brief silence before the final strike, overwhelming orchestral finale with massive surround sound.
+```
+
+<a id="animation-09"></a>
+### 84. 日本の漁村で津波に挑む30秒の救出劇
+
+作成者 [@Aqsahere_](https://x.com/Aqsahere_) · 29 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-09#animation-09)** · [元の投稿](https://x.com/Aqsahere_/status/2118187360525414673)
+
+地震の前兆からボートでの救出、高台への脱出までを10区間に分け、瞬間移動を禁じて緊迫感を保ちます。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-09#animation-09"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-09.webp" width="560" alt="日本の漁村で津波に挑む30秒の救出劇 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+One girl. One boat. A race against the final wave. 🌊🔥
+
+Created with Seedance 2.5 on @dreamina_ai
+
+ #dreamina #dreaminacreators
+
+Prompt 
+THE FINAL WAVE | A DESPERATE TSUNAMI RESCUE
+
+Create a 30-second ultra-realistic live-action cinematic disaster video set in a Japanese coastal fishing village. A massive tsunami approaches after a powerful earthquake. A brave young woman risks her life to rescue stranded people.
+
+CHARACTER & LOCATION:
+A young Japanese woman with dark hair in a ponytail, wearing a dark waterproof jacket, black trousers and rubber boots. Three adult fishermen, one small child and one elderly woman. Keep all characters, outfits, faces, rescue boat and village consistent.
+
+EXACT SCENE SEQUENCE:
+
+1. EARTHQUAKE (0–3s):
+The village shakes violently. Objects fall, houses rattle and villagers rush outside.
+
+2. TSUNAMI WARNING (3–5s):
+Emergency sirens sound. The girl looks towards the ocean as the water suddenly retreats from the harbor.
+
+3. FISHERMEN IN DANGER (5–8s):
+She spots three fishermen stranded near a damaged fishing boat, desperately waving for help.
+
+4. RESCUE BOAT (8–11s):
+She runs to a small motorboat, unties it and starts the engine.
+
+5. ROUGH SEA (11–15s):
+She navigates through violent waves, avoiding floating debris as water splashes over the boat.
+
+6. FISHERMEN RESCUE (15–19s):
+She reaches the damaged boat and helps all three fishermen climb safely aboard, catching one as he nearly slips.
+
+7. CHILD AND ELDERLY WOMAN (19–22s):
+She spots a frightened child and elderly woman trapped on a flooded rooftop and steers towards them.
+
+8. MASSIVE TSUNAMI (22–26s):
+A gigantic dark wave appears behind the harbor. The fishermen help bring the child and elderly woman aboard from a reachable flooded platform.
+
+9. ESCAPE (26–28s):
+The boat reaches elevated ground. She helps everyone climb to safety as floodwater crashes through the harbor.
+
+10. FINAL SHOT (28–30s):
+The rescued child holds her hand. She watches in shock as the massive wave engulfs the distant village.
+
+VISUAL STYLE:
+Ultra-photorealistic live-action disaster film, realistic tsunami physics, powerful water movement, natural handheld documentary camera, stormy daylight, wet clothing, emotional expressions and believable boat movement.
+
+Natural audio: earthquake rumbling, emergency sirens, wind, engine, shouting and crashing waves. No music, subtitles or voiceover.
+
+STRICT CONTINUITY:
+Same characters, outfits, boat and location throughout. Show every rescue physically, with logical movement between scenes. No teleportation, superhero powers, cartoon water or unrealistic CGI.
+
+The final video must feel like real disaster footage, full of tension, urgency and emotion.
+```
+
+<a id="animation-10"></a>
+### 85. 中世の小屋先でターキーを炙る淡ピンクのドラゴン
+
+作成者 [@Arzoo12sh](https://x.com/Arzoo12sh) · 27 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-10#animation-10)** · [元の投稿](https://x.com/Arzoo12sh/status/2113215535706198293)
+
+青い炎のローストから黄金の瞳のマクロ、肉を切り分ける接写まで、ファンタジーと飯テロを6シーンでつなぎます。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-10#animation-10"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-10.webp" width="560" alt="中世の小屋先でターキーを炙る淡ピンクのドラゴン – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+**Prompt: The Dragon and the Roasted Turkey**
+
+Create a 27-second photorealistic cinematic fantasy film set in a medieval countryside. A young woman wearing a simple cream-colored medieval dress stands outside a rustic stone cottage with a thatched roof. Beside her is a large pale pink and white dragon with detailed scales, golden reptilian eyes, and expressive facial movements.
+
+**Scene 1 (0–5 seconds):** Wide establishing shot of the medieval cottage and grassy countryside. The woman holds a raw turkey on a long metal spit while the curious dragon leans forward, opens its mouth, and breathes a powerful stream of fire.
+
+**Scene 2 (5–10 seconds):** The fire fills the frame, transitioning into a close-up of a rugged, dirt-covered young woman with messy blonde hair and an intense expression. Use dramatic lighting, realistic skin texture, and cinematic shallow depth of field.
+
+**Scene 3 (10–15 seconds):** Cut back to the cottage. Several raw turkeys, fresh herbs, butter, and cooking ingredients are arranged on a rustic wooden table. The woman prepares the food while the dragon watches closely.
+
+**Scene 4 (15–22 seconds):** Extreme close-up of the dragon breathing controlled blue flames toward the turkey on the metal spit. The turkey gradually transforms from raw to golden-brown, crispy roasted meat. Show realistic sizzling fat, detailed skin texture, subtle smoke, and the woman carefully rotating the spit.
+
+**Scene 5 (22–25 seconds):** Macro close-up of the dragon's magnificent golden eye, followed by a cinematic shot of a knife slicing through the perfectly roasted turkey, revealing juicy meat and crispy skin.
+
+**Scene 6 (25–27 seconds):** Warm sunset lighting. The dragon gently lowers its enormous head toward the woman, and she affectionately touches its snout. End with a beautiful fantasy-film composition.
+
+**Visual style:** Ultra-photorealistic fantasy cinema, realistic dragon anatomy, highly detailed scales, natural human expressions, physically accurate fire simulation, volumetric smoke, cinematic camera movements, 35mm film look, shallow depth of field, natural countryside atmosphere, dramatic lighting, seamless transitions, consistent characters, 4K detail, 16:9 aspect ratio.
+
+**Negative prompt:** Cartoon, anime, plastic textures, low resolution, distorted faces, extra limbs, inconsistent characters, flickering, unnatural fire, duplicate objects, text, subtitles, logos, watermarks.
+```
+
+<a id="animation-11"></a>
+### 86. 1/5スケールのミニチュア女性が駆ける巨大コンビニ
+
+作成者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-11#animation-11)** · [元の投稿](https://x.com/AIwithkhan/status/2106397932304191969)
+
+菓子の雪崩や巨大ボトル登り、レジ通過までマクロ撮影の浅い被写界深度で縮尺を固定して追いかけます。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-11#animation-11"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-11.webp" width="560" alt="1/5スケールのミニチュア女性が駆ける巨大コンビニ – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+STYLE: Photorealistic live-action miniature-person FX, cinematic macro photography, ultra-shallow depth of field, realistic convenience store, dynamic handheld camera, dramatic practical lighting, realistic physics, detailed textures, premium viral commercial aesthetic, 4K.
+
+Create a 30-second cinematic adventure featuring one athletic miniature woman at approximately 1 : 5 scale. Maintain her exact face, hairstyle, outfit, body proportions, backpack, and scale throughout.
+
+She races across towering snack shelves, jumping over oversized packages and gaps. A giant candy box falls, creating an avalanche of rolling candies that she uses as stepping stones before landing on a massive chocolate bar. She climbs a huge drink bottle, runs up its curved surface, jumps over the cap, and lands on a hanging promotional display. She then rides a moving shopping cart through checkout, dodging the scanner and jumping onto the conveyor belt. At the refrigerated section, she runs across frozen-food packages, slides beneath a closing freezer door, and swings onto the display using the handle. Finally, she climbs onto a giant store sign and looks across the enormous store filled with products and shoppers as the camera pulls back to reveal just how tiny she is.
+
+Use dynamic macro tracking, dramatic low angles, smooth aerial-style movements, strong foreground parallax, realistic reflections, shadows, depth of field, product packaging, natural human movement, believable physics, seamless transitions, and cinematic lighting.
+
+End with the cinematic title: “SMALL SCALE. BIG ADVENTURE.” followed by “EVERY AISLE IS A NEW WORLD.”
+
+SFX: Footsteps, packaging crinkles, candy rattles, plastic flexing, cart wheels, scanner beeps, conveyor hum, freezer sounds, rushing air, and cinematic impact.
+
+NEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated character, face or outfit changes, distorted anatomy, floating, scale changes, narration, or subtitles.
+```
+
+<a id="animation-12"></a>
+### 87. 石造りの小屋の暖炉脇で幼竜にそっと餌をやる
+
+作成者 [@Adnan_Ai2](https://x.com/Adnan_Ai2) · 25 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-12#animation-12)** · [元の投稿](https://x.com/Adnan_Ai2/status/2113451899013996748)
+
+冷たい窓光と暖かい炉の炎が交差する中、金貨を嗅ぎ手から餌をねだる淡いピンクの幼竜を4シーンで描きます。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-12#animation-12"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-12.webp" width="560" alt="石造りの小屋の暖炉脇で幼竜にそっと餌をやる – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+**Long / Detailed Prompt:**
+
+A warm, intimate scene continuing a dark-fantasy medieval drama, shot inside a rustic stone cottage interior with a prestige-television cinematic aesthetic — soft natural window light mixed with warm firelight, shallow depth of field, photorealistic creature texture work, handheld yet controlled camera movement, 16:9 widescreen, 24fps film grain, muted earthy color palette with warm amber accents.
+
+**Scene 1 (0–6s):** Extreme close-up, low-angle shot on a rough-hewn wooden tabletop inside a dimly lit stone cottage. A small baby dragon — pale translucent pink skin, delicate frilled wing-like fins flaring from its head down its spine, large glossy dark eyes, soft rounded snout, and tiny sharp claws — crouches low on the table, sniffing curiously at a single gleaming gold coin resting in front of it. Faint dust motes drift through a shaft of soft light. Background softly blurred: a clay jug, a wooden bowl, and stone wall textures. The creature's skin has a faint wet sheen and subtle veining, anatomically detailed and grounded rather than cartoonish.
+
+**Scene 2 (6–12s):** Wider shot reveals a young woman with long, dark, loosely tousled hair, wearing a cream lace-trimmed chemise beneath a dark woolen cloak, leaning across the wooden table toward the dragon. Her expression is tender, watchful, and slightly anxious — the look of someone hiding a secret and caring for it in private. A stone fireplace crackles warmly in the background, casting flickering amber light across the room, with a wrought-iron fire tool and hanging lantern visible nearby. A small leaded-glass window lets in cool grey daylight from the left, creating a natural contrast between warm interior firelight and cool exterior light.
+
+**Scene 3 (12–20s):** The woman holds up a small torn piece of meat or bread between her fingers, offering it to the dragon. The baby dragon's eyes light up with eager attention; it opens its mouth to reveal small sharp teeth, its delicate wing-fins fluttering slightly with excitement, front claws gripping the wooden table as it leans forward to reach the food. Close-up alternating shots capture the dragon's playful, almost puppy-like eagerness and the woman's warm, affectionate half-smile as she watches it, clearly growing emotionally attached despite the danger of what the creature represents.
+
+**Scene 4 (20–25s):** A final tender close-up — the dragon playfully snaps at the food, wings spreading slightly in excitement, while the woman smiles softly, her eyes reflecting the warm firelight. The mood is quiet, domestic, and secretly joyful, a brief moment of peace and bonding hidden away from the dangers of the outside world established in the earlier birth scene.
+
+**Overall tone and continuity:** This is a direct continuation of the cave-birth dark-fantasy story — the same woman now secretly raising the dragon hatchling in hiding inside a humble medieval cottage, their bond deepening through small domestic moments like feeding. Visual continuity maintained: same character designs, same practical-effect creature texture (wet, fleshy, finely scaled, non-cartoonish), same muted cold-vs-warm cinematic color grading. Emotional core: forbidden maternal tenderness and quiet domestic intimacy contrasted against the creature's mythic, dangerous nature. Sound design implied: crackling fire, soft creature chirps/snorts, quiet ambient room tone. Aspect ratio 16:9, cinematic film grain, award-drama quality lighting and composition.
+```
+
+<a id="animation-13"></a>
+### 88. 廃墟のゴシック大聖堂で悪魔と対峙する黄金騎士
+
+作成者 [@itsSaira_1](https://x.com/itsSaira_1) · 31 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-13#animation-13)** · [元の投稿](https://x.com/itsSaira_1/status/2111672000200724504)
+
+負傷した女性の光の剣から始まり、12の厳密な時間カットで太陽紋章の盾と戦槌を持つ騎士の決戦までを描きます。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-13#animation-13"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-13.webp" width="560" alt="廃墟のゴシック大聖堂で悪魔と対峙する黄金騎士 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+EXACT VIDEO RECREATION PROMPT — 31 SECONDS
+
+0–3s | Opening shot: Low-angle wide close-up of a wounded woman lying on a cracked stone floor inside a ruined Gothic cathedral. Dark horned monsters and twisting tentacles loom in the background. Slow cinematic camera movement.
+
+3–5s | Rising movement: The woman pushes herself up from the floor, raising one arm as a bright white magical blade of light forms in her hand. Medium shot, smooth upward camera movement.
+
+5–7s | Magical activation: She kneels and grips the vertical white energy blade touching the floor. A brilliant golden circular rune spreads beneath her, illuminating the stone floor. Low wide shot.
+
+7–10s | Cathedral reveal: Camera tilts sharply upward, revealing towering broken Gothic arches, a shattered roof, moonlit clouds and dark creatures silhouetted above. Transition to the golden-armored warrior emerging through red smoke.
+
+10–12s | Helmet close-up: Tight frontal close-up of a fully enclosed dark metal knight helmet, narrow black eye slit, engraved steel plates. Slow camera push-in.
+
+12–15s | Golden knight reveal: Cut to a heroic low-angle shot of a knight wearing ornate gold-and-silver armor, carrying a large shield with a glowing golden sun emblem and a heavy war hammer. He stands inside the ruined cathedral.
+
+15–18s | First magical attack: The knight raises his shield and releases an intense white-gold energy blast. Bright light fills the frame. Camera tracks the blast, with sparks and magical particles.
+
+18–20s | Energy impact: The white magical blast expands into a brilliant screen-filling flash. Strong bloom, fast cinematic transition, brief motion blur.
+
+20–23s | Demon confrontation: Wide side view of the golden knight standing firm while a huge reddish-black horned demon lunges toward him. Long claws and dark tendrils extend toward the knight. The wounded woman remains visible in the background.
+
+23–25s | Demon attack: The demon sweeps its claws forward. A bright golden energy projectile travels across the cathedral between the creature and the knight. Dynamic lateral camera movement.
+
+25–27s | Magical shield: The knight raises his shield as a large circular white magical barrier with intricate glowing runes forms in front of him. The demon attacks the barrier, creating rippling light and sparks.
+
+27–31s | Final wide shot: Camera pulls back to show the entire ruined cathedral. The golden knight stands in the centre of a glowing golden rune circle, shield raised and hammer in hand. The demon recoils on the left, while the wounded woman remains on the floor behind him beside the vertical white energy blade. Smoke, floating embers, blue moonlight and golden illumination. Hold the final composition.
+
+VISUAL STYLE: Photorealistic dark fantasy film, 16:9 widescreen, cinematic lighting, realistic armor and stone textures, cold blue shadows, warm golden highlights, volumetric smoke, dramatic contrast, consistent architecture, smooth camera movements, exact shot order and timing.
+
+NEGATIVE PROMPT: Different shot order, altered camera angles, random cuts, changed framing, different cathedral, different character positions, inconsistent armor, changing shield emblem, extra characters, duplicated limbs, deformed anatomy, cartoon, anime, low quality, excessive blur, shaky camera, camera flip, 180-degree rotation, unnatural movement, floating weapons, text, subtitles, watermark, logos.
+
+#AI #AIart #VisualArt
+```
+
+<a id="animation-14"></a>
+### 89. 雨のソウル路地裏で繰り広げる1対3の実戦格闘スリラー
+
+作成者 [@Hope_Ai01](https://x.com/Hope_Ai01) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-14#animation-14)** · [元の投稿](https://x.com/Hope_Ai01/status/2122330543719366996)
+
+10秒ずつの3幕構成で遭遇から反撃、去り際までを組み立て、飛び蹴りや過剰なスローを禁じて韓国犯罪映画風の生々しさを出しています。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-14#animation-14"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-14.webp" width="560" alt="雨のソウル路地裏で繰り広げる1対3の実戦格闘スリラー – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Title: THE WRONG TARGET
+
+Create an exactly 30-second ultra-realistic Korean action thriller film.
+
+Scene 1 (0–10 seconds): The Encounter
+
+A young Korean man walks alone through a narrow Seoul street at night. Three suspicious men suddenly block his path. One man pushes him and demands his phone. The hero calmly looks at them without saying anything.
+
+Scene 2 (10–20 seconds): The Fight
+
+One attacker throws a punch. The hero dodges and responds with realistic hand-to-hand combat. He blocks attacks, delivers fast punches and uses practical defensive movements. The fight should feel intense, physical and believable, like a professional Korean action movie. No flying kicks or unrealistic stunts.
+
+Scene 3 (20–30 seconds): The Final Move
+
+Two attackers fall back while the third tries to attack from behind. The hero notices him, turns quickly and knocks the attacker off balance. All three retreat. The hero picks up his phone, adjusts his jacket and calmly walks away into the rainy street.
+
+Cinematography:
+
+- Ultra-realistic South Korean crime thriller style.
+- Authentic Korean actors.
+- Dark Seoul alley at night.
+- Rain-soaked streets and cinematic lighting.
+- Fast camera movements during combat.
+- Close-up shots of realistic facial expressions.
+- Wide shots showing complete fight choreography.
+- Smooth transitions and professional editing.
+
+Audio:
+Realistic punches, footsteps, rain ambience and intense cinematic background music.
+
+Important Requirements:
+
+- Exactly 30 seconds.
+- 16:9 widescreen.
+- 4K photorealistic quality.
+- No overacting.
+- No supernatural elements.
+- No cartoon effects.
+- No slow motion except one brief impact moment.
+- Consistent hero appearance throughout.
+- No subtitles, logos or text on screen.
+```
+
+<a id="animation-15"></a>
+### 90. 大聖堂でセーラー戦士に変身する髭のマッチョ男
+
+作成者 [@itsSaira_1](https://x.com/itsSaira_1) · 17 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-15#animation-15)** · [元の投稿](https://x.com/itsSaira_1/status/2109129359441457193)
+
+トロールに囲まれた筋骨隆々の男がピンクのハート杖を掲げ、星屑の中でセーラー服と月のティアラへ変身する4シーン構成です。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-15#animation-15"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-15.webp" width="560" alt="大聖堂でセーラー戦士に変身する髭のマッチョ男 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+SCENE 1: Wand & Trolls Setup (0:00 - 0:03) 
+Cinematic wide shot, a muscular long-haired bearded man sitting on the marble floor of a grand gothic cathedral, surrounded by four menacing fantasy trolls. He holds a glowing pink magical heart wand, shouting with an intense facial expression, dramatic lighting, photorealistic, 4k.
+
+ SCENE 2: Levitation & Transformation (0:04 - 0:09) 
+Cinematic shot, a muscular bearded man floating in mid-air inside a cathedral, glowing full moon visible through stained glass. Swirling pink magical sparkles and stardust transform his clothing into a magical sailor guardian uniform with a dark cape, white gloves, and red boots, highly detailed.
+
+SCENE 3: Close-up Tiara & Glowing Eyes (0:10 - 0:11)
+Extreme close-up shot of the muscular man's face, a glowing golden crescent moon tiara materializing on his forehead with a pink gem, his eyes flashing bright pink magical light, cinematic lighting, 8k resolution.
+
+SCENE 4: Dynamic Landing & Moon Staff Pose (0:12 - 0:16)
+Cinematic wide shot, a muscular man in a sailor guardian costume landing dynamically on the cathedral floor, holding a tall glowing crescent moon staff, magical smoke and dust swirling, four trolls standing in background, epic movie action shot.
+
+NEGATIVE PROMPT (Use for all scenes) 
+low quality, low resolution, blurry, distorted face, extra limbs, bad anatomy, deformed hands, missing fingers, bad lighting, grainy, noise, glitch, cartoonish, low budget CGI, flickering, duplicate characters, distorted text.
+
+#AIArt #VisualStorytelling #AI
+```
+
+<a id="animation-16"></a>
+### 91. チェスト視点の一人称マス釣り・捌き・焚き火グリル
+
+作成者 [@abxxai](https://x.com/abxxai) · 28 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-16#animation-16)** · [元の投稿](https://x.com/abxxai/status/2087189194720657649)
+
+川釣りから下処理、焚き火焼き、実食までの4区間を3回のハードカットで結び、区間ごとに視野角（84°〜18°）を厳密指定しています。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-16#animation-16"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-16.webp" width="560" alt="チェスト視点の一人称マス釣り・捌き・焚き火グリル – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+SCENE CONTEXT
+POV river-to-campfire sequence at a jade-green alpine river through birch/cedar forest, late-afternoon light. A trout is caught, cleaned, seasoned, grilled over an open fire, then eaten, with one sip from a glass bottle while it cooks. 30s, four continuous segments, three hard cuts, real chest-mounted action camera.
+
+ACTIVE REFERENCES
+
+@location1
+: jade-green river, granite boulders, gravel bar, stone fire-ring, tree-stump table, birch/cedar tree line, faint peaks. 100% matches reference.
+
+@hands1
+: sun-tanned forearms, light-blond arm hair, olive sleeve rolled to elbow, braided wrist cord. Same fly rod, folding knife, wood board, wire grill basket, plain glass bottle, brown fizzy liquid, no label. 100% matches reference.
+
+LOCATION MAP
+Segment A: river foreground, tree line behind. Segments B-D: gravel bar foreground, fire-ring and stump table midground, tree line and peaks background. POV chest-to-eye height, moving only with the body. Key light low, behind camera-left.
+
+FIRST FRAME / BLOCKING
+Non-empty opening frame: already mid-cast, rod raised, line already peeling off the reel. Water fills the lower two-thirds, forest/sky the top third.
+
+FORMAT MODE
+Controlled multi-shot, three HARD CUTs, camera does not cut anywhere else:
+A (0-9s) river, one continuous take. HARD CUT.
+B (9-21s) board, one continuous take. HARD CUT.
+C (21-27s) fire, one continuous take. HARD CUT.
+D (27-30s) eating, one continuous take.
+
+OPTICS
+84° in A easing to 63° through the fight. 63° easing to 18° across B. 63° opening to 29° in C. 29° held in D. No drift within any segment.
+
+CAMERA
+Chest-height POV, moving only with body motion — forward stroke on the cast, downward tilt on the knife and grate, forward lean when hands work close. Soft highlight roll-off on bright water and hot metal.
+
+ACTION
+A: rod arcs, line whistles; tip snaps down as the trout strikes; rod pumps, reel clicking, fish surfacing closer each pump; hand closes behind the gills, lifts the fish clear, holds it still one beat as water streams off. B: boots cross the gravel, fish set on the board, knife meets scales, scrapes tail to head; one clean line opens the belly, organs lift free; fish rinses in the shallows, pink cloud drifting off; salt, pepper, herbs scatter over the flesh; fish folds into the basket, latch clacks. C: kindling catches from a breath, flame licks up; basket lowers onto the grate, skin bubbles and browns, smoke lifts. D: bottle tips up for one swallow; fork pauses a half-second at the flesh before splitting it open, steam lifting as a piece rises toward camera, one quiet exhale closing the shot.
+
+PERFORMANCE
+Hands stay continuously busy with real working tasks, never idle. Pore-level realism: vellus arm hair in the breeze, capillary flush from cold water. Movements read practiced, unhurried, one deliberate pause at the fish-lift and one at the first bite, restrained and human, never cartoonish.
+
+PHYSICS
+No floating props. Correct contact shadows under every prop, every segment. Water carries real weight and splash. Fire holds true flicker, heat-shimmer, smoke on a light breeze. Mass and inertia carry through the rod bend, the fish's thrashing and the latch.
+
+LIGHTING
+WB locked 5600K, warm low sun behind camera-left as key, cool sky fill through A-B. From C onward, ember-orange fire light adds a low rim on hands and fish alongside the same key.
+
+COLOR GRADE
+Cool jade-green river/forest in A, warm honey wood and pale gravel in B, ember-orange fire glow and seared skin in C-D. Color tied to source and surface, not a flat list.
+
+AUDIO
+Warm acoustic guitar bed under everything, mixed low, sitting quietly beneath the natural sound. Diegetic: river current and line-whistle opening A, splash and reel-drag through the fight; gravel footsteps opening B, knife-on-wood, one clean cut sound, rinse-splash, hinge-click closing it; twig-snap opening C, crackle into sizzle; glass clink and swallow opening D, fork scrape, steam hiss, one quiet chuckle closing the shot. No subtitles.
+
+STYLE
+8K photorealistic — no 3D render, no game engine, no game-cutscene aesthetic. Naturalistic master cinematography, fine film grain, true action-camera color science.
+
+OUTPUT SETTINGS
+Real-time throughout, no speed ramping, FOV holds exactly as stated per segment with no drift across any hard cut.
+
+POSITIVE LOCKS
+Same hands, sleeve and wrist cord across all four segments. Same rod, knife, board, basket and bottle, no substitutions across any cut. Same river, gravel bar and fire-ring geometry held across every segment. Fish skin and flesh stay anatomically real. Eyes stay natural — no eye glow. Contact shadows read clearly every segment. No logos, no UI, no subtitles anywhere in frame.
+```
+
+<a id="animation-17"></a>
+### 92. 紫電をまとって学校の廊下で戦う女子高生の超能力アクション
+
+作成者 [@ItsMaryamAi](https://x.com/ItsMaryamAi) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-17#animation-17)** · [元の投稿](https://x.com/ItsMaryamAi/status/2117077642344284286)
+
+くすんだ青緑の校舎と鮮やかな紫の雷撃を対比させ、ロッカーを蹴って跳ぶアニメ調の実写バトルを描きます。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-17#animation-17"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-17.webp" width="560" alt="紫電をまとって学校の廊下で戦う女子高生の超能力アクション – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+VIDEO PROMPT:Cinematic live-action, 30-second supernatural school action scene. 
+A Japanese high school girl (cream knit sweater, navy bow tie, 
+plaid pleated skirt, black knee-high socks, messy shoulder-length 
+dark hair) is thrown to the floor of an empty school corridor by 
+bullies. She rises with a furious, awakened expression — close-up 
+of her eyes and a wild, defiant grin as crackling purple lightning 
+and dark violet smoke erupt around her body.
+
+She then fights a group of male students in black gakuran-style 
+uniforms inside a bright corridor with green-and-white walls, 
+wooden doors, lockers and large windows. Fast, powerful martial-arts 
+combat: dodging punches, counter strikes, leaping off lockers, 
+flying kicks. Each hit releases purple energy bursts and dust 
+particles; the floor cracks beneath impacts, papers scatter in 
+the air, defeated bullies lie sprawled in the background.
+
+Camera: handheld, dynamic tracking shots, quick whip pans, dramatic 
+low angles, slow-motion on impacts, extreme close-ups on her face. 
+Lighting: natural overcast daylight through windows, with glowing 
+purple energy as the main accent. Color grade: slightly desaturated, 
+high contrast, teal-green school tones against vivid violet. 
+Ending: she collapses exhausted on the cracked floor among 
+scattered papers. 
+Style: photorealistic, anime-inspired live-action, 24fps, 16:9, 
+high detail, no text, no subtitles
+```
+
+<a id="animation-18"></a>
+### 93. 崖から海面へ急降下する一人称ドラゴン騎乗POV
+
+作成者 [@frametheory058](https://x.com/frametheory058) · 30 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-18#animation-18)** · [元の投稿](https://x.com/frametheory058/status/2087007818721423855)
+
+縦型9:16の騎手視点で、黒紅の竜と崖を飛び出し水しぶきを浴びて海中へ潜り、再び霧の海へ舞い上がる30秒です。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-18#animation-18"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-18.webp" width="320" alt="崖から海面へ急降下する一人称ドラゴン騎乗POV – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a 30-second vertical 9:16, 24fps, 8K-quality photorealistic live-action fantasy sequence from a first-person rider POV. A massive original obsidian-crimson dragon with individually detailed scales, subtle dark mottling, molten-gold eyes, volcanic-black swept-back horns, blade-like dorsal fins, burgundy-red translucent wings and faint ember-like fissures across its body. Rider wears black leather gloves, dark-green sleeves and weathered leather bracers, holding heavy chain reins from a worn brown studded saddle.
+
+Begin with the dragon calmly breathing on a wet emerald coastal cliff; it slowly turns toward camera and the rider gently pets its neck. Suddenly it lowers its body, launches across the grass and leaps from the cliff. Dive steeply toward the grey-green ocean, deploy huge wings with realistic membrane movement, then skim just above the water with spray hitting the lens. Perform a dramatic high-speed bank around a sea stack, then plunge directly underwater. Brief dark-teal underwater silence with bubbles and faint crimson glow, followed by a powerful eruption through the ocean. Finish with a calm glide above foggy water as the dragon slowly turns and looks toward the rider.
+
+Use physically accurate anatomy, weight, gravity, wing aerodynamics, water physics, scale deformation, wind and environmental interaction. Natural rider-mounted camera movement, realistic motion blur, lens droplets, focus breathing, subtle handheld vibration, cinematic depth of field, soft overcast lighting, HDR, restrained film grain and natural cinematic color grading.
+
+Audio: atmospheric drone → intimate cello → rising orchestral tension → massive launch/flight score → intense percussion during the bank → muffled underwater audio → epic orchestral return during emergence → soft cello/piano ending. Layer detailed ASMR/SFX: dragon breathing, scales, leather, reins, claws scraping soil, wind, wingbeats, water spray, bubbles, ocean impact and a deep natural dragon roar.
+
+Make it indistinguishable from expensive real live-action cinema. No AI look, cartoon, anime, game CGI, plastic textures, fake physics, neon glow, oversaturation, distorted anatomy, extra limbs, text or watermark.
+```
+
+<a id="animation-19"></a>
+### 94. 暖炉の灯りで秘密の幼竜に餌をやる25秒の親密シーン
+
+作成者 [@SadiaMalik182](https://x.com/SadiaMalik182) · 25 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-19#animation-19)** · [元の投稿](https://x.com/SadiaMalik182/status/2113908264387981758)
+
+湿ったウロコの質感と暖色・冷色の対比を活かし、金貨に興味を示す幼竜へ手渡しで餌をやる穏やかな瞬間を描きます。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-19#animation-19"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-19.webp" width="560" alt="暖炉の灯りで秘密の幼竜に餌をやる25秒の親密シーン – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+She raised it in secret, fed it by hand... and now it trusts her completely 
+
+Dark Fantasy • Forbidden Bond • Hidden Truth 
+
+Made with Seedance 2.5
+
+Prompt 👇
+
+A cinematic dark-fantasy medieval scene inside a rustic stone cottage. A young woman with long, dark, tousled hair, wearing a cream lace-trimmed dress and dark woolen cloak, secretly cares for a tiny baby dragon with translucent pink skin, delicate frilled fins, glossy dark eyes, and tiny sharp claws.
+
+The baby dragon crouches on a rough wooden table, curiously sniffing a gleaming gold coin. Warm firelight flickers across its realistic, moist skin while cool daylight enters through a small stone window.
+
+The woman gently offers it a small piece of food. The dragon eagerly opens its mouth, revealing tiny sharp teeth, and flutters its delicate fins excitedly. She smiles affectionately as it leans toward her hand.
+
+End with an intimate close-up of the dragon playfully taking the food while the woman watches with a tender smile, their secret bond growing stronger.
+
+Photorealistic creature textures, realistic anatomy, natural human expressions, cinematic camera movement, shallow depth of field, warm amber firelight contrasted with cool grey daylight, muted earthy colors, subtle film grain, prestige television quality, 16:9 widescreen, 24fps, no cartoon appearance, consistent character design, believable creature movement, emotional storytelling.
+```
+
+<a id="animation-20"></a>
+### 95. 50秒の縦型3D知育アニメ：草原に次々登場する8匹の動物
+
+作成者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 50 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-20#animation-20)** · [元の投稿](https://x.com/Zarnab_with_Ai/status/2107293811714191628)
+
+子ども目線の固定カメラと共通の草原を保ち、トラやゾウなど8種類の動物をカラフルな英単語タイトル付きで順に紹介します。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-20#animation-20"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-20.webp" width="320" alt="50秒の縦型3D知育アニメ：草原に次々登場する8匹の動物 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Made with seedance 2.5
+
+Prompt 👇 
+Create a 50-second vertical 9:16 educational children's animal video in a bright, colorful, high-quality 3D cartoon animation style.
+
+SCENE & BACKGROUND:
+A beautiful cheerful meadow in a magical children's storybook world. Lush green grass, colorful wildflowers in the foreground, rounded green trees, a few pink and orange trees, distant rolling hills and mountains, bright blue sky with fluffy white clouds. Warm sunny daylight, soft shadows, vibrant colors, clean polished 3D rendering.
+
+STYLE:
+Cute premium 3D animated children's content, friendly and adorable animal designs, large expressive eyes, soft rounded shapes, colorful cinematic lighting, playful educational atmosphere, high detail but simple enough for young children.
+
+CAMERA:
+Vertical composition, mostly static front-facing camera at children's eye level. Medium/full-body framing of each animal. Smooth subtle camera movement only. Keep the environment consistent throughout the video.
+
+SEQUENCE:
+Start with an empty beautiful meadow for a moment.
+
+Then introduce animals one by one, each appearing clearly in the center of the frame:
+
+1. TIGER — a cute orange tiger with black stripes, big expressive eyes and a friendly smile.
+Display the word "TIGER" above the animal in large colorful playful children's typography.
+
+2. ELEPHANT — a cute friendly gray elephant with large ears, short trunk and adorable expressive eyes.
+Display "ELEPHANT" above it.
+
+3. RHINOCEROS — a cute gray baby rhinoceros with a small horn, big eyes and friendly expression.
+Display "RHINOCEROS" above it.
+
+4. HIPPOPOTAMUS — a cute chubby purple-gray hippopotamus with a big smile and playful expression.
+Display "HIPPOPOTAMUS" above it.
+
+5. LEOPARD — an adorable golden-yellow leopard covered with dark spots, big expressive eyes and a friendly smile.
+Display "LEOPARD" above it.
+
+6. WOLF — a cute fluffy gray-and-white wolf with large expressive eyes and a friendly appearance.
+Display "WOLF" above it.
+
+7. GIRAFFE — a cute tall giraffe with a warm orange-yellow coat and brown patches, smiling gently.
+Display "GIRAFFE" above it.
+
+8. CROCODILE — a cute green crocodile with a rounded friendly body, big eyes and a playful smile.
+Display "CROCODILE" above it.
+
+For every animal:
+The animal should enter or appear naturally, look toward the camera, make a small cute movement such as blinking, smiling, waving, walking a few steps or moving its head, then remain clearly visible for children to recognize.
+
+TEXT:
+Use large bold rounded children's lettering above each animal.
+Letters should be colorful, playful, highly readable and visually exciting.
+Add small colorful celebratory shapes such as stars or confetti when an animal appears.
+
+TRANSITIONS:
+Smooth playful transitions between animals while keeping the same meadow environment.
+No scary movements, no aggressive behavior, no dark scenes.
+
+FINAL SHOT:
+Return to the empty colorful meadow for a short moment.
+
+Overall feeling: cheerful, wholesome, educational, playful, colorful preschool animal-learning video, premium 3D cartoon quality.
+```
+
+<a id="animation-21"></a>
+### 96. 霧の森でハロウィンのカボチャをバットで粉砕するピエロ
+
+作成者 [@iam_mian7](https://x.com/iam_mian7) · 10 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-21#animation-21)** · [元の投稿](https://x.com/iam_mian7/status/2116450954296074371)
+
+縦型9:16の固定正面ショットで、ヴィンテージ衣装のピエロが光るジャック・オー・ランタンをスローモーション爆発させます。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-21#animation-21"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-21.webp" width="320" alt="霧の森でハロウィンのカボチャをバットで粉砕するピエロ – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a hyper-realistic, cinematic Halloween video in vertical 9:16 format, approximately 10 seconds long, with photorealistic 4K quality.
+
+Scene and Environment:
+A dark, spooky forest at night, filled with tall leafless trees, thick atmospheric fog, subtle floating red glowing particles, and dramatic moonlight. In the foreground, place a rustic, weathered wooden table.
+
+Main Character:
+A beautiful young female Halloween clown standing behind the table. She wears an elaborate vintage circus clown costume featuring a black-and-white checkered bodice, red decorative accents, a layered grey tulle skirt, white gloves, and two high curly buns decorated with red roses. Her face has elegant but slightly creepy Halloween clown makeup, with pale skin, dark eyes, and red details.
+
+Action Sequence:
+
+1. The camera remains fixed in a medium-wide frontal shot. The clown enters the scene holding a glowing orange jack-o'-lantern pumpkin. Several red helium balloons float above and behind her.
+
+2. She carefully places the pumpkin on the wooden table, adjusting it with both hands. The pumpkin has a realistically carved, illuminated scary face.
+
+3. She steps back, looks at the pumpkin, and raises her hands with a playful, mischievous expression.
+
+4. A large wooden baseball bat suddenly appears in her hands. She grips it firmly with both hands and prepares to swing.
+
+5. She performs a powerful horizontal baseball swing, striking the pumpkin with full force.
+
+6. On impact, the pumpkin explodes dramatically into hundreds of realistic orange pieces, flying pumpkin seeds, glowing embers, and fiery particles. Create a spectacular cinematic slow-motion explosion with realistic physics.
+
+7. Finish with the clown holding her follow-through batting pose while pumpkin fragments scatter across the wooden table and foreground.
+
+**Final Frame:**
+Display bold, clean white uppercase text at the bottom center:
+
+"HAPPY HALLOWEEN"
+
+Visual Style:
+Ultra-photorealistic cinematic horror fantasy, realistic human anatomy, detailed facial expressions, natural character movement, physically accurate object interactions, dramatic volumetric lighting, atmospheric fog, realistic fire and particle effects, professional Hollywood VFX, sharp details, natural motion blur.
+
+Camera: Fixed frontal camera, medium-wide composition, no cuts, no zooms, consistent character appearance and costume throughout.
+
+Important: No cartoon aesthetics, no animation look, no plastic skin, no character morphing, no extra limbs, no distorted hands, no scene transitions, and no changes to the character's identity.
+```
+
+<a id="animation-22"></a>
+### 97. パスタにケチャップをかけてイタリア人シェフを驚愕させる3Dコメディ
+
+作成者 [@Elvorya](https://x.com/Elvorya) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-22#animation-22)** · [元の投稿](https://x.com/Elvorya/status/2106974836887318797)
+
+15秒の3Dアニメで、ケチャップを絞るカップルに慌てたシェフが本場のバジル添えスパゲッティを振る舞うまでをテンポよく描きます。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-22#animation-22"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-22.webp" width="560" alt="パスタにケチャップをかけてイタリア人シェフを驚愕させる3Dコメディ – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a 15-second high-quality cinematic 3D animated restaurant sequence with expressive stylized characters, warm lighting, detailed environments, smooth character animation, natural comedic reactions, and consistent character appearance throughout.
+
+Begin with a wide establishing shot inside a cozy Italian restaurant filled with wooden tables, red-and-white checkered tablecloths, framed food artwork, warm pendant lights, brick arches, and customers enjoying their meals → reveal a young man with messy brown hair sitting at a table with a young brunette woman, both waiting for their food while the busy restaurant continues around them → transition into a close-up as the young man gives an enthusiastic thumbs-up while a red ketchup bottle is squeezed dramatically over a plate of spaghetti, creating a playful food moment → cut to the chef in his white chef uniform and tall chef hat standing in the kitchen, reacting with a concerned and confused expression while holding a wooden spoon → transition to a medium shot of a waiter carrying plates through the restaurant as several customers suddenly look toward the commotion with surprised expressions → cut back to the young couple at their table as the chef approaches them holding a ketchup bottle, gesturing animatedly and trying to explain something → show the chef and the young man exchanging confused but humorous expressions while the woman watches curiously → transition into a dramatic close-up of the chef carefully presenting a beautifully plated spaghetti dish topped with tomato sauce, grated parmesan, and fresh basil → cut to an extreme close-up of a fork lifting a large portion of spaghetti, long noodles stretching upward with rich tomato sauce and steam rising from the freshly prepared food → transition back to the table as the young man and woman happily react while the chef proudly stands behind the dish → final shot becomes a warm cinematic wide shot of the restaurant, with the chef smiling proudly between the young couple as they enjoy their spaghetti, surrounding customers laughing and smiling, warm golden restaurant lighting creating a cozy happy ending.
+
+Style: polished cinematic 3D animation, expressive facial animation, charming family-friendly comedy, detailed character models, realistic food textures, warm Italian restaurant atmosphere, soft depth of field, smooth camera movement, cinematic composition, natural motion, high-quality animated-film rendering, consistent characters and environment throughout, no flickering, no character deformation, no identity drift, no text, no watermark.
+```
+
+<a id="animation-23"></a>
+### 98. ピンクの風船ガム40cm後ろを追うNYワンカット追跡
+
+作成者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-23#animation-23)** · [元の投稿](https://x.com/AIwithSynthia/status/2125224171328479697)
+
+ガムの背後40cmにカメラを固定したまま、カフェやパン屋の窓、スクーターの間をすり抜けてモール天井で弾けるまでを1カットで追います。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-23#animation-23"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-23.webp" width="560" alt="ピンクの風船ガム40cm後ろを追うNYワンカット追跡 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a 30-second photorealistic cinematic one-take chase through a colorful, crowded New York street during a sunny afternoon. A stylish young adult woman with long blonde hair, wearing a pink leather jacket, white crop top, blue jeans, and white sneakers, blows a giant pink bubble gum bubble. The bubble suddenly detaches from her mouth and floats down the street.
+
+The camera follows just 40 cm behind the floating bubble in one continuous uninterrupted shot.
+
+ACTION:
+
+- 0–5s: The woman blows an enormous pink bubble gum bubble. It suddenly detaches and floats away above the pavement.
+
+- 5–10s: The bubble glides through a crowded outdoor café, passing between tables and narrowly avoiding people's heads.
+
+- 10–15s: It floats through an open bakery window, passes over freshly baked pastries, and exits through the opposite window.
+
+- 15–20s: The bubble squeezes through a narrow gap between two moving delivery scooters without popping.
+
+- 20–25s: It floats into a busy shopping mall, circling around an escalator while surprised shoppers point at it.
+
+- 25–30s: The bubble rises toward the mall's glass ceiling, suddenly expands to an enormous size, and gently bursts into thousands of tiny pink bubbles. The woman appears below, laughing and making a surprised expression toward the camera.
+
+CAMERA: One continuous tracking shot, always approximately 40 cm behind the bubble. Smooth low-angle movement, realistic tracking, natural motion blur, no cuts or teleportation.
+
+VISUALS: Photorealistic pink translucent bubble gum, realistic reflections and surface tension, colorful city storefronts, detailed pedestrians, natural sunlight, cinematic depth of field, realistic environments.
+
+AUDIO: Bubble gum chewing, soft popping sounds, city traffic, café ambience, scooter engines, surprised pedestrian reactions, and thousands of tiny bubbles bursting. No added music.
+
+NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing objects, bubble changing colors, character morphing, cartoon visuals, animation, subtitles, logos, or watermarks.
+```
+
+<a id="animation-24"></a>
+### 99. 怪物を0.5秒でぷるぷるの南瓜ゼリーに変えるVHS風チェイス
+
+作成者 [@BlairHayesAi](https://x.com/BlairHayesAi) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-24#animation-24)** · [元の投稿](https://x.com/BlairHayesAi/status/2117905062303604976)
+
+4つの参照と9つの高速カットを使い、反動と煙だけの銃でモンスターを次々透明なジャック・オー・ランタンゼリーに変えます。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-24#animation-24"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-24.webp" width="560" alt="怪物を0.5秒でぷるぷるの南瓜ゼリーに変えるVHS風チェイス – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Imagine surviving Halloween with a jelly gun.
+
+Unlimited Seedance 2.5 on @makeugc 
+
+prompt
+
+GLOBAL RULES: photorealistic monster chase in classical downtown Europe. Vintage handheld camcorder, muted colors, low saturation, VHS grain, gritty cinematic realism. 
+
+A young Korean woman <<<image_1>>> escapes monsters using a transformation gun <<<image_2>>> . Every monster has a completely unique appearance, silhouette, anatomy, size, texture, and movement. Extreme high-speed action, aggressive handheld tracking, fisheye angles, whip pans, snap zooms, speed ramps, heavy motion blur, speed streaks, subtle afterimages, and rapid cuts. 
+
+Different camera angle for every cut. The gun fires invisible projectiles with NO light, beams, or muzzle flashes, only violent recoil and gray muzzle smoke. 
+
+Targets INSTANTLY transform on impact (under 0.5 seconds) into adorable, crystal-clear, translucent jack-o'-lantern jelly <<<image_3>>> versions of themselves in diverse vibrant colors—ruby red, emerald green, sapphire blue, amber yellow, violet, and pink. Each jack-o'-lantern jelly creature retains its original silhouette and distinctive features, with glossy gelatin surfaces, realistic light refraction, visible internal transparency, soft elastic wobbling. 
+
+Realistic bouncing and jiggling, never floating like balloons. No slow morphing, opaque jelly, cartoon rendering, subtitles, or logos.
+
+0–2s: Aerial quarter wide shot. Unique monsters chase her through Paris traffic.
+
+2–5s: Frontal quarter tracking. She sprints toward camera, monsters closing in at extreme speed.
+
+5–6.5s: Extreme left quarter close-up. She glances back and draws her gun. Snap zoom.
+
+6.5–10s: Over-the-shoulder. She spins, fires, instantly turning a horned monster into a transparent ruby-red jack-o'-lantern  jelly <<<image_3>>> creature.
+
+10–14.5s: Ground-level fisheye. She slides beneath two attacking monsters, fires twice, instantly transforming them into translucent emerald-green and sapphire-blue jack-o'-lantern jelly <<<image_3>>> creatures.
+
+14.5–16s: Dutch angle. A woman <<<image_1>>> performs aerial acrobatics and shoots a gun, and the monsters turn into jelly while floating in the air.
+
+16–20s: Side tracking. She leaps over a barrier, shoots a dumpster, instantly turning it into a giant transparent amber jack-o'-lantern jelly <<<image_3>>> Monsters crash into its elastic surface.
+
+20–22s: Extreme low angle. A colossal, uniquely shaped monster towers over Paris.
+
+22–27s: rear quarter hero shot. She fires to A colossal, uniquely shaped monster with massive recoil and smoke. 
+
+The giant instantly transforms into an enormous, crystal-clear violet jelly monster, turns into a giant jack-o'-lantern jelly <<<image_3>>>. 
+
+27–30 seconds: A medium close-up, upper-body shot from the front. A woman takes a jack-o'-lantern jelly <<<image_3>>> candy from a bag <<<image_4>>> and eats it. 
+
+The handheld camera slowly moves toward her face, capturing the contrast between the chaotic streets of Seoul—overrun by monsters—and her own remarkably calm reaction.
+```
+
+<a id="animation-25"></a>
+### 100. 夜のピンクコートでスケボーに乗りながら打つファッションテニス
+
+作成者 [@AIwithNatalia](https://x.com/AIwithNatalia) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-25#animation-25)** · [元の投稿](https://x.com/AIwithNatalia/status/2107056982163402833)
+
+パールとハイヒール姿の女性がスケートボードで滑走しながらフォアハンドを返す姿を、3〜4秒刻み4種の追従・周回カメラで撮ります。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-25#animation-25"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-25.webp" width="560" alt="夜のピンクコートでスケボーに乗りながら打つファッションテニス – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a photorealistic cinematic fashion-sports video set on a pink tennis court at night. The woman is standing and riding on a skateboard while simultaneously playing tennis. 
+She wears the black-and-white tennis-inspired bodysuit, layered pearl necklaces, white leg warmers, sunglasses, and black high heels shown in the reference.  
+She pushes off and smoothly skates across the tennis court on the skateboard, maintaining believable balance. She holds a tennis racket in one hand and hits tennis balls coming toward her while continuing to roll forward. 
+Her movements should feel confident, stylish, athletic, and controlled—not exaggerated or cartoonish. Her long dark-red hair moves naturally with the motion.  
+Shot sequence: 
+0–3 sec: Low-angle close-up of the skateboard rolling across the pink court, wheels moving naturally as tennis balls bounce nearby. 
+3–7 sec: Wide side-tracking shot showing her riding the skateboard across the court while returning a tennis ball with a clean forehand. 
+7–11 sec: Smooth camera orbit around her as she continues skating and hits another incoming ball, with her hair and jewelry moving naturally. 
+11–15 sec: Front-facing tracking shot as she rides toward the camera, performs one final stylish tennis swing, then smoothly passes the camera.  
+Visual style: luxury fashion campaign meets futuristic tennis commercial, nighttime stadium lighting, glossy pink court, realistic shadows and reflections, cinematic depth of field, subtle slow motion during racket impacts, smooth stabilized camera movement, realistic human anatomy, realistic skateboard physics, natural facial expression, detailed skin and hair, high-end editorial photography, photorealistic.  
+Format: 15 seconds, 24 fps, high resolution.  
+Negative prompt: distorted face, changing identity, extra fingers, extra limbs, duplicated tennis rackets, warped skateboard, floating wheels, impossible body positions, broken anatomy, jittery motion, unnatural hair, flickering clothing, changing outfit, cartoon appearance, CGI-looking skin, blurry face, camera shake.
+```
+
+[← README に戻る](../README_ja.md)

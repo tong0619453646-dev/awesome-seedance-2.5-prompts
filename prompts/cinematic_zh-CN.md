@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-88_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](cinematic_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](cinematic_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](cinematic_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](cinematic_ja.md)
 
 </div>
 
 # 🎬 电影感 · Awesome Seedance 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 23 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 40 条。提示词保持原文，未翻译。
 
 > 一个创意撑起一部短片，靠镜头、光线和一个不可能的事件。
 
@@ -43,6 +44,23 @@
 - [午夜行李大厅里一位疲惫的清洁工](#cinematic-21)
 - [方形画幅的地铁惊悚，频闪与暗影](#cinematic-22)
 - [越南语写的越南农民](#cinematic-23)
+- [走过湿水泥地的小公鸡与巨型鸡爪印](#cinematic-24)
+- [灰白荒星与巨月下的孤身宇航员慢推镜头](#cinematic-25)
+- [洗澡冲出来取快递却只看见门垫包裹](#cinematic-26)
+- [屋顶上的小茶壶机器人：把胸口蓝光渡给坠落星星](#cinematic-27)
+- [老站长最后一夜：亮起暖灯回来道别的列车](#cinematic-28)
+- [无限画布多场景视频生成展示](#cinematic-29)
+- [应用内生成与剪辑联动 15 秒实测](#cinematic-30)
+- [分秒故事控制与多参考图演示](#cinematic-31)
+- [三千英尺深海交响乐团：章鱼弹琴、鱿鱼拉弦、海豚唱美声](#cinematic-32)
+- [云海之上的中国古代悬浮天宫，白玉桥与飞鹤落日](#cinematic-33)
+- [30 秒多参考图人物一致性实测展示](#cinematic-34)
+- [剪辑整合四项核心特性 10 秒速览](#cinematic-35)
+- [统一工作流 30 秒功能演示：时间轴与 50 参考图](#cinematic-36)
+- [12 秒看懂单平台时间轴控场与 50 参考图](#cinematic-37)
+- [高性价比套件 15 秒功能展示](#cinematic-38)
+- [东京深夜窄小拉面店：汤锅白气、红灯笼与垂吊灯泡](#cinematic-39)
+- [剪映时间线内生成与微调 10 秒预览](#cinematic-40)
 
 <a id="cinematic-01"></a>
 ### 1. 19 世纪室内的十秒真人幻象
@@ -907,6 +925,336 @@ Medium shot under the dark stormy twilight. The first Giao Long, frustrated by i
 
 Shot 13 (9s):
 Medium dynamic continuous shot kết hợp với obit shot. Under the dark stormy sky, Hac Than Dieu carrying Nhan releases a brilliant burst of divine golden energy. Suddenly accelerating, the giant bird rolls in mid-air and strikes the lunging Giao Long's head with its powerful talons, knocking it out of the frame. Instantly, a second Giao Long attacks from the side; Hac Than Dieu swerves swiftly, and Nhan uses the momentum to land a powerful kick on the monster's flank, sending it crashing away. Two more Giao Long attack in tandem; a smooth, dynamic orbiting camera tracks Hac Than Dieu as it weaves through their strikes, diving through a narrow, majestic limestone mountain pass over the sea, leading the camera into a pitch black screen. no dialog
+```
+
+<a id="cinematic-24"></a>
+### 24. 走过湿水泥地的小公鸡与巨型鸡爪印
+
+作者 [@Ambani_Wessley](https://x.com/Ambani_Wessley) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-24#cinematic-24)** · [原帖](https://x.com/Ambani_Wessley/status/2120560736804245591)
+
+用小身体踩出巨大脚印这一处反差设定，撑起整段 15 秒的画面笑点。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-24#cinematic-24"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-24.webp" width="560" alt="走过湿水泥地的小公鸡与巨型鸡爪印 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+a small rooster walks on wet concrete leaving giant chicken tracks"
+
+Try it here 👉
+```
+
+<a id="cinematic-25"></a>
+### 25. 灰白荒星与巨月下的孤身宇航员慢推镜头
+
+作者 [@_Dripxel](https://x.com/_Dripxel) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-25#cinematic-25)** · [原帖](https://x.com/_Dripxel/status/2124063955131699425)
+
+仅用低饱和龟裂地表、巨大苍白月亮和远景渺小宇航员四个要素，配合缓慢推镜拉出孤独科幻感。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-25#cinematic-25"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-25.webp" width="560" alt="灰白荒星与巨月下的孤身宇航员慢推镜头 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+A vast, silent, desaturated grey planet, cracked dry ground, a huge pale moon in a hazy sky, a tiny astronaut walking in the distance, slow push-in.
+```
+
+<a id="cinematic-26"></a>
+### 26. 洗澡冲出来取快递却只看见门垫包裹
+
+作者 [@AIwithZeeshi](https://x.com/AIwithZeeshi) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-26#cinematic-26)** · [原帖](https://x.com/AIwithZeeshi/status/2107317166995546481)
+
+抓准关淋浴、裹浴巾、湿脚印踩过地板这些生活物理细节，拍出 15 秒刚错过快递员的无奈喜剧。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-26#cinematic-26"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-26.webp" width="560" alt="洗澡冲出来取快递却只看见门垫包裹 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+A young man is taking a normal shower in a modern apartment when his phone suddenly shows a delivery notification.
+
+He hears the doorbell and quickly turns off the shower, grabs a towel, and rushes toward the entrance. His wet feet leave small realistic footprints as he carefully runs across the floor.
+
+He finally opens the door, but the delivery driver is already walking away. The package is sitting safely on the doormat.
+
+He looks at the package, then at the driver, completely exhausted.
+
+Photorealistic cinematic comedy, realistic water behavior, natural human movement, believable gravity and friction, consistent character appearance, realistic wet hair and fabric, natural facial expressions, smooth camera tracking, accurate shadows, realistic apartment lighting, and physically believable interactions throughout.
+```
+
+<a id="cinematic-27"></a>
+### 27. 屋顶上的小茶壶机器人：把胸口蓝光渡给坠落星星
+
+作者 [@0xDripz](https://x.com/0xDripz) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-27#cinematic-27)** · [原帖](https://x.com/0xDripz/status/2124484464424484898)
+
+以机器人抱住星星并传出自身光流的核心画面为主轴，搭配屋顶风声、机械哔声与专属配乐完成温情短片。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-27#cinematic-27"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-27.webp" width="560" alt="屋顶上的小茶壶机器人：把胸口蓝光渡给坠落星星 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+#ElevenLabsAmbassador
+
+What would you give to save a falling star? 🌟
+
+A tiny teapot robot, one rooftop and a star that needed a little light. My latest short, built entirely inside @elevencreative by @elevenlabs:
+
+🎬 Every shot: Seedance 2.5 in Image & Video
+🔊 Rooftop wind, robot beeps, the star's fall and its glow: Sound Effects v3
+🎼 Score: "Lanterns At Dusk", generated with ElevenLabs Music
+
+Prompt behind the rescue scene:
+"The robot gently holds the star close to its chest. A stream of blue light flows from its chest into the star while the robot's own light slowly fades.
+```
+
+<a id="cinematic-28"></a>
+### 28. 老站长最后一夜：亮起暖灯回来道别的列车
+
+作者 [@0x_zyven](https://x.com/0x_zyven) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-28#cinematic-28)** · [原帖](https://x.com/0x_zyven/status/2124517107631267844)
+
+抓住车厢灯光依次点亮、车窗里乘客微笑挥手这一核心瞬间，搭配落雪、提灯吱呀声与抒情配乐。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-28#cinematic-28"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-28.webp" width="560" alt="老站长最后一夜：亮起暖灯回来道别的列车 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+#ElevenLabsAmbassador
+
+For 40 years he waved goodbye to every train. On his last night, the train came back to say goodbye to him 🚂✨
+
+Made with @ElevenCreative by @ElevenLabs :
+🎬 Visuals: Seedance 2.5 in Image & Video
+🔊 Snowfall, lantern creaks, doors and the train fading into light: Sound Effects v3
+🎼 Score: "Bittersweet Afterglow", made with ElevenLabs Music
+
+The prompt behind the moment:
+"One by one, the windows of every train carriage light up with warm golden light. Inside, passengers appear in the windows, smiling and waving at him.
+```
+
+<a id="cinematic-29"></a>
+### 29. 无限画布多场景视频生成展示
+
+作者 [@astorie_ai](https://x.com/astorie_ai) · 33 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-29#cinematic-29)** · [原帖](https://x.com/astorie_ai/status/2084812207255355548)
+
+32 秒展示在无限画布工作流中统筹生成多段连续画面的成片效果。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-29#cinematic-29"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-29.webp" width="560" alt="无限画布多场景视频生成展示 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Get 7 days of UNLIMITED Seedance 2.5 with the Ultimate Plan RIGHT NOW, stay light-years ahead.
+
+Access the most advanced AI video generation before everyone else, all on Astorie’s infinite canvas.
+```
+
+<a id="cinematic-30"></a>
+### 30. 应用内生成与剪辑联动 15 秒实测
+
+作者 [@FellMentKE](https://x.com/FellMentKE) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-30#cinematic-30)** · [原帖](https://x.com/FellMentKE/status/2084150223723753857)
+
+15 秒短片概览时间轴控场、50 张参考图支持与 90 秒长视频延展的协同体验。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-30#cinematic-30"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-30.webp" width="320" alt="应用内生成与剪辑联动 15 秒实测 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+I’ve been playing with Seedance 2.5 on CapCut and the control you get is insane. You can literally generate your AI video and edit it right there without switching apps.
+
+It features timestamp-based storyline control, supports 50 references, and lets you extend videos up to 90
+```
+
+<a id="cinematic-31"></a>
+### 31. 分秒故事控制与多参考图演示
+
+作者 [@n__deborah](https://x.com/n__deborah) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-31#cinematic-31)** · [原帖](https://x.com/n__deborah/status/2084150186474119296)
+
+15 秒片花展示用时间戳串联剧情、最多 50 张参考图控场与最长 90 秒延展的创作方式。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-31#cinematic-31"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-31.webp" width="320" alt="分秒故事控制与多参考图演示 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Not going to lie, Seedance 2.5 being on CapCut makes creating AI content feel so easy. Shaping your story with timestamp controls and using up to 50 references really helps get the vision right.
+
+You can generate up to 90 seconds of video in one spot and use advanced features
+```
+
+<a id="cinematic-32"></a>
+### 32. 三千英尺深海交响乐团：章鱼弹琴、鱿鱼拉弦、海豚唱美声
+
+作者 [@thisismariaa25](https://x.com/thisismariaa25) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-32#cinematic-32)** · [原帖](https://x.com/thisismariaa25/status/2087112692809060493)
+
+短短一句话把交响乐团搬进三千英尺深海，靠极简高概念动物分工造出奇趣画面。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-32#cinematic-32"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-32.webp" width="560" alt="三千英尺深海交响乐团：章鱼弹琴、鱿鱼拉弦、海豚唱美声 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+An orchestra, but 3,000 feet underwater. Octopuses on piano, squid on strings, dolphins singing opera.
+```
+
+<a id="cinematic-33"></a>
+### 33. 云海之上的中国古代悬浮天宫，白玉桥与飞鹤落日
+
+作者 [@ClaraOnAI](https://x.com/ClaraOnAI) · 21 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-33#cinematic-33)** · [原帖](https://x.com/ClaraOnAI/status/2115753803375141156)
+
+把汉白玉桥、雕花高柱、飞瀑仙鹤和巨大夕阳满月搭成云端仙宫，一袭长袍行者缓步穿行其间。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-33#cinematic-33"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-33.webp" width="560" alt="云海之上的中国古代悬浮天宫，白玉桥与飞鹤落日 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Cinematic majestic floating ancient Chinese celestial palace above a sea of soft fluffy clouds, golden hour sunset lighting with a massive glowing moon in the sky. Intricate oriental architecture with white marble bridges, towering carved pillars, cascading waterfalls, and flying cranes. A solitary figure in traditional flowing flowing silk robes walking gracefully. Hyper-realistic, 8k resolution, ethereal fantasy atmosphere, smooth cinematic camera motion, breathtaking visual effects
+```
+
+<a id="cinematic-34"></a>
+### 34. 30 秒多参考图人物一致性实测展示
+
+作者 [@aisearchio](https://x.com/aisearchio) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-34#cinematic-34)** · [原帖](https://x.com/aisearchio/status/2084120629788479615)
+
+30 秒实测案例重点验证跨镜头多参考输入下人物外貌与服装细节的稳定度。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-34#cinematic-34"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-34.webp" width="560" alt="30 秒多参考图人物一致性实测展示 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Seedance 2.5 is the undisputed KING in terms of character consistency and multi-reference.
+
+Check out this insane example.
+
+For my full Seedance vs Minimax review, see
+```
+
+<a id="cinematic-35"></a>
+### 35. 剪辑整合四项核心特性 10 秒速览
+
+作者 [@tussiwe](https://x.com/tussiwe) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-35#cinematic-35)** · [原帖](https://x.com/tussiwe/status/2084145872229761230)
+
+用 10 秒短片直观展示分秒剧情控制、50 参考图、90 秒延展与视口渲染组合。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-35#cinematic-35"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-35.webp" width="560" alt="剪辑整合四项核心特性 10 秒速览 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+SEEDANCE 2.5 IS FINALLY ON CAPCUT.
+
+The wait was worth it.
+
+You can now generate and edit AI videos in one place with more control than ever before.
+
+Highlights:
+• Timestamp based storyline control
+• Up to 50 references
+• Up to 90 second video generation
+• Viewport render and
+```
+
+<a id="cinematic-36"></a>
+### 36. 统一工作流 30 秒功能演示：时间轴与 50 参考图
+
+作者 [@SarahAnnabels](https://x.com/SarahAnnabels) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-36#cinematic-36)** · [原帖](https://x.com/SarahAnnabels/status/2084145957625856081)
+
+以 30 秒成片呈现同平台生成剪辑、时间轴控场及最多 50 张参考锁定角色与场景的实用度。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-36#cinematic-36"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-36.webp" width="560" alt="统一工作流 30 秒功能演示：时间轴与 50 参考图 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Everyone is about to flood the timeline with AI videos.
+
+The reason?
+
+Seedance 2.5 is officially on CapCut.
+
+This update is packed:
+• Generate and edit in one place
+• Timestamp based storyline control
+• Up to 50 references for consistent characters and scenes
+• Up to 90
+```
+
+<a id="cinematic-37"></a>
+### 37. 12 秒看懂单平台时间轴控场与 50 参考图
+
+作者 [@JoyJuliet_AI](https://x.com/JoyJuliet_AI) · 12 秒 · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-37#cinematic-37)** · [原帖](https://x.com/JoyJuliet_AI/status/2084145951523094565)
+
+不切平台直接完成分秒脚本、50 张参考输入及 90 秒延展的 12 秒快速展示。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-37#cinematic-37"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-37.webp" width="320" alt="12 秒看懂单平台时间轴控场与 50 参考图 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+I kept refreshing waiting for this.
+
+Seedance 2.5 is now live on CapCut and it delivers.
+
+The amount of control is unreal.
+
+Generate and edit without switching platforms, control every scene with timestamps, use up to 50 references, create videos up to 90 seconds, unlock viewport
+```
+
+<a id="cinematic-38"></a>
+### 38. 高性价比套件 15 秒功能展示
+
+作者 [@I_amShiti](https://x.com/I_amShiti) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-38#cinematic-38)** · [原帖](https://x.com/I_amShiti/status/2084135745749717441)
+
+15 秒成片展示全套视频模型接入下的画质表现与低成本调用定位。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-38#cinematic-38"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-38.webp" width="560" alt="高性价比套件 15 秒功能展示 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Dreamina Seedance 2.5 might have just pushed AI video into a new era.
+
+And Dreamina isn't just bringing the full Seedance 2.5 experience — it offers the lowest prices in the industry across the entire Seedance suite, making it the most suitable and affordable platform to use
+```
+
+<a id="cinematic-39"></a>
+### 39. 东京深夜窄小拉面店：汤锅白气、红灯笼与垂吊灯泡
+
+作者 [@oggii_0](https://x.com/oggii_0) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-39#cinematic-39)** · [原帖](https://x.com/oggii_0/status/2084118983507312869)
+
+从窄小木吧台、高汤白雾和红灯笼等环境质感切入，铺出浓厚东京深夜食堂氛围。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-39#cinematic-39"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-39.webp" width="560" alt="东京深夜窄小拉面店：汤锅白气、红灯笼与垂吊灯泡 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Style: Photorealistic cinematic realism. A cramped, atmospheric late-night Tokyo ramen shop — steam curling off broth pots, red paper lanterns, worn wooden counter, dangling bulb
+```
+
+<a id="cinematic-40"></a>
+### 40. 剪映时间线内生成与微调 10 秒预览
+
+作者 [@Vinay_bharambe](https://x.com/Vinay_bharambe) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-40#cinematic-40)** · [原帖](https://x.com/Vinay_bharambe/status/2084145323505779106)
+
+用近 10 秒短片展示无需切换工具即可在时间线上直接生成并修剪画面的流程。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-40#cinematic-40"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-40.webp" width="560" alt="剪映时间线内生成与微调 10 秒预览 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+🚨 Seedance 2.5 is now in CapCut, and the workflow feels a lot easier.
+
+No more switching between different tools — you can generate, edit, and refine AI videos all in one place.
+
+A few updates I really liked:
+✅ More control over video generation
+✅ Timeline editing with
 ```
 
 [← 返回 README](../README_zh-CN.md)

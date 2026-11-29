@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-88_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](documentary_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](documentary_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](documentary_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](documentary_ja.md)
 
 </div>
 
 # 📹 Documentary and vlog · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 15 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 18 cases on this page. The prompts are not translated.
 
 > Handheld, phone and camcorder looks that pass for real footage.
 
@@ -35,9 +36,12 @@
 - [A selfie vlog that looks like a real phone recording](#documentary-13)
 - [Handheld POV outside a French bar at 3am](#documentary-14)
 - [A friend films the apartment tour](#documentary-15)
+- [Hand-framed geometric portals into a neon cyber city](#documentary-16)
+- [1800s Tuscany farm chores filmed on consumer DV](#documentary-17)
+- [Vertical handheld one-take over a miniature snow village set](#documentary-18)
 
 <a id="documentary-01"></a>
-### 24. Handheld DV morning dog-walk vlog
+### 41. Handheld DV morning dog-walk vlog
 
 by [@maxxmalist](https://x.com/maxxmalist) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [Original post](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -92,7 +96,7 @@ She gives a small wave and ends the recording.
 ```
 
 <a id="documentary-02"></a>
-### 25. Seven-shot handheld home video
+### 42. Seven-shot handheld home video
 
 by [@doctorwasif](https://x.com/doctorwasif) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-02#documentary-02)** · [Original post](https://x.com/doctorwasif/status/2083779989414019109)
 
@@ -115,7 +119,7 @@ Dialogue is natural spoken Korean (except "Good enough"), reacting casually to e
 ```
 
 <a id="documentary-03"></a>
-### 26. Mini DV kite-flying ASMR vlog
+### 43. Mini DV kite-flying ASMR vlog
 
 by [@Strength04_X](https://x.com/Strength04_X) · 31s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-03#documentary-03)** · [Original post](https://x.com/strength04_x/status/2083763307672981913)
 
@@ -148,7 +152,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine cheerful smile
 ```
 
 <a id="documentary-04"></a>
-### 27. Handheld travel vlog filmed by a friend
+### 44. Handheld travel vlog filmed by a friend
 
 by [@BubbleBrain](https://x.com/BubbleBrain) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-04#documentary-04)** · [Original post](https://x.com/bubblebrain/status/2083659648108990925)
 
@@ -165,7 +169,7 @@ A realistic handheld travel vlog filmed by a friend following the main character
 ```
 
 <a id="documentary-05"></a>
-### 28. DV 16mm first-person location diary
+### 45. DV 16mm first-person location diary
 
 by [@doctorwasif](https://x.com/doctorwasif) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-05#documentary-05)** · [Original post](https://x.com/doctorwasif/status/2083539372478251247)
 
@@ -207,7 +211,7 @@ Trainee dorm room (early morning) → vocal lesson room (morning) → dance prac
 ```
 
 <a id="documentary-06"></a>
-### 29. Mini DV coffee-prep ASMR vlog
+### 46. Mini DV coffee-prep ASMR vlog
 
 by [@noman23761](https://x.com/noman23761) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-06#documentary-06)** · [Original post](https://x.com/noman23761/status/2083238369493164148)
 
@@ -241,7 +245,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine focused smiles
 ```
 
 <a id="documentary-07"></a>
-### 30. Selfie vlog with the Trojan War going on behind her
+### 47. Selfie vlog with the Trojan War going on behind her
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-07#documentary-07)** · [Original post](https://x.com/bmx_ai13/status/2083206301585203218)
 
@@ -260,7 +264,7 @@ Subject Lock: Long dark wavy hair, olive skin, sharp contoured features, gold ho
 ```
 
 <a id="documentary-08"></a>
-### 31. An ordinary day, deliberately unpolished
+### 48. An ordinary day, deliberately unpolished
 
 by [@Strength04_X](https://x.com/Strength04_X) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-08#documentary-08)** · [Original post](https://x.com/strength04_x/status/2083131866580672827)
 
@@ -292,7 +296,7 @@ Goal: A quiet, satisfying weekend chore moment grounded, warm, believable.
 ```
 
 <a id="documentary-09"></a>
-### 32. Slice of life that looks like real footage
+### 49. Slice of life that looks like real footage
 
 by [@frametheory058](https://x.com/frametheory058) · 28s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-09#documentary-09)** · [Original post](https://x.com/frametheory058/status/2083751397070397910)
 
@@ -321,7 +325,7 @@ Creative Goal: Deliver a calm, intimate, emotionally grounded slice-of-life film
 ```
 
 <a id="documentary-10"></a>
-### 33. Tropical travel vlog, one face throughout
+### 50. Tropical travel vlog, one face throughout
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-10#documentary-10)** · [Original post](https://x.com/just_sharon7/status/2084238339469615320)
 
@@ -336,7 +340,7 @@ Create a cinematic 30-second tropical travel vlog featuring the same 20-year-old
 ```
 
 <a id="documentary-11"></a>
-### 34. A minute in an idol's private day
+### 51. A minute in an idol's private day
 
 by [@BubbleBrain](https://x.com/BubbleBrain) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-11#documentary-11)** · [Original post](https://x.com/bubblebrain/status/2084013378461478952)
 
@@ -351,7 +355,7 @@ Create a one-minute Japanese-style idol personal vlog following the same young p
 ```
 
 <a id="documentary-12"></a>
-### 35. Late-1970s Mediterranean on 16mm Kodak
+### 52. Late-1970s Mediterranean on 16mm Kodak
 
 by [@hey_am_cherry](https://x.com/hey_am_cherry) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-12#documentary-12)** · [Original post](https://x.com/hey_am_cherry/status/2083561941004685471)
 
@@ -382,7 +386,7 @@ Ultra-photorealistic vintage documentary, authentic analog exposure, realistic h
 ```
 
 <a id="documentary-13"></a>
-### 36. A selfie vlog that looks like a real phone recording
+### 53. A selfie vlog that looks like a real phone recording
 
 by [@saniaspeaks_](https://x.com/saniaspeaks_) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-13#documentary-13)** · [Original post](https://x.com/saniaspeaks_/status/2083520337157787838)
 
@@ -397,7 +401,7 @@ A photorealistic smartphone selfie vlog that looks exactly like a real mobile ph
 ```
 
 <a id="documentary-14"></a>
-### 37. Handheld POV outside a French bar at 3am
+### 54. Handheld POV outside a French bar at 3am
 
 by [@patrickassale](https://x.com/patrickassale) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-14#documentary-14)** · [Original post](https://x.com/patrickassale/status/2083470287954399523)
 
@@ -490,7 +494,7 @@ The entire performance must feel spontaneous, messy, and completely believable. 
 ```
 
 <a id="documentary-15"></a>
-### 38. A friend films the apartment tour
+### 55. A friend films the apartment tour
 
 by [@jaynwabueze](https://x.com/jaynwabueze) · 29s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-15#documentary-15)** · [Original post](https://x.com/jaynwabueze/status/2083215236157358255)
 
@@ -552,6 +556,88 @@ and laughter, faint street sound. No music.
 FORBIDDEN: no gimbal stabilization, no color grading, no film grain, no
 
 studio lighting, no subtitles, no music.
+```
+
+<a id="documentary-16"></a>
+### 56. Hand-framed geometric portals into a neon cyber city
+
+by [@Aqsahere_](https://x.com/Aqsahere_) · 27s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-16#documentary-16)** · [Original post](https://x.com/Aqsahere_/status/2087386090315616601)
+
+Hand gestures draw glowing holographic frames in a warm room, morphing into cyberpunk scenes before folding back to reality.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-16#documentary-16"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/documentary-16.webp" width="560" alt="Hand-framed geometric portals into a neon cyber city – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Setting: A cozy modern indoor room with warm ambient lighting, stylish wall posters, a hanging pendant lamp, and contemporary furniture, filmed with a cinematic handheld camera look.
+
+Subject: A young woman with long dark hair wearing a gray oversized hooded jacket performs a smooth, rhythmic choreographed hand-and-body dance directly in front of the camera. Her movements are expressive, precise, and naturally synchronized with the visual effects.
+
+Key Visual Effects:
+
+Holographic Framing & Transitions: As she moves her hands to create triangles, rectangles, circles, and other geometric frames around her face and body, glowing holographic outlines appear in the air. Each frame activates a different visual world inside it, reacting instantly to her hand movements.
+
+Futuristic Cyberpunk Style: The first frames reveal a futuristic digital version of the woman with glowing neon accents, subtle facial tracking, holographic particles, and a high-tech cyberpunk city environment.
+
+Neon Transformation: As the dance progresses, the visuals evolve into a bold futuristic superhero-inspired aesthetic with luminous clothing details, glowing energy effects, neon skyscrapers, rain reflections, and animated light trails surrounding her digital counterpart.
+
+The holographic worlds continuously morph, rotate, and expand with every gesture. Digital particles flow between the real and virtual environments, creating seamless transitions where parts of the futuristic world briefly appear in the real room before dissolving back into reality.
+
+Ending: The final geometric frame closes around her face, the holographic effects rapidly fade away, and everything smoothly returns to the original cozy room, leaving only subtle glowing particles as she finishes her final pose.
+```
+
+<a id="documentary-17"></a>
+### 57. 1800s Tuscany farm chores filmed on consumer DV
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-17#documentary-17)** · [Original post](https://x.com/Goodmanprotocol/status/2107530733212590250)
+
+Anachronistic pairing: 19th-century Tuscan wheat fields, chickens, and stone well shot in one unbroken, shaky 2000s DV take.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-17#documentary-17"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/documentary-17.webp" width="560" alt="1800s Tuscany farm chores filmed on consumer DV – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+30-second ultra-realistic documentary slice-of-life video, early-2000s consumer DV camcorder aesthetic. A young Italian peasant woman in her early 20s, sun-weathered olive skin with freckles, dark brown wavy hair loosely tied with a faded scarf, worn off-white linen blouse, earth-brown patched wool skirt, faded floral apron and muddy leather boots. Rural Tuscany in the late 1800s. Golden wheat fields, olive trees, stone farmhouse, cypress trees, stone walls, chickens, donkey and old stone well. No modern objects or machinery.
+
+[0–6s]
+Handheld camera follows her naturally along a dirt path through golden wheat fields. She carries a woven basket on her hip and brushes her free hand across the wheat. Wind moves the stalks and her loose hair.
+
+[6–12s]
+She reaches a wooden fence, sets down the basket and feeds scraps to several chickens gathered around her boots. The camera stays close and imperfect, briefly adjusting focus as she moves.
+
+[12–18s]
+She continues toward an old stone well. She lowers a wooden bucket on a rope, pulls it up with effort, then drinks fresh water from a small ladle. Water runs down her chin and she wipes it away with her sleeve.
+
+[18–24s]
+A donkey approaches. She smiles softly, pats its muzzle, then picks a small wildflower from the field and tucks it behind her ear. She lifts the basket and walks toward the farmhouse.
+
+[24–30s]
+Near the heavy wooden doorway, she notices the person filming. She gives a tired but warm smile and a small wave, then opens the door. She looks back once before stepping inside. The camera remains outside as the door slowly closes.
+
+STYLE: photorealistic historical documentary, authentic 1800s Tuscany, early-2000s consumer DV look, handheld shake, imperfect framing, autofocus hunting, slight exposure pumping, faded colors, soft contrast, mild digital compression and sensor noise. No stabilization, no cinematic camera moves, no modern color grading. One continuous fluid shot, no cuts, no captions, no music.
+
+AUDIO: natural ambience only -wind through wheat, birds, chickens, footsteps on dry earth, rope and wooden bucket creaking, water splashing, donkey sounds, distant countryside atmosphere and the wooden door closing.
+```
+
+<a id="documentary-18"></a>
+### 58. Vertical handheld one-take over a miniature snow village set
+
+by [@yesand_ai](https://x.com/yesand_ai) · 20s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-18#documentary-18)** · [Original post](https://x.com/yesand_ai/status/2084129987003912503)
+
+Uses a high-angle phone POV looking down onto tiny wooden chalets and a frozen lake in one unbroken vertical take.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-18#documentary-18"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/documentary-18.webp" width="320" alt="Vertical handheld one-take over a miniature snow village set – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Seedance 2.5 vs MiniMax H3
+
+Prompt #6: Miniature Film Set Disaster❄️
+
+Vertical 9:16 handheld phone video, 15 seconds, one unbroken take, no cuts.Close, high, looking down onto a miniature snow village. White powder snow with tiny wooden chalets and a frozen lake on the right.
 ```
 
 [← Back to the README](../README.md)

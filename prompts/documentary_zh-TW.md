@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-88_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](documentary_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](documentary_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](documentary_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](documentary_ja.md)
 
 </div>
 
 # 📹 紀實與 vlog · Awesome Seedance 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 15 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 18 則。提示詞保持原文，未翻譯。
 
 > 手持、手機與攝影機質感，看起來像真實拍攝的素材。
 
@@ -35,9 +36,12 @@
 - [看起來像手機實錄的自拍 vlog](#documentary-13)
 - [凌晨三點法國酒吧外的手持視角](#documentary-14)
 - [朋友拍的公寓導覽](#documentary-15)
+- [手勢框出全息幾何窗，在客廳切進賽博霓虹城](#documentary-16)
+- [19 世紀托斯卡尼農家日常，家用 DV 一鏡到底](#documentary-17)
+- [直式俯拍一鏡到底：微縮雪村片場災難](#documentary-18)
 
 <a id="documentary-01"></a>
-### 24. 手持 DV 清晨遛狗 vlog
+### 41. 手持 DV 清晨遛狗 vlog
 
 作者 [@maxxmalist](https://x.com/maxxmalist) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [原帖](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -92,7 +96,7 @@ She gives a small wave and ends the recording.
 ```
 
 <a id="documentary-02"></a>
-### 25. 七鏡頭手持家庭錄影
+### 42. 七鏡頭手持家庭錄影
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-02#documentary-02)** · [原帖](https://x.com/doctorwasif/status/2083779989414019109)
 
@@ -115,7 +119,7 @@ Dialogue is natural spoken Korean (except "Good enough"), reacting casually to e
 ```
 
 <a id="documentary-03"></a>
-### 26. Mini DV 放風箏 ASMR vlog
+### 43. Mini DV 放風箏 ASMR vlog
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 31 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-03#documentary-03)** · [原帖](https://x.com/strength04_x/status/2083763307672981913)
 
@@ -148,7 +152,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine cheerful smile
 ```
 
 <a id="documentary-04"></a>
-### 27. 朋友跟拍的手持旅行 vlog
+### 44. 朋友跟拍的手持旅行 vlog
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-04#documentary-04)** · [原帖](https://x.com/bubblebrain/status/2083659648108990925)
 
@@ -165,7 +169,7 @@ A realistic handheld travel vlog filmed by a friend following the main character
 ```
 
 <a id="documentary-05"></a>
-### 28. DV 16mm 第一人稱探店日記
+### 45. DV 16mm 第一人稱探店日記
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-05#documentary-05)** · [原帖](https://x.com/doctorwasif/status/2083539372478251247)
 
@@ -207,7 +211,7 @@ Trainee dorm room (early morning) → vocal lesson room (morning) → dance prac
 ```
 
 <a id="documentary-06"></a>
-### 29. Mini DV 沖咖啡 ASMR vlog
+### 46. Mini DV 沖咖啡 ASMR vlog
 
 作者 [@noman23761](https://x.com/noman23761) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-06#documentary-06)** · [原帖](https://x.com/noman23761/status/2083238369493164148)
 
@@ -241,7 +245,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine focused smiles
 ```
 
 <a id="documentary-07"></a>
-### 30. 身後是特洛伊戰爭的自拍 vlog
+### 47. 身後是特洛伊戰爭的自拍 vlog
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-07#documentary-07)** · [原帖](https://x.com/bmx_ai13/status/2083206301585203218)
 
@@ -260,7 +264,7 @@ Subject Lock: Long dark wavy hair, olive skin, sharp contoured features, gold ho
 ```
 
 <a id="documentary-08"></a>
-### 31. 刻意不修飾的普通一天
+### 48. 刻意不修飾的普通一天
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-08#documentary-08)** · [原帖](https://x.com/strength04_x/status/2083131866580672827)
 
@@ -292,7 +296,7 @@ Goal: A quiet, satisfying weekend chore moment grounded, warm, believable.
 ```
 
 <a id="documentary-09"></a>
-### 32. 看不出是生成的生活切片
+### 49. 看不出是生成的生活切片
 
 作者 [@frametheory058](https://x.com/frametheory058) · 28 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-09#documentary-09)** · [原帖](https://x.com/frametheory058/status/2083751397070397910)
 
@@ -321,7 +325,7 @@ Creative Goal: Deliver a calm, intimate, emotionally grounded slice-of-life film
 ```
 
 <a id="documentary-10"></a>
-### 33. 同一張臉貫穿的熱帶旅行 vlog
+### 50. 同一張臉貫穿的熱帶旅行 vlog
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-10#documentary-10)** · [原帖](https://x.com/just_sharon7/status/2084238339469615320)
 
@@ -336,7 +340,7 @@ Create a cinematic 30-second tropical travel vlog featuring the same 20-year-old
 ```
 
 <a id="documentary-11"></a>
-### 34. 偶像私下一天的一分鐘
+### 51. 偶像私下一天的一分鐘
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-11#documentary-11)** · [原帖](https://x.com/bubblebrain/status/2084013378461478952)
 
@@ -351,7 +355,7 @@ Create a one-minute Japanese-style idol personal vlog following the same young p
 ```
 
 <a id="documentary-12"></a>
-### 35. 16mm 柯達拍的 1970 年代末地中海
+### 52. 16mm 柯達拍的 1970 年代末地中海
 
 作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-12#documentary-12)** · [原帖](https://x.com/hey_am_cherry/status/2083561941004685471)
 
@@ -382,7 +386,7 @@ Ultra-photorealistic vintage documentary, authentic analog exposure, realistic h
 ```
 
 <a id="documentary-13"></a>
-### 36. 看起來像手機實錄的自拍 vlog
+### 53. 看起來像手機實錄的自拍 vlog
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-13#documentary-13)** · [原帖](https://x.com/saniaspeaks_/status/2083520337157787838)
 
@@ -397,7 +401,7 @@ A photorealistic smartphone selfie vlog that looks exactly like a real mobile ph
 ```
 
 <a id="documentary-14"></a>
-### 37. 凌晨三點法國酒吧外的手持視角
+### 54. 凌晨三點法國酒吧外的手持視角
 
 作者 [@patrickassale](https://x.com/patrickassale) · 30 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-14#documentary-14)** · [原帖](https://x.com/patrickassale/status/2083470287954399523)
 
@@ -490,7 +494,7 @@ The entire performance must feel spontaneous, messy, and completely believable. 
 ```
 
 <a id="documentary-15"></a>
-### 38. 朋友拍的公寓導覽
+### 55. 朋友拍的公寓導覽
 
 作者 [@jaynwabueze](https://x.com/jaynwabueze) · 29 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-15#documentary-15)** · [原帖](https://x.com/jaynwabueze/status/2083215236157358255)
 
@@ -552,6 +556,88 @@ and laughter, faint street sound. No music.
 FORBIDDEN: no gimbal stabilization, no color grading, no film grain, no
 
 studio lighting, no subtitles, no music.
+```
+
+<a id="documentary-16"></a>
+### 56. 手勢框出全息幾何窗，在客廳切進賽博霓虹城
+
+作者 [@Aqsahere_](https://x.com/Aqsahere_) · 27 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-16#documentary-16)** · [原帖](https://x.com/Aqsahere_/status/2087386090315616601)
+
+女生在暖光室內用手勢比出三角與方框，帶出全息賽博城市與霓虹變身，收手後再流暢回到客廳。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-16#documentary-16"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/documentary-16.webp" width="560" alt="手勢框出全息幾何窗，在客廳切進賽博霓虹城 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Setting: A cozy modern indoor room with warm ambient lighting, stylish wall posters, a hanging pendant lamp, and contemporary furniture, filmed with a cinematic handheld camera look.
+
+Subject: A young woman with long dark hair wearing a gray oversized hooded jacket performs a smooth, rhythmic choreographed hand-and-body dance directly in front of the camera. Her movements are expressive, precise, and naturally synchronized with the visual effects.
+
+Key Visual Effects:
+
+Holographic Framing & Transitions: As she moves her hands to create triangles, rectangles, circles, and other geometric frames around her face and body, glowing holographic outlines appear in the air. Each frame activates a different visual world inside it, reacting instantly to her hand movements.
+
+Futuristic Cyberpunk Style: The first frames reveal a futuristic digital version of the woman with glowing neon accents, subtle facial tracking, holographic particles, and a high-tech cyberpunk city environment.
+
+Neon Transformation: As the dance progresses, the visuals evolve into a bold futuristic superhero-inspired aesthetic with luminous clothing details, glowing energy effects, neon skyscrapers, rain reflections, and animated light trails surrounding her digital counterpart.
+
+The holographic worlds continuously morph, rotate, and expand with every gesture. Digital particles flow between the real and virtual environments, creating seamless transitions where parts of the futuristic world briefly appear in the real room before dissolving back into reality.
+
+Ending: The final geometric frame closes around her face, the holographic effects rapidly fade away, and everything smoothly returns to the original cozy room, leaving only subtle glowing particles as she finishes her final pose.
+```
+
+<a id="documentary-17"></a>
+### 57. 19 世紀托斯卡尼農家日常，家用 DV 一鏡到底
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-17#documentary-17)** · [原帖](https://x.com/Goodmanprotocol/status/2107530733212590250)
+
+刻意用千禧年家用 DV 的晃動、迷焦與退色質感拍攝 1800 年代農婦餵雞打水，做出穿越感偽紀錄片效果。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-17#documentary-17"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/documentary-17.webp" width="560" alt="19 世紀托斯卡尼農家日常，家用 DV 一鏡到底 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+30-second ultra-realistic documentary slice-of-life video, early-2000s consumer DV camcorder aesthetic. A young Italian peasant woman in her early 20s, sun-weathered olive skin with freckles, dark brown wavy hair loosely tied with a faded scarf, worn off-white linen blouse, earth-brown patched wool skirt, faded floral apron and muddy leather boots. Rural Tuscany in the late 1800s. Golden wheat fields, olive trees, stone farmhouse, cypress trees, stone walls, chickens, donkey and old stone well. No modern objects or machinery.
+
+[0–6s]
+Handheld camera follows her naturally along a dirt path through golden wheat fields. She carries a woven basket on her hip and brushes her free hand across the wheat. Wind moves the stalks and her loose hair.
+
+[6–12s]
+She reaches a wooden fence, sets down the basket and feeds scraps to several chickens gathered around her boots. The camera stays close and imperfect, briefly adjusting focus as she moves.
+
+[12–18s]
+She continues toward an old stone well. She lowers a wooden bucket on a rope, pulls it up with effort, then drinks fresh water from a small ladle. Water runs down her chin and she wipes it away with her sleeve.
+
+[18–24s]
+A donkey approaches. She smiles softly, pats its muzzle, then picks a small wildflower from the field and tucks it behind her ear. She lifts the basket and walks toward the farmhouse.
+
+[24–30s]
+Near the heavy wooden doorway, she notices the person filming. She gives a tired but warm smile and a small wave, then opens the door. She looks back once before stepping inside. The camera remains outside as the door slowly closes.
+
+STYLE: photorealistic historical documentary, authentic 1800s Tuscany, early-2000s consumer DV look, handheld shake, imperfect framing, autofocus hunting, slight exposure pumping, faded colors, soft contrast, mild digital compression and sensor noise. No stabilization, no cinematic camera moves, no modern color grading. One continuous fluid shot, no cuts, no captions, no music.
+
+AUDIO: natural ambience only -wind through wheat, birds, chickens, footsteps on dry earth, rope and wooden bucket creaking, water splashing, donkey sounds, distant countryside atmosphere and the wooden door closing.
+```
+
+<a id="documentary-18"></a>
+### 58. 直式俯拍一鏡到底：微縮雪村片場災難
+
+作者 [@yesand_ai](https://x.com/yesand_ai) · 20 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-18#documentary-18)** · [原帖](https://x.com/yesand_ai/status/2084129987003912503)
+
+以 9:16 手機手持俯視角一鏡到底不切鏡，對準白雪小木屋與結冰湖面微縮模型展開突發混亂。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-18#documentary-18"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/documentary-18.webp" width="320" alt="直式俯拍一鏡到底：微縮雪村片場災難 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Seedance 2.5 vs MiniMax H3
+
+Prompt #6: Miniature Film Set Disaster❄️
+
+Vertical 9:16 handheld phone video, 15 seconds, one unbroken take, no cuts.Close, high, looking down onto a miniature snow village. White powder snow with tiny wooden chalets and a frozen lake on the right.
 ```
 
 [← 回到 README](../README_zh-TW.md)

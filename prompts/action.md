@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-88_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](action_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](action_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](action_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](action_ja.md)
 
 </div>
 
 # 🥊 Action · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 12 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 17 cases on this page. The prompts are not translated.
 
 > Fights, duels and chases planned beat by beat.
 
@@ -32,9 +33,14 @@
 - [WWI dogfight, camera specified shot by shot](#action-10)
 - [Two martial artists clash, low-angle](#action-11)
 - [Contemporary dance meets spectral blade combat](#action-12)
+- [Tree guardian summoned against a dark-fantasy demon horde](#action-13)
+- [Thirty-second suburban outbreak and neighborhood fightback](#action-14)
+- [Ten-second restaurant kitchen brawl amid swinging copper pots](#action-15)
+- [Patrol officer's first-responder roadside brush fire evacuation](#action-16)
+- [Ultra-wide macro FPV cat chase in an underground garage](#action-17)
 
 <a id="action-01"></a>
-### 39. Thirty-second close combat in a flooded metro hall
+### 59. Thirty-second close combat in a flooded metro hall
 
 by [@lansenai](https://x.com/lansenai) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-01#action-01)** · [Original post](https://x.com/lansenai/status/2083521805176988016)
 
@@ -139,7 +145,7 @@ https://github.com/user-attachments/assets/b677d7cf-1794-4a2c-95d7-75843c8a8533
 ```
 
 <a id="action-02"></a>
-### 40. Wuxia action comedy in a period inn
+### 60. Wuxia action comedy in a period inn
 
 by [@johnAGI168](https://x.com/johnAGI168) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-02#action-02)** · [Original post](https://x.com/johnagi168/status/2083430135152209926)
 
@@ -187,7 +193,7 @@ A和B保持着帅气的接杀姿势僵在原地，剑和筷子还举着，齐刷
 ```
 
 <a id="action-03"></a>
-### 41. Duel at Hulao Pass, identities from reference images
+### 61. Duel at Hulao Pass, identities from reference images
 
 by [@tanabe_fragm](https://x.com/tanabe_fragm) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-03#action-03)** · [Original post](https://x.com/tanabe_fragm/status/2083350000743203080)
 
@@ -210,7 +216,7 @@ Image 3
 ```
 
 <a id="action-04"></a>
-### 42. Arena duel, written beat by timed beat
+### 62. Arena duel, written beat by timed beat
 
 by [@WolfRiccardo](https://x.com/WolfRiccardo) · 15s · 2:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-04#action-04)** · [Original post](https://x.com/wolfriccardo/status/2083340298944712973)
 
@@ -234,7 +240,7 @@ Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.
 ```
 
 <a id="action-05"></a>
-### 43. Japanese game-show wipeout
+### 63. Japanese game-show wipeout
 
 by [@NexlowX](https://x.com/NexlowX) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-05#action-05)** · [Original post](https://x.com/nexlowx/status/2083281796351881692)
 
@@ -271,7 +277,7 @@ Prompt 👇
 ```
 
 <a id="action-06"></a>
-### 44. Climbing a flooding botanical tower in a night storm
+### 64. Climbing a flooding botanical tower in a night storm
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-06#action-06)** · [Original post](https://x.com/bmx_ai13/status/2083276955634589734)
 
@@ -286,7 +292,7 @@ Scene and Mood: A lone figure climbs upward through a flooding vertical botanica
 ```
 
 <a id="action-07"></a>
-### 45. Three minutes of wuxia swordplay in a ruined temple
+### 65. Three minutes of wuxia swordplay in a ruined temple
 
 by [@baqiceloudezhu](https://x.com/baqiceloudezhu) · 180s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-07#action-07)** · [Original post](https://x.com/baqiceloudezhu/status/2083105322919731519)
 
@@ -333,7 +339,7 @@ https://github.com/user-attachments/assets/988d611b-8739-49bd-93ef-a6feab052e89
 ```
 
 <a id="action-08"></a>
-### 46. Thirty seconds of action in one unbroken take
+### 66. Thirty seconds of action in one unbroken take
 
 by [@tanabe_fragm](https://x.com/tanabe_fragm) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-08#action-08)** · [Original post](https://x.com/tanabe_fragm/status/2083098671609241666)
 
@@ -466,7 +472,7 @@ Photorealistic live action, IMAX cinematic realism, ultra-detailed environments,
 ```
 
 <a id="action-09"></a>
-### 47. Aerial action spectacle, feature-film scale
+### 67. Aerial action spectacle, feature-film scale
 
 by [@Artedeingenio](https://x.com/Artedeingenio) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-09#action-09)** · [Original post](https://x.com/artedeingenio/status/2083573043322814869)
 
@@ -531,7 +537,7 @@ Sound design: soaring cinematic orchestra, thunderous percussion, deep brass, ro
 ```
 
 <a id="action-10"></a>
-### 48. WWI dogfight, camera specified shot by shot
+### 68. WWI dogfight, camera specified shot by shot
 
 by [@df_reno](https://x.com/df_reno) · 29s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-10#action-10)** · [Original post](https://x.com/df_reno/status/2083482898129449091)
 
@@ -580,7 +586,7 @@ https://github.com/user-attachments/assets/cca208f7-3424-442d-a870-bf1184ebf001
 ```
 
 <a id="action-11"></a>
-### 49. Two martial artists clash, low-angle
+### 69. Two martial artists clash, low-angle
 
 by [@renataro9](https://x.com/renataro9) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-11#action-11)** · [Original post](https://x.com/renataro9/status/2083455580690378792)
 
@@ -633,7 +639,7 @@ Maintain consistent faces, bodies and clothing throughout. Exactly two fighters,
 ```
 
 <a id="action-12"></a>
-### 50. Contemporary dance meets spectral blade combat
+### 70. Contemporary dance meets spectral blade combat
 
 by [@aimikoda](https://x.com/aimikoda) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-12#action-12)** · [Original post](https://x.com/aimikoda/status/2083371107755692388)
 
@@ -647,6 +653,165 @@ https://github.com/user-attachments/assets/dfc2aaae-dcff-48e8-8362-5e3b9f11b485
 High-end cinematic 3D realism fused with rapid contemporary dance and spectral blade combat. Explosive turns, deep backbends, floor slides, aerial contractions and sharp limb extensions flow directly into precise single-katana strikes, creating choreography that feels graceful, feral and impossibly fast. Dense shadow matter forms predatory silhouettes, lunging smoke trails and collapsing black shockwaves, while every blade arc tears crimson fabric-like energy through the air and disintegrates impacts into ink-dark particles. Aggressive orbiting camera movement, low-angle tracking, extreme foreshortening, sudden lateral acceleration, cold volumetric haze and wet reflective surfaces amplify the performance without sacrificing silhouette clarity. Realistic cloth dynamics, controlled motion blur, physical blade weight and feature-film rendering preserve elegance, danger and scale.
 
 The performance begins mid-attack as a shadow wolf leaps through the smoke and the dancer @[character ref] folds beneath it in a violent backbend, drawing her single katana through its body during the recovery. More wolves circle and attack from every direction as she accelerates through spins, floor sweeps, aerial kicks and whipping turns, each movement becoming a clean blade strike that shreds them into black vapor and crimson fragments. The camera spirals through the pack with her, ending in full motion as she launches into another rotating slash against the final wave.
+```
+
+<a id="action-13"></a>
+### 71. Tree guardian summoned against a dark-fantasy demon horde
+
+by [@itsSaira_1](https://x.com/itsSaira_1) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-13#action-13)** · [Original post](https://x.com/itsSaira_1/status/2107685928647160275)
+
+Pairs an anamorphic teal-and-ember palette with rapid escalation from floor drag to a lava-veined tree giant's fire blast.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-13#action-13"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-13.webp" width="560" alt="Tree guardian summoned against a dark-fantasy demon horde – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Cinematic dark fantasy battle, 16:9, photoreal, shallow depth of field, anamorphic lens, moody teal-grey and fiery orange color grade, drifting embers and smoke. A young woman with short wavy brown hair in an emerald green dress is dragged across cracked dark stone floor by a tall horned grey demon. She slams her hand down and glowing white-gold roots erupt from the ground, growing into a towering tree-guardian with a glowing lava-vein bark body and antler-like branches. The tree-guardian fights a horde of grey demon creatures, shoots a massive stream of fire, and gets surrounded by burning demons. Close-ups of a skull-faced demon with molten cracks. Fast dynamic camera, slow-motion fire explosions. Ends with a glowing sphere of woven burning roots, then the woman kneeling on the ground, hands glowing on the floor, calm and powerful.
+
+#AI #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #Visualart
+```
+
+<a id="action-14"></a>
+### 72. Thirty-second suburban outbreak and neighborhood fightback
+
+by [@auqibhabib](https://x.com/auqibhabib) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-14#action-14)** · [Original post](https://x.com/auqibhabib/status/2107346452494381298)
+
+Twenty-four rapid 1–2s beats pack a full infection outbreak, bat-and-shovel counterattack, and dusk aftermath into half a minute.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-14#action-14"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-14.webp" width="560" alt="Thirty-second suburban outbreak and neighborhood fightback – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Cinematic horror-action short film, opens with an instant attack, no slow build, grounded practical-effects style, maximum dynamic camera work. Setting: a quiet suburban street at dusk, a small group of neighbors gathered outside their homes. Muted authentic color grading, natural diegetic sound throughout, tension score entering immediately.
+>
+> **[0-1s]** Hard cut: a man stumbles out from between two houses, collapsing onto the street, convulsing violently.
+>
+> **[1-2s]** Nearby neighbors rush toward him to help, unaware of the danger.
+>
+> **[2-3s]** He suddenly lunges up, grabbing the nearest person by the arm.
+>
+> **[3-4s]** She screams, pulling back as his grip holds firm, veins darkening rapidly across his skin.
+>
+> **[4-5s]** He pulls her down, the group scattering in fear and confusion.
+>
+> **[5-6s]** She convulses hard on the pavement, veins spreading fast across her neck.
+>
+> **[6-7s]** She rises seconds later, eyes clouded, joining him, both turning toward the others.
+>
+> **[7-8s]** Loud cries of fear erupt through the street as neighbors scramble for their homes.
+>
+> **[8-9s]** The two infected move fast, catching a third neighbor near his front gate.
+>
+> **[9-10s]** He goes down, convulsing, rising moments later as one of them.
+>
+> **[10-11s]** Wide shot: panic spreads further down the street, people slamming doors and windows shut.
+>
+> **[11-12s]** A man grabs a baseball bat from his garage, stepping out cautiously.
+>
+> **[12-13s]** The three infected turn toward him, moving fast across the street.
+>
+> **[13-14s]** He swings hard at the first, a solid impact knocking it back into a parked car.
+>
+> **[14-15s]** A neighbor joins him, grabbing a shovel from a nearby yard.
+>
+> **[15-16s]** SLOW MOTION insert: she swings it into the second infected, striking it down.
+>
+> **[16-17s]** The third lunges at the man with the bat; he sidesteps and strikes again.
+>
+> **[17-18s]** It staggers, falling against a mailbox, still trying to rise.
+>
+> **[18-19s]** More neighbors emerge cautiously, grabbing garden tools and makeshift weapons.
+>
+> **[19-20s]** They surround the remaining infected, striking together in a coordinated effort.
+>
+> **[20-21s]** SLOW MOTION: the final blow connects, all three collapsing motionless on the street.
+>
+> **[21-23s]** Wide shot: the group stands over them, breathing hard, weapons still raised.
+>
+> **[23-25s]** Cries of fear slowly settle into exhausted relief among the neighbors.
+>
+> **[25-27s]** The man with the bat lowers it slowly, scanning the quiet street for any more movement.
+>
+> **[27-29s]** Neighbors check on each other, some embracing, others sitting down on the curb in shock.
+>
+> **[29-30s]** Final shot: the street falls silent under the dusk sky, the group standing together, exhausted but safe. Cut to black.
+>
+> Natural diegetic sound throughout — convulsing, screaming, crying, metal impacts, heavy breathing — layered with a tense instrumental score building through the chaos and easing into relief at the end. No text overlay, no watermark. Maximum dynamic camera variety — close-ups, wide shots, tracking shots, slow motion reserved for the final takedowns. Realistic shake only during physical impacts, natural dusk color grading.
+
+Made with seedance 2.5 on @SocialSight
+```
+
+<a id="action-15"></a>
+### 73. Ten-second restaurant kitchen brawl amid swinging copper pots
+
+by [@Alina_with_Ai](https://x.com/Alina_with_Ai) · 10s · 2:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-15#action-15)** · [Original post](https://x.com/Alina_with_Ai/status/2113816556140675163)
+
+Packs nine 1–2s action beats into a bustling commercial kitchen, using hanging pots, steel tables, and whip-pans for kinetic impact.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-15#action-15"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-15.webp" width="560" alt="Ten-second restaurant kitchen brawl amid swinging copper pots – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+video 📸 
+..
+..
+Cinematic live-action martial arts fight, 10 seconds, wide 16:9, handheld camera with fast whip-pans and slight shake, gritty high-contrast grade with warm brown tile floor and cool steel tones, motion blur on strikes, realistic physics.
+
+Setting: a busy professional restaurant kitchen. Brown quarry-tile floor with black rubber mats, stainless steel prep tables, a rolling rack of fresh vegetables (carrots, greens, red tomatoes), copper pots hanging from a ceiling rail that swing with every impact, gas range and hood, steel refrigerators, wooden produce crates stacked against a white-tiled back wall. In the far background, chefs in white uniforms keep working.
+
+Characters: a young woman with dark hair tied back, grey button-up work shirt with sleeves pushed up and black pants and black boots. She fights 3 men in grey shirts and black aprons (one bearded, one heavyset, one Asian man with short hair), all trying to attack her, one wielding a kitchen knife.
+
+0-1s: She dodges a swinging punch from the bearded man, then blocks the heavyset man's arm with a crossed-arm block, copper pots swaying above.
+1-2s: She drops into a low lunge and kicks, sending the man flipping backward over the stainless prep table, legs in the air.
+2-3s: She spins toward the next man by the cutting board with vegetables, camera whip-pans with motion blur.
+3-4s: She throws a high side kick that knocks a knife aside as a man raises it overhead, third man stepping in behind.
+4-5s: Camera cuts wider: she lands a spinning back kick, a man crashes to the floor, wooden crates and papers on the wall behind.
+5-6s: She leaps high in the air in a flying kick pose against the white wall, whole body visible.
+6-7s: She lands in a ready stance, focused and breathing hard, two men lying defeated on the floor behind the crates, spilled apples on the ground, a knife visible in the background.
+7-8s: A man in a grey shirt charges, she counters with a sharp fist strike.
+8-10s: Tight shot over her shoulder, a man with a knife lunges at her from the right, copper pots overhead, she steps in to meet him.
+
+Sound: impact thuds, fabric whooshes, shoes squeaking on tile, clattering pots and crates, kitchen ambience, no music.
+```
+
+<a id="action-16"></a>
+### 74. Patrol officer's first-responder roadside brush fire evacuation
+
+by [@Strength04_X](https://x.com/Strength04_X) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-16#action-16)** · [Original post](https://x.com/Strength04_X/status/2084820946595229811)
+
+Frames a late-30s officer in standard patrol gear securing a roadside brush fire and guiding pedestrians clear before fire crews arrive.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-16#action-16"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-16.webp" width="560" alt="Patrol officer's first-responder roadside brush fire evacuation – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Seedance 2.5 on @dreamina_ai 
+
+Prompt - OPERATION: Officer responds first to a small roadside brush fire before firefighters arrive, secures the area, and assists with evacuation of nearby pedestrians.
+RESPONDING OFFICER: Male, late 30s. Standard patrol uniform. Chest-mounted
+```
+
+<a id="action-17"></a>
+### 75. Ultra-wide macro FPV cat chase in an underground garage
+
+by [@yesand_ai](https://x.com/yesand_ai) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-17#action-17)** · [Original post](https://x.com/yesand_ai/status/2084129984202096937)
+
+Stays glued inches behind a darting cat so only fragments—ear tips, whiskers, paws—streak past the vertical wide lens.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-17#action-17"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-17.webp" width="320" alt="Ultra-wide macro FPV cat chase in an underground garage – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Seedance 2.5 vs MiniMax H3
+
+Prompt #5: Cat FPV Chase in Underground Garage 🐈
+
+Ultra-wide-angle macro FPV body-hugging tracking shot chasing a cat. The subject is never shown fully, only fragmented close-ups pass the lens: the tip of an ear, whiskers, the edge of a paw, fur on
 ```
 
 [← Back to the README](../README.md)

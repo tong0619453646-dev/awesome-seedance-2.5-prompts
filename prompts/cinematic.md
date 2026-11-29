@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-88_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](cinematic_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](cinematic_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](cinematic_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](cinematic_ja.md)
 
 </div>
 
 # 🎬 Cinematic · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 23 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 40 cases on this page. The prompts are not translated.
 
 > Single-idea films where lens, light and one impossible event do the work.
 
@@ -43,6 +44,23 @@
 - [Midnight baggage hall, one tired cleaner](#cinematic-21)
 - [Square-format subway horror, strobe and shadow](#cinematic-22)
 - [A Vietnamese peasant, written in Vietnamese](#cinematic-23)
+- [Tiny rooster leaving giant tracks on wet concrete](#cinematic-24)
+- [Lonely astronaut crossing a cracked grey moonscape](#cinematic-25)
+- [Wet footprints dash for a missed apartment delivery](#cinematic-26)
+- [Tiny teapot robot relighting a falling star on a rooftop](#cinematic-27)
+- [Last-night stationmaster greeted by a glowing farewell train](#cinematic-28)
+- [Infinite-canvas showcase demo clip](#cinematic-29)
+- [In-app video generation and editing teaser](#cinematic-30)
+- [Timestamp and 50-reference story-shaping demo](#cinematic-31)
+- [Deep-sea orchestra with octopuses on piano and singing dolphins](#cinematic-32)
+- [Floating ancient Chinese celestial palace above cloud seas](#cinematic-33)
+- [Thirty-second multi-reference character consistency showcase](#cinematic-34)
+- [All-in-one editing showcase: timestamps, 50 refs, and viewport render](#cinematic-35)
+- [Thirty-second single-workspace editing and 50-ref overview](#cinematic-36)
+- [Single-platform timestamp and viewport-render demo](#cinematic-37)
+- [Fifteen-second affordable video suite showcase](#cinematic-38)
+- [Atmospheric late-night Tokyo ramen shop interior](#cinematic-39)
+- [Ten-second CapCut timeline integration preview](#cinematic-40)
 
 <a id="cinematic-01"></a>
 ### 1. Ten-second live-action illusion in a 19th-century interior
@@ -907,6 +925,336 @@ Medium shot under the dark stormy twilight. The first Giao Long, frustrated by i
 
 Shot 13 (9s):
 Medium dynamic continuous shot kết hợp với obit shot. Under the dark stormy sky, Hac Than Dieu carrying Nhan releases a brilliant burst of divine golden energy. Suddenly accelerating, the giant bird rolls in mid-air and strikes the lunging Giao Long's head with its powerful talons, knocking it out of the frame. Instantly, a second Giao Long attacks from the side; Hac Than Dieu swerves swiftly, and Nhan uses the momentum to land a powerful kick on the monster's flank, sending it crashing away. Two more Giao Long attack in tandem; a smooth, dynamic orbiting camera tracks Hac Than Dieu as it weaves through their strikes, diving through a narrow, majestic limestone mountain pass over the sea, leading the camera into a pitch black screen. no dialog
+```
+
+<a id="cinematic-24"></a>
+### 24. Tiny rooster leaving giant tracks on wet concrete
+
+by [@Ambani_Wessley](https://x.com/Ambani_Wessley) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-24#cinematic-24)** · [Original post](https://x.com/Ambani_Wessley/status/2120560736804245591)
+
+A single surreal contrast—small bird, oversized footprints—carries a clean fifteen-second visual gag.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-24#cinematic-24"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-24.webp" width="560" alt="Tiny rooster leaving giant tracks on wet concrete – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+a small rooster walks on wet concrete leaving giant chicken tracks"
+
+Try it here 👉
+```
+
+<a id="cinematic-25"></a>
+### 25. Lonely astronaut crossing a cracked grey moonscape
+
+by [@_Dripxel](https://x.com/_Dripxel) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-25#cinematic-25)** · [Original post](https://x.com/_Dripxel/status/2124063955131699425)
+
+Four spare visual phrases—desaturated surface, giant pale moon, tiny figure, slow push-in—set a quiet sci-fi scale.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-25#cinematic-25"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-25.webp" width="560" alt="Lonely astronaut crossing a cracked grey moonscape – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+A vast, silent, desaturated grey planet, cracked dry ground, a huge pale moon in a hazy sky, a tiny astronaut walking in the distance, slow push-in.
+```
+
+<a id="cinematic-26"></a>
+### 26. Wet footprints dash for a missed apartment delivery
+
+by [@AIwithZeeshi](https://x.com/AIwithZeeshi) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-26#cinematic-26)** · [Original post](https://x.com/AIwithZeeshi/status/2107317166995546481)
+
+Relies on physical details—shower steam, towel wrap, wet footprints on the floor—to land a quiet fifteen-second everyday comedy.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-26#cinematic-26"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-26.webp" width="560" alt="Wet footprints dash for a missed apartment delivery – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+A young man is taking a normal shower in a modern apartment when his phone suddenly shows a delivery notification.
+
+He hears the doorbell and quickly turns off the shower, grabs a towel, and rushes toward the entrance. His wet feet leave small realistic footprints as he carefully runs across the floor.
+
+He finally opens the door, but the delivery driver is already walking away. The package is sitting safely on the doormat.
+
+He looks at the package, then at the driver, completely exhausted.
+
+Photorealistic cinematic comedy, realistic water behavior, natural human movement, believable gravity and friction, consistent character appearance, realistic wet hair and fabric, natural facial expressions, smooth camera tracking, accurate shadows, realistic apartment lighting, and physically believable interactions throughout.
+```
+
+<a id="cinematic-27"></a>
+### 27. Tiny teapot robot relighting a falling star on a rooftop
+
+by [@0xDripz](https://x.com/0xDripz) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-27#cinematic-27)** · [Original post](https://x.com/0xDripz/status/2124484464424484898)
+
+Pairs a concise transfer-of-light shot prompt with custom wind foley, robot beeps, and an original acoustic score.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-27#cinematic-27"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-27.webp" width="560" alt="Tiny teapot robot relighting a falling star on a rooftop – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+#ElevenLabsAmbassador
+
+What would you give to save a falling star? 🌟
+
+A tiny teapot robot, one rooftop and a star that needed a little light. My latest short, built entirely inside @elevencreative by @elevenlabs:
+
+🎬 Every shot: Seedance 2.5 in Image & Video
+🔊 Rooftop wind, robot beeps, the star's fall and its glow: Sound Effects v3
+🎼 Score: "Lanterns At Dusk", generated with ElevenLabs Music
+
+Prompt behind the rescue scene:
+"The robot gently holds the star close to its chest. A stream of blue light flows from its chest into the star while the robot's own light slowly fades.
+```
+
+<a id="cinematic-28"></a>
+### 28. Last-night stationmaster greeted by a glowing farewell train
+
+by [@0x_zyven](https://x.com/0x_zyven) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-28#cinematic-28)** · [Original post](https://x.com/0x_zyven/status/2124517107631267844)
+
+Focuses on a single luminous beat—carriage windows lighting up one by one with waving passengers—paired with snowfall foley and score.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-28#cinematic-28"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-28.webp" width="560" alt="Last-night stationmaster greeted by a glowing farewell train – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+#ElevenLabsAmbassador
+
+For 40 years he waved goodbye to every train. On his last night, the train came back to say goodbye to him 🚂✨
+
+Made with @ElevenCreative by @ElevenLabs :
+🎬 Visuals: Seedance 2.5 in Image & Video
+🔊 Snowfall, lantern creaks, doors and the train fading into light: Sound Effects v3
+🎼 Score: "Bittersweet Afterglow", made with ElevenLabs Music
+
+The prompt behind the moment:
+"One by one, the windows of every train carriage light up with warm golden light. Inside, passengers appear in the windows, smiling and waving at him.
+```
+
+<a id="cinematic-29"></a>
+### 29. Infinite-canvas showcase demo clip
+
+by [@astorie_ai](https://x.com/astorie_ai) · 33s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-29#cinematic-29)** · [Original post](https://x.com/astorie_ai/status/2084812207255355548)
+
+Thirty-two-second product showcase highlighting multi-scene video generation inside an infinite-canvas editor.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-29#cinematic-29"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-29.webp" width="560" alt="Infinite-canvas showcase demo clip – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Get 7 days of UNLIMITED Seedance 2.5 with the Ultimate Plan RIGHT NOW, stay light-years ahead.
+
+Access the most advanced AI video generation before everyone else, all on Astorie’s infinite canvas.
+```
+
+<a id="cinematic-30"></a>
+### 30. In-app video generation and editing teaser
+
+by [@FellMentKE](https://x.com/FellMentKE) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-30#cinematic-30)** · [Original post](https://x.com/FellMentKE/status/2084150223723753857)
+
+Quick fifteen-second walkthrough of timestamp storyline control, 50-reference support, and 90-second extension.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-30#cinematic-30"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-30.webp" width="320" alt="In-app video generation and editing teaser – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+I’ve been playing with Seedance 2.5 on CapCut and the control you get is insane. You can literally generate your AI video and edit it right there without switching apps.
+
+It features timestamp-based storyline control, supports 50 references, and lets you extend videos up to 90
+```
+
+<a id="cinematic-31"></a>
+### 31. Timestamp and 50-reference story-shaping demo
+
+by [@n__deborah](https://x.com/n__deborah) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-31#cinematic-31)** · [Original post](https://x.com/n__deborah/status/2084150186474119296)
+
+Shows fifteen-second storytelling control built around timestamp beats and multi-reference consistency.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-31#cinematic-31"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-31.webp" width="320" alt="Timestamp and 50-reference story-shaping demo – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Not going to lie, Seedance 2.5 being on CapCut makes creating AI content feel so easy. Shaping your story with timestamp controls and using up to 50 references really helps get the vision right.
+
+You can generate up to 90 seconds of video in one spot and use advanced features
+```
+
+<a id="cinematic-32"></a>
+### 32. Deep-sea orchestra with octopuses on piano and singing dolphins
+
+by [@thisismariaa25](https://x.com/thisismariaa25) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-32#cinematic-32)** · [Original post](https://x.com/thisismariaa25/status/2087112692809060493)
+
+A concise twelve-word surreal high-concept prompt pairing classical concert roles with marine creatures 3,000 feet underwater.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-32#cinematic-32"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-32.webp" width="560" alt="Deep-sea orchestra with octopuses on piano and singing dolphins – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+An orchestra, but 3,000 feet underwater. Octopuses on piano, squid on strings, dolphins singing opera.
+```
+
+<a id="cinematic-33"></a>
+### 33. Floating ancient Chinese celestial palace above cloud seas
+
+by [@ClaraOnAI](https://x.com/ClaraOnAI) · 21s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-33#cinematic-33)** · [Original post](https://x.com/ClaraOnAI/status/2115753803375141156)
+
+Blends golden-hour moonlight, white marble bridges, waterfalls, and flying cranes around a lone silk-robed figure.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-33#cinematic-33"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-33.webp" width="560" alt="Floating ancient Chinese celestial palace above cloud seas – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Cinematic majestic floating ancient Chinese celestial palace above a sea of soft fluffy clouds, golden hour sunset lighting with a massive glowing moon in the sky. Intricate oriental architecture with white marble bridges, towering carved pillars, cascading waterfalls, and flying cranes. A solitary figure in traditional flowing flowing silk robes walking gracefully. Hyper-realistic, 8k resolution, ethereal fantasy atmosphere, smooth cinematic camera motion, breathtaking visual effects
+```
+
+<a id="cinematic-34"></a>
+### 34. Thirty-second multi-reference character consistency showcase
+
+by [@aisearchio](https://x.com/aisearchio) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-34#cinematic-34)** · [Original post](https://x.com/aisearchio/status/2084120629788479615)
+
+Demonstrates thirty-second character identity retention across changing scenes with multi-reference input.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-34#cinematic-34"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-34.webp" width="560" alt="Thirty-second multi-reference character consistency showcase – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Seedance 2.5 is the undisputed KING in terms of character consistency and multi-reference.
+
+Check out this insane example.
+
+For my full Seedance vs Minimax review, see
+```
+
+<a id="cinematic-35"></a>
+### 35. All-in-one editing showcase: timestamps, 50 refs, and viewport render
+
+by [@tussiwe](https://x.com/tussiwe) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-35#cinematic-35)** · [Original post](https://x.com/tussiwe/status/2084145872229761230)
+
+Concise ten-second highlight reel showcasing timestamp storyline control, multi-reference support, and 90s extension.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-35#cinematic-35"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-35.webp" width="560" alt="All-in-one editing showcase: timestamps, 50 refs, and viewport render – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+SEEDANCE 2.5 IS FINALLY ON CAPCUT.
+
+The wait was worth it.
+
+You can now generate and edit AI videos in one place with more control than ever before.
+
+Highlights:
+• Timestamp based storyline control
+• Up to 50 references
+• Up to 90 second video generation
+• Viewport render and
+```
+
+<a id="cinematic-36"></a>
+### 36. Thirty-second single-workspace editing and 50-ref overview
+
+by [@SarahAnnabels](https://x.com/SarahAnnabels) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-36#cinematic-36)** · [Original post](https://x.com/SarahAnnabels/status/2084145957625856081)
+
+Highlights unified generation and editing alongside timestamp storyline beats, 50 references, and 90-second video output.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-36#cinematic-36"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-36.webp" width="560" alt="Thirty-second single-workspace editing and 50-ref overview – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Everyone is about to flood the timeline with AI videos.
+
+The reason?
+
+Seedance 2.5 is officially on CapCut.
+
+This update is packed:
+• Generate and edit in one place
+• Timestamp based storyline control
+• Up to 50 references for consistent characters and scenes
+• Up to 90
+```
+
+<a id="cinematic-37"></a>
+### 37. Single-platform timestamp and viewport-render demo
+
+by [@JoyJuliet_AI](https://x.com/JoyJuliet_AI) · 12s · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-37#cinematic-37)** · [Original post](https://x.com/JoyJuliet_AI/status/2084145951523094565)
+
+Twelve-second overview demonstrating timestamped scene control, 50 references, and up to 90-second video length.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-37#cinematic-37"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-37.webp" width="320" alt="Single-platform timestamp and viewport-render demo – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+I kept refreshing waiting for this.
+
+Seedance 2.5 is now live on CapCut and it delivers.
+
+The amount of control is unreal.
+
+Generate and edit without switching platforms, control every scene with timestamps, use up to 50 references, create videos up to 90 seconds, unlock viewport
+```
+
+<a id="cinematic-38"></a>
+### 38. Fifteen-second affordable video suite showcase
+
+by [@I_amShiti](https://x.com/I_amShiti) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-38#cinematic-38)** · [Original post](https://x.com/I_amShiti/status/2084135745749717441)
+
+Fifteen-second demonstration of full-featured video generation touted for low per-generation pricing.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-38#cinematic-38"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-38.webp" width="560" alt="Fifteen-second affordable video suite showcase – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Dreamina Seedance 2.5 might have just pushed AI video into a new era.
+
+And Dreamina isn't just bringing the full Seedance 2.5 experience — it offers the lowest prices in the industry across the entire Seedance suite, making it the most suitable and affordable platform to use
+```
+
+<a id="cinematic-39"></a>
+### 39. Atmospheric late-night Tokyo ramen shop interior
+
+by [@oggii_0](https://x.com/oggii_0) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-39#cinematic-39)** · [Original post](https://x.com/oggii_0/status/2084118983507312869)
+
+Sets a tight, moody late-night ramen counter with broth steam, red paper lanterns, worn wood, and a dangling bulb.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-39#cinematic-39"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-39.webp" width="560" alt="Atmospheric late-night Tokyo ramen shop interior – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Style: Photorealistic cinematic realism. A cramped, atmospheric late-night Tokyo ramen shop — steam curling off broth pots, red paper lanterns, worn wooden counter, dangling bulb
+```
+
+<a id="cinematic-40"></a>
+### 40. Ten-second CapCut timeline integration preview
+
+by [@Vinay_bharambe](https://x.com/Vinay_bharambe) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-40#cinematic-40)** · [Original post](https://x.com/Vinay_bharambe/status/2084145323505779106)
+
+Short ten-second clip highlighting unified timeline generation and video refinement inside CapCut.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-40#cinematic-40"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-40.webp" width="560" alt="Ten-second CapCut timeline integration preview – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+🚨 Seedance 2.5 is now in CapCut, and the workflow feels a lot easier.
+
+No more switching between different tools — you can generate, edit, and refine AI videos all in one place.
+
+A few updates I really liked:
+✅ More control over video generation
+✅ Timeline editing with
 ```
 
 [← Back to the README](../README.md)

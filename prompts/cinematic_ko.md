@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-88_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](cinematic_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](cinematic_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](cinematic_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](cinematic_ja.md)
 
 </div>
 
 # 🎬 시네마틱 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 23개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 40개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 렌즈와 빛, 불가능한 사건 하나로 완성하는 단일 아이디어 영상.
 
@@ -43,6 +44,23 @@
 - [한밤 수하물 홀의 지친 청소부](#cinematic-21)
 - [정사각 화면의 지하철 공포, 스트로브와 그림자](#cinematic-22)
 - [베트남어로 쓴 베트남 농부](#cinematic-23)
+- [젖은 시멘트 위에 거대한 발자국을 남기는 작은 수탉](#cinematic-24)
+- [거대한 창백한 달 아래 회색 행성을 걷는 우주비행사](#cinematic-25)
+- [샤워 중 택배 벨소리에 달려 나간 허탈 코미디](#cinematic-26)
+- [옥상 위 작은 주전자 로봇과 떨어진 별의 빛 나누기](#cinematic-27)
+- [40년 역장의 마지막 밤, 작별 인사를 건네러 온 열차](#cinematic-28)
+- [무한 캔버스 기반 멀티 씬 영상 생성 쇼케이스](#cinematic-29)
+- [생성·편집 통합 타임스탬프 제어 15초 티저](#cinematic-30)
+- [타임스탬프와 50개 참조로 스토리 다듬기 데모](#cinematic-31)
+- [수심 900m 심해 오케스트라: 문어 피아노와 돌고래 오페라](#cinematic-32)
+- [구름 바다 위 고대 동양 천궁과 대리석 다리](#cinematic-33)
+- [30초 다중 참조 캐릭터 일관성 비교 데모](#cinematic-34)
+- [타임스탬프·50개 참조·90초 연장을 묶은 10초 하이라이트](#cinematic-35)
+- [타임스탬프와 50개 참조 일관성을 담은 30초 기능 쇼케이스](#cinematic-36)
+- [플랫폼 이동 없는 타임스탬프·뷰포트 렌더 12초 데모](#cinematic-37)
+- [가성비 영상 스위트 15초 쇼케이스](#cinematic-38)
+- [김이 모락모락 피어오르는 도쿄 심야 라멘집](#cinematic-39)
+- [캡컷 타임라인 생성·보정 10초 미리보기](#cinematic-40)
 
 <a id="cinematic-01"></a>
 ### 1. 19세기 실내의 10초 실사 환영
@@ -907,6 +925,336 @@ Medium shot under the dark stormy twilight. The first Giao Long, frustrated by i
 
 Shot 13 (9s):
 Medium dynamic continuous shot kết hợp với obit shot. Under the dark stormy sky, Hac Than Dieu carrying Nhan releases a brilliant burst of divine golden energy. Suddenly accelerating, the giant bird rolls in mid-air and strikes the lunging Giao Long's head with its powerful talons, knocking it out of the frame. Instantly, a second Giao Long attacks from the side; Hac Than Dieu swerves swiftly, and Nhan uses the momentum to land a powerful kick on the monster's flank, sending it crashing away. Two more Giao Long attack in tandem; a smooth, dynamic orbiting camera tracks Hac Than Dieu as it weaves through their strikes, diving through a narrow, majestic limestone mountain pass over the sea, leading the camera into a pitch black screen. no dialog
+```
+
+<a id="cinematic-24"></a>
+### 24. 젖은 시멘트 위에 거대한 발자국을 남기는 작은 수탉
+
+작성자 [@Ambani_Wessley](https://x.com/Ambani_Wessley) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-24#cinematic-24)** · [원본 게시물](https://x.com/Ambani_Wessley/status/2120560736804245591)
+
+작은 수탉과 거대한 발자국이라는 대비 한 가지로 15초짜리 초현실 장면을 완성합니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-24#cinematic-24"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-24.webp" width="560" alt="젖은 시멘트 위에 거대한 발자국을 남기는 작은 수탉 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+a small rooster walks on wet concrete leaving giant chicken tracks"
+
+Try it here 👉
+```
+
+<a id="cinematic-25"></a>
+### 25. 거대한 창백한 달 아래 회색 행성을 걷는 우주비행사
+
+작성자 [@_Dripxel](https://x.com/_Dripxel) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-25#cinematic-25)** · [원본 게시물](https://x.com/_Dripxel/status/2124063955131699425)
+
+메마른 균열 지면과 거대한 달, 먼 인물에 느린 줌인을 더해 절제된 SF 스케일을 만듭니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-25#cinematic-25"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-25.webp" width="560" alt="거대한 창백한 달 아래 회색 행성을 걷는 우주비행사 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+A vast, silent, desaturated grey planet, cracked dry ground, a huge pale moon in a hazy sky, a tiny astronaut walking in the distance, slow push-in.
+```
+
+<a id="cinematic-26"></a>
+### 26. 샤워 중 택배 벨소리에 달려 나간 허탈 코미디
+
+작성자 [@AIwithZeeshi](https://x.com/AIwithZeeshi) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-26#cinematic-26)** · [원본 게시물](https://x.com/AIwithZeeshi/status/2107317166995546481)
+
+수건을 두르고 바닥에 젖은 발자국을 남기며 뛰어나갔지만 이미 사라진 기사와 현관 앞 상자만 남는 15초 일상극입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-26#cinematic-26"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-26.webp" width="560" alt="샤워 중 택배 벨소리에 달려 나간 허탈 코미디 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+A young man is taking a normal shower in a modern apartment when his phone suddenly shows a delivery notification.
+
+He hears the doorbell and quickly turns off the shower, grabs a towel, and rushes toward the entrance. His wet feet leave small realistic footprints as he carefully runs across the floor.
+
+He finally opens the door, but the delivery driver is already walking away. The package is sitting safely on the doormat.
+
+He looks at the package, then at the driver, completely exhausted.
+
+Photorealistic cinematic comedy, realistic water behavior, natural human movement, believable gravity and friction, consistent character appearance, realistic wet hair and fabric, natural facial expressions, smooth camera tracking, accurate shadows, realistic apartment lighting, and physically believable interactions throughout.
+```
+
+<a id="cinematic-27"></a>
+### 27. 옥상 위 작은 주전자 로봇과 떨어진 별의 빛 나누기
+
+작성자 [@0xDripz](https://x.com/0xDripz) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-27#cinematic-27)** · [원본 게시물](https://x.com/0xDripz/status/2124484464424484898)
+
+가슴의 푸른 빛을 별에 건네며 스스로 꺼져가는 장면을 바람·로봇 효과음 및 오리지널 음악과 결합한 단편입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-27#cinematic-27"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-27.webp" width="560" alt="옥상 위 작은 주전자 로봇과 떨어진 별의 빛 나누기 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+#ElevenLabsAmbassador
+
+What would you give to save a falling star? 🌟
+
+A tiny teapot robot, one rooftop and a star that needed a little light. My latest short, built entirely inside @elevencreative by @elevenlabs:
+
+🎬 Every shot: Seedance 2.5 in Image & Video
+🔊 Rooftop wind, robot beeps, the star's fall and its glow: Sound Effects v3
+🎼 Score: "Lanterns At Dusk", generated with ElevenLabs Music
+
+Prompt behind the rescue scene:
+"The robot gently holds the star close to its chest. A stream of blue light flows from its chest into the star while the robot's own light slowly fades.
+```
+
+<a id="cinematic-28"></a>
+### 28. 40년 역장의 마지막 밤, 작별 인사를 건네러 온 열차
+
+작성자 [@0x_zyven](https://x.com/0x_zyven) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-28#cinematic-28)** · [원본 게시물](https://x.com/0x_zyven/status/2124517107631267844)
+
+객실 창문마다 따뜻한 금빛 불이 켜지고 승객들이 손 흔드는 핵심 장면을 눈 내리는 효과음·배경음악과 엮었습니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-28#cinematic-28"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-28.webp" width="560" alt="40년 역장의 마지막 밤, 작별 인사를 건네러 온 열차 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+#ElevenLabsAmbassador
+
+For 40 years he waved goodbye to every train. On his last night, the train came back to say goodbye to him 🚂✨
+
+Made with @ElevenCreative by @ElevenLabs :
+🎬 Visuals: Seedance 2.5 in Image & Video
+🔊 Snowfall, lantern creaks, doors and the train fading into light: Sound Effects v3
+🎼 Score: "Bittersweet Afterglow", made with ElevenLabs Music
+
+The prompt behind the moment:
+"One by one, the windows of every train carriage light up with warm golden light. Inside, passengers appear in the windows, smiling and waving at him.
+```
+
+<a id="cinematic-29"></a>
+### 29. 무한 캔버스 기반 멀티 씬 영상 생성 쇼케이스
+
+작성자 [@astorie_ai](https://x.com/astorie_ai) · 33초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-29#cinematic-29)** · [원본 게시물](https://x.com/astorie_ai/status/2084812207255355548)
+
+무한 캔버스 편집 환경에서 32초 분량의 연속 장면을 생성한 데모 클립입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-29#cinematic-29"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-29.webp" width="560" alt="무한 캔버스 기반 멀티 씬 영상 생성 쇼케이스 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Get 7 days of UNLIMITED Seedance 2.5 with the Ultimate Plan RIGHT NOW, stay light-years ahead.
+
+Access the most advanced AI video generation before everyone else, all on Astorie’s infinite canvas.
+```
+
+<a id="cinematic-30"></a>
+### 30. 생성·편집 통합 타임스탬프 제어 15초 티저
+
+작성자 [@FellMentKE](https://x.com/FellMentKE) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-30#cinematic-30)** · [원본 게시물](https://x.com/FellMentKE/status/2084150223723753857)
+
+한 앱에서 타임스탬프 스토리 제어와 50개 참조, 90초 연장을 바로 쓰는 흐름을 15초로 보여줍니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-30#cinematic-30"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-30.webp" width="320" alt="생성·편집 통합 타임스탬프 제어 15초 티저 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+I’ve been playing with Seedance 2.5 on CapCut and the control you get is insane. You can literally generate your AI video and edit it right there without switching apps.
+
+It features timestamp-based storyline control, supports 50 references, and lets you extend videos up to 90
+```
+
+<a id="cinematic-31"></a>
+### 31. 타임스탬프와 50개 참조로 스토리 다듬기 데모
+
+작성자 [@n__deborah](https://x.com/n__deborah) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-31#cinematic-31)** · [원본 게시물](https://x.com/n__deborah/status/2084150186474119296)
+
+타임스탬프 구간 지정과 최대 50개 참조 이미지, 90초 확장 기능을 15초 클립으로 소개합니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-31#cinematic-31"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-31.webp" width="320" alt="타임스탬프와 50개 참조로 스토리 다듬기 데모 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Not going to lie, Seedance 2.5 being on CapCut makes creating AI content feel so easy. Shaping your story with timestamp controls and using up to 50 references really helps get the vision right.
+
+You can generate up to 90 seconds of video in one spot and use advanced features
+```
+
+<a id="cinematic-32"></a>
+### 32. 수심 900m 심해 오케스트라: 문어 피아노와 돌고래 오페라
+
+작성자 [@thisismariaa25](https://x.com/thisismariaa25) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-32#cinematic-32)** · [원본 게시물](https://x.com/thisismariaa25/status/2087112692809060493)
+
+문어는 피아노, 오징어는 현악기, 돌고래는 성악이라는 짧은 한 줄 설정만으로 기발한 수중 콘서트를 만듭니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-32#cinematic-32"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-32.webp" width="560" alt="수심 900m 심해 오케스트라: 문어 피아노와 돌고래 오페라 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+An orchestra, but 3,000 feet underwater. Octopuses on piano, squid on strings, dolphins singing opera.
+```
+
+<a id="cinematic-33"></a>
+### 33. 구름 바다 위 고대 동양 천궁과 대리석 다리
+
+작성자 [@ClaraOnAI](https://x.com/ClaraOnAI) · 21초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-33#cinematic-33)** · [원본 게시물](https://x.com/ClaraOnAI/status/2115753803375141156)
+
+황혼의 거대한 달 아래 흰 대리석 다리와 폭포, 날아오르는 학 사이를 비단옷 인물이 거니는 선협 판타지 풍경입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-33#cinematic-33"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-33.webp" width="560" alt="구름 바다 위 고대 동양 천궁과 대리석 다리 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Cinematic majestic floating ancient Chinese celestial palace above a sea of soft fluffy clouds, golden hour sunset lighting with a massive glowing moon in the sky. Intricate oriental architecture with white marble bridges, towering carved pillars, cascading waterfalls, and flying cranes. A solitary figure in traditional flowing flowing silk robes walking gracefully. Hyper-realistic, 8k resolution, ethereal fantasy atmosphere, smooth cinematic camera motion, breathtaking visual effects
+```
+
+<a id="cinematic-34"></a>
+### 34. 30초 다중 참조 캐릭터 일관성 비교 데모
+
+작성자 [@aisearchio](https://x.com/aisearchio) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-34#cinematic-34)** · [원본 게시물](https://x.com/aisearchio/status/2084120629788479615)
+
+30초 분량 안에서 다중 참조를 통한 인물 일관성 유지 성능을 확인하는 테스트 클립입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-34#cinematic-34"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-34.webp" width="560" alt="30초 다중 참조 캐릭터 일관성 비교 데모 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Seedance 2.5 is the undisputed KING in terms of character consistency and multi-reference.
+
+Check out this insane example.
+
+For my full Seedance vs Minimax review, see
+```
+
+<a id="cinematic-35"></a>
+### 35. 타임스탬프·50개 참조·90초 연장을 묶은 10초 하이라이트
+
+작성자 [@tussiwe](https://x.com/tussiwe) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-35#cinematic-35)** · [원본 게시물](https://x.com/tussiwe/status/2084145872229761230)
+
+타임스탬프 스토리 제어와 50개 참조, 90초 연장, 뷰포트 렌더 통합 기능을 짧게 보여줍니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-35#cinematic-35"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-35.webp" width="560" alt="타임스탬프·50개 참조·90초 연장을 묶은 10초 하이라이트 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+SEEDANCE 2.5 IS FINALLY ON CAPCUT.
+
+The wait was worth it.
+
+You can now generate and edit AI videos in one place with more control than ever before.
+
+Highlights:
+• Timestamp based storyline control
+• Up to 50 references
+• Up to 90 second video generation
+• Viewport render and
+```
+
+<a id="cinematic-36"></a>
+### 36. 타임스탬프와 50개 참조 일관성을 담은 30초 기능 쇼케이스
+
+작성자 [@SarahAnnabels](https://x.com/SarahAnnabels) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-36#cinematic-36)** · [원본 게시물](https://x.com/SarahAnnabels/status/2084145957625856081)
+
+한 곳에서 생성·편집을 끝내며 타임스탬프 스토리 제어와 50개 참조, 90초 길이 확장을 보여주는 클립입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-36#cinematic-36"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-36.webp" width="560" alt="타임스탬프와 50개 참조 일관성을 담은 30초 기능 쇼케이스 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Everyone is about to flood the timeline with AI videos.
+
+The reason?
+
+Seedance 2.5 is officially on CapCut.
+
+This update is packed:
+• Generate and edit in one place
+• Timestamp based storyline control
+• Up to 50 references for consistent characters and scenes
+• Up to 90
+```
+
+<a id="cinematic-37"></a>
+### 37. 플랫폼 이동 없는 타임스탬프·뷰포트 렌더 12초 데모
+
+작성자 [@JoyJuliet_AI](https://x.com/JoyJuliet_AI) · 12초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-37#cinematic-37)** · [원본 게시물](https://x.com/JoyJuliet_AI/status/2084145951523094565)
+
+타임스탬프별 장면 제어와 50개 참조, 90초 영상 생성을 12초 클립으로 압축해 보여줍니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-37#cinematic-37"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-37.webp" width="320" alt="플랫폼 이동 없는 타임스탬프·뷰포트 렌더 12초 데모 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+I kept refreshing waiting for this.
+
+Seedance 2.5 is now live on CapCut and it delivers.
+
+The amount of control is unreal.
+
+Generate and edit without switching platforms, control every scene with timestamps, use up to 50 references, create videos up to 90 seconds, unlock viewport
+```
+
+<a id="cinematic-38"></a>
+### 38. 가성비 영상 스위트 15초 쇼케이스
+
+작성자 [@I_amShiti](https://x.com/I_amShiti) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-38#cinematic-38)** · [원본 게시물](https://x.com/I_amShiti/status/2084135745749717441)
+
+저렴한 비용으로 풀 기능을 활용하는 15초 시네마틱 데모 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-38#cinematic-38"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-38.webp" width="560" alt="가성비 영상 스위트 15초 쇼케이스 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Dreamina Seedance 2.5 might have just pushed AI video into a new era.
+
+And Dreamina isn't just bringing the full Seedance 2.5 experience — it offers the lowest prices in the industry across the entire Seedance suite, making it the most suitable and affordable platform to use
+```
+
+<a id="cinematic-39"></a>
+### 39. 김이 모락모락 피어오르는 도쿄 심야 라멘집
+
+작성자 [@oggii_0](https://x.com/oggii_0) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-39#cinematic-39)** · [원본 게시물](https://x.com/oggii_0/status/2084118983507312869)
+
+좁은 나무 카운터와 육수 냄비의 수증기, 붉은 등불과 알전구로 짙은 도쿄 뒷골목 심야 분위기를 잡습니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-39#cinematic-39"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-39.webp" width="560" alt="김이 모락모락 피어오르는 도쿄 심야 라멘집 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Style: Photorealistic cinematic realism. A cramped, atmospheric late-night Tokyo ramen shop — steam curling off broth pots, red paper lanterns, worn wooden counter, dangling bulb
+```
+
+<a id="cinematic-40"></a>
+### 40. 캡컷 타임라인 생성·보정 10초 미리보기
+
+작성자 [@Vinay_bharambe](https://x.com/Vinay_bharambe) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-40#cinematic-40)** · [원본 게시물](https://x.com/Vinay_bharambe/status/2084145323505779106)
+
+툴을 옮기지 않고 타임라인 위에서 바로 영상을 생성하고 다듬는 과정을 10초로 보여줍니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-40#cinematic-40"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-40.webp" width="560" alt="캡컷 타임라인 생성·보정 10초 미리보기 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+🚨 Seedance 2.5 is now in CapCut, and the workflow feels a lot easier.
+
+No more switching between different tools — you can generate, edit, and refine AI videos all in one place.
+
+A few updates I really liked:
+✅ More control over video generation
+✅ Timeline editing with
 ```
 
 [← README로 돌아가기](../README_ko.md)

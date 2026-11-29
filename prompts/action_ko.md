@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-88_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](action_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](action_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](action_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](action_ja.md)
 
 </div>
 
 # 🥊 액션 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 12개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 17개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 싸움, 대결, 추격을 비트 단위로 설계한 장면.
 
@@ -32,9 +33,14 @@
 - [1차대전 공중전, 샷마다 카메라 지정](#action-10)
 - [로우앵글로 맞붙는 두 무술가](#action-11)
 - [현대무용과 영체 검투의 결합](#action-12)
+- [용암 나무 수호자를 소환하는 다크 판타지 혈투](#action-13)
+- [황혼의 주택가 감염 사태와 주민 반격 30초](#action-14)
+- [매달린 구리 냄비 사이에서 벌이는 10초 주방 격투](#action-15)
+- [도로변 산불 현장에 먼저 도착한 순찰 경찰의 대피 유도](#action-16)
+- [지하 주차장 초광각 매크로 FPV 고양이 추격전](#action-17)
 
 <a id="action-01"></a>
-### 39. 침수된 지하철 정비홀의 30초 근접전
+### 59. 침수된 지하철 정비홀의 30초 근접전
 
 작성자 [@lansenai](https://x.com/lansenai) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-01#action-01)** · [원본 게시물](https://x.com/lansenai/status/2083521805176988016)
 
@@ -139,7 +145,7 @@ https://github.com/user-attachments/assets/b677d7cf-1794-4a2c-95d7-75843c8a8533
 ```
 
 <a id="action-02"></a>
-### 40. 고풍 객잔 무협 액션 코미디
+### 60. 고풍 객잔 무협 액션 코미디
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-02#action-02)** · [원본 게시물](https://x.com/johnagi168/status/2083430135152209926)
 
@@ -187,7 +193,7 @@ A和B保持着帅气的接杀姿势僵在原地，剑和筷子还举着，齐刷
 ```
 
 <a id="action-03"></a>
-### 41. 호뢰관 대결, 인물은 참조 이미지에서
+### 61. 호뢰관 대결, 인물은 참조 이미지에서
 
 작성자 [@tanabe_fragm](https://x.com/tanabe_fragm) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-03#action-03)** · [원본 게시물](https://x.com/tanabe_fragm/status/2083350000743203080)
 
@@ -210,7 +216,7 @@ Image 3
 ```
 
 <a id="action-04"></a>
-### 42. 경기장 대결, 초 단위 비트별 작성
+### 62. 경기장 대결, 초 단위 비트별 작성
 
 작성자 [@WolfRiccardo](https://x.com/WolfRiccardo) · 15초 · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-04#action-04)** · [원본 게시물](https://x.com/wolfriccardo/status/2083340298944712973)
 
@@ -234,7 +240,7 @@ Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.
 ```
 
 <a id="action-05"></a>
-### 43. 일본 예능식 낙수 챌린지
+### 63. 일본 예능식 낙수 챌린지
 
 작성자 [@NexlowX](https://x.com/NexlowX) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-05#action-05)** · [원본 게시물](https://x.com/nexlowx/status/2083281796351881692)
 
@@ -271,7 +277,7 @@ Prompt 👇
 ```
 
 <a id="action-06"></a>
-### 44. 폭풍우 밤, 물에 잠기는 식물 타워 등반
+### 64. 폭풍우 밤, 물에 잠기는 식물 타워 등반
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-06#action-06)** · [원본 게시물](https://x.com/bmx_ai13/status/2083276955634589734)
 
@@ -286,7 +292,7 @@ Scene and Mood: A lone figure climbs upward through a flooding vertical botanica
 ```
 
 <a id="action-07"></a>
-### 45. 빗속 폐사원의 3분 무협 검극
+### 65. 빗속 폐사원의 3분 무협 검극
 
 작성자 [@baqiceloudezhu](https://x.com/baqiceloudezhu) · 180초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-07#action-07)** · [원본 게시물](https://x.com/baqiceloudezhu/status/2083105322919731519)
 
@@ -333,7 +339,7 @@ https://github.com/user-attachments/assets/988d611b-8739-49bd-93ef-a6feab052e89
 ```
 
 <a id="action-08"></a>
-### 46. 끊김 없는 30초 액션 원테이크
+### 66. 끊김 없는 30초 액션 원테이크
 
 작성자 [@tanabe_fragm](https://x.com/tanabe_fragm) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-08#action-08)** · [원본 게시물](https://x.com/tanabe_fragm/status/2083098671609241666)
 
@@ -466,7 +472,7 @@ Photorealistic live action, IMAX cinematic realism, ultra-detailed environments,
 ```
 
 <a id="action-09"></a>
-### 47. 장편 영화 규모의 공중 액션
+### 67. 장편 영화 규모의 공중 액션
 
 작성자 [@Artedeingenio](https://x.com/Artedeingenio) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-09#action-09)** · [원본 게시물](https://x.com/artedeingenio/status/2083573043322814869)
 
@@ -531,7 +537,7 @@ Sound design: soaring cinematic orchestra, thunderous percussion, deep brass, ro
 ```
 
 <a id="action-10"></a>
-### 48. 1차대전 공중전, 샷마다 카메라 지정
+### 68. 1차대전 공중전, 샷마다 카메라 지정
 
 작성자 [@df_reno](https://x.com/df_reno) · 29초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-10#action-10)** · [원본 게시물](https://x.com/df_reno/status/2083482898129449091)
 
@@ -580,7 +586,7 @@ https://github.com/user-attachments/assets/cca208f7-3424-442d-a870-bf1184ebf001
 ```
 
 <a id="action-11"></a>
-### 49. 로우앵글로 맞붙는 두 무술가
+### 69. 로우앵글로 맞붙는 두 무술가
 
 작성자 [@renataro9](https://x.com/renataro9) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-11#action-11)** · [원본 게시물](https://x.com/renataro9/status/2083455580690378792)
 
@@ -633,7 +639,7 @@ Maintain consistent faces, bodies and clothing throughout. Exactly two fighters,
 ```
 
 <a id="action-12"></a>
-### 50. 현대무용과 영체 검투의 결합
+### 70. 현대무용과 영체 검투의 결합
 
 작성자 [@aimikoda](https://x.com/aimikoda) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-12#action-12)** · [원본 게시물](https://x.com/aimikoda/status/2083371107755692388)
 
@@ -647,6 +653,165 @@ https://github.com/user-attachments/assets/dfc2aaae-dcff-48e8-8362-5e3b9f11b485
 High-end cinematic 3D realism fused with rapid contemporary dance and spectral blade combat. Explosive turns, deep backbends, floor slides, aerial contractions and sharp limb extensions flow directly into precise single-katana strikes, creating choreography that feels graceful, feral and impossibly fast. Dense shadow matter forms predatory silhouettes, lunging smoke trails and collapsing black shockwaves, while every blade arc tears crimson fabric-like energy through the air and disintegrates impacts into ink-dark particles. Aggressive orbiting camera movement, low-angle tracking, extreme foreshortening, sudden lateral acceleration, cold volumetric haze and wet reflective surfaces amplify the performance without sacrificing silhouette clarity. Realistic cloth dynamics, controlled motion blur, physical blade weight and feature-film rendering preserve elegance, danger and scale.
 
 The performance begins mid-attack as a shadow wolf leaps through the smoke and the dancer @[character ref] folds beneath it in a violent backbend, drawing her single katana through its body during the recovery. More wolves circle and attack from every direction as she accelerates through spins, floor sweeps, aerial kicks and whipping turns, each movement becoming a clean blade strike that shreds them into black vapor and crimson fragments. The camera spirals through the pack with her, ending in full motion as she launches into another rotating slash against the final wave.
+```
+
+<a id="action-13"></a>
+### 71. 용암 나무 수호자를 소환하는 다크 판타지 혈투
+
+작성자 [@itsSaira_1](https://x.com/itsSaira_1) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-13#action-13)** · [원본 게시물](https://x.com/itsSaira_1/status/2107685928647160275)
+
+청회색과 화염 주황의 대비, 아나모픽 렌즈 연출로 바닥에 끌려가던 여주인공이 거대 수호자를 불러 싸우는 과정을 담습니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-13#action-13"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-13.webp" width="560" alt="용암 나무 수호자를 소환하는 다크 판타지 혈투 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Cinematic dark fantasy battle, 16:9, photoreal, shallow depth of field, anamorphic lens, moody teal-grey and fiery orange color grade, drifting embers and smoke. A young woman with short wavy brown hair in an emerald green dress is dragged across cracked dark stone floor by a tall horned grey demon. She slams her hand down and glowing white-gold roots erupt from the ground, growing into a towering tree-guardian with a glowing lava-vein bark body and antler-like branches. The tree-guardian fights a horde of grey demon creatures, shoots a massive stream of fire, and gets surrounded by burning demons. Close-ups of a skull-faced demon with molten cracks. Fast dynamic camera, slow-motion fire explosions. Ends with a glowing sphere of woven burning roots, then the woman kneeling on the ground, hands glowing on the floor, calm and powerful.
+
+#AI #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #Visualart
+```
+
+<a id="action-14"></a>
+### 72. 황혼의 주택가 감염 사태와 주민 반격 30초
+
+작성자 [@auqibhabib](https://x.com/auqibhabib) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-14#action-14)** · [원본 게시물](https://x.com/auqibhabib/status/2107346452494381298)
+
+1~2초 단위 타임라인으로 감염 확산부터 야구방망이·삽을 든 주민들의 합동 진압까지 숨 가쁘게 몰아칩니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-14#action-14"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-14.webp" width="560" alt="황혼의 주택가 감염 사태와 주민 반격 30초 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Cinematic horror-action short film, opens with an instant attack, no slow build, grounded practical-effects style, maximum dynamic camera work. Setting: a quiet suburban street at dusk, a small group of neighbors gathered outside their homes. Muted authentic color grading, natural diegetic sound throughout, tension score entering immediately.
+>
+> **[0-1s]** Hard cut: a man stumbles out from between two houses, collapsing onto the street, convulsing violently.
+>
+> **[1-2s]** Nearby neighbors rush toward him to help, unaware of the danger.
+>
+> **[2-3s]** He suddenly lunges up, grabbing the nearest person by the arm.
+>
+> **[3-4s]** She screams, pulling back as his grip holds firm, veins darkening rapidly across his skin.
+>
+> **[4-5s]** He pulls her down, the group scattering in fear and confusion.
+>
+> **[5-6s]** She convulses hard on the pavement, veins spreading fast across her neck.
+>
+> **[6-7s]** She rises seconds later, eyes clouded, joining him, both turning toward the others.
+>
+> **[7-8s]** Loud cries of fear erupt through the street as neighbors scramble for their homes.
+>
+> **[8-9s]** The two infected move fast, catching a third neighbor near his front gate.
+>
+> **[9-10s]** He goes down, convulsing, rising moments later as one of them.
+>
+> **[10-11s]** Wide shot: panic spreads further down the street, people slamming doors and windows shut.
+>
+> **[11-12s]** A man grabs a baseball bat from his garage, stepping out cautiously.
+>
+> **[12-13s]** The three infected turn toward him, moving fast across the street.
+>
+> **[13-14s]** He swings hard at the first, a solid impact knocking it back into a parked car.
+>
+> **[14-15s]** A neighbor joins him, grabbing a shovel from a nearby yard.
+>
+> **[15-16s]** SLOW MOTION insert: she swings it into the second infected, striking it down.
+>
+> **[16-17s]** The third lunges at the man with the bat; he sidesteps and strikes again.
+>
+> **[17-18s]** It staggers, falling against a mailbox, still trying to rise.
+>
+> **[18-19s]** More neighbors emerge cautiously, grabbing garden tools and makeshift weapons.
+>
+> **[19-20s]** They surround the remaining infected, striking together in a coordinated effort.
+>
+> **[20-21s]** SLOW MOTION: the final blow connects, all three collapsing motionless on the street.
+>
+> **[21-23s]** Wide shot: the group stands over them, breathing hard, weapons still raised.
+>
+> **[23-25s]** Cries of fear slowly settle into exhausted relief among the neighbors.
+>
+> **[25-27s]** The man with the bat lowers it slowly, scanning the quiet street for any more movement.
+>
+> **[27-29s]** Neighbors check on each other, some embracing, others sitting down on the curb in shock.
+>
+> **[29-30s]** Final shot: the street falls silent under the dusk sky, the group standing together, exhausted but safe. Cut to black.
+>
+> Natural diegetic sound throughout — convulsing, screaming, crying, metal impacts, heavy breathing — layered with a tense instrumental score building through the chaos and easing into relief at the end. No text overlay, no watermark. Maximum dynamic camera variety — close-ups, wide shots, tracking shots, slow motion reserved for the final takedowns. Realistic shake only during physical impacts, natural dusk color grading.
+
+Made with seedance 2.5 on @SocialSight
+```
+
+<a id="action-15"></a>
+### 73. 매달린 구리 냄비 사이에서 벌이는 10초 주방 격투
+
+작성자 [@Alina_with_Ai](https://x.com/Alina_with_Ai) · 10초 · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-15#action-15)** · [원본 게시물](https://x.com/Alina_with_Ai/status/2113816556140675163)
+
+1~2초 단위 9개 비트에 빠른 휩팬과 구리 냄비 흔들림을 더해 분주한 식당 주방 속 1대3 난투를 압축했습니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-15#action-15"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-15.webp" width="560" alt="매달린 구리 냄비 사이에서 벌이는 10초 주방 격투 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+video 📸 
+..
+..
+Cinematic live-action martial arts fight, 10 seconds, wide 16:9, handheld camera with fast whip-pans and slight shake, gritty high-contrast grade with warm brown tile floor and cool steel tones, motion blur on strikes, realistic physics.
+
+Setting: a busy professional restaurant kitchen. Brown quarry-tile floor with black rubber mats, stainless steel prep tables, a rolling rack of fresh vegetables (carrots, greens, red tomatoes), copper pots hanging from a ceiling rail that swing with every impact, gas range and hood, steel refrigerators, wooden produce crates stacked against a white-tiled back wall. In the far background, chefs in white uniforms keep working.
+
+Characters: a young woman with dark hair tied back, grey button-up work shirt with sleeves pushed up and black pants and black boots. She fights 3 men in grey shirts and black aprons (one bearded, one heavyset, one Asian man with short hair), all trying to attack her, one wielding a kitchen knife.
+
+0-1s: She dodges a swinging punch from the bearded man, then blocks the heavyset man's arm with a crossed-arm block, copper pots swaying above.
+1-2s: She drops into a low lunge and kicks, sending the man flipping backward over the stainless prep table, legs in the air.
+2-3s: She spins toward the next man by the cutting board with vegetables, camera whip-pans with motion blur.
+3-4s: She throws a high side kick that knocks a knife aside as a man raises it overhead, third man stepping in behind.
+4-5s: Camera cuts wider: she lands a spinning back kick, a man crashes to the floor, wooden crates and papers on the wall behind.
+5-6s: She leaps high in the air in a flying kick pose against the white wall, whole body visible.
+6-7s: She lands in a ready stance, focused and breathing hard, two men lying defeated on the floor behind the crates, spilled apples on the ground, a knife visible in the background.
+7-8s: A man in a grey shirt charges, she counters with a sharp fist strike.
+8-10s: Tight shot over her shoulder, a man with a knife lunges at her from the right, copper pots overhead, she steps in to meet him.
+
+Sound: impact thuds, fabric whooshes, shoes squeaking on tile, clattering pots and crates, kitchen ambience, no music.
+```
+
+<a id="action-16"></a>
+### 74. 도로변 산불 현장에 먼저 도착한 순찰 경찰의 대피 유도
+
+작성자 [@Strength04_X](https://x.com/Strength04_X) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-16#action-16)** · [원본 게시물](https://x.com/Strength04_X/status/2084820946595229811)
+
+보디캠 구도와 제복 설정을 바탕으로 소방차 도착 전 현장을 통제하고 행인을 대피시키는 현장 대응을 담습니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-16#action-16"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-16.webp" width="560" alt="도로변 산불 현장에 먼저 도착한 순찰 경찰의 대피 유도 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Seedance 2.5 on @dreamina_ai 
+
+Prompt - OPERATION: Officer responds first to a small roadside brush fire before firefighters arrive, secures the area, and assists with evacuation of nearby pedestrians.
+RESPONDING OFFICER: Male, late 30s. Standard patrol uniform. Chest-mounted
+```
+
+<a id="action-17"></a>
+### 75. 지하 주차장 초광각 매크로 FPV 고양이 추격전
+
+작성자 [@yesand_ai](https://x.com/yesand_ai) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-17#action-17)** · [원본 게시물](https://x.com/yesand_ai/status/2084129984202096937)
+
+전체 모습을 비추지 않고 귀 끝·수염·발바닥·털 등 파편적인 클로즈업만 스쳐 가게 해 속도감을 극대화합니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-17#action-17"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-17.webp" width="320" alt="지하 주차장 초광각 매크로 FPV 고양이 추격전 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Seedance 2.5 vs MiniMax H3
+
+Prompt #5: Cat FPV Chase in Underground Garage 🐈
+
+Ultra-wide-angle macro FPV body-hugging tracking shot chasing a cat. The subject is never shown fully, only fragmented close-ups pass the lens: the tip of an ear, whiskers, the edge of a paw, fur on
 ```
 
 [← README로 돌아가기](../README_ko.md)
