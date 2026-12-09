@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🥊 Action · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 17 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 20 cases on this page. The prompts are not translated.
 
 > Fights, duels and chases planned beat by beat.
 
@@ -38,9 +38,12 @@
 - [Ten-second restaurant kitchen brawl amid swinging copper pots](#action-15)
 - [Patrol officer's first-responder roadside brush fire evacuation](#action-16)
 - [Ultra-wide macro FPV cat chase in an underground garage](#action-17)
+- [Giant white eagle rescue in snowy ruins](#action-18)
+- [Stormy beach inflatable-plane zombie escape](#action-19)
+- [1950s postwar Hiroshima & Nagasaki 1:1 documentary](#action-20)
 
 <a id="action-01"></a>
-### 59. Thirty-second close combat in a flooded metro hall
+### 61. Thirty-second close combat in a flooded metro hall
 
 by [@lansenai](https://x.com/lansenai) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-01#action-01)** · [Original post](https://x.com/lansenai/status/2083521805176988016)
 
@@ -145,7 +148,7 @@ https://github.com/user-attachments/assets/b677d7cf-1794-4a2c-95d7-75843c8a8533
 ```
 
 <a id="action-02"></a>
-### 60. Wuxia action comedy in a period inn
+### 62. Wuxia action comedy in a period inn
 
 by [@johnAGI168](https://x.com/johnAGI168) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-02#action-02)** · [Original post](https://x.com/johnagi168/status/2083430135152209926)
 
@@ -193,7 +196,7 @@ A和B保持着帅气的接杀姿势僵在原地，剑和筷子还举着，齐刷
 ```
 
 <a id="action-03"></a>
-### 61. Duel at Hulao Pass, identities from reference images
+### 63. Duel at Hulao Pass, identities from reference images
 
 by [@tanabe_fragm](https://x.com/tanabe_fragm) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-03#action-03)** · [Original post](https://x.com/tanabe_fragm/status/2083350000743203080)
 
@@ -216,7 +219,7 @@ Image 3
 ```
 
 <a id="action-04"></a>
-### 62. Arena duel, written beat by timed beat
+### 64. Arena duel, written beat by timed beat
 
 by [@WolfRiccardo](https://x.com/WolfRiccardo) · 15s · 2:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-04#action-04)** · [Original post](https://x.com/wolfriccardo/status/2083340298944712973)
 
@@ -240,7 +243,7 @@ Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.
 ```
 
 <a id="action-05"></a>
-### 63. Japanese game-show wipeout
+### 65. Japanese game-show wipeout
 
 by [@NexlowX](https://x.com/NexlowX) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-05#action-05)** · [Original post](https://x.com/nexlowx/status/2083281796351881692)
 
@@ -277,7 +280,7 @@ Prompt 👇
 ```
 
 <a id="action-06"></a>
-### 64. Climbing a flooding botanical tower in a night storm
+### 66. Climbing a flooding botanical tower in a night storm
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-06#action-06)** · [Original post](https://x.com/bmx_ai13/status/2083276955634589734)
 
@@ -292,7 +295,7 @@ Scene and Mood: A lone figure climbs upward through a flooding vertical botanica
 ```
 
 <a id="action-07"></a>
-### 65. Three minutes of wuxia swordplay in a ruined temple
+### 67. Three minutes of wuxia swordplay in a ruined temple
 
 by [@baqiceloudezhu](https://x.com/baqiceloudezhu) · 180s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-07#action-07)** · [Original post](https://x.com/baqiceloudezhu/status/2083105322919731519)
 
@@ -339,7 +342,7 @@ https://github.com/user-attachments/assets/988d611b-8739-49bd-93ef-a6feab052e89
 ```
 
 <a id="action-08"></a>
-### 66. Thirty seconds of action in one unbroken take
+### 68. Thirty seconds of action in one unbroken take
 
 by [@tanabe_fragm](https://x.com/tanabe_fragm) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-08#action-08)** · [Original post](https://x.com/tanabe_fragm/status/2083098671609241666)
 
@@ -472,7 +475,7 @@ Photorealistic live action, IMAX cinematic realism, ultra-detailed environments,
 ```
 
 <a id="action-09"></a>
-### 67. Aerial action spectacle, feature-film scale
+### 69. Aerial action spectacle, feature-film scale
 
 by [@Artedeingenio](https://x.com/Artedeingenio) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-09#action-09)** · [Original post](https://x.com/artedeingenio/status/2083573043322814869)
 
@@ -537,7 +540,7 @@ Sound design: soaring cinematic orchestra, thunderous percussion, deep brass, ro
 ```
 
 <a id="action-10"></a>
-### 68. WWI dogfight, camera specified shot by shot
+### 70. WWI dogfight, camera specified shot by shot
 
 by [@df_reno](https://x.com/df_reno) · 29s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-10#action-10)** · [Original post](https://x.com/df_reno/status/2083482898129449091)
 
@@ -586,7 +589,7 @@ https://github.com/user-attachments/assets/cca208f7-3424-442d-a870-bf1184ebf001
 ```
 
 <a id="action-11"></a>
-### 69. Two martial artists clash, low-angle
+### 71. Two martial artists clash, low-angle
 
 by [@renataro9](https://x.com/renataro9) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-11#action-11)** · [Original post](https://x.com/renataro9/status/2083455580690378792)
 
@@ -639,7 +642,7 @@ Maintain consistent faces, bodies and clothing throughout. Exactly two fighters,
 ```
 
 <a id="action-12"></a>
-### 70. Contemporary dance meets spectral blade combat
+### 72. Contemporary dance meets spectral blade combat
 
 by [@aimikoda](https://x.com/aimikoda) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-12#action-12)** · [Original post](https://x.com/aimikoda/status/2083371107755692388)
 
@@ -656,7 +659,7 @@ The performance begins mid-attack as a shadow wolf leaps through the smoke and t
 ```
 
 <a id="action-13"></a>
-### 71. Tree guardian summoned against a dark-fantasy demon horde
+### 73. Tree guardian summoned against a dark-fantasy demon horde
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-13#action-13)** · [Original post](https://x.com/itsSaira_1/status/2107685928647160275)
 
@@ -673,7 +676,7 @@ Cinematic dark fantasy battle, 16:9, photoreal, shallow depth of field, anamorph
 ```
 
 <a id="action-14"></a>
-### 72. Thirty-second suburban outbreak and neighborhood fightback
+### 74. Thirty-second suburban outbreak and neighborhood fightback
 
 by [@auqibhabib](https://x.com/auqibhabib) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-14#action-14)** · [Original post](https://x.com/auqibhabib/status/2107346452494381298)
 
@@ -744,7 +747,7 @@ Made with seedance 2.5 on @SocialSight
 ```
 
 <a id="action-15"></a>
-### 73. Ten-second restaurant kitchen brawl amid swinging copper pots
+### 75. Ten-second restaurant kitchen brawl amid swinging copper pots
 
 by [@Alina_with_Ai](https://x.com/Alina_with_Ai) · 10s · 2:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-15#action-15)** · [Original post](https://x.com/Alina_with_Ai/status/2113816556140675163)
 
@@ -778,7 +781,7 @@ Sound: impact thuds, fabric whooshes, shoes squeaking on tile, clattering pots a
 ```
 
 <a id="action-16"></a>
-### 74. Patrol officer's first-responder roadside brush fire evacuation
+### 76. Patrol officer's first-responder roadside brush fire evacuation
 
 by [@Strength04_X](https://x.com/Strength04_X) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-16#action-16)** · [Original post](https://x.com/Strength04_X/status/2084820946595229811)
 
@@ -796,7 +799,7 @@ RESPONDING OFFICER: Male, late 30s. Standard patrol uniform. Chest-mounted
 ```
 
 <a id="action-17"></a>
-### 75. Ultra-wide macro FPV cat chase in an underground garage
+### 77. Ultra-wide macro FPV cat chase in an underground garage
 
 by [@yesand_ai](https://x.com/yesand_ai) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-17#action-17)** · [Original post](https://x.com/yesand_ai/status/2084129984202096937)
 
@@ -812,6 +815,205 @@ Seedance 2.5 vs MiniMax H3
 Prompt #5: Cat FPV Chase in Underground Garage 🐈
 
 Ultra-wide-angle macro FPV body-hugging tracking shot chasing a cat. The subject is never shown fully, only fragmented close-ups pass the lens: the tip of an ear, whiskers, the edge of a paw, fur on
+```
+
+<a id="action-18"></a>
+### 78. Giant white eagle rescue in snowy ruins
+
+by [@laviniavelle](https://x.com/laviniavelle) · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-18#action-18)** · [Original post](https://x.com/laviniavelle/status/2126537953014886782)
+
+28-second high-budget 3D CGI fantasy sequence where a giant white eagle drives off a dark eagle and carries a hooded warrior across chained peaks.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-18#action-18"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-18.webp" width="560" alt="Giant white eagle rescue in snowy ruins – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+High budget 3D CGI fantasy action sequence in a vast snowy mountain valley surrounded by jagged snow capped peaks, drifting snowfall, and ruined stone pillars anchored to the frozen ground by heavy iron chains under a moody overcast sky with cold slate-blue and white lighting The sequence opens with a giant black eagle with speckled dark plumage and a sharp hooked beak soaring over the chained stone ruins as a hooded female warrior in dark armor and a flowing red and black cloak looks up in shock The giant black eagle swoops down, grabs the warrior in its talons, and slams her hard onto the snow covered ground kicking up plumes of snow as she struggles on her back while the massive bird screeches and looms over her with wide wings. Suddenly, a giant white eagle with snow-white feathers and piercing eyes dives down and drives the black eagle back, triggering a fierce mid-air aerial battle between the black eagle and the white eagle above the snowy valley and chained pillars with dark feathers scattering through the air as they clash with beaks and talons After the black eagle retreats, the giant white eagle lands in a burst of snow before the warrior; she rises, mounts onto the white eagle's back, and the white eagle leaps into flight, carrying her high over the frozen landscape, snow-covered mountains and chained stone towers toward the distant horizon. Dynamic camera movement sweeping aerial tracking shots, dramatic low-angle action shots cinematic motion blur realistic snow spray and feather physics epic fantasy tone.
+```
+
+<a id="action-19"></a>
+### 79. Stormy beach inflatable-plane zombie escape
+
+by [@YourAlphaMom](https://x.com/YourAlphaMom) · 31s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-19#action-19)** · [Original post](https://x.com/YourAlphaMom/status/2097754490652754080)
+
+31-second serious survival action thriller where a Tomb Raider-style heroine inflates a rubber plane, cuts its rope, and escapes a cliffside zombie swarm.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-19#action-19"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-19.webp" width="560" alt="Stormy beach inflatable-plane zombie escape – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+⬇️
+
+Create a 30-second cinematic realistic action video with serious dramatic tone, not comedy.
+
+Core visual tone
+
+A stormy beach at late evening before nightfall.
+It is dark and cloudy, with rain and thunder in the distance, but the scene must still be clearly visible.
+Do not make it night.
+Faces, characters, and action must remain readable the whole time.
+The style is intense, emotional, realistic, and cinematic.
+
+Main characters
+
+Main heroine: a very attractive athletic adult woman in her 20s, wearing an outfit clearly inspired by classic Tomb Raider adventurer clothing: fitted dark tank top, short shorts, belt, boots, practical adventure look, wet from rain, strong and heroic.
+
+Pregnant woman: visibly pregnant, adult, scared but mobile.
+
+Grandmother: elderly woman, frightened and slower.
+
+Dog: medium-sized loyal dog.
+
+Zombies: a large aggressive crowd appears later, not at the beginning.
+
+VERY IMPORTANT STORY RULES
+
+Do NOT show any zombies in the first shot.
+
+The first shot must clearly show all four main characters: the heroine, the pregnant woman, the grandmother, and the dog.
+
+Also show the large inflatable flying rubber airplane they are trying to escape in.
+
+The plane should be large enough to carry the pregnant woman, grandmother, and dog.
+
+The heroine must use a pump and inflate the aircraft urgently.
+
+The tether rope must be cut manually with a knife in a visible, believable way.
+
+The cliff at the end must be a huge steep coastal cliff, not a small rock.
+
+Structure / timing
+
+0:00–0:05
+
+Wide cinematic establishing shot on the rainy beach.
+Show the heroine pumping air rapidly into a large inflatable flying rubber airplane, while the pregnant woman, grandmother, and dog stand nearby, waiting in panic.
+No zombies are visible yet.
+The sky is stormy, wind blows, rain falls, waves crash.
+The heroine is urgent and focused.
+
+Use dynamic cuts:
+
+wide shot showing all characters and the inflatable aircraft
+
+medium shot of the heroine pumping quickly
+
+close-up of the pregnant woman and grandmother looking worried
+
+quick shot of the dog
+
+close-up of the inflatable plane expanding and becoming ready
+
+0:05–0:10
+
+The inflatable aircraft is now fully inflated and ready.
+The heroine urgently shouts: “Hurry! Get inside, now!”
+The pregnant woman, grandmother, and dog quickly climb into the inflatable flying plane.
+The heroine helps them in.
+The pregnant woman asks: “What about you?”
+The heroine replies: “I’ll hold them off. Go!”
+She closes the inflatable door firmly.
+
+0:10–0:16
+
+Now, for the first time, a large horde of zombies appears in the distance and runs toward the plane across the beach.
+The heroine grabs a thick tether rope that is holding the inflatable plane down.
+She pulls out a knife and visibly cuts through the rope by force.
+
+Show the effort clearly:
+
+she grabs the rope tightly
+
+she hacks / saws through it with the knife
+
+rope fibers tear gradually
+
+the rope finally snaps
+
+the plane jerks upward and starts lifting into the air
+
+This must feel physical and urgent, not magical or automatic.
+
+0:16–0:23
+
+As soon as the rope snaps, the inflatable plane rises into the stormy sky carrying the pregnant woman, grandmother, and dog safely away.
+The heroine turns and runs fast along the beach toward a massive steep coastal cliff.
+Zombies chase her closely.
+She begins climbing the wet rock face in a desperate, athletic way.
+It should feel like a real vertical scramble up a large cliff.
+
+0:23–0:28
+
+The zombies reach her as she climbs, but she gets high enough and kicks several zombies off the cliff with her legs, sending them falling back down.
+This moment should be intense and triumphant.
+The cliff must feel tall and dangerous.
+
+0:28–0:30
+
+At the top or near the top of the cliff, the heroine turns and looks out.
+She sees the inflatable plane flying away safely in the stormy sky.
+She smiles with relief, emotional and proud that she saved them.
+
+End on a strong cinematic final shot.
+
+Style / camera guidance
+
+realistic cinematic action
+
+serious tone
+
+dramatic weather
+
+readable lighting
+
+no comedy
+
+fast pacing
+
+frequent cuts
+
+strong visual storytelling
+
+no confusing extra side actions
+
+no extra characters beyond those described
+
+no zombies in the opening shot
+
+keep continuity clear and logical
+
+Negative instructions
+
+Do not make it night
+
+Do not hide the other characters in the first shot
+
+Do not show zombies in the first shot
+
+Do not make the rope snap by itself
+
+Do not make the cliff small
+
+Do not turn this into parody or slapstick
+
+Do not lose visibility because of darkness
+```
+
+<a id="action-20"></a>
+### 80. 1950s postwar Hiroshima & Nagasaki 1:1 documentary
+
+by [@bmx_ai13](https://x.com/bmx_ai13) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-20#action-20)** · [Original post](https://x.com/bmx_ai13/status/2088069845980151897)
+
+30-second square monochrome archival-style documentary following a Japanese reporter walking quietly through postwar ruins with calm narration.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-20#action-20"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-20.webp" width="560" alt="1950s postwar Hiroshima &amp; Nagasaki 1:1 documentary – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a 30 second photorealistic documentary style video in 1:1 aspect ratio, from a Japanese point of view, set in the early 1950s in Japan. The video should feel like authentic postwar Japanese documentary footage, as if filmed by a local reporter visiting Hiroshima and Nagasaki several years after the atomic bombings. Use black and white or slightly faded monochrome tones, soft contrast, visible film grain, light dust, minor scratches, subtle flicker, gentle handheld camera shake and realistic 1950s lens softness. No modern objects, no modern buildings, no text and no logos. The concept is a quiet spot review documentary. A Japanese male reporter in his late 30s walks through the preserved bombing areas, ruins, memorial remains and surrounding streets. He wears simple 1950s Japanese clothing, a dark jacket, plain trousers and worn leather shoes. His face should look serious, thoughtful and respectful. He speaks directly to camera in a calm documentary tone, as if showing the audience what remains of the bombing sites. The first part takes place in Hiroshima. Show broken walls, damaged foundations, memorial remains, open land, modest postwar reconstruction, bicycles, a few pedestrians and sparse trees. The reporter slowly walks through the site, looking around carefully. He gestures toward the remains and speaks quietly. Japanese dialogue “ここが広島の爆心地です。” “今も傷あとが残っています。” “静かですが、とても重い場所です。” The second part transitions naturally to Nagasaki. Show a different landscape with surviving ruins, damaged stone structures, memorial ground, hills in the distance and early postwar rebuilding. The reporter stands still for a moment, then continues walking and observing the surroundings. Japanese dialogue “こちらは長崎です。” “広島とはまた違う空気があります。” “ここに来ると、戦争の恐ろしさを強く感じます。” The final moments are reflective and emotional, not dramatic. The reporter faces the camera one last time while the background remains quiet and still. Japanese dialogue “この記憶を忘れてはいけません。” “二度と繰り返してはいけないと思います。” The camera style should feel like real 1950s Japanese documentary filmmaking. Slow pans, natural walking shots, simple compositions, respectful framing and realistic environmental detail. Focus on atmosphere, ruins, silence, human memory and postwar recovery. Keep the performance understated and natural. Audio should feel period accurate. Use outdoor ambience with light wind, distant footsteps, bicycle sounds, faint city movement and soft room tone like an old field recording. Add very subtle emotional documentary music underneath, using restrained strings, soft piano and minimal traditional Japanese tonal elements. Keep the music low so the reporter’s Japanese dialogue remains the main focus. Everything must feel historically grounded, realistic and respectful. No sensational action, no fantasy elements, no polished cinematic gloss and no exaggerated destruction. Preserve consistent character appearance, authentic 1950s Japan environment and believable documentary realism throughout.
 ```
 
 [← Back to the README](../README.md)

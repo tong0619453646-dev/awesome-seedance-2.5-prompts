@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -41,7 +41,7 @@
 - [竖屏俯拍一镜到底：微缩雪村片场灾难](#documentary-18)
 
 <a id="documentary-01"></a>
-### 41. 手持 DV 清晨遛狗 vlog
+### 43. 手持 DV 清晨遛狗 vlog
 
 作者 [@maxxmalist](https://x.com/maxxmalist) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [原帖](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -96,7 +96,7 @@ She gives a small wave and ends the recording.
 ```
 
 <a id="documentary-02"></a>
-### 42. 七镜头手持家庭录像
+### 44. 七镜头手持家庭录像
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-02#documentary-02)** · [原帖](https://x.com/doctorwasif/status/2083779989414019109)
 
@@ -119,7 +119,7 @@ Dialogue is natural spoken Korean (except "Good enough"), reacting casually to e
 ```
 
 <a id="documentary-03"></a>
-### 43. Mini DV 放风筝 ASMR vlog
+### 45. Mini DV 放风筝 ASMR vlog
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 31 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-03#documentary-03)** · [原帖](https://x.com/strength04_x/status/2083763307672981913)
 
@@ -152,7 +152,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine cheerful smile
 ```
 
 <a id="documentary-04"></a>
-### 44. 朋友跟拍的手持旅行 vlog
+### 46. 朋友跟拍的手持旅行 vlog
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-04#documentary-04)** · [原帖](https://x.com/bubblebrain/status/2083659648108990925)
 
@@ -169,7 +169,7 @@ A realistic handheld travel vlog filmed by a friend following the main character
 ```
 
 <a id="documentary-05"></a>
-### 45. DV 16mm 第一人称探店日记
+### 47. DV 16mm 第一人称探店日记
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-05#documentary-05)** · [原帖](https://x.com/doctorwasif/status/2083539372478251247)
 
@@ -211,7 +211,7 @@ Trainee dorm room (early morning) → vocal lesson room (morning) → dance prac
 ```
 
 <a id="documentary-06"></a>
-### 46. Mini DV 冲咖啡 ASMR vlog
+### 48. Mini DV 冲咖啡 ASMR vlog
 
 作者 [@noman23761](https://x.com/noman23761) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-06#documentary-06)** · [原帖](https://x.com/noman23761/status/2083238369493164148)
 
@@ -245,7 +245,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine focused smiles
 ```
 
 <a id="documentary-07"></a>
-### 47. 身后是特洛伊战争的自拍 vlog
+### 49. 身后是特洛伊战争的自拍 vlog
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-07#documentary-07)** · [原帖](https://x.com/bmx_ai13/status/2083206301585203218)
 
@@ -264,7 +264,7 @@ Subject Lock: Long dark wavy hair, olive skin, sharp contoured features, gold ho
 ```
 
 <a id="documentary-08"></a>
-### 48. 刻意不修饰的普通一天
+### 50. 刻意不修饰的普通一天
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-08#documentary-08)** · [原帖](https://x.com/strength04_x/status/2083131866580672827)
 
@@ -296,7 +296,7 @@ Goal: A quiet, satisfying weekend chore moment grounded, warm, believable.
 ```
 
 <a id="documentary-09"></a>
-### 49. 看不出是生成的生活切片
+### 51. 看不出是生成的生活切片
 
 作者 [@frametheory058](https://x.com/frametheory058) · 28 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-09#documentary-09)** · [原帖](https://x.com/frametheory058/status/2083751397070397910)
 
@@ -325,7 +325,7 @@ Creative Goal: Deliver a calm, intimate, emotionally grounded slice-of-life film
 ```
 
 <a id="documentary-10"></a>
-### 50. 同一张脸贯穿的热带旅行 vlog
+### 52. 同一张脸贯穿的热带旅行 vlog
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-10#documentary-10)** · [原帖](https://x.com/just_sharon7/status/2084238339469615320)
 
@@ -340,7 +340,7 @@ Create a cinematic 30-second tropical travel vlog featuring the same 20-year-old
 ```
 
 <a id="documentary-11"></a>
-### 51. 偶像私下一天的一分钟
+### 53. 偶像私下一天的一分钟
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 60 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-11#documentary-11)** · [原帖](https://x.com/bubblebrain/status/2084013378461478952)
 
@@ -355,7 +355,7 @@ Create a one-minute Japanese-style idol personal vlog following the same young p
 ```
 
 <a id="documentary-12"></a>
-### 52. 16mm 柯达拍的 1970 年代末地中海
+### 54. 16mm 柯达拍的 1970 年代末地中海
 
 作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-12#documentary-12)** · [原帖](https://x.com/hey_am_cherry/status/2083561941004685471)
 
@@ -386,7 +386,7 @@ Ultra-photorealistic vintage documentary, authentic analog exposure, realistic h
 ```
 
 <a id="documentary-13"></a>
-### 53. 看起来像手机实录的自拍 vlog
+### 55. 看起来像手机实录的自拍 vlog
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-13#documentary-13)** · [原帖](https://x.com/saniaspeaks_/status/2083520337157787838)
 
@@ -401,7 +401,7 @@ A photorealistic smartphone selfie vlog that looks exactly like a real mobile ph
 ```
 
 <a id="documentary-14"></a>
-### 54. 凌晨三点法国酒吧门外的手持视角
+### 56. 凌晨三点法国酒吧门外的手持视角
 
 作者 [@patrickassale](https://x.com/patrickassale) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-14#documentary-14)** · [原帖](https://x.com/patrickassale/status/2083470287954399523)
 
@@ -494,7 +494,7 @@ The entire performance must feel spontaneous, messy, and completely believable. 
 ```
 
 <a id="documentary-15"></a>
-### 55. 朋友拍的公寓参观
+### 57. 朋友拍的公寓参观
 
 作者 [@jaynwabueze](https://x.com/jaynwabueze) · 29 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-15#documentary-15)** · [原帖](https://x.com/jaynwabueze/status/2083215236157358255)
 
@@ -559,7 +559,7 @@ studio lighting, no subtitles, no music.
 ```
 
 <a id="documentary-16"></a>
-### 56. 手势框出全息几何窗，在客厅切进赛博霓虹城
+### 58. 手势框出全息几何窗，在客厅切进赛博霓虹城
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 27 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-16#documentary-16)** · [原帖](https://x.com/Aqsahere_/status/2087386090315616601)
 
@@ -588,7 +588,7 @@ Ending: The final geometric frame closes around her face, the holographic effect
 ```
 
 <a id="documentary-17"></a>
-### 57. 19 世纪托斯卡纳农家日常，消费级 DV 一镜到底
+### 59. 19 世纪托斯卡纳农家日常，消费级 DV 一镜到底
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-17#documentary-17)** · [原帖](https://x.com/Goodmanprotocol/status/2107530733212590250)
 
@@ -622,7 +622,7 @@ AUDIO: natural ambience only -wind through wheat, birds, chickens, footsteps on 
 ```
 
 <a id="documentary-18"></a>
-### 58. 竖屏俯拍一镜到底：微缩雪村片场灾难
+### 60. 竖屏俯拍一镜到底：微缩雪村片场灾难
 
 作者 [@yesand_ai](https://x.com/yesand_ai) · 20 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-18#documentary-18)** · [原帖](https://x.com/yesand_ai/status/2084129987003912503)
 

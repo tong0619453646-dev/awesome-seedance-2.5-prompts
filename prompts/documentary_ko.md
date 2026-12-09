@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -41,7 +41,7 @@
 - [미니어처 설원 마을 세트장 세로형 원테이크](#documentary-18)
 
 <a id="documentary-01"></a>
-### 41. 핸드헬드 DV 새벽 강아지 산책 브이로그
+### 43. 핸드헬드 DV 새벽 강아지 산책 브이로그
 
 작성자 [@maxxmalist](https://x.com/maxxmalist) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [원본 게시물](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -96,7 +96,7 @@ She gives a small wave and ends the recording.
 ```
 
 <a id="documentary-02"></a>
-### 42. 7샷 핸드헬드 홈비디오
+### 44. 7샷 핸드헬드 홈비디오
 
 작성자 [@doctorwasif](https://x.com/doctorwasif) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-02#documentary-02)** · [원본 게시물](https://x.com/doctorwasif/status/2083779989414019109)
 
@@ -119,7 +119,7 @@ Dialogue is natural spoken Korean (except "Good enough"), reacting casually to e
 ```
 
 <a id="documentary-03"></a>
-### 43. 미니 DV 연날리기 ASMR 브이로그
+### 45. 미니 DV 연날리기 ASMR 브이로그
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 31초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-03#documentary-03)** · [원본 게시물](https://x.com/strength04_x/status/2083763307672981913)
 
@@ -152,7 +152,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine cheerful smile
 ```
 
 <a id="documentary-04"></a>
-### 44. 친구가 따라 찍은 핸드헬드 여행 브이로그
+### 46. 친구가 따라 찍은 핸드헬드 여행 브이로그
 
 작성자 [@BubbleBrain](https://x.com/BubbleBrain) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-04#documentary-04)** · [원본 게시물](https://x.com/bubblebrain/status/2083659648108990925)
 
@@ -169,7 +169,7 @@ A realistic handheld travel vlog filmed by a friend following the main character
 ```
 
 <a id="documentary-05"></a>
-### 45. DV 16mm 1인칭 장소 일기
+### 47. DV 16mm 1인칭 장소 일기
 
 작성자 [@doctorwasif](https://x.com/doctorwasif) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-05#documentary-05)** · [원본 게시물](https://x.com/doctorwasif/status/2083539372478251247)
 
@@ -211,7 +211,7 @@ Trainee dorm room (early morning) → vocal lesson room (morning) → dance prac
 ```
 
 <a id="documentary-06"></a>
-### 46. 미니 DV 커피 내리기 ASMR 브이로그
+### 48. 미니 DV 커피 내리기 ASMR 브이로그
 
 작성자 [@noman23761](https://x.com/noman23761) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-06#documentary-06)** · [원본 게시물](https://x.com/noman23761/status/2083238369493164148)
 
@@ -245,7 +245,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine focused smiles
 ```
 
 <a id="documentary-07"></a>
-### 47. 뒤에서 트로이 전쟁이 벌어지는 셀카 브이로그
+### 49. 뒤에서 트로이 전쟁이 벌어지는 셀카 브이로그
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-07#documentary-07)** · [원본 게시물](https://x.com/bmx_ai13/status/2083206301585203218)
 
@@ -264,7 +264,7 @@ Subject Lock: Long dark wavy hair, olive skin, sharp contoured features, gold ho
 ```
 
 <a id="documentary-08"></a>
-### 48. 일부러 다듬지 않은 평범한 하루
+### 50. 일부러 다듬지 않은 평범한 하루
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-08#documentary-08)** · [원본 게시물](https://x.com/strength04_x/status/2083131866580672827)
 
@@ -296,7 +296,7 @@ Goal: A quiet, satisfying weekend chore moment grounded, warm, believable.
 ```
 
 <a id="documentary-09"></a>
-### 49. 실제 영상과 구분되지 않는 일상 단면
+### 51. 실제 영상과 구분되지 않는 일상 단면
 
 작성자 [@frametheory058](https://x.com/frametheory058) · 28초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-09#documentary-09)** · [원본 게시물](https://x.com/frametheory058/status/2083751397070397910)
 
@@ -325,7 +325,7 @@ Creative Goal: Deliver a calm, intimate, emotionally grounded slice-of-life film
 ```
 
 <a id="documentary-10"></a>
-### 50. 처음부터 끝까지 같은 얼굴의 열대 여행 브이로그
+### 52. 처음부터 끝까지 같은 얼굴의 열대 여행 브이로그
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-10#documentary-10)** · [원본 게시물](https://x.com/just_sharon7/status/2084238339469615320)
 
@@ -340,7 +340,7 @@ Create a cinematic 30-second tropical travel vlog featuring the same 20-year-old
 ```
 
 <a id="documentary-11"></a>
-### 51. 아이돌의 사적인 하루 1분
+### 53. 아이돌의 사적인 하루 1분
 
 작성자 [@BubbleBrain](https://x.com/BubbleBrain) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-11#documentary-11)** · [원본 게시물](https://x.com/bubblebrain/status/2084013378461478952)
 
@@ -355,7 +355,7 @@ Create a one-minute Japanese-style idol personal vlog following the same young p
 ```
 
 <a id="documentary-12"></a>
-### 52. 16mm 코닥으로 찍은 70년대 말 지중해
+### 54. 16mm 코닥으로 찍은 70년대 말 지중해
 
 작성자 [@hey_am_cherry](https://x.com/hey_am_cherry) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-12#documentary-12)** · [원본 게시물](https://x.com/hey_am_cherry/status/2083561941004685471)
 
@@ -386,7 +386,7 @@ Ultra-photorealistic vintage documentary, authentic analog exposure, realistic h
 ```
 
 <a id="documentary-13"></a>
-### 53. 실제 폰 녹화 같은 셀카 브이로그
+### 55. 실제 폰 녹화 같은 셀카 브이로그
 
 작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-13#documentary-13)** · [원본 게시물](https://x.com/saniaspeaks_/status/2083520337157787838)
 
@@ -401,7 +401,7 @@ A photorealistic smartphone selfie vlog that looks exactly like a real mobile ph
 ```
 
 <a id="documentary-14"></a>
-### 54. 새벽 3시 프랑스 바 앞 핸드헬드 시점
+### 56. 새벽 3시 프랑스 바 앞 핸드헬드 시점
 
 작성자 [@patrickassale](https://x.com/patrickassale) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-14#documentary-14)** · [원본 게시물](https://x.com/patrickassale/status/2083470287954399523)
 
@@ -494,7 +494,7 @@ The entire performance must feel spontaneous, messy, and completely believable. 
 ```
 
 <a id="documentary-15"></a>
-### 55. 친구가 찍어 주는 집 구경
+### 57. 친구가 찍어 주는 집 구경
 
 작성자 [@jaynwabueze](https://x.com/jaynwabueze) · 29초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-15#documentary-15)** · [원본 게시물](https://x.com/jaynwabueze/status/2083215236157358255)
 
@@ -559,7 +559,7 @@ studio lighting, no subtitles, no music.
 ```
 
 <a id="documentary-16"></a>
-### 56. 손동작 프레임으로 열리는 홀로그램 사이버펑크 전환
+### 58. 손동작 프레임으로 열리는 홀로그램 사이버펑크 전환
 
 작성자 [@Aqsahere_](https://x.com/Aqsahere_) · 27초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-16#documentary-16)** · [원본 게시물](https://x.com/Aqsahere_/status/2087386090315616601)
 
@@ -588,7 +588,7 @@ Ending: The final geometric frame closes around her face, the holographic effect
 ```
 
 <a id="documentary-17"></a>
-### 57. 구형 DV로 찍은 1800년대 토스카나 농촌의 하루
+### 59. 구형 DV로 찍은 1800년대 토스카나 농촌의 하루
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-17#documentary-17)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2107530733212590250)
 
@@ -622,7 +622,7 @@ AUDIO: natural ambience only -wind through wheat, birds, chickens, footsteps on 
 ```
 
 <a id="documentary-18"></a>
-### 58. 미니어처 설원 마을 세트장 세로형 원테이크
+### 60. 미니어처 설원 마을 세트장 세로형 원테이크
 
 작성자 [@yesand_ai](https://x.com/yesand_ai) · 20초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-18#documentary-18)** · [원본 게시물](https://x.com/yesand_ai/status/2084129987003912503)
 

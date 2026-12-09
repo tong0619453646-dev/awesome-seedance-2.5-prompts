@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ja.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🧸 アニメ · Awesome Seedance 2.5 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 25 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 38 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > フラットな 2D からファミリー映画風まで、アニメ、手描き、3D カートゥーンのルックです。
 
@@ -46,9 +46,22 @@
 - [ピンクの風船ガム40cm後ろを追うNYワンカット追跡](#animation-23)
 - [怪物を0.5秒でぷるぷるの南瓜ゼリーに変えるVHS風チェイス](#animation-24)
 - [夜のピンクコートでスケボーに乗りながら打つファッションテニス](#animation-25)
+- [崩壊高層ビルの緑vs黒アーマー決戦](#animation-26)
+- [ゴシック大聖堂・聖剣シスターvs悪魔](#animation-27)
+- [イヴの巨大おもちゃ屋・1/6小人の贈り物冒険](#animation-28)
+- [実写の巨大キッチンで奮闘する2Dミニシェフ](#animation-29)
+- [実写コヨーテ×ロードランナーの罠コメディ](#animation-30)
+- [陽光キッチンのアボカドトースト朝食アニメ](#animation-31)
+- [ミリ秒単位でタイムラインを書くモーショングラフィックス](#animation-32)
+- [2.5D厚塗り・黄昏の竹林10カット居合斬り](#animation-33)
+- [月夜の白ススキ原・2.5Dガッシュ侍対峙](#animation-34)
+- [2.5D山寺の白虎僧vs紅刃賊将8カット決闘](#animation-35)
+- [水銀球が黒曜石床でEVスポーツカーへ変容](#animation-36)
+- [魂剣vs魂鎚・夜の廃墟都市4Kファンタジー決戦](#animation-37)
+- [21:9アナモフィック砂漠惑星SF予告編](#animation-38)
 
 <a id="animation-01"></a>
-### 76. 流れるようにつながる手描きアニメ、ハードカットなし
+### 81. 流れるようにつながる手描きアニメ、ハードカットなし
 
 作成者 [@Ciri_ai](https://x.com/Ciri_ai) · 106 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-01#animation-01)** · [元の投稿](https://x.com/ciri_ai/status/2083956213113639013)
 
@@ -159,7 +172,7 @@ The glowing line disintegrates into hand-drawn dust particles that drift rhythmi
 ```
 
 <a id="animation-02"></a>
-### 77. カットごとにレンズを変えるアニメ映画風
+### 82. カットごとにレンズを変えるアニメ映画風
 
 作成者 [@studio_oneroom](https://x.com/studio_oneroom) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [元の投稿](https://x.com/studio_oneroom/status/2083544722996686991)
 
@@ -401,7 +414,7 @@ capcutcpp & capcutseedance25
 ```
 
 <a id="animation-03"></a>
-### 78. ネオレトロなフラット 2D アニメ、環境音のみ
+### 83. ネオレトロなフラット 2D アニメ、環境音のみ
 
 作成者 [@aiehon_aya](https://x.com/aiehon_aya) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-03#animation-03)** · [元の投稿](https://x.com/aiehon_aya/status/2083175095133237600)
 
@@ -570,7 +583,7 @@ capcutseedance25　capcutcpp　@capcutapp
 ```
 
 <a id="animation-04"></a>
-### 79. 頭の大きいファミリー向けアニメ風
+### 84. 頭の大きいファミリー向けアニメ風
 
 作成者 [@jaynwabueze](https://x.com/jaynwabueze) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-04#animation-04)** · [元の投稿](https://x.com/jaynwabueze/status/2083166430522921048)
 
@@ -646,7 +659,7 @@ logos.
 ```
 
 <a id="animation-05"></a>
-### 80. 一続きのフライスルーで見せるアニメのオープニング
+### 85. 一続きのフライスルーで見せるアニメのオープニング
 
 作成者 [@yachimat_manga](https://x.com/yachimat_manga) · 24 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-05#animation-05)** · [元の投稿](https://x.com/yachimat_manga/status/2083477858337591666)
 
@@ -661,7 +674,7 @@ type: anime_opening_continuous_camera_flythrough style: visual: dark fantasy ani
 ```
 
 <a id="animation-06"></a>
-### 81. ドラゴンの目が開く、ショットごとの秒数指定
+### 86. ドラゴンの目が開く、ショットごとの秒数指定
 
 作成者 [@huyanimation](https://x.com/huyanimation) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-06#animation-06)** · [元の投稿](https://x.com/huyanimation/status/2083374858529120567)
 
@@ -688,7 +701,7 @@ Shot 12 (2.0s): A final tense close-up as @Boy presses his back against a frozen
 ```
 
 <a id="animation-07"></a>
-### 82. 頭の大きいファミリー向けアニメ風、別テイク
+### 87. 頭の大きいファミリー向けアニメ風、別テイク
 
 作成者 [@jaynwabueze](https://x.com/jaynwabueze) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-07#animation-07)** · [元の投稿](https://x.com/jaynwabueze/status/2083137457000775828)
 
@@ -775,7 +788,7 @@ geometry.
 ```
 
 <a id="animation-08"></a>
-### 83. 神作画級のアニメアクション
+### 88. 神作画級のアニメアクション
 
 作成者 [@Artedeingenio](https://x.com/Artedeingenio) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-08#animation-08)** · [元の投稿](https://x.com/artedeingenio/status/2083119776058970157)
 
@@ -872,7 +885,7 @@ Sound design: colossal cinematic orchestra blended with modern hybrid percussion
 ```
 
 <a id="animation-09"></a>
-### 84. 日本の漁村で津波に挑む30秒の救出劇
+### 89. 日本の漁村で津波に挑む30秒の救出劇
 
 作成者 [@Aqsahere_](https://x.com/Aqsahere_) · 29 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-09#animation-09)** · [元の投稿](https://x.com/Aqsahere_/status/2118187360525414673)
 
@@ -941,7 +954,7 @@ The final video must feel like real disaster footage, full of tension, urgency a
 ```
 
 <a id="animation-10"></a>
-### 85. 中世の小屋先でターキーを炙る淡ピンクのドラゴン
+### 90. 中世の小屋先でターキーを炙る淡ピンクのドラゴン
 
 作成者 [@Arzoo12sh](https://x.com/Arzoo12sh) · 27 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-10#animation-10)** · [元の投稿](https://x.com/Arzoo12sh/status/2113215535706198293)
 
@@ -974,7 +987,7 @@ Create a 27-second photorealistic cinematic fantasy film set in a medieval count
 ```
 
 <a id="animation-11"></a>
-### 86. 1/5スケールのミニチュア女性が駆ける巨大コンビニ
+### 91. 1/5スケールのミニチュア女性が駆ける巨大コンビニ
 
 作成者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-11#animation-11)** · [元の投稿](https://x.com/AIwithkhan/status/2106397932304191969)
 
@@ -1001,7 +1014,7 @@ NEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated characte
 ```
 
 <a id="animation-12"></a>
-### 87. 石造りの小屋の暖炉脇で幼竜にそっと餌をやる
+### 92. 石造りの小屋の暖炉脇で幼竜にそっと餌をやる
 
 作成者 [@Adnan_Ai2](https://x.com/Adnan_Ai2) · 25 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-12#animation-12)** · [元の投稿](https://x.com/Adnan_Ai2/status/2113451899013996748)
 
@@ -1028,7 +1041,7 @@ A warm, intimate scene continuing a dark-fantasy medieval drama, shot inside a r
 ```
 
 <a id="animation-13"></a>
-### 88. 廃墟のゴシック大聖堂で悪魔と対峙する黄金騎士
+### 93. 廃墟のゴシック大聖堂で悪魔と対峙する黄金騎士
 
 作成者 [@itsSaira_1](https://x.com/itsSaira_1) · 31 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-13#animation-13)** · [元の投稿](https://x.com/itsSaira_1/status/2111672000200724504)
 
@@ -1073,7 +1086,7 @@ NEGATIVE PROMPT: Different shot order, altered camera angles, random cuts, chang
 ```
 
 <a id="animation-14"></a>
-### 89. 雨のソウル路地裏で繰り広げる1対3の実戦格闘スリラー
+### 94. 雨のソウル路地裏で繰り広げる1対3の実戦格闘スリラー
 
 作成者 [@Hope_Ai01](https://x.com/Hope_Ai01) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-14#animation-14)** · [元の投稿](https://x.com/Hope_Ai01/status/2122330543719366996)
 
@@ -1128,7 +1141,7 @@ Important Requirements:
 ```
 
 <a id="animation-15"></a>
-### 90. 大聖堂でセーラー戦士に変身する髭のマッチョ男
+### 95. 大聖堂でセーラー戦士に変身する髭のマッチョ男
 
 作成者 [@itsSaira_1](https://x.com/itsSaira_1) · 17 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-15#animation-15)** · [元の投稿](https://x.com/itsSaira_1/status/2109129359441457193)
 
@@ -1158,7 +1171,7 @@ low quality, low resolution, blurry, distorted face, extra limbs, bad anatomy, d
 ```
 
 <a id="animation-16"></a>
-### 91. チェスト視点の一人称マス釣り・捌き・焚き火グリル
+### 96. チェスト視点の一人称マス釣り・捌き・焚き火グリル
 
 作成者 [@abxxai](https://x.com/abxxai) · 28 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-16#animation-16)** · [元の投稿](https://x.com/abxxai/status/2087189194720657649)
 
@@ -1228,7 +1241,7 @@ Same hands, sleeve and wrist cord across all four segments. Same rod, knife, boa
 ```
 
 <a id="animation-17"></a>
-### 92. 紫電をまとって学校の廊下で戦う女子高生の超能力アクション
+### 97. 紫電をまとって学校の廊下で戦う女子高生の超能力アクション
 
 作成者 [@ItsMaryamAi](https://x.com/ItsMaryamAi) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-17#animation-17)** · [元の投稿](https://x.com/ItsMaryamAi/status/2117077642344284286)
 
@@ -1267,7 +1280,7 @@ high detail, no text, no subtitles
 ```
 
 <a id="animation-18"></a>
-### 93. 崖から海面へ急降下する一人称ドラゴン騎乗POV
+### 98. 崖から海面へ急降下する一人称ドラゴン騎乗POV
 
 作成者 [@frametheory058](https://x.com/frametheory058) · 30 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-18#animation-18)** · [元の投稿](https://x.com/frametheory058/status/2087007818721423855)
 
@@ -1290,7 +1303,7 @@ Make it indistinguishable from expensive real live-action cinema. No AI look, ca
 ```
 
 <a id="animation-19"></a>
-### 94. 暖炉の灯りで秘密の幼竜に餌をやる25秒の親密シーン
+### 99. 暖炉の灯りで秘密の幼竜に餌をやる25秒の親密シーン
 
 作成者 [@SadiaMalik182](https://x.com/SadiaMalik182) · 25 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-19#animation-19)** · [元の投稿](https://x.com/SadiaMalik182/status/2113908264387981758)
 
@@ -1321,7 +1334,7 @@ Photorealistic creature textures, realistic anatomy, natural human expressions, 
 ```
 
 <a id="animation-20"></a>
-### 95. 50秒の縦型3D知育アニメ：草原に次々登場する8匹の動物
+### 100. 50秒の縦型3D知育アニメ：草原に次々登場する8匹の動物
 
 作成者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 50 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-20#animation-20)** · [元の投稿](https://x.com/Zarnab_with_Ai/status/2107293811714191628)
 
@@ -1394,7 +1407,7 @@ Overall feeling: cheerful, wholesome, educational, playful, colorful preschool a
 ```
 
 <a id="animation-21"></a>
-### 96. 霧の森でハロウィンのカボチャをバットで粉砕するピエロ
+### 101. 霧の森でハロウィンのカボチャをバットで粉砕するピエロ
 
 作成者 [@iam_mian7](https://x.com/iam_mian7) · 10 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-21#animation-21)** · [元の投稿](https://x.com/iam_mian7/status/2116450954296074371)
 
@@ -1443,7 +1456,7 @@ Important: No cartoon aesthetics, no animation look, no plastic skin, no charact
 ```
 
 <a id="animation-22"></a>
-### 97. パスタにケチャップをかけてイタリア人シェフを驚愕させる3Dコメディ
+### 102. パスタにケチャップをかけてイタリア人シェフを驚愕させる3Dコメディ
 
 作成者 [@Elvorya](https://x.com/Elvorya) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-22#animation-22)** · [元の投稿](https://x.com/Elvorya/status/2106974836887318797)
 
@@ -1462,7 +1475,7 @@ Style: polished cinematic 3D animation, expressive facial animation, charming fa
 ```
 
 <a id="animation-23"></a>
-### 98. ピンクの風船ガム40cm後ろを追うNYワンカット追跡
+### 103. ピンクの風船ガム40cm後ろを追うNYワンカット追跡
 
 作成者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-23#animation-23)** · [元の投稿](https://x.com/AIwithSynthia/status/2125224171328479697)
 
@@ -1501,7 +1514,7 @@ NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing obj
 ```
 
 <a id="animation-24"></a>
-### 99. 怪物を0.5秒でぷるぷるの南瓜ゼリーに変えるVHS風チェイス
+### 104. 怪物を0.5秒でぷるぷるの南瓜ゼリーに変えるVHS風チェイス
 
 作成者 [@BlairHayesAi](https://x.com/BlairHayesAi) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-24#animation-24)** · [元の投稿](https://x.com/BlairHayesAi/status/2117905062303604976)
 
@@ -1554,7 +1567,7 @@ The handheld camera slowly moves toward her face, capturing the contrast between
 ```
 
 <a id="animation-25"></a>
-### 100. 夜のピンクコートでスケボーに乗りながら打つファッションテニス
+### 105. 夜のピンクコートでスケボーに乗りながら打つファッションテニス
 
 作成者 [@AIwithNatalia](https://x.com/AIwithNatalia) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-25#animation-25)** · [元の投稿](https://x.com/AIwithNatalia/status/2107056982163402833)
 
@@ -1577,6 +1590,579 @@ Shot sequence:
 Visual style: luxury fashion campaign meets futuristic tennis commercial, nighttime stadium lighting, glossy pink court, realistic shadows and reflections, cinematic depth of field, subtle slow motion during racket impacts, smooth stabilized camera movement, realistic human anatomy, realistic skateboard physics, natural facial expression, detailed skin and hair, high-end editorial photography, photorealistic.  
 Format: 15 seconds, 24 fps, high resolution.  
 Negative prompt: distorted face, changing identity, extra fingers, extra limbs, duplicated tennis rackets, warped skateboard, floating wheels, impossible body positions, broken anatomy, jittery motion, unnatural hair, flickering clothing, changing outfit, cartoon appearance, CGI-looking skin, blurry face, camera shake.
+```
+
+<a id="animation-26"></a>
+### 106. 崩壊高層ビルの緑vs黒アーマー決戦
+
+作成者 [@itsSaira_1](https://x.com/itsSaira_1) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-26#animation-26)** · [元の投稿](https://x.com/itsSaira_1/status/2126543654114267208)
+
+装甲色やヘルメット、体格の一貫性を厳密にロックし、破壊された近代高層ビル内で展開する30秒実写風ヒーロー戦。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-26#animation-26"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-26.webp" width="560" alt="崩壊高層ビルの緑vs黒アーマー決戦 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+No cartoon appearance, no anime, no extra characters, no duplicate bodies, no distorted helmets, no changing armor colors, no deformed hands, no floating limbs, no blurry visuals, no low-quality textures, no text, no watermark.
+
+IMPORTANT: Maintain consistent character designs, armor colors, helmets, and body proportions throughout the entire video. Generate a complete continuous action video, not a collection of still images.
+```
+
+<a id="animation-27"></a>
+### 107. ゴシック大聖堂・聖剣シスターvs悪魔
+
+作成者 [@itsSaira_1](https://x.com/itsSaira_1) · 26 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-27#animation-27)** · [元の投稿](https://x.com/itsSaira_1/status/2128715157291368803)
+
+薄暗いゴシック大聖堂で、青い光の剣を召喚した戦うシスターが赤熱する角の悪魔と激突する26秒ダークファンタジー。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-27#animation-27"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-27.webp" width="560" alt="ゴシック大聖堂・聖剣シスターvs悪魔 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+THE HOLY WARRIOR: BATTLE AGAINST THE DEMON 
+
+Made With Seedance 2.5 
+
+PROMPT
+
+Create an extremely cinematic, dark, supernatural fantasy action sequence set inside a massive ancient gothic cathedral.
+
+MAIN CHARACTER:
+A beautiful but fearless young female warrior nun wearing a traditional black nun outfit with a white head covering. She has a determined expression and possesses supernatural holy powers. Maintain exactly the same face, clothing, hairstyle and character appearance throughout the entire video.
+
+ENEMY:
+A terrifying gigantic demonic creature with massive curved black horns, glowing fiery orange eyes, dark armored skin, and glowing red-orange cracks spreading across its body. The demon looks extremely powerful and frightening.
+
+SCENE SEQUENCE
+
+Scene 1 (0–4 Seconds):
+Close-up cinematic shot of the nun standing inside a dark cathedral with her eyes closed and hands joined in prayer. Dramatic lighting falls across her face. Dust particles float through the air. Suddenly, a mysterious supernatural force shakes the cathedral.
+
+Scene 2 (4–8 Seconds):
+A terrifying demon emerges from the darkness between enormous gothic pillars. Its glowing orange eyes illuminate the surrounding darkness. The demon roars aggressively as smoke and dust spread across the cathedral floor.
+
+Scene 3 (8–13 Seconds):
+The nun opens her eyes and summons a powerful glowing blue energy sword. She moves forward fearlessly and launches an incredible attack against the demon. Dynamic camera movements, spectacular blue energy trails and cinematic action choreography.
+
+Scene 4 (13–18 Seconds):
+The demon retaliates with powerful red supernatural energy attacks. The nun dodges the attacks with incredible agility and swings her glowing blue sword. A dramatic close-up shows her determined expression as she prepares her next move.
+
+Scene 5 (18–23 Seconds):
+The nun joins her hands in prayer for a brief moment. An enormous burst of brilliant golden-white holy energy explodes throughout the cathedral. The demon becomes surrounded by powerful magical energy as blue and red supernatural forces collide.
+
+Scene 6 (23–26 Seconds):
+Epic wide cinematic shot of the nun standing fearlessly in the middle of the cathedral while the gigantic demon faces her from the opposite side. Glowing supernatural energy surrounds both characters. End with an intense cinematic cliffhanger.
+
+VISUAL QUALITY
+
+- Photorealistic Hollywood dark fantasy cinematography.
+- Extremely detailed gothic cathedral architecture.
+- Dramatic volumetric lighting and realistic smoke.
+- Spectacular blue, red and golden supernatural energy effects.
+- Realistic character movements and facial expressions.
+- Smooth cinematic camera transitions.
+- Powerful action choreography.
+- Dark atmospheric color grading.
+- Epic cinematic sound effects and orchestral atmosphere.
+
+IMPORTANT REQUIREMENTS
+
+Maintain perfect character consistency throughout the video. The nun's face and outfit must never change. The demon must maintain the same design and appearance in every scene. No cartoon appearance, no random characters, no distorted faces, no duplicate bodies, no text, no subtitles, and no logos.
+```
+
+<a id="animation-28"></a>
+### 108. イヴの巨大おもちゃ屋・1/6小人の贈り物冒険
+
+作成者 [@doctorwasif](https://x.com/doctorwasif) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-28#animation-28)** · [元の投稿](https://x.com/doctorwasif/status/2128727855286915331)
+
+真夜中直前、1/6スケールの少年が模型列車や巨大ピアノ、紙飛行機を乗り継ぎツリー頂上を目指す30秒2D手描きアニメ。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-28#animation-28"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-28.webp" width="560" alt="イヴの巨大おもちゃ屋・1/6小人の贈り物冒険 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a high-quality, cinematic 2D hand-drawn animated adventure inside a gigantic toy store on Christmas Eve. Rich warm colors, expressive characters, beautifully detailed backgrounds, fluid animation, dynamic camera movements, glowing Christmas lights, magical atmosphere and premium feature-film quality. 16:9, 4K.
+
+**CHARACTER CONSISTENCY:**
+One energetic miniature delivery boy (1:6 scale), with rosy cheeks, messy brown hair, green knitted beanie with a red pom-pom, red puffer jacket, brown cargo pants, brown boots and a tiny gold-ribbon-wrapped gift strapped to his back. Maintain identical appearance, proportions and tiny scale throughout.
+
+**STORY:**
+
+The adventure begins in a magical toy store at 11:58 PM. A giant cuckoo clock ticks as the boy checks his delivery card pointing toward the enormous Christmas tree.
+
+He races across wooden blocks, jumps onto a moving toy train, runs across its carriages and ducks through a tunnel. He climbs an enormous teddy bear and slides down its fluffy belly, landing on board games.
+
+He runs across a giant toy piano, hopping between musical keys, then rides a spinning top onto a shelf of building-block castles. Grabbing a paper airplane, he launches into the air, weaving between Christmas ornaments, fairy lights and spinning toy planets.
+
+He dodges a marching wind-up soldier before spiraling downward, landing on a miniature race car. He speeds through a steep loop, crashes softly into plush toys and launches into the air, catching a strand of tinsel on the giant Christmas tree.
+
+**ENDING:**
+
+He climbs the final branch and places his tiny gift beneath the glowing golden star. The clock strikes midnight, its cuckoo bird pops out, and snow begins falling outside.
+
+He proudly poses as the camera pulls back, revealing the enormous toy store and an ordinary-sized family admiring the Christmas tree through the frosted window. His miniature size creates the final visual surprise.
+
+**ON-SCREEN TEXT:**
+
+"THE BIGGEST GIFTS COME IN SMALL PACKAGES."
+
+"MERRY CHRISTMAS."
+
+**ANIMATION & SOUND:**
+
+Fast-paced 2D tracking shots, dramatic perspectives, squash-and-stretch, expressive poses, smooth transitions and layered parallax. Warm reflections and cinematic lighting.
+
+Joyful orchestral Christmas music with sleigh bells, clock ticking, toy train sounds, piano notes, airplane whooshes, race car effects, rustling tinsel and a magical midnight chime.
+
+**NEGATIVE PROMPT:**
+No 3D, CGI, photorealism, live-action, anime, character duplication, outfit changes, inconsistent scale, distorted anatomy, random scene changes, static shots, narration, subtitles or recognizable copyrighted characters.
+```
+
+<a id="animation-29"></a>
+### 109. 実写の巨大キッチンで奮闘する2Dミニシェフ
+
+作成者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-29#animation-29)** · [元の投稿](https://x.com/AIwithSynthia/status/2128714816617644071)
+
+超リアルな巨大キッチンで手描き2Dの少女シェフが巨大卵やチョコの滝に挑み、クリームから顔を出す30秒融合アニメ。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-29#animation-29"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-29.webp" width="560" alt="実写の巨大キッチンで奮闘する2Dミニシェフ – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a whimsical mixed-reality animation featuring a miniature hand-drawn 2D girl with curly black hair, oversized round glasses, a pink chef hat, white chef coat, and tiny red shoes, cooking inside a photorealistic giant kitchen.
+
+She struggles to push an enormous egg, climbs a giant frying pan, gets splashed by falling egg yolk, accidentally flies through the air on a giant pancake, slides down a waterfall of melted chocolate, and surfs through a bowl of strawberries.
+
+She eventually creates a beautiful dessert tower, proudly admiring her masterpiece. Suddenly, a giant spoon scoops up the entire dessert, including her! In the final shot, she pops out of the whipped cream, covered in chocolate, looking completely exhausted.
+
+Style: Photorealistic environment, playful 2D hand-drawn character, exaggerated scale differences, expressive movements, whimsical physics, cinematic macro shots, dynamic camera movements, vibrant colors, and shallow depth of field.
+
+Audio: Playful kitchen ambience, sizzling, splashes, cartoon impacts, magical sound effects, and upbeat orchestral music. No dialogue.
+
+Ending: A hilarious unexpected twist. 😂
+```
+
+<a id="animation-30"></a>
+### 110. 実写コヨーテ×ロードランナーの罠コメディ
+
+作成者 [@mehvishs25](https://x.com/mehvishs25) · 20 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-30#animation-30)** · [元の投稿](https://x.com/mehvishs25/status/2128342031504445454)
+
+赤い砂岩のハイウェイでリアルな毛並みのコヨーテが自作のバネ罠で自爆を繰り返す、20秒実写×カートゥーン物理喜劇。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-30#animation-30"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-30.webp" width="560" alt="実写コヨーテ×ロードランナーの罠コメディ – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a 20-second photorealistic live-action wildlife comedy video with exaggerated classic cartoon slapstick physics.
+
+STYLE: Bright sunny desert highway surrounded by enormous red sandstone cliffs, realistic animal fur and feathers, sharp cinematic detail, natural colours, smooth tracking camera, expressive cartoon reactions, 16:9, 30fps. No dialogue, no subtitles.
+
+CHARACTERS (consistent throughout):
+
+* COYOTE: Lean sandy-grey desert coyote, cream muzzle, pointed ears, amber eyes and bushy tail. Sneaky and overconfident.
+* ROADRUNNER: Realistic brown-and-white greater roadrunner, tall black crest, long tail and slender legs. Calm, cheeky and extremely fast.
+* TRAP: Small metallic spring-loaded platform with a large red button.
+
+ACTION:
+
+COYOTE sneaks onto an empty desert highway carrying his spring-loaded trap. He places it in the middle of the road, activates it and hides behind a large boulder. ROADRUNNER casually approaches, notices the trap and effortlessly steps over it. COYOTE looks confused, comes out of hiding and walks over to inspect his device. Suddenly, he steps directly on the red button. The powerful spring launches him high into the air.
+
+COYOTE spins uncontrollably above the red canyon cliffs before crashing onto a narrow rocky ledge. He shakes his head, spots ROADRUNNER below and gets another idea. He positions the trap on the ledge and proudly activates it, but the spring fires backwards, launching him straight down towards the highway.
+
+COYOTE crashes flat onto the road in a huge dust cloud, leaving a shallow crater. ROADRUNNER calmly walks over, looks at the flattened coyote with a cheeky expression, chirps and races away in an explosive dust trail. Final shot: COYOTE lies motionless with spinning red spiral eyes.
+
+SOUND: Premium crisp cartoon sound design throughout: sneaky footsteps, metallic clicks, spring boings, explosive whooshes, falling whistles, heavy impact thuds, dust effects and playful western comedy music. No muffled audio.
+
+Maintain consistent character appearance, realistic animal movement, clear physical action and perfectly timed slapstick comedy. Continuous coherent storytelling with no unnecessary transitions.
+```
+
+<a id="animation-31"></a>
+### 111. 陽光キッチンのアボカドトースト朝食アニメ
+
+作成者 [@Sairah_0](https://x.com/Sairah_0) · 5 秒 · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-31#animation-31)** · [元の投稿](https://x.com/Sairah_0/status/2088827610902168020)
+
+アボカドのカットやポーチドエッグ作りから、コーヒーと一緒に味わう朝の一幕までを4カットで描く5秒グルメアニメ。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-31#animation-31"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-31.webp" width="560" alt="陽光キッチンのアボカドトースト朝食アニメ – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Anime-style video depicting the preparation of avocado toast in a sunlit kitchen.
+
+•Scene 1 (0:00 - 0:01): Close-up of hands cutting a ripe avocado in half on a wooden cutting board with a knife, then using a spoon to scoop out the pit. 
+•Scene 2 (0:02 - 0:03): Oil is poured from a clear bottle onto a slice of bread frying in a skillet over a gas flame, followed by a wooden spoon stirring boiling water in a pan to poach eggs. 
+•Scene 3 (0:04 - 0:06): Mashed avocado seasoned with pepper is spread over toasted sourdough. Two poached eggs are gently placed on top, garnished with halved cherry tomatoes, sliced radishes, fresh microgreens, and seasonings. 
+•Scene 4 (0:07 - 0:08): A young women with messy dark hair and glasses sits at a sunlit kitchen table, enjoying a bite of the avocado toast and taking a sip from a coffee mug.
+```
+
+<a id="animation-32"></a>
+### 112. ミリ秒単位でタイムラインを書くモーショングラフィックス
+
+作成者 [@heymireia](https://x.com/heymireia) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-32#animation-32)** · [元の投稿](https://x.com/heymireia/status/2092730185409777846)
+
+秒数指定・イージング・オーバーシュートまで文章で演出指示し、After Effects作業を置き換える30秒モーション実例。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-32#animation-32"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-32.webp" width="560" alt="ミリ秒単位でタイムラインを書くモーショングラフィックス – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+the part people are missing here: the prompt is the timeline.
+
+you're not typing "make a cool logo animation". you're writing 00:06.10 to 00:08.35, three rounded cards slide in from the right on staggered timing, pass through the title, settle center right with a soft rebound. direction, easing, overshoot, motion blur.
+
+that's a motion director's brief. after effects was only ever the thing that executed it, and executing it is what cost you the week and the $3,000.
+
+Seedance 2.5 inside @TopviewAIhq Motion Studio executes it in minutes, for about $3.
+
+the taste moves up a level. the labour disappears.
+```
+
+<a id="animation-33"></a>
+### 113. 2.5D厚塗り・黄昏の竹林10カット居合斬り
+
+作成者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 20 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-33#animation-33)** · [元の投稿](https://x.com/itsPixieVerse/status/2089556209036575039)
+
+霧の竹林で傷のある女剣士が氷紫の刀閃で賊を一閃する、硬質な光影と筆致の20秒10カット2.5Dアニメーション。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-33#animation-33"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-33.webp" width="560" alt="2.5D厚塗り・黄昏の竹林10カット居合斬り – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Cinematic 2.5D animation  with hard-edged light shapes, matte finish, soft filmic volumetric lighting, shallow depth of field. NOT flat 2D cartoon, NO bold black outlines, NO cel-shading, NOT glossy CGI, NOT Unreal Engine, NO photorealism, no plastic skin. 
+
+WORLD: a narrow bamboo forest path at dusk, thin mist low to the ground, palette of deep indigo-green bamboo and charcoal-grey mist with one accent — frost-violet blade energy — volumetric god rays cutting through the canopy, drifting bamboo leaves. 
+
+CHARACTER: @[Image1] a tall slim adult woman with dark hair in a high tight topknot and a thin scar through one eyebrow, wearing an asymmetric off-shoulder deep indigo-black wrap top, voluminous pleated burgundy wide-leg trousers, a wide charcoal obi-style sash, fingerless wrapped gauntlets, dark tabi-style boots, and a sheathed katana with a pale violet cord wrap, elongated stylized proportions, painterly matte skin with brush-stroke shading. Surrounded by several ragged bandit ambushers in torn brown wraps and improvised weapons — visually consistent but anonymous, no individual detail needed. 
+
+CINEMATIC SHOT DESIGN (10 Filmic Cuts with Expressions, 20s total): 
+- SHOT 1 (0–2s | Macro Detail): Close-up on Kagero's hand resting on the katana's hilt, wind stirring the bamboo leaves around her, still and quiet. 
+- SHOT 2 (2–4s | Wide Threat Reveal): Wide shot — she stands motionless on the path as several bandit silhouettes emerge from the mist on both sides, encircling her. 
+- SHOT 3 (4–5s | Reaction): Close-up on her eyes narrowing slightly, calm, unafraid. 
+- SHOT 4 (5–7s | Wide Low-Angle Clash): The first bandit lunges; she draws and cuts him down in one fluid motion faster than the eye can track, a streak of frost-violet light trailing the blade. 
+- SHOT 5 (7–8s | Reaction): Macro close-up of a second bandit's eyes going wide in shock. 
+- SHOT 6 (8–10s | Dynamic Tracking): She pivots low, the blade sweeping through two more attackers in one continuous arc, her sash and loose hair whipping with momentum. 
+- SHOT 7 (10–12s | Medium Clash/Tension): She catches a heavier strike from the largest bandit, sparks flashing off crossed blades, held a beat — real physical resistance, not an easy win. 
+- SHOT 8 (12–13s | Reaction): Quick close-up, her expression hardens for a fraction of a second. 
+- SHOT 9 (13–17s | Wide Cinematic Climax): She spins through the remaining bandits in one continuous fluid motion, the katana now fully wreathed in frost-violet spirit energy, cutting a wide circular arc as the last attackers fall. 
+- SHOT 10 (17–20s | Heroic Landing/Poster Frame): Low-angle hero shot — she stands still in the settling mist, katana lowered, the frost-violet glow fading from the blade, bamboo leaves drifting down around her, one slow exhale. Hold. 
+Weighty natural character animation, cloth and hair reacting to momentum, filmic 24fps shutter, shallow depth of field. NOT flat 2D cartoon, no bold outlines, no cel shading, not glossy CGI, not Unreal Engine, no photorealism.
+```
+
+<a id="animation-34"></a>
+### 114. 月夜の白ススキ原・2.5Dガッシュ侍対峙
+
+作成者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-34#animation-34)** · [元の投稿](https://x.com/itsPixieVerse/status/2087332331392733190)
+
+ガッシュ画の筆致が動く2.5D映像。鉄義手の忍と笠の巨大な強敵が月下のススキ野原で睨み合う緊迫の15秒6カット。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-34#animation-34"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-34.webp" width="560" alt="月夜の白ススキ原・2.5Dガッシュ侍対峙 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Cinematic 2.5D animation: fully painterly rendering, characters and environments look like gouache concept-art paintings in motion, visible brush texture on skin, cloth and buildings, flat posterized color blocks with hard-edged light shapes, matte finish, soft filmic volumetric lighting, shallow depth of field. NOT flat 2D cartoon, NO bold black outlines, NO cel-shading, NOT glossy CGI, NOT Unreal Engine, NO photorealism, no plastic skin.
+
+WORLD: A moonlit field of tall white pampas grass, palette of midnight indigo and bone white, one crimson-red accent, drifting fireflies, layered fog depth, wind sweeping the grass.
+
+CHARACTERS: - HERO: KENJIRO @[Image1] A tall slim shinobi-samurai with a facial scar and wolf-like topknot, wearing a massive oversized faded-indigo haori, thick rope belt, thin bandage-wrapped ankles, a vibrant crimson tattered scarf, and a dark-iron skeletal prosthetic arm. Elongated stylized proportions, painterly matte skin with brush-stroke shading.- RIVAL: A massive shadowed samurai silhouette with a glowing straw hat.
+
+CINEMATIC STANDOFF SHOT DESIGN (6 Filmic Cuts with Expressions):• SHOT 1 (0–2s | Hero Arrival): Medium shot of Kenjiro stepping into the moonlit clearing, confident lethal body language. The wind howls, sweeping the tall white grass violently around him.• SHOT 2 (2–4s | Unknown Figure): OTS behind Kenjiro, the rival samurai visible as a massive shadowed silhouette at the far end of the field. Identity obscured.• SHOT 3 (4–6s | Recognition): Reverse OTS from behind the rival, framing Kenjiro's scarred face. His expression shifts to a grim, steely recognition. His eyes narrow.• SHOT 4 (6–9s | Expression Exchange): Alternating close-ups: Kenjiro's eyes filled with cold determination → the rival's glowing eyes under the straw hat. No words. Tension through micro-expressions.• SHOT 5 (9–11s | Weapons Ready): Macro insert of Kenjiro's dark-iron prosthetic hand slowly gripping the hilt of his katana, the metal clinking softly. The promise of conflict.• SHOT 6 (11–15s | Wide Standoff): Wide shot framing both characters at distance facing each other in the moonlight. White pampas grass and drifting fireflies between them. Neither moves. The crimson scarf whips violently in the wind. Hold final frame.
+
+Weighty natural animation, heavy coat and crimson scarf reacting to strong wind, filmic 24fps shutter, shallow depth of field.
+
+NOT flat 2D cartoon, no bold outlines, no cel shading, not glossy CGI, not Unreal Engine, no photorealism.
+```
+
+<a id="animation-35"></a>
+### 115. 2.5D山寺の白虎僧vs紅刃賊将8カット決闘
+
+作成者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-35#animation-35)** · [元の投稿](https://x.com/itsPixieVerse/status/2092439850184249474)
+
+2枚のキャラ参照を2.5D厚塗り調に落とし込み、夕暮れの廃寺で蒼い霊炎と紅の双刀が交錯する15秒8カットバトル。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-35#animation-35"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-35.webp" width="560" alt="2.5D山寺の白虎僧vs紅刃賊将8カット決闘 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Cinematic 2.5D animation. NOT flat 2D cartoon, NO bold black outlines, NO cel-shading, NOT glossy CGI, NOT Unreal Engine, NO photorealism, no plastic skin.
+
+WORLD: crumbling mountain monastery courtyard at dusk, mist rolling through broken stone pillars, palette of deep indigo-grey stone and warm amber lantern light, one teal-blue accent (spirit fire) against one crimson accent (blade energy), volumetric god rays through mist, floating incense ash.
+
+CHARACTERS:
+
+- OPPONENT (Kurojin) @[Image2] : a towering bandit warlord with weathered charcoal-grey skin, a shaved head marked by a jagged red war-paint stripe across his eyes, wearing a tattered black leather battle coat with crimson trim over wrapped chest bindings, a heavy tally-marked iron pauldron, twin curved dao blades sheathed on his back, elongated stylized proportions, painterly matte skin with brush-stroke shading, molten-crimson energy licking off his blades.
+
+- HERO (Shenzo) @[Image1] : a massive muscular anthropomorphic white tiger monk, black-and-white striped fur, ice-blue eyes, black hair topknot, bare muscular torso, forearms wrapped in cloth bandages, wide-leg black hakama trousers with ankle wraps, a thick woven rope belt over a red sash, a carved wooden drinking gourd marked with kanji at his hip, bare tiger feet, elongated stylized proportions, painterly matte fur and skin with brush-stroke shading.
+
+CINEMATIC SHOT DESIGN (8 Filmic Cuts with Expressions):
+
+- SHOT 1 (0–2s | Macro Close-up): Extreme close-up on Kurojin's face, jagged red war-paint catching torchlight, a cold sneer curling one side of his mouth, ash drifting past his eyes.
+
+- SHOT 2 (2–4s | Over-the-Shoulder & Reaction): OTS behind Kurojin, framing Shenzo standing motionless at the far end of the ruined courtyard, gourd resting against his hip. Cut to Shenzo's face — calm, half-lidded, unbothered.
+
+- SHOT 3 (4–6s | Wide Cinematic Clash): Wide low-angle shot. Kurojin lunges with both dao blades trailing crimson smoke; Shenzo pivots and catches the strike bare-handed in an explosion of painterly sparks and teal-blue spirit fire, lighting both faces.
+
+- SHOT 4 (6–7s | Expression Reaction Cut): Rapid macro close-up of Kurojin's eyes going wide in disbelief as his blade is stopped cold.
+
+- SHOT 5 (7–9s | Dynamic Low-Angle Tracking): Low-angle tracking shot as Shenzo ducks under a second crimson blade sweep, his loose black trousers and rope belt whipping through drifting ash with heavy momentum blur.
+
+- SHOT 6 (9–12s | The Winning Strike): Tight medium shot as Shenzo drives his glowing Spirit Claw into Kurojin's chest, claws wreathed in roaring teal-blue spirit fire, the impact shattering his iron pauldron in a burst of teal light.
+
+- SHOT 7 (12–13s | Defeat Reaction): Quick emotional close-up of Kurojin staggering back, coat smoldering, war-paint smeared, fury shifting to stunned acceptance.
+
+- SHOT 8 (13–15s | Heroic Landing): Low-angle hero shot of Shenzo standing over the fallen warlord, spirit-fire hand dimming, exhaling a slow stream of teal mist through his nostrils, gourd undisturbed at his hip, ash settling around him.
+
+Weighty natural character animation, cloth and fur reacting to momentum, filmic 24fps shutter, shallow depth of field. NOT flat 2D cartoon, no bold outlines, no cel shading, not glossy CGI, not Unreal Engine, no photorealism.
+```
+
+<a id="animation-36"></a>
+### 116. 水銀球が黒曜石床でEVスポーツカーへ変容
+
+作成者 [@IqrasaifiAI](https://x.com/IqrasaifiAI) · 16 秒 · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-36#animation-36)** · [元の投稿](https://x.com/IqrasaifiAI/status/2097837462512951458)
+
+85mm接写の液体金属球が電気青のワイヤーフレームを経て艶黒のEVクーペへ凝縮し、引きの周回カメラで全貌を明かす16秒CGI。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-36#animation-36"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-36.webp" width="320" alt="水銀球が黒曜石床でEVスポーツカーへ変容 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+A hyper-realistic, photorealistic 8K CGI advertisement sequence for a futuristic luxury electric concept sports car, styled like a high-end commercial with a sleek, powerful, and sophisticated mood.
+
+Setting & EnvironmentSet in an infinite, minimalist virtual studio with a deep black void background and a perfectly polished, highly reflective black obsidian floor that crystal-clearly mirrors the scene. The atmosphere is crystal clear with subtle light bloom.
+Lighting
+
+Key Light: A cool-white (6000K) softbox panel light descends from above, growing larger to cast clean defining highlights over the final car.
+
+Emissive Accent Light: Silvery-white and vibrant electric-blue light glows directly from the fluid liquid metal, projecting dynamic reflections onto the floor.
+
+Subject Transformation
+
+Initial Form: A single, pristine sphere of mercury-like liquid metal hovering above the floor, rippling with high reflectivity and surface tension.
+
+Final Form: A low-profile, aerodynamic futuristic sports car with smooth, single-piece molded body panels in deep gloss black pearlescent paint that subtly shifts to dark blue, featuring razor-sharp LED light bars.
+
+Camera ChoreographyAn uninterrupted, dynamic camera move starting as an extreme close-up macro (85mm, f/1.8 shallow depth of field) focused on the hovering liquid drop. The camera smoothly pulls back and accelerates into a sweeping clockwise orbit, transitioning to a wide shot (35mm, f/5.6 deep focus) to reveal the complete vehicle sharp and in full view.
+
+Action & Animation Sequence
+0–2s: The liquid metal sphere slowly pulses and ripples to a low-frequency bass hum.
+
+2–5s: The sphere explodes outward in zero-gravity as liquid tendrils stretch to form the car's wireframe, traced by glowing electric-blue energy lines, accompanied by high-tech chimes and metallic crackles.
+
+5–7s: Liquid metal flows over the energy frame, solidifying into smooth body panels and forming wheels to a heavy bass thrum.
+
+7–8s: The car gently settles onto the reflective obsidian floor, its razor-sharp LED headlights and taillights flash on with a powerful pulse, fading into the subtle hum of a high-tech electric motor.
+```
+
+<a id="animation-37"></a>
+### 117. 魂剣vs魂鎚・夜の廃墟都市4Kファンタジー決戦
+
+作成者 [@louis_vuis](https://x.com/louis_vuis) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-37#animation-37)** · [元の投稿](https://x.com/louis_vuis/status/2089153438366232919)
+
+荒廃した夜の近代都市で、青白い霊剣と大地を砕く紅蓮の巨大ハンマーがぶつかり合う30秒4K実写VFXアクション。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-37#animation-37"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-37.webp" width="560" alt="魂剣vs魂鎚・夜の廃墟都市4Kファンタジー決戦 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+SOUL SWORD VS. SOUL HAMMER
+
+30 seconds, 16:9, 24fps, live-action cinematic fantasy, inspired by the epic cultivation atmosphere of Douluo Dalu but with completely original characters and designs. Premium Hollywood VFX, photorealistic actors, modern fashion, massive supernatural weapons, brutal high-impact martial arts, cinematic SFX, dramatic color correction, volumetric lighting, realistic physics. No dialogue, no narration, no subtitles, no text, no logo, no watermark.
+
+GLOBAL VISUAL STYLE
+
+Ultra-realistic live-action fantasy, AAA game cinematic quality, physically believable VFX, detailed skin and fabric, realistic hair and cloth simulation, dynamic camera movement, anamorphic lens characteristics, deep atmospheric perspective, volumetric fog, floating debris, sparks, energy particles, powerful impact shockwaves, realistic motion blur, rich black levels, soft highlight roll-off, cinematic teal-and-black fantasy color grade.
+
+CHARACTER 1 — SOUL SWORD WARRIOR
+
+Young male warrior, athletic build, sharp determined face, modern black tactical jacket with subtle metallic armor panels, fitted dark pants, combat boots, fingerless gloves. His weapon is a supernatural Soul Sword, formed from concentrated blue-white spiritual energy. The sword leaves luminous energy trails when swung and produces sharp pressure waves through the air.
+
+CHARACTER 2 — SOUL HAMMER WARRIOR
+
+Powerfully built young male warrior, muscular physique, modern dark streetwear mixed with futuristic armored elements, heavy combat boots, reinforced gloves. His weapon is a supernatural Soul Hammer, glowing with enormous dark-red and golden energy. Every impact generates physical shockwaves, shattered ground, dust and violent energy bursts.
+
+0–4s — FIRST COLLISION
+
+A devastated modern city district at night, ruined concrete structures surrounding an enormous open battlefield.
+
+The Soul Sword Warrior and Soul Hammer Warrior charge toward each other at extreme speed.
+
+The sword slices horizontally.
+
+The hammer blocks.
+
+BOOM!
+
+Their weapons collide with tremendous force, creating a circular shockwave that blows dust, broken glass and debris outward.
+
+Handheld cinematic camera violently shakes from the impact.
+
+4–9s — BRUTAL CLOSE-QUARTER COMBAT
+
+Rapid, aggressive martial-arts combat.
+
+The Sword Warrior performs a series of incredibly fast sword strikes.
+
+The Hammer Warrior blocks, parries and counters with devastating hammer swings.
+
+Sword against hammer repeatedly creates showers of sparks and glowing spiritual particles.
+
+The Hammer Warrior smashes the ground.
+
+A massive fracture races across the concrete toward the Sword Warrior.
+
+He leaps over it, spins through the air and delivers a descending sword strike.
+
+The Hammer Warrior catches the blade with the hammer shaft.
+
+Both warriors struggle at point-blank range.
+
+Their supernatural energy violently collides between them.
+
+9–14s — POWER ESCALATION
+
+The Sword Warrior suddenly releases a huge burst of blue-white soul energy.
+
+The Hammer Warrior answers with a dark-red and golden energy explosion.
+
+Both are thrown backward.
+
+The camera follows the Sword Warrior as he crashes through several pieces of debris, then immediately recovers mid-air.
+
+The Hammer Warrior launches upward at incredible speed.
+
+They collide again high above the battlefield.
+
+A gigantic spherical shockwave expands through the clouds.
+
+14–20s — THE FINAL SUMMONING
+
+Suddenly everything becomes silent.
+
+The Sword Warrior floats several meters above the ground.
+
+His expression becomes completely focused.
+
+Blue-white spiritual energy begins gathering behind him.
+
+The surrounding air bends.
+
+Clouds spiral toward him.
+
+A MASSIVE SOUL SWORD begins materializing in the sky.
+
+The weapon is impossibly gigantic, thousands of times larger than a human sword, constructed from luminous blue-white energy with intricate supernatural patterns.
+
+The blade points directly toward the Hammer Warrior.
+
+Cut to the Hammer Warrior.
+
+He is suspended high in the sky, surrounded by rapidly rotating clouds.
+
+He raises one hand.
+
+Dark-red and golden energy erupts around him.
+
+20–26s — GIANT SOUL HAMMER
+
+The sky suddenly darkens.
+
+Clouds are violently blown away from the Hammer Warrior.
+
+A gigantic SOUL HAMMER materializes behind him.
+
+The hammer is colossal, ancient and supernatural, covered in glowing golden-red energy patterns, large enough to dwarf buildings.
+
+Its appearance generates a massive pressure wave.
+
+Clouds are pushed outward for kilometers.
+
+Lightning flashes inside the darkened sky.
+
+The Hammer Warrior grips the enormous weapon while floating in mid-air.
+
+The giant hammer rotates slowly behind him.
+
+The entire atmosphere feels like a supernatural apocalypse.
+
+26–30s — FINAL CLASH
+
+Extreme wide shot.
+
+The Sword Warrior stands suspended on one side of the sky.
+
+The gigantic Soul Sword points directly toward the Hammer Warrior.
+
+On the opposite side, the Hammer Warrior floats beneath the colossal Soul Hammer.
+
+The sky is almost completely black.
+
+Blue-white energy illuminates one side.
+
+Dark-red and golden energy illuminates the other.
+
+Both warriors unleash their ultimate attacks simultaneously.
+
+The giant sword rockets forward.
+
+The giant hammer swings downward.
+
+MASSIVE IMPACT.
+
+A blinding explosion consumes the entire frame.
+
+A gigantic circular shockwave expands through the clouds.
+
+Buildings below shake violently.
+
+The clouds split apart into a colossal ring.
+
+Cut to pure white.
+
+SFX
+
+Deep cinematic impacts, metallic sword clashes, enormous hammer impacts, energy charging, supernatural bass pulses, air pressure distortion, thunder, debris impacts, explosive shockwaves, roaring wind, distant structural destruction. Every weapon collision must have a distinct heavy physical sound.
+
+VFX
+
+Photorealistic energy simulation, volumetric blue-white sword energy, dark-red/gold hammer energy, realistic sparks, flying debris, ground fractures, atmospheric distortion, shockwaves, cloud displacement, lightning, smoke and dust simulation, physically believable destruction.
+
+CAMERA
+
+Dynamic handheld combat camera, low-angle hero shots, aggressive tracking shots, rapid whip-pans, close-up impact frames, aerial wide shots, dramatic push-ins, subtle anamorphic lens distortion, realistic motion blur, 35mm and 50mm cinematic lenses.
+
+COLOR GRADING
+
+Dark cinematic blacks, cold blue-white highlights for the Soul Sword, deep crimson and molten-gold highlights for the Soul Hammer, high contrast, rich shadows, controlled bloom, realistic skin tones, premium Hollywood blockbuster color correction.
+
+NEGATIVE
+
+No anime 2D rendering, no cartoon appearance, no game UI, no text, no subtitles, no logos, no watermark, no modern firearms, no extra characters, no duplicated bodies, no extra limbs, no malformed hands, no distorted faces, no floating weapons without physical interaction, no cheap CGI, no plastic-looking skin, no excessive motion blur, no low-resolution VFX.
+```
+
+<a id="animation-38"></a>
+### 118. 21:9アナモフィック砂漠惑星SF予告編
+
+作成者 [@restofart](https://x.com/restofart) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-38#animation-38)** · [元の投稿](https://x.com/restofart/status/2088043186677542968)
+
+砂金と深青の対比、水平レンズフレア、加速するハードカットで圧倒的スケールを描く15秒21:9のSF超大作予告編。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-38#animation-38"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-38.webp" width="560" alt="21:9アナモフィック砂漠惑星SF予告編 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+A 15-second cinematic sci-fi epic movie-trailer montage on a vast desert planet, anamorphic widescreen 21:9, ultra-cinematic large-format look, vintage anamorphic lenses, shallow depth of field, thick atmospheric dust haze, strong horizontal lens flares, warm sand-amber highlights against deep teal shadows, filmic grade, fine 35mm grain, monumental awe-inspiring scale, no on-screen text, no watermark. A sequence of hard cuts like a prestige film trailer, accelerating toward a rapid-fire climax. SHOT 1 (0.0-2.0s): Near-black frame of slow-drifting golden dust and dark teal atmosphere, a single soft horizontal anamorphic light streak, faint glowing horizon far below, embers rising. Extremely slow push-in. Then it SLOWLY DISSOLVES (not a cut) into: SHOT 2 (2.0-4.5s): Tight low-angle portrait of a bald, weathered desert leader in coarse pale robes, sun-cracked skin, calm powerful gaze; behind him, out of focus, a monumental sand-colored ruined desert city dissolving in haze. Very slow dolly-in, warm rim light, drifting particles. SHOT 3 (4.5-5.6s): HARD CUT to a colossal circular arched portal hall, perfectly symmetrical, a long central causeway to a giant glowing round gate, rows of tiny robed figures lining both sides, warm god-rays and dust. Static wide, overwhelming scale. SHOT 4 (5.6-6.6s): HARD CUT to a dark-haired bearded man in a pale robe on a pure black background, one hard side light, he slowly bows his head, dust motes in the beam. Chiaroscuro, intimate. SHOT 5 (6.6-7.5s): HARD CUT to a single lone hooded robed figure standing in an almost pitch-black void, one faint edge of cold light on the robe, drifting dust. Minimal, ominous, still. SHOT 6 (7.5-8.6s): HARD CUT to a vast cathedral-like hall, hundreds of robed figures in two long symmetrical rows flanking a white central aisle, a small group of hooded figures walking slowly toward camera down the middle, towering angular architecture, god-rays and haze. Slow dolly. SHOT 7 (8.6-9.5s): HARD CUT to a woman in flowing white robes walking across open desert toward a sleek curved chrome-white aircraft on the sand, crowds of robed people, blinding sun flare off the hull. Tracking from behind, blowing sand. SHOT 8 (9.5-10.85s): HARD CUT to an extreme close-up of the heroine's face wrapped in a dark desert scarf, only her eyes and cheekbones lit, an intense determined stare into the lens, a bright circular halo of backlight glowing behind her head, soft anamorphic bokeh. Barely-moving push-in. Emotional center. SHOT 9 (10.85-12.4s): HARD CUT to a dark elongated bird-like aircraft skimming fast and low over rolling dunes at golden dusk, silhouetted against the sun, sand kicked up in its wake. RAPID CLIMAX MONTAGE (12.4-15.0s) — a burst of very short hard cuts, roughly 0.3s each, escalating impact: 12.4s: wide smoking battlefield across the desert, a crashed burning airship, soldier silhouettes, thick smoke. 13.1s: same battlefield closer, a dark human silhouette in the foreground, scattered fires. 13.6s: a searing red energy beam lancing down with a burst of streaking sparks. 13.8s: a fiery ground explosion erupting, long sparks streaking outward. 14.1s: a bigger explosion, debris and embers flying across the frame in slow-building force. 14.55s: the whole frame washes into a deep glowing red haze of smoke and fire, the trailer peaks. 15.0s: fade toward black. Consistency: one coherent desert-planet world, one warm-amber-and-teal anamorphic grade, constant fine film grain and dust haze in every shot, monumental scale, prestige-trailer pacing that accelerates into the final montage. Photoreal, no cartoon look, no captions, no logos. Audio: deep sub-bass "braam" trailer horns building in intensity, a low ominous choir swelling, constant desert wind, distant crowd murmur under the hall shots, a sharp sub-bass impact hit on every hard cut, rapid stacked impacts through the climax, a searing energy-beam whoosh and a huge low explosion boom at the peak. No dialogue, no lyrics.
 ```
 
 [← README に戻る](../README_ja.md)

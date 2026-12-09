@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 💬 对白 · Awesome Seedance 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 15 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 23 条。提示词保持原文，未翻译。
 
 > 人物开口说话的场景，指定了声音、口音或语言。
 
@@ -36,9 +36,17 @@
 - [烈日户外泳池 15 秒韩语对白 DV 随拍](#dialogue-14)
 - [雨夜古寺忍刀对决：女忍者分身连击放倒巨型鬼面武士](#dialogue-15)
 - [纽约雪夜手绘插画漫步：全程不停脚的五镜连续华尔兹](#dialogue-16)
+- [清晨街角咖啡店捧杯哈气口播日记](#dialogue-17)
+- [千禧年韩国 4:3 MiniDV 家用磁带录像](#dialogue-18)
+- [死神上门收猫魂反被拿捏喜剧短片](#dialogue-19)
+- [25 秒埋下香蕉长成挂果香蕉树延时摄影](#dialogue-20)
+- [《空气的重量》竖屏光影氛围短片](#dialogue-21)
+- [21:9 电影级 3D 采访“开源模型努力营业”](#dialogue-22)
+- [4K 编辑部级质感与自然动态实测](#dialogue-23)
+- [车内自然光 TikTok 真人口播自拍 UGC](#dialogue-24)
 
 <a id="dialogue-01"></a>
-### 101. 七镜头卧室纪实：猫、电话与门铃
+### 119. 七镜头卧室纪实：猫、电话与门铃
 
 作者 [@oggii_0](https://x.com/oggii_0) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-01#dialogue-01)** · [原帖](https://x.com/oggii_0/status/2085640281941307648)
 
@@ -72,7 +80,7 @@ No music. Only raw production sound: bedding rustling, quiet breathing, finger t
 ```
 
 <a id="dialogue-02"></a>
-### 102. 两个好友闲聊的日式日常
+### 120. 两个好友闲聊的日式日常
 
 作者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 20 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-02#dialogue-02)** · [原帖](https://x.com/tanabe_fragm/status/2083085216449741212)
 
@@ -87,7 +95,7 @@ A cinematic Japanese slice-of-life scene.Two young Japanese women (age 20 and 22
 ```
 
 <a id="dialogue-03"></a>
-### 103. 用声音参考驱动的播客访谈
+### 121. 用声音参考驱动的播客访谈
 
 作者 [@Nabilidosoo](https://x.com/Nabilidosoo) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-03#dialogue-03)** · [原帖](https://x.com/nabilidosoo/status/2083148007843774669)
 
@@ -104,7 +112,7 @@ El entrevistador esta en su podcast  entrevistando a @8993a3ce-444a-414b-9800-67
 ```
 
 <a id="dialogue-04"></a>
-### 104. 有同步对白和原创配乐的短片
+### 122. 有同步对白和原创配乐的短片
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-04#dialogue-04)** · [原帖](https://x.com/bmx_ai13/status/2083124798461489228)
 
@@ -139,7 +147,7 @@ Sound design must include rain on glass, distant tires on wet road, washer motor
 ```
 
 <a id="dialogue-05"></a>
-### 105. 外星指挥官下令，全程土耳其语
+### 123. 外星指挥官下令，全程土耳其语
 
 作者 [@ozansihay](https://x.com/ozansihay) · 92 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-05#dialogue-05)** · [原帖](https://x.com/ozansihay/status/2083603655383527793)
 
@@ -156,7 +164,7 @@ Image1 komutan ve lider olan bir uzaylıdır. Image2 ise asker uzaylıdır. komu
 ```
 
 <a id="dialogue-06"></a>
-### 106. 首尔地铁站爽感反杀：泼冰咖啡把挑衅男扔进垃圾桶
+### 124. 首尔地铁站爽感反杀：泼冰咖啡把挑衅男扔进垃圾桶
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-06#dialogue-06)** · [原帖](https://x.com/AIwithkhan/status/2113841913065615450)
 
@@ -189,7 +197,7 @@ VISUAL REQUIREMENTS: Maintain consistent faces, hairstyles, outfits, and locatio
 ```
 
 <a id="dialogue-07"></a>
-### 107. 十段式 Mini DV 早晨意式咖啡 ASMR vlog
+### 125. 十段式 Mini DV 早晨意式咖啡 ASMR vlog
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-07#dialogue-07)** · [原帖](https://x.com/Strength04_X/status/2083094742682787939)
 
@@ -220,7 +228,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine focused smiles
 ```
 
 <a id="dialogue-09"></a>
-### 108. 网球滚地硬切反转：从废墟持枪落泪切回阳光球场
+### 126. 网球滚地硬切反转：从废墟持枪落泪切回阳光球场
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-09#dialogue-09)** · [原帖](https://x.com/AIwithkhan/status/2095351192054595892)
 
@@ -235,7 +243,7 @@ Multi-shot sequence with hard cuts between shots. Keep the same characters and v
 ```
 
 <a id="dialogue-10"></a>
-### 109. 2011 年老手机前置自拍：首尔街头 480p 复古 vlog
+### 127. 2011 年老手机前置自拍：首尔街头 480p 复古 vlog
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 17 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-10#dialogue-10)** · [原帖](https://x.com/Just_sharon7/status/2109218767620444331)
 
@@ -330,7 +338,7 @@ Preserve the authentic, imperfect, nostalgic feeling of an amateur 2011 street v
 ```
 
 <a id="dialogue-11"></a>
-### 110. 放学后图书馆吸血鬼觉醒：韩语对白加冲击波实打
+### 128. 放学后图书馆吸血鬼觉醒：韩语对白加冲击波实打
 
 作者 [@QAiStudio](https://x.com/QAiStudio) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-11#dialogue-11)** · [原帖](https://x.com/QAiStudio/status/2117947303965384993)
 
@@ -385,7 +393,7 @@ Final sequence: leader flees; So-Yeon overtakes him with a maximum-speed dash an
 ```
 
 <a id="dialogue-12"></a>
-### 111. 午夜空旷公路一镜到底：背后蘑菇云爆燃她赤脚向前
+### 129. 午夜空旷公路一镜到底：背后蘑菇云爆燃她赤脚向前
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 10 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-12#dialogue-12)** · [原帖](https://x.com/Just_sharon7/status/2110990656105807984)
 
@@ -464,7 +472,7 @@ One uninterrupted tracking shot. No cuts, no camera angle changes, no slow motio
 ```
 
 <a id="dialogue-13"></a>
-### 112. 黑衣雷电战神六段升级：从一点电火花撕裂空间
+### 130. 黑衣雷电战神六段升级：从一点电火花撕裂空间
 
 作者 [@itxabdullaa](https://x.com/itxabdullaa) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-13#dialogue-13)** · [原帖](https://x.com/itxabdullaa/status/2106702315239686628)
 
@@ -497,7 +505,7 @@ STYLE: Extremely fast, agile, physically grounded combat. Dense semi-transparent
 ```
 
 <a id="dialogue-14"></a>
-### 113. 烈日户外泳池 15 秒韩语对白 DV 随拍
+### 131. 烈日户外泳池 15 秒韩语对白 DV 随拍
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-14#dialogue-14)** · [原帖](https://x.com/Strength04_X/status/2091737661061095648)
 
@@ -524,7 +532,7 @@ Goal: A playful, refreshing pool afternoon cheerful, light, authentic.
 ```
 
 <a id="dialogue-15"></a>
-### 114. 雨夜古寺忍刀对决：女忍者分身连击放倒巨型鬼面武士
+### 132. 雨夜古寺忍刀对决：女忍者分身连击放倒巨型鬼面武士
 
 作者 [@aniyaintel](https://x.com/aniyaintel) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-15#dialogue-15)** · [原帖](https://x.com/aniyaintel/status/2125432882412061128)
 
@@ -557,7 +565,7 @@ AUDIO: No background music, narration, subtitles, or unnecessary dialogue. Only 
 ```
 
 <a id="dialogue-16"></a>
-### 115. 纽约雪夜手绘插画漫步：全程不停脚的五镜连续华尔兹
+### 133. 纽约雪夜手绘插画漫步：全程不停脚的五镜连续华尔兹
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-16#dialogue-16)** · [原帖](https://x.com/ZaraIrahh/status/2119293619282567471)
 
@@ -616,6 +624,149 @@ Action: Hand in hand, they run a few joyful steps through the falling snow, then
 Sound: Quick crunching footsteps, a happy laugh, coat rustle, fading into the hush of falling snow.
 
 AVOID: music, dialogue, text overlays, still poses, freeze frames, camera looks, face or hairstyle drift, swapping the two characters' outfits, scarves moving between people, any change to coats, scarves, earrings or boots between shots, photorealistic style.
+```
+
+<a id="dialogue-17"></a>
+### 134. 清晨街角咖啡店捧杯哈气口播日记
+
+作者 [@Strength04_X](https://x.com/Strength04_X) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-17#dialogue-17)** · [原帖](https://x.com/Strength04_X/status/2088694686232031652)
+
+15 秒美国小镇街角清晨生活片段，羽绒马甲女生端着热咖啡走出店门轻啜暖手，随后笑对镜头自然口播。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-17#dialogue-17"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-17.webp" width="560" alt="清晨街角咖啡店捧杯哈气口播日记 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+laughing.
+00:06–00:09 → She steps inside briefly, then walks back out holding a cup.
+00:09–00:12 → She takes a sip, then sighs happily, warming her hands on the cup.
+00:12–00:15 → She looks at camera saying
+```
+
+<a id="dialogue-18"></a>
+### 135. 千禧年韩国 4:3 MiniDV 家用磁带录像
+
+作者 [@mehvishs25](https://x.com/mehvishs25) · 30 秒 · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-18#dialogue-18)** · [原帖](https://x.com/mehvishs25/status/2092444442250924417)
+
+30 秒 4:3 复古画幅实测短片，精准复刻 2000 年代初韩国 MiniDV 磁带的怀旧色彩、轻微瑕疵与真实家庭录像感。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-18#dialogue-18"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-18.webp" width="560" alt="千禧年韩国 4:3 MiniDV 家用磁带录像 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a highly realistic 30-second Seedance 2.5 video that feels like genuine early-2000s Korean MiniDV home-video footage accidentally preserved on tape. 4:3 aspect ratio, photorealistic and nostalgic, imperfect rather
+```
+
+<a id="dialogue-19"></a>
+### 136. 死神上门收猫魂反被拿捏喜剧短片
+
+作者 [@warraich_Ai2](https://x.com/warraich_Ai2) · 25 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-19#dialogue-19)** · [原帖](https://x.com/warraich_Ai2/status/2130498080030286304)
+
+25 秒奇幻搞笑短片，死神本想带走一只小猫的灵魂却挑错了房子，遭遇一连串反转与倒霉名场面。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-19#dialogue-19"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-19.webp" width="560" alt="死神上门收猫魂反被拿捏喜剧短片 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+The Grim Reaper came for one tiny cat's soul… and picked the wrong house! 💀🔥
+
+A wild comedy adventure packed with funny moments, unexpected twists, and one very unlucky Reaper!
+
+Created with Seedance 2.5
+
+Prompt in the comments ⤵️💬
+```
+
+<a id="dialogue-20"></a>
+### 137. 25 秒埋下香蕉长成挂果香蕉树延时摄影
+
+作者 [@6AW0RON0k](https://x.com/6AW0RON0k) · 25 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-20#dialogue-20)** · [原帖](https://x.com/6AW0RON0k/status/2098182015736516876)
+
+25 秒竖屏一句话延时实验，真实展现整根香蕉埋入菜园黑土后腐烂发芽，并一路抽叶拔高最终长出成串香蕉。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-20#dialogue-20"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-20.webp" width="320" alt="25 秒埋下香蕉长成挂果香蕉树延时摄影 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+a person plants a banana in soil and it grows into a full banana tree with fruit. 25 second time-lapse.
+```
+
+<a id="dialogue-21"></a>
+### 138. 《空气的重量》竖屏光影氛围短片
+
+作者 [@NOBYZONEai](https://x.com/NOBYZONEai) · 10 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-21#dialogue-21)** · [原帖](https://x.com/NOBYZONEai/status/2086979713105318024)
+
+10 秒竖屏光影实验短片，结合 GPT Image 2 灯光构图与 Seedance 2.5 动态渲染，呈现极具雕塑感的空气光影。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-21#dialogue-21"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-21.webp" width="320" alt="《空气的重量》竖屏光影氛围短片 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+The Weight of Air
+.
+My Entry for Skills Try Out Challenge.
+.
+Made with Yes& AI @yesand_ai - using Lighting effects Skill - GPT Image 2 - Seedance 2.5
+.
+Remix it and get the prompt from the link in the Comments.
+.
+.
+```
+
+<a id="dialogue-22"></a>
+### 139. 21:9 电影级 3D 采访“开源模型努力营业”
+
+作者 [@BrentLynch](https://x.com/BrentLynch) · 16 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-22#dialogue-22)** · [原帖](https://x.com/BrentLynch/status/2087711427331338395)
+
+16 秒 21:9 超宽画幅 3D 电影质感访谈短片，干练女记者在极简访谈室严肃发问，受访角色淡定说出开源模型自嘲金句。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-22#dialogue-22"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-22.webp" width="560" alt="21:9 电影级 3D 采访“开源模型努力营业” – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+But seriously, I’m just an open-source model trying to do my best.
+```
+
+<a id="dialogue-23"></a>
+### 140. 4K 编辑部级质感与自然动态实测
+
+作者 [@nativeadsai](https://x.com/nativeadsai) · 12 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-23#dialogue-23)** · [原帖](https://x.com/nativeadsai/status/2087367702851752159)
+
+12 秒 4K 画质样片，聚焦解决视频生成中的运动真实感难题，展现更干净的纹理细节与商业级剪辑质感。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-23#dialogue-23"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-23.webp" width="560" alt="4K 编辑部级质感与自然动态实测 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+The biggest challenge in generative video has always been realism in motion.
+
+SeeDance 2.5 brings cleaner textures, natural movement, and editorial-level polish directly to you.
+
+Try it now with
+```
+
+<a id="dialogue-24"></a>
+### 141. 车内自然光 TikTok 真人口播自拍 UGC
+
+作者 [@YelimLee0526](https://x.com/YelimLee0526) · 19 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-24#dialogue-24)** · [原帖](https://x.com/YelimLee0526/status/2087365015221522850)
+
+19 秒竖屏原生 UGC 质感短片，结合人物参考图锁定形象，呈现角色坐在车内自然日光下坦诚对镜头口播的真实感。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-24#dialogue-24"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-24.webp" width="320" alt="车内自然光 TikTok 真人口播自拍 UGC – Seedance 2.5"></a>
+
+> 📎 这条需要你自己上传参考图或参考视频。
+
+**提示词:**
+
+```text
+I am manifesting. Only a specific amount of people are gonna see this video.
 ```
 
 [← 返回 README](../README_zh-CN.md)

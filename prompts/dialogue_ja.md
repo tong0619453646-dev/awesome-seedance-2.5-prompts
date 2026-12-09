@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ja.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 💬 会話 · Awesome Seedance 2.5 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 15 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 23 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > 声、訛り、言語を指定した、人物が話す場面です。
 
@@ -36,9 +36,17 @@
 - [レンズに水滴が飛ぶ2000年代DV風の真昼のプールvlog](#dialogue-14)
 - [雨夜の古寺で巨漢の仮面侍と戦うくノ一の30秒死闘](#dialogue-15)
 - [雪のニューヨークを手描き調で歩き続ける5ショットの冬散歩](#dialogue-16)
+- [早朝の街角カフェ・モーニングVlog](#dialogue-17)
+- [2000年代韓国MiniDV 4:3家庭用テープ再現](#dialogue-18)
+- [子猫の魂を取りに来た死神の受難コメディ](#dialogue-19)
+- [バナナを植えて実がなる木まで25秒タイムラプス](#dialogue-20)
+- [『空気の重み』縦型ライティング演出検証](#dialogue-21)
+- [21:9 3Dシネマティック・OSSモデル独占取材](#dialogue-22)
+- [4Kエディトリアル品質のモーションリアリズム検証](#dialogue-23)
+- [車内自然光のTikTok風ひとり語り自撮りUGC](#dialogue-24)
 
 <a id="dialogue-01"></a>
-### 101. 猫と玄関チャイム、寝室の7ショット日常
+### 119. 猫と玄関チャイム、寝室の7ショット日常
 
 作成者 [@oggii_0](https://x.com/oggii_0) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-01#dialogue-01)** · [元の投稿](https://x.com/oggii_0/status/2085640281941307648)
 
@@ -72,7 +80,7 @@ No music. Only raw production sound: bedding rustling, quiet breathing, finger t
 ```
 
 <a id="dialogue-02"></a>
-### 102. 友人2人の会話、日本の日常もの
+### 120. 友人2人の会話、日本の日常もの
 
 作成者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 20 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-02#dialogue-02)** · [元の投稿](https://x.com/tanabe_fragm/status/2083085216449741212)
 
@@ -87,7 +95,7 @@ A cinematic Japanese slice-of-life scene.Two young Japanese women (age 20 and 22
 ```
 
 <a id="dialogue-03"></a>
-### 103. 音声参照で進めるポッドキャストのインタビュー
+### 121. 音声参照で進めるポッドキャストのインタビュー
 
 作成者 [@Nabilidosoo](https://x.com/Nabilidosoo) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-03#dialogue-03)** · [元の投稿](https://x.com/nabilidosoo/status/2083148007843774669)
 
@@ -104,7 +112,7 @@ El entrevistador esta en su podcast  entrevistando a @8993a3ce-444a-414b-9800-67
 ```
 
 <a id="dialogue-04"></a>
-### 104. 同期したセリフとオリジナル音楽の短編映画
+### 122. 同期したセリフとオリジナル音楽の短編映画
 
 作成者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-04#dialogue-04)** · [元の投稿](https://x.com/bmx_ai13/status/2083124798461489228)
 
@@ -139,7 +147,7 @@ Sound design must include rain on glass, distant tires on wet road, washer motor
 ```
 
 <a id="dialogue-05"></a>
-### 105. エイリアンの司令官がトルコ語で命令
+### 123. エイリアンの司令官がトルコ語で命令
 
 作成者 [@ozansihay](https://x.com/ozansihay) · 92 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-05#dialogue-05)** · [元の投稿](https://x.com/ozansihay/status/2083603655383527793)
 
@@ -156,7 +164,7 @@ Image1 komutan ve lider olan bir uzaylıdır. Image2 ise asker uzaylıdır. komu
 ```
 
 <a id="dialogue-06"></a>
-### 106. ソウル地下鉄ホームのコーヒー逆襲コメディ
+### 124. ソウル地下鉄ホームのコーヒー逆襲コメディ
 
 作成者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-06#dialogue-06)** · [元の投稿](https://x.com/AIwithkhan/status/2113841913065615450)
 
@@ -189,7 +197,7 @@ VISUAL REQUIREMENTS: Maintain consistent faces, hairstyles, outfits, and locatio
 ```
 
 <a id="dialogue-07"></a>
-### 107. 10カット構成のMini DV朝コーヒーASMR vlog
+### 125. 10カット構成のMini DV朝コーヒーASMR vlog
 
 作成者 [@Strength04_X](https://x.com/Strength04_X) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-07#dialogue-07)** · [元の投稿](https://x.com/Strength04_X/status/2083094742682787939)
 
@@ -220,7 +228,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine focused smiles
 ```
 
 <a id="dialogue-09"></a>
-### 108. 転がるテニスボールで廃墟から晴天へ切り替わるマッチカット
+### 126. 転がるテニスボールで廃墟から晴天へ切り替わるマッチカット
 
 作成者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-09#dialogue-09)** · [元の投稿](https://x.com/AIwithkhan/status/2095351192054595892)
 
@@ -235,7 +243,7 @@ Multi-shot sequence with hard cuts between shots. Keep the same characters and v
 ```
 
 <a id="dialogue-10"></a>
-### 109. 2011年スマホ自撮り風のソウル街歩き480p vlog
+### 127. 2011年スマホ自撮り風のソウル街歩き480p vlog
 
 作成者 [@Just_sharon7](https://x.com/Just_sharon7) · 17 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-10#dialogue-10)** · [元の投稿](https://x.com/Just_sharon7/status/2109218767620444331)
 
@@ -330,7 +338,7 @@ Preserve the authentic, imperfect, nostalgic feeling of an amateur 2011 street v
 ```
 
 <a id="dialogue-11"></a>
-### 110. 放課後の韓国図書館で覚醒するゴシック格闘アクション
+### 128. 放課後の韓国図書館で覚醒するゴシック格闘アクション
 
 作成者 [@QAiStudio](https://x.com/QAiStudio) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-11#dialogue-11)** · [元の投稿](https://x.com/QAiStudio/status/2117947303965384993)
 
@@ -385,7 +393,7 @@ Final sequence: leader flees; So-Yeon overtakes him with a maximum-speed dash an
 ```
 
 <a id="dialogue-12"></a>
-### 111. 背後の大爆発を無視して深夜の道路を歩くワンカット
+### 129. 背後の大爆発を無視して深夜の道路を歩くワンカット
 
 作成者 [@Just_sharon7](https://x.com/Just_sharon7) · 10 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-12#dialogue-12)** · [元の投稿](https://x.com/Just_sharon7/status/2110990656105807984)
 
@@ -464,7 +472,7 @@ One uninterrupted tracking shot. No cuts, no camera angle changes, no slow motio
 ```
 
 <a id="dialogue-13"></a>
-### 112. 微小な火花から空間崩壊へ至る雷撃戦士の30秒戦記
+### 130. 微小な火花から空間崩壊へ至る雷撃戦士の30秒戦記
 
 作成者 [@itxabdullaa](https://x.com/itxabdullaa) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-13#dialogue-13)** · [元の投稿](https://x.com/itxabdullaa/status/2106702315239686628)
 
@@ -497,7 +505,7 @@ STYLE: Extremely fast, agile, physically grounded combat. Dense semi-transparent
 ```
 
 <a id="dialogue-14"></a>
-### 113. レンズに水滴が飛ぶ2000年代DV風の真昼のプールvlog
+### 131. レンズに水滴が飛ぶ2000年代DV風の真昼のプールvlog
 
 作成者 [@Strength04_X](https://x.com/Strength04_X) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-14#dialogue-14)** · [元の投稿](https://x.com/Strength04_X/status/2091737661061095648)
 
@@ -524,7 +532,7 @@ Goal: A playful, refreshing pool afternoon cheerful, light, authentic.
 ```
 
 <a id="dialogue-15"></a>
-### 114. 雨夜の古寺で巨漢の仮面侍と戦うくノ一の30秒死闘
+### 132. 雨夜の古寺で巨漢の仮面侍と戦うくノ一の30秒死闘
 
 作成者 [@aniyaintel](https://x.com/aniyaintel) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-15#dialogue-15)** · [元の投稿](https://x.com/aniyaintel/status/2125432882412061128)
 
@@ -557,7 +565,7 @@ AUDIO: No background music, narration, subtitles, or unnecessary dialogue. Only 
 ```
 
 <a id="dialogue-16"></a>
-### 115. 雪のニューヨークを手描き調で歩き続ける5ショットの冬散歩
+### 133. 雪のニューヨークを手描き調で歩き続ける5ショットの冬散歩
 
 作成者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-16#dialogue-16)** · [元の投稿](https://x.com/ZaraIrahh/status/2119293619282567471)
 
@@ -616,6 +624,149 @@ Action: Hand in hand, they run a few joyful steps through the falling snow, then
 Sound: Quick crunching footsteps, a happy laugh, coat rustle, fading into the hush of falling snow.
 
 AVOID: music, dialogue, text overlays, still poses, freeze frames, camera looks, face or hairstyle drift, swapping the two characters' outfits, scarves moving between people, any change to coats, scarves, earrings or boots between shots, photorealistic style.
+```
+
+<a id="dialogue-17"></a>
+### 134. 早朝の街角カフェ・モーニングVlog
+
+作成者 [@Strength04_X](https://x.com/Strength04_X) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-17#dialogue-17)** · [元の投稿](https://x.com/Strength04_X/status/2088694686232031652)
+
+朝霧の街角カフェから温かいカップを手に出てきて一口飲み、手を温めながらカメラに語りかける15秒リップシンクVlog。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-17#dialogue-17"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-17.webp" width="560" alt="早朝の街角カフェ・モーニングVlog – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+laughing.
+00:06–00:09 → She steps inside briefly, then walks back out holding a cup.
+00:09–00:12 → She takes a sip, then sighs happily, warming her hands on the cup.
+00:12–00:15 → She looks at camera saying
+```
+
+<a id="dialogue-18"></a>
+### 135. 2000年代韓国MiniDV 4:3家庭用テープ再現
+
+作成者 [@mehvishs25](https://x.com/mehvishs25) · 30 秒 · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-18#dialogue-18)** · [元の投稿](https://x.com/mehvishs25/status/2092444442250924417)
+
+2000年代初頭の韓国MiniDVテープに偶然残されたような素朴な画質と懐かしさを4:3比率で再現した30秒映像。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-18#dialogue-18"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-18.webp" width="560" alt="2000年代韓国MiniDV 4:3家庭用テープ再現 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a highly realistic 30-second Seedance 2.5 video that feels like genuine early-2000s Korean MiniDV home-video footage accidentally preserved on tape. 4:3 aspect ratio, photorealistic and nostalgic, imperfect rather
+```
+
+<a id="dialogue-19"></a>
+### 136. 子猫の魂を取りに来た死神の受難コメディ
+
+作成者 [@warraich_Ai2](https://x.com/warraich_Ai2) · 25 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-19#dialogue-19)** · [元の投稿](https://x.com/warraich_Ai2/status/2130498080030286304)
+
+小さな猫の魂を回収しに来た死神が、家を間違えて予想外の反撃と災難に見舞われる25秒のドタバタ冒険コメディ。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-19#dialogue-19"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-19.webp" width="560" alt="子猫の魂を取りに来た死神の受難コメディ – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+The Grim Reaper came for one tiny cat's soul… and picked the wrong house! 💀🔥
+
+A wild comedy adventure packed with funny moments, unexpected twists, and one very unlucky Reaper!
+
+Created with Seedance 2.5
+
+Prompt in the comments ⤵️💬
+```
+
+<a id="dialogue-20"></a>
+### 137. バナナを植えて実がなる木まで25秒タイムラプス
+
+作成者 [@6AW0RON0k](https://x.com/6AW0RON0k) · 25 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-20#dialogue-20)** · [元の投稿](https://x.com/6AW0RON0k/status/2098182015736516876)
+
+土に植えたバナナが腐敗して芽を出し、成長して実をつけるまでの生物的時間経過を一文で描く25秒縦型タイムラプス。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-20#dialogue-20"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-20.webp" width="320" alt="バナナを植えて実がなる木まで25秒タイムラプス – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+a person plants a banana in soil and it grows into a full banana tree with fruit. 25 second time-lapse.
+```
+
+<a id="dialogue-21"></a>
+### 138. 『空気の重み』縦型ライティング演出検証
+
+作成者 [@NOBYZONEai](https://x.com/NOBYZONEai) · 10 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-21#dialogue-21)** · [元の投稿](https://x.com/NOBYZONEai/status/2086979713105318024)
+
+ライティング特化スキルと参照ビジュアルを組み合わせ、大気感と光の陰影を際立たせた10秒縦型ショート作品。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-21#dialogue-21"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-21.webp" width="320" alt="『空気の重み』縦型ライティング演出検証 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+The Weight of Air
+.
+My Entry for Skills Try Out Challenge.
+.
+Made with Yes& AI @yesand_ai - using Lighting effects Skill - GPT Image 2 - Seedance 2.5
+.
+Remix it and get the prompt from the link in the Comments.
+.
+.
+```
+
+<a id="dialogue-22"></a>
+### 139. 21:9 3Dシネマティック・OSSモデル独占取材
+
+作成者 [@BrentLynch](https://x.com/BrentLynch) · 16 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-22#dialogue-22)** · [元の投稿](https://x.com/BrentLynch/status/2087711427331338395)
+
+21:9レターボックスの3D大作映画調で、敏腕女性記者を前に「ただのOSSモデルです」と語る16秒インタビュー風作品。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-22#dialogue-22"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-22.webp" width="560" alt="21:9 3Dシネマティック・OSSモデル独占取材 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+But seriously, I’m just an open-source model trying to do my best.
+```
+
+<a id="dialogue-23"></a>
+### 140. 4Kエディトリアル品質のモーションリアリズム検証
+
+作成者 [@nativeadsai](https://x.com/nativeadsai) · 12 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-23#dialogue-23)** · [元の投稿](https://x.com/nativeadsai/status/2087367702851752159)
+
+動画生成の課題である動きの自然さとクリーンな質感、洗練されたエディトリアル調の仕上がりを示す12秒4Kデモ。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-23#dialogue-23"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-23.webp" width="560" alt="4Kエディトリアル品質のモーションリアリズム検証 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+The biggest challenge in generative video has always been realism in motion.
+
+SeeDance 2.5 brings cleaner textures, natural movement, and editorial-level polish directly to you.
+
+Try it now with
+```
+
+<a id="dialogue-24"></a>
+### 141. 車内自然光のTikTok風ひとり語り自撮りUGC
+
+作成者 [@YelimLee0526](https://x.com/YelimLee0526) · 19 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-24#dialogue-24)** · [元の投稿](https://x.com/YelimLee0526/status/2087365015221522850)
+
+人物参照を保ち、昼の車内に座ったままスマホ自撮り風で率直にカメラへ語りかける19秒の縦型リアルUGC映像。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-24#dialogue-24"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-24.webp" width="320" alt="車内自然光のTikTok風ひとり語り自撮りUGC – Seedance 2.5"></a>
+
+> 📎 この事例では参照用の画像または動画を自分でアップロードする必要があります。
+
+**プロンプト:**
+
+```text
+I am manifesting. Only a specific amount of people are gonna see this video.
 ```
 
 [← README に戻る](../README_ja.md)

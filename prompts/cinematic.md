@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🎬 Cinematic · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 40 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 42 cases on this page. The prompts are not translated.
 
 > Single-idea films where lens, light and one impossible event do the work.
 
@@ -61,6 +61,8 @@
 - [Fifteen-second affordable video suite showcase](#cinematic-38)
 - [Atmospheric late-night Tokyo ramen shop interior](#cinematic-39)
 - [Ten-second CapCut timeline integration preview](#cinematic-40)
+- [Haute couture swirling feather sculpture film](#cinematic-41)
+- [Rescue boat & diver inside a giant water droplet](#cinematic-42)
 
 <a id="cinematic-01"></a>
 ### 1. Ten-second live-action illusion in a 19th-century interior
@@ -1255,6 +1257,36 @@ No more switching between different tools — you can generate, edit, and refine
 A few updates I really liked:
 ✅ More control over video generation
 ✅ Timeline editing with
+```
+
+<a id="cinematic-41"></a>
+### 41. Haute couture swirling feather sculpture film
+
+by [@TaliaAariz](https://x.com/TaliaAariz) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-41#cinematic-41)** · [Original post](https://x.com/TaliaAariz/status/2098169450830713007)
+
+30-second vertical Vogue-style fashion film where sculptural white and royal-blue feather formations morph into halos, wings, and stars.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-41#cinematic-41"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-41.webp" width="320" alt="Haute couture swirling feather sculpture film – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a surreal, ultra-realistic haute couture fashion film featuring an elegant woman in an elaborate white and deep royal-blue gown made entirely of delicate feather-like petals. She stands gracefully in a bright, minimalist white environment while enormous sculptural formations of white and blue feathers continuously transform around her, forming dramatic heart shapes, circular floral halos, wings, and a giant five-pointed star. The feather structures gently swirl, expand, and float through the air as the camera slowly pushes in and transitions between wide cinematic compositions and detailed close-ups of the flowing couture textures. The woman remains poised and regal, with subtle natural movements and a confident expression, creating a magical luxury-editorial atmosphere. Soft diffused studio lighting, pristine white background, elegant blue-and-white color palette, realistic fabric and feather physics, cinematic depth of field, smooth camera motion, high-fashion Vogue-style cinematography, 4K, highly detailed, dreamlike and sophisticated.
+```
+
+<a id="cinematic-42"></a>
+### 42. Rescue boat & diver inside a giant water droplet
+
+by [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-42#cinematic-42)** · [Original post](https://x.com/Zarnab_with_Ai/status/2089906950192722017)
+
+10-second vertical ultra-realistic macro shot enclosing a miniature rescue boat, ocean swells, and diver within a single hovering droplet.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-42#cinematic-42"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-42.webp" width="320" alt="Rescue boat &amp; diver inside a giant water droplet – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a cinematic macro video of a tiny rescue boat and diver floating inside a giant water droplet, with realistic bubbles, ocean waves, dramatic lighting, and smooth camera movement. Vertical 9:16, ultra-realistic.
 ```
 
 [← Back to the README](../README.md)

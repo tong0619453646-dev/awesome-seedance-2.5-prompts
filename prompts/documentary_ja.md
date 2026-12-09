@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ja.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -41,7 +41,7 @@
 - [縦型ワンカットで撮るミニチュア雪村のセット災害](#documentary-18)
 
 <a id="documentary-01"></a>
-### 41. 手持ち DV の朝の犬散歩 vlog
+### 43. 手持ち DV の朝の犬散歩 vlog
 
 作成者 [@maxxmalist](https://x.com/maxxmalist) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [元の投稿](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -96,7 +96,7 @@ She gives a small wave and ends the recording.
 ```
 
 <a id="documentary-02"></a>
-### 42. 7ショットの手持ちホームビデオ
+### 44. 7ショットの手持ちホームビデオ
 
 作成者 [@doctorwasif](https://x.com/doctorwasif) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-02#documentary-02)** · [元の投稿](https://x.com/doctorwasif/status/2083779989414019109)
 
@@ -119,7 +119,7 @@ Dialogue is natural spoken Korean (except "Good enough"), reacting casually to e
 ```
 
 <a id="documentary-03"></a>
-### 43. Mini DV の凧揚げ ASMR vlog
+### 45. Mini DV の凧揚げ ASMR vlog
 
 作成者 [@Strength04_X](https://x.com/Strength04_X) · 31 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-03#documentary-03)** · [元の投稿](https://x.com/strength04_x/status/2083763307672981913)
 
@@ -152,7 +152,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine cheerful smile
 ```
 
 <a id="documentary-04"></a>
-### 44. 友人が撮る手持ちの旅行 vlog
+### 46. 友人が撮る手持ちの旅行 vlog
 
 作成者 [@BubbleBrain](https://x.com/BubbleBrain) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-04#documentary-04)** · [元の投稿](https://x.com/bubblebrain/status/2083659648108990925)
 
@@ -169,7 +169,7 @@ A realistic handheld travel vlog filmed by a friend following the main character
 ```
 
 <a id="documentary-05"></a>
-### 45. DV 16mm の一人称ロケ日記
+### 47. DV 16mm の一人称ロケ日記
 
 作成者 [@doctorwasif](https://x.com/doctorwasif) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-05#documentary-05)** · [元の投稿](https://x.com/doctorwasif/status/2083539372478251247)
 
@@ -211,7 +211,7 @@ Trainee dorm room (early morning) → vocal lesson room (morning) → dance prac
 ```
 
 <a id="documentary-06"></a>
-### 46. Mini DV のコーヒー準備 ASMR vlog
+### 48. Mini DV のコーヒー準備 ASMR vlog
 
 作成者 [@noman23761](https://x.com/noman23761) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-06#documentary-06)** · [元の投稿](https://x.com/noman23761/status/2083238369493164148)
 
@@ -245,7 +245,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine focused smiles
 ```
 
 <a id="documentary-07"></a>
-### 47. 背後でトロイア戦争が起きている自撮り vlog
+### 49. 背後でトロイア戦争が起きている自撮り vlog
 
 作成者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-07#documentary-07)** · [元の投稿](https://x.com/bmx_ai13/status/2083206301585203218)
 
@@ -264,7 +264,7 @@ Subject Lock: Long dark wavy hair, olive skin, sharp contoured features, gold ho
 ```
 
 <a id="documentary-08"></a>
-### 48. わざと飾らない、ありふれた1日
+### 50. わざと飾らない、ありふれた1日
 
 作成者 [@Strength04_X](https://x.com/Strength04_X) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-08#documentary-08)** · [元の投稿](https://x.com/strength04_x/status/2083131866580672827)
 
@@ -296,7 +296,7 @@ Goal: A quiet, satisfying weekend chore moment grounded, warm, believable.
 ```
 
 <a id="documentary-09"></a>
-### 49. 実写映像に見える日常もの
+### 51. 実写映像に見える日常もの
 
 作成者 [@frametheory058](https://x.com/frametheory058) · 28 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-09#documentary-09)** · [元の投稿](https://x.com/frametheory058/status/2083751397070397910)
 
@@ -325,7 +325,7 @@ Creative Goal: Deliver a calm, intimate, emotionally grounded slice-of-life film
 ```
 
 <a id="documentary-10"></a>
-### 50. 同じ顔で通す南国の旅行 vlog
+### 52. 同じ顔で通す南国の旅行 vlog
 
 作成者 [@Just_sharon7](https://x.com/Just_sharon7) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-10#documentary-10)** · [元の投稿](https://x.com/just_sharon7/status/2084238339469615320)
 
@@ -340,7 +340,7 @@ Create a cinematic 30-second tropical travel vlog featuring the same 20-year-old
 ```
 
 <a id="documentary-11"></a>
-### 51. アイドルのプライベートな1日を1分で
+### 53. アイドルのプライベートな1日を1分で
 
 作成者 [@BubbleBrain](https://x.com/BubbleBrain) · 60 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-11#documentary-11)** · [元の投稿](https://x.com/bubblebrain/status/2084013378461478952)
 
@@ -355,7 +355,7 @@ Create a one-minute Japanese-style idol personal vlog following the same young p
 ```
 
 <a id="documentary-12"></a>
-### 52. 16mm Kodak で撮った1970年代末の地中海
+### 54. 16mm Kodak で撮った1970年代末の地中海
 
 作成者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 15 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-12#documentary-12)** · [元の投稿](https://x.com/hey_am_cherry/status/2083561941004685471)
 
@@ -386,7 +386,7 @@ Ultra-photorealistic vintage documentary, authentic analog exposure, realistic h
 ```
 
 <a id="documentary-13"></a>
-### 53. 本物のスマホ撮影に見える自撮り vlog
+### 55. 本物のスマホ撮影に見える自撮り vlog
 
 作成者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-13#documentary-13)** · [元の投稿](https://x.com/saniaspeaks_/status/2083520337157787838)
 
@@ -401,7 +401,7 @@ A photorealistic smartphone selfie vlog that looks exactly like a real mobile ph
 ```
 
 <a id="documentary-14"></a>
-### 54. 深夜3時のフランスのバー前、手持ちの主観視点
+### 56. 深夜3時のフランスのバー前、手持ちの主観視点
 
 作成者 [@patrickassale](https://x.com/patrickassale) · 30 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-14#documentary-14)** · [元の投稿](https://x.com/patrickassale/status/2083470287954399523)
 
@@ -494,7 +494,7 @@ The entire performance must feel spontaneous, messy, and completely believable. 
 ```
 
 <a id="documentary-15"></a>
-### 55. 友人が撮るルームツアー
+### 57. 友人が撮るルームツアー
 
 作成者 [@jaynwabueze](https://x.com/jaynwabueze) · 29 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-15#documentary-15)** · [元の投稿](https://x.com/jaynwabueze/status/2083215236157358255)
 
@@ -559,7 +559,7 @@ studio lighting, no subtitles, no music.
 ```
 
 <a id="documentary-16"></a>
-### 56. 手のフレームから開くホログラムの電脳都市
+### 58. 手のフレームから開くホログラムの電脳都市
 
 作成者 [@Aqsahere_](https://x.com/Aqsahere_) · 27 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-16#documentary-16)** · [元の投稿](https://x.com/Aqsahere_/status/2087386090315616601)
 
@@ -588,7 +588,7 @@ Ending: The final geometric frame closes around her face, the holographic effect
 ```
 
 <a id="documentary-17"></a>
-### 57. 家庭用DVで撮る1800年代トスカーナの農村日記
+### 59. 家庭用DVで撮る1800年代トスカーナの農村日記
 
 作成者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-17#documentary-17)** · [元の投稿](https://x.com/Goodmanprotocol/status/2107530733212590250)
 
@@ -622,7 +622,7 @@ AUDIO: natural ambience only -wind through wheat, birds, chickens, footsteps on 
 ```
 
 <a id="documentary-18"></a>
-### 58. 縦型ワンカットで撮るミニチュア雪村のセット災害
+### 60. 縦型ワンカットで撮るミニチュア雪村のセット災害
 
 作成者 [@yesand_ai](https://x.com/yesand_ai) · 20 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-18#documentary-18)** · [元の投稿](https://x.com/yesand_ai/status/2084129987003912503)
 

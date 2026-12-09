@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🎬 시네마틱 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 40개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 42개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 렌즈와 빛, 불가능한 사건 하나로 완성하는 단일 아이디어 영상.
 
@@ -61,6 +61,8 @@
 - [가성비 영상 스위트 15초 쇼케이스](#cinematic-38)
 - [김이 모락모락 피어오르는 도쿄 심야 라멘집](#cinematic-39)
 - [캡컷 타임라인 생성·보정 10초 미리보기](#cinematic-40)
+- [회전하는 깃털 조각 오트 쿠튀르 패션 필름](#cinematic-41)
+- [거대 물방울 속 미니어처 구조선 매크로](#cinematic-42)
 
 <a id="cinematic-01"></a>
 ### 1. 19세기 실내의 10초 실사 환영
@@ -1255,6 +1257,36 @@ No more switching between different tools — you can generate, edit, and refine
 A few updates I really liked:
 ✅ More control over video generation
 ✅ Timeline editing with
+```
+
+<a id="cinematic-41"></a>
+### 41. 회전하는 깃털 조각 오트 쿠튀르 패션 필름
+
+작성자 [@TaliaAariz](https://x.com/TaliaAariz) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-41#cinematic-41)** · [원본 게시물](https://x.com/TaliaAariz/status/2098169450830713007)
+
+순백의 미니멀 스튜디오에서 화이트·로열블루 깃털 조형이 날개와 별 형태로 변모하는 30초 세로형 하이패션 영상.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-41#cinematic-41"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-41.webp" width="320" alt="회전하는 깃털 조각 오트 쿠튀르 패션 필름 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a surreal, ultra-realistic haute couture fashion film featuring an elegant woman in an elaborate white and deep royal-blue gown made entirely of delicate feather-like petals. She stands gracefully in a bright, minimalist white environment while enormous sculptural formations of white and blue feathers continuously transform around her, forming dramatic heart shapes, circular floral halos, wings, and a giant five-pointed star. The feather structures gently swirl, expand, and float through the air as the camera slowly pushes in and transitions between wide cinematic compositions and detailed close-ups of the flowing couture textures. The woman remains poised and regal, with subtle natural movements and a confident expression, creating a magical luxury-editorial atmosphere. Soft diffused studio lighting, pristine white background, elegant blue-and-white color palette, realistic fabric and feather physics, cinematic depth of field, smooth camera motion, high-fashion Vogue-style cinematography, 4K, highly detailed, dreamlike and sophisticated.
+```
+
+<a id="cinematic-42"></a>
+### 42. 거대 물방울 속 미니어처 구조선 매크로
+
+작성자 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-42#cinematic-42)** · [원본 게시물](https://x.com/Zarnab_with_Ai/status/2089906950192722017)
+
+거대한 물방울 안에 출렁이는 파도와 기포, 작은 구조선과 다이버를 가둔 10초 세로형 초현실 매크로 영상.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-42#cinematic-42"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-42.webp" width="320" alt="거대 물방울 속 미니어처 구조선 매크로 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a cinematic macro video of a tiny rescue boat and diver floating inside a giant water droplet, with realistic bubbles, ocean waves, dramatic lighting, and smooth camera movement. Vertical 9:16, ultra-realistic.
 ```
 
 [← README로 돌아가기](../README_ko.md)

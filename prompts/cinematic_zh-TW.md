@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🎬 電影感 · Awesome Seedance 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 40 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 42 則。提示詞保持原文，未翻譯。
 
 > 一個點子撐起一部短片，靠鏡頭、光線與一個不可能的事件。
 
@@ -61,6 +61,8 @@
 - [高性價比方案 15 秒功能展示](#cinematic-38)
 - [東京深夜窄小拉麵店：湯鍋白煙、紅燈籠與垂吊燈泡](#cinematic-39)
 - [CapCut 時間軸內生成與微調 10 秒預覽](#cinematic-40)
+- [藍白高訂羽毛禮服懸浮雕塑時尚大片](#cinematic-41)
+- [巨型水滴內部的微型救援艇微距奇觀](#cinematic-42)
 
 <a id="cinematic-01"></a>
 ### 1. 19 世紀室內的十秒真人幻象
@@ -1255,6 +1257,36 @@ No more switching between different tools — you can generate, edit, and refine
 A few updates I really liked:
 ✅ More control over video generation
 ✅ Timeline editing with
+```
+
+<a id="cinematic-41"></a>
+### 41. 藍白高訂羽毛禮服懸浮雕塑時尚大片
+
+作者 [@TaliaAariz](https://x.com/TaliaAariz) · 30 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-41#cinematic-41)** · [原帖](https://x.com/TaliaAariz/status/2098169450830713007)
+
+30 秒直式 Vogue 級高訂時尚短片，極簡白棚中巨型藍白羽毛雕塑圍繞模特兒連續幻化為愛心、光環與翅膀。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-41#cinematic-41"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-41.webp" width="320" alt="藍白高訂羽毛禮服懸浮雕塑時尚大片 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Create a surreal, ultra-realistic haute couture fashion film featuring an elegant woman in an elaborate white and deep royal-blue gown made entirely of delicate feather-like petals. She stands gracefully in a bright, minimalist white environment while enormous sculptural formations of white and blue feathers continuously transform around her, forming dramatic heart shapes, circular floral halos, wings, and a giant five-pointed star. The feather structures gently swirl, expand, and float through the air as the camera slowly pushes in and transitions between wide cinematic compositions and detailed close-ups of the flowing couture textures. The woman remains poised and regal, with subtle natural movements and a confident expression, creating a magical luxury-editorial atmosphere. Soft diffused studio lighting, pristine white background, elegant blue-and-white color palette, realistic fabric and feather physics, cinematic depth of field, smooth camera motion, high-fashion Vogue-style cinematography, 4K, highly detailed, dreamlike and sophisticated.
+```
+
+<a id="cinematic-42"></a>
+### 42. 巨型水滴內部的微型救援艇微距奇觀
+
+作者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 10 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-42#cinematic-42)** · [原帖](https://x.com/Zarnab_with_Ai/status/2089906950192722017)
+
+10 秒直式超寫實微距創意片，一顆晶瑩巨型水滴內封裝翻湧海浪、氣泡、微型救援船與潛水員。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-42#cinematic-42"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-42.webp" width="320" alt="巨型水滴內部的微型救援艇微距奇觀 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Create a cinematic macro video of a tiny rescue boat and diver floating inside a giant water droplet, with realistic bubbles, ocean waves, dramatic lighting, and smooth camera movement. Vertical 9:16, ultra-realistic.
 ```
 
 [← 回到 README](../README_zh-TW.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 💬 Dialogue · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 15 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 23 cases on this page. The prompts are not translated.
 
 > Scenes where people talk, with voices, accents or languages specified.
 
@@ -36,9 +36,17 @@
 - [Midday Korean pool splash vlog on a 2000s DV camcorder](#dialogue-14)
 - [Rainy temple showdown: female shinobi vs giant masked samurai](#dialogue-15)
 - [Hand-painted snowy Upper West Side walk that never stops moving](#dialogue-16)
+- [Early-morning corner coffee shop vlog](#dialogue-17)
+- [2000s Korean MiniDV 4:3 home tape test](#dialogue-18)
+- [Grim Reaper vs. tiny cat comedy](#dialogue-19)
+- [25s vertical banana-to-tree biological time-lapse](#dialogue-20)
+- [The Weight of Air vertical lighting study](#dialogue-21)
+- [21:9 3D CGI mock interview with open-source AI](#dialogue-22)
+- [4K editorial motion realism showcase](#dialogue-23)
+- [Car-interior candid TikTok UGC confessional](#dialogue-24)
 
 <a id="dialogue-01"></a>
-### 101. Seven-shot bedroom candid with a cat and a doorbell
+### 119. Seven-shot bedroom candid with a cat and a doorbell
 
 by [@oggii_0](https://x.com/oggii_0) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-01#dialogue-01)** · [Original post](https://x.com/oggii_0/status/2085640281941307648)
 
@@ -72,7 +80,7 @@ No music. Only raw production sound: bedding rustling, quiet breathing, finger t
 ```
 
 <a id="dialogue-02"></a>
-### 102. Two friends chatting, Japanese slice of life
+### 120. Two friends chatting, Japanese slice of life
 
 by [@tanabe_fragm](https://x.com/tanabe_fragm) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-02#dialogue-02)** · [Original post](https://x.com/tanabe_fragm/status/2083085216449741212)
 
@@ -87,7 +95,7 @@ A cinematic Japanese slice-of-life scene.Two young Japanese women (age 20 and 22
 ```
 
 <a id="dialogue-03"></a>
-### 103. Podcast interview driven by voice references
+### 121. Podcast interview driven by voice references
 
 by [@Nabilidosoo](https://x.com/Nabilidosoo) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-03#dialogue-03)** · [Original post](https://x.com/nabilidosoo/status/2083148007843774669)
 
@@ -104,7 +112,7 @@ El entrevistador esta en su podcast  entrevistando a @8993a3ce-444a-414b-9800-67
 ```
 
 <a id="dialogue-04"></a>
-### 104. A short film with synchronised dialogue and original score
+### 122. A short film with synchronised dialogue and original score
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-04#dialogue-04)** · [Original post](https://x.com/bmx_ai13/status/2083124798461489228)
 
@@ -139,7 +147,7 @@ Sound design must include rain on glass, distant tires on wet road, washer motor
 ```
 
 <a id="dialogue-05"></a>
-### 105. Alien commander gives orders, in Turkish
+### 123. Alien commander gives orders, in Turkish
 
 by [@ozansihay](https://x.com/ozansihay) · 92s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-05#dialogue-05)** · [Original post](https://x.com/ozansihay/status/2083603655383527793)
 
@@ -156,7 +164,7 @@ Image1 komutan ve lider olan bir uzaylıdır. Image2 ise asker uzaylıdır. komu
 ```
 
 <a id="dialogue-06"></a>
-### 106. Seoul subway platform coffee-splash and bin-slam comedy
+### 124. Seoul subway platform coffee-splash and bin-slam comedy
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-06#dialogue-06)** · [Original post](https://x.com/AIwithkhan/status/2113841913065615450)
 
@@ -189,7 +197,7 @@ VISUAL REQUIREMENTS: Maintain consistent faces, hairstyles, outfits, and locatio
 ```
 
 <a id="dialogue-07"></a>
-### 107. Ten-step mini DV morning espresso ASMR vlog
+### 125. Ten-step mini DV morning espresso ASMR vlog
 
 by [@Strength04_X](https://x.com/Strength04_X) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-07#dialogue-07)** · [Original post](https://x.com/Strength04_X/status/2083094742682787939)
 
@@ -220,7 +228,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine focused smiles
 ```
 
 <a id="dialogue-09"></a>
-### 108. Tennis-ball match cut from bleak ruin to sunny court
+### 126. Tennis-ball match cut from bleak ruin to sunny court
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-09#dialogue-09)** · [Original post](https://x.com/AIwithkhan/status/2095351192054595892)
 
@@ -235,7 +243,7 @@ Multi-shot sequence with hard cuts between shots. Keep the same characters and v
 ```
 
 <a id="dialogue-10"></a>
-### 109. 2011 iPhone 4 front-camera selfie vlog in Seoul
+### 127. 2011 iPhone 4 front-camera selfie vlog in Seoul
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 17s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-10#dialogue-10)** · [Original post](https://x.com/Just_sharon7/status/2109218767620444331)
 
@@ -330,7 +338,7 @@ Preserve the authentic, imperfect, nostalgic feeling of an amateur 2011 street v
 ```
 
 <a id="dialogue-11"></a>
-### 110. After-hours Korean library vampire-awakening brawl
+### 128. After-hours Korean library vampire-awakening brawl
 
 by [@QAiStudio](https://x.com/QAiStudio) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-11#dialogue-11)** · [Original post](https://x.com/QAiStudio/status/2117947303965384993)
 
@@ -385,7 +393,7 @@ Final sequence: leader flees; So-Yeon overtakes him with a maximum-speed dash an
 ```
 
 <a id="dialogue-12"></a>
-### 111. Barefoot pink-haired woman walking away from a midnight fireball
+### 129. Barefoot pink-haired woman walking away from a midnight fireball
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-12#dialogue-12)** · [Original post](https://x.com/Just_sharon7/status/2110990656105807984)
 
@@ -464,7 +472,7 @@ One uninterrupted tracking shot. No cuts, no camera angle changes, no slow motio
 ```
 
 <a id="dialogue-13"></a>
-### 112. Storm-cage lightning warrior tearing reality in an IMAX beat sheet
+### 130. Storm-cage lightning warrior tearing reality in an IMAX beat sheet
 
 by [@itxabdullaa](https://x.com/itxabdullaa) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-13#dialogue-13)** · [Original post](https://x.com/itxabdullaa/status/2106702315239686628)
 
@@ -497,7 +505,7 @@ STYLE: Extremely fast, agile, physically grounded combat. Dense semi-transparent
 ```
 
 <a id="dialogue-14"></a>
-### 113. Midday Korean pool splash vlog on a 2000s DV camcorder
+### 131. Midday Korean pool splash vlog on a 2000s DV camcorder
 
 by [@Strength04_X](https://x.com/Strength04_X) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-14#dialogue-14)** · [Original post](https://x.com/Strength04_X/status/2091737661061095648)
 
@@ -524,7 +532,7 @@ Goal: A playful, refreshing pool afternoon cheerful, light, authentic.
 ```
 
 <a id="dialogue-15"></a>
-### 114. Rainy temple showdown: female shinobi vs giant masked samurai
+### 132. Rainy temple showdown: female shinobi vs giant masked samurai
 
 by [@aniyaintel](https://x.com/aniyaintel) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-15#dialogue-15)** · [Original post](https://x.com/aniyaintel/status/2125432882412061128)
 
@@ -557,7 +565,7 @@ AUDIO: No background music, narration, subtitles, or unnecessary dialogue. Only 
 ```
 
 <a id="dialogue-16"></a>
-### 115. Hand-painted snowy Upper West Side walk that never stops moving
+### 133. Hand-painted snowy Upper West Side walk that never stops moving
 
 by [@ZaraIrahh](https://x.com/ZaraIrahh) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-16#dialogue-16)** · [Original post](https://x.com/ZaraIrahh/status/2119293619282567471)
 
@@ -616,6 +624,149 @@ Action: Hand in hand, they run a few joyful steps through the falling snow, then
 Sound: Quick crunching footsteps, a happy laugh, coat rustle, fading into the hush of falling snow.
 
 AVOID: music, dialogue, text overlays, still poses, freeze frames, camera looks, face or hairstyle drift, swapping the two characters' outfits, scarves moving between people, any change to coats, scarves, earrings or boots between shots, photorealistic style.
+```
+
+<a id="dialogue-17"></a>
+### 134. Early-morning corner coffee shop vlog
+
+by [@Strength04_X](https://x.com/Strength04_X) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-17#dialogue-17)** · [Original post](https://x.com/Strength04_X/status/2088694686232031652)
+
+15-second neighborhood morning clip of a woman stepping out with a steaming coffee cup, sipping, warming her hands, and speaking to camera.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-17#dialogue-17"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-17.webp" width="560" alt="Early-morning corner coffee shop vlog – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+laughing.
+00:06–00:09 → She steps inside briefly, then walks back out holding a cup.
+00:09–00:12 → She takes a sip, then sighs happily, warming her hands on the cup.
+00:12–00:15 → She looks at camera saying
+```
+
+<a id="dialogue-18"></a>
+### 135. 2000s Korean MiniDV 4:3 home tape test
+
+by [@mehvishs25](https://x.com/mehvishs25) · 30s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-18#dialogue-18)** · [Original post](https://x.com/mehvishs25/status/2092444442250924417)
+
+30-second 4:3 nostalgic clip emulating genuine early-2000s Korean MiniDV camcorder tape grain, color, and imperfect candid framing.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-18#dialogue-18"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-18.webp" width="560" alt="2000s Korean MiniDV 4:3 home tape test – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a highly realistic 30-second Seedance 2.5 video that feels like genuine early-2000s Korean MiniDV home-video footage accidentally preserved on tape. 4:3 aspect ratio, photorealistic and nostalgic, imperfect rather
+```
+
+<a id="dialogue-19"></a>
+### 136. Grim Reaper vs. tiny cat comedy
+
+by [@warraich_Ai2](https://x.com/warraich_Ai2) · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-19#dialogue-19)** · [Original post](https://x.com/warraich_Ai2/status/2130498080030286304)
+
+25-second comedy adventure where the Grim Reaper comes to collect a tiny cat's soul and ends up wildly outmatched in the wrong house.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-19#dialogue-19"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-19.webp" width="560" alt="Grim Reaper vs. tiny cat comedy – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+The Grim Reaper came for one tiny cat's soul… and picked the wrong house! 💀🔥
+
+A wild comedy adventure packed with funny moments, unexpected twists, and one very unlucky Reaper!
+
+Created with Seedance 2.5
+
+Prompt in the comments ⤵️💬
+```
+
+<a id="dialogue-20"></a>
+### 137. 25s vertical banana-to-tree biological time-lapse
+
+by [@6AW0RON0k](https://x.com/6AW0RON0k) · 25s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-20#dialogue-20)** · [Original post](https://x.com/6AW0RON0k/status/2098182015736516876)
+
+25-second vertical single-sentence time-lapse capturing a planted banana decomposing in garden soil before sprouting into a fruit-bearing banana tree.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-20#dialogue-20"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-20.webp" width="320" alt="25s vertical banana-to-tree biological time-lapse – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+a person plants a banana in soil and it grows into a full banana tree with fruit. 25 second time-lapse.
+```
+
+<a id="dialogue-21"></a>
+### 138. The Weight of Air vertical lighting study
+
+by [@NOBYZONEai](https://x.com/NOBYZONEai) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-21#dialogue-21)** · [Original post](https://x.com/NOBYZONEai/status/2086979713105318024)
+
+10-second vertical showcase pairing GPT Image 2 lighting design with Seedance 2.5 motion for dramatic atmospheric depth.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-21#dialogue-21"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-21.webp" width="320" alt="The Weight of Air vertical lighting study – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+The Weight of Air
+.
+My Entry for Skills Try Out Challenge.
+.
+Made with Yes& AI @yesand_ai - using Lighting effects Skill - GPT Image 2 - Seedance 2.5
+.
+Remix it and get the prompt from the link in the Comments.
+.
+.
+```
+
+<a id="dialogue-22"></a>
+### 139. 21:9 3D CGI mock interview with open-source AI
+
+by [@BrentLynch](https://x.com/BrentLynch) · 16s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-22#dialogue-22)** · [Original post](https://x.com/BrentLynch/status/2087711427331338395)
+
+16-second letterboxed 3D CGI blockbuster scene where a poised reporter interviews an open-source model delivering a dryly humble punchline.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-22#dialogue-22"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-22.webp" width="560" alt="21:9 3D CGI mock interview with open-source AI – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+But seriously, I’m just an open-source model trying to do my best.
+```
+
+<a id="dialogue-23"></a>
+### 140. 4K editorial motion realism showcase
+
+by [@nativeadsai](https://x.com/nativeadsai) · 12s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-23#dialogue-23)** · [Original post](https://x.com/nativeadsai/status/2087367702851752159)
+
+12-second 4K demonstration focusing on crisp material textures, natural human motion, and polished editorial framing.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-23#dialogue-23"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-23.webp" width="560" alt="4K editorial motion realism showcase – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+The biggest challenge in generative video has always been realism in motion.
+
+SeeDance 2.5 brings cleaner textures, natural movement, and editorial-level polish directly to you.
+
+Try it now with
+```
+
+<a id="dialogue-24"></a>
+### 141. Car-interior candid TikTok UGC confessional
+
+by [@YelimLee0526](https://x.com/YelimLee0526) · 19s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-24#dialogue-24)** · [Original post](https://x.com/YelimLee0526/status/2087365015221522850)
+
+19-second vertical identity-referenced smartphone selfie clip of Jenna speaking candidly to camera inside her car in natural daylight.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-24#dialogue-24"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-24.webp" width="320" alt="Car-interior candid TikTok UGC confessional – Seedance 2.5"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+I am manifesting. Only a specific amount of people are gonna see this video.
 ```
 
 [← Back to the README](../README.md)

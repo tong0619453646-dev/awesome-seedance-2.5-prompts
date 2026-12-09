@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # ⏱️ 장편 클립 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 17개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 18개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 30초 이상 길이를 타임코드나 연속 샷 하나로 이어 가는 프롬프트.
 
@@ -38,9 +38,10 @@
 - [영상·BGM·불꽃 효과음을 한 번에 뽑은 일본 여름 30초](#long-form-15)
 - [30초 울트라와이드 실사 시네마틱 시퀀스](#long-form-16)
 - [사막 메가스트럭처 바이크 레이스 24fps 매치컷 사양](#long-form-17)
+- [거대 인면과 끓어오르는 눈동자 6연속 하드컷](#long-form-18)
 
 <a id="long-form-01"></a>
-### 137. 런던 테크노 클럽 30초 무컷
+### 183. 런던 테크노 클럽 30초 무컷
 
 작성자 [@JMSvid](https://x.com/JMSvid) · 30초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-01#long-form-01)** · [원본 게시물](https://x.com/JMSvid/status/2083210992343756893)
 
@@ -75,7 +76,7 @@ The overall image should feel raw, naturalistic and grounded, with visible film 
 ```
 
 <a id="long-form-02"></a>
-### 138. 하나로 이어지는 서사 판타지 롱테이크
+### 184. 하나로 이어지는 서사 판타지 롱테이크
 
 작성자 [@VeraVCreates](https://x.com/VeraVCreates) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-02#long-form-02)** · [원본 게시물](https://x.com/aicanvas_frames/status/2083383374840787223)
 
@@ -193,7 +194,7 @@ Keep the protagonist, broom, flying direction, city geography, and lighting tran
 ```
 
 <a id="long-form-03"></a>
-### 139. 한 번도 움직이지 않는 고정 카메라 30초
+### 185. 한 번도 움직이지 않는 고정 카메라 30초
 
 작성자 [@sebatheepan](https://x.com/sebatheepan) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-03#long-form-03)** · [원본 게시물](https://x.com/sebatheepan/status/2083290634731864190)
 
@@ -208,7 +209,7 @@ A 30 second film from ONE completely locked, static camera position that never m
 ```
 
 <a id="long-form-04"></a>
-### 140. 혼자 찍은 뉴욕의 하루
+### 186. 혼자 찍은 뉴욕의 하루
 
 작성자 [@noman23761](https://x.com/noman23761) · 29초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-04#long-form-04)** · [원본 게시물](https://x.com/noman23761/status/2083235536530202710)
 
@@ -227,7 +228,7 @@ SCENE A day in New York shot entirely by the subject herself: waking in her hote
 ```
 
 <a id="long-form-05"></a>
-### 141. 지정한 타임코드에서만 하드컷
+### 187. 지정한 타임코드에서만 하드컷
 
 작성자 [@digitalwindai](https://x.com/digitalwindai) · 59초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-05#long-form-05)** · [원본 게시물](https://x.com/digitalwindai/status/2083219991856304394)
 
@@ -283,7 +284,7 @@ The video ends on the held profile of the rider stopped at the cliff edge, facin
 ```
 
 <a id="long-form-06"></a>
-### 142. 일본 해안 출근길, 끊김 없는 1인칭
+### 188. 일본 해안 출근길, 끊김 없는 1인칭
 
 작성자 [@jaynwabueze](https://x.com/jaynwabueze) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-06#long-form-06)** · [원본 게시물](https://x.com/jaynwabueze/status/2083475368955072983)
 
@@ -312,7 +313,7 @@ Technical spec: continuous POV, first-person, no cuts or transitions, natural ha
 ```
 
 <a id="long-form-07"></a>
-### 143. 타임스탬프 대본과 스토리보드
+### 189. 타임스탬프 대본과 스토리보드
 
 작성자 [@mumaren_2](https://x.com/mumaren_2) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-07#long-form-07)** · [원본 게시물](https://x.com/mumaren_2/status/2083194831569121554)
 
@@ -328,7 +329,7 @@ https://github.com/user-attachments/assets/419bcd52-c1f1-408d-bb7b-971c33dca46f
 ```
 
 <a id="long-form-08"></a>
-### 144. 타임스탬프·다중 참조를 지원하는 캡컷 통합 워크플로
+### 190. 타임스탬프·다중 참조를 지원하는 캡컷 통합 워크플로
 
 작성자 [@KICHOCHEZI](https://x.com/KICHOCHEZI) · 12초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-08#long-form-08)** · [원본 게시물](https://x.com/KICHOCHEZI/status/2084145973937524747)
 
@@ -345,7 +346,7 @@ Now creators can generate and edit videos without leaving the app. Key features:
 ```
 
 <a id="long-form-09"></a>
-### 145. 타임스탬프·그린스크린을 결합한 원스톱 영상 제작 데모
+### 191. 타임스탬프·그린스크린을 결합한 원스톱 영상 제작 데모
 
 작성자 [@JibrilQanqadar](https://x.com/JibrilQanqadar) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-09#long-form-09)** · [원본 게시물](https://x.com/JibrilQanqadar/status/2084150826222948384)
 
@@ -360,7 +361,7 @@ CapCut just unlocked Seedance 2.5, combining video generation and editing into a
 ```
 
 <a id="long-form-10"></a>
-### 146. 30초 기본 생성에 두 번 연장을 더한 90초 편집 워크플로
+### 192. 30초 기본 생성에 두 번 연장을 더한 90초 편집 워크플로
 
 작성자 [@ColawMide](https://x.com/ColawMide) · 15초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-10#long-form-10)** · [원본 게시물](https://x.com/ColawMide/status/2084145909919850753)
 
@@ -377,7 +378,7 @@ Generate and edit your videos in one place with more controllable video generati
 ```
 
 <a id="long-form-11"></a>
-### 147. 실사와 구분하기 힘든 30초 인물 리얼리즘 데모
+### 193. 실사와 구분하기 힘든 30초 인물 리얼리즘 데모
 
 작성자 [@Ciri_ai](https://x.com/Ciri_ai) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-11#long-form-11)** · [원본 게시물](https://x.com/Ciri_ai/status/2084090838318305697)
 
@@ -394,7 +395,7 @@ At this point, you really can't trust gorgeous photos you see online anymore. An
 ```
 
 <a id="long-form-12"></a>
-### 148. 30초 원패스로 만든 여름 피서 세로 영상
+### 194. 30초 원패스로 만든 여름 피서 세로 영상
 
 작성자 [@picassong_art](https://x.com/picassong_art) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-12#long-form-12)** · [원본 게시물](https://x.com/picassong_art/status/2084115359028891940)
 
@@ -413,7 +414,7 @@ This video was created in just 30 seconds using Seedance 2.5 @dreamina_ai
 ```
 
 <a id="long-form-13"></a>
-### 149. 30초 생성·화이트모델 블로킹·그린스크린 기능 분석
+### 195. 30초 생성·화이트모델 블로킹·그린스크린 기능 분석
 
 작성자 [@nexusai_techs](https://x.com/nexusai_techs) · 42초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-13#long-form-13)** · [원본 게시물](https://x.com/nexusai_techs/status/2084098073945620911)
 
@@ -432,7 +433,7 @@ Full NexusAI analysis:
 ```
 
 <a id="long-form-14"></a>
-### 150. 일본 여름 캠페인 CF풍 30초 텍스트 투 비디오
+### 196. 일본 여름 캠페인 CF풍 30초 텍스트 투 비디오
 
 작성자 [@tonomisugi](https://x.com/tonomisugi) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-14#long-form-14)** · [원본 게시물](https://x.com/tonomisugi/status/2084113609240801655)
 
@@ -458,7 +459,7 @@ Text-to-Videoで30秒まるごと一発生成しています。
 ```
 
 <a id="long-form-15"></a>
-### 151. 영상·BGM·불꽃 효과음을 한 번에 뽑은 일본 여름 30초
+### 197. 영상·BGM·불꽃 효과음을 한 번에 뽑은 일본 여름 30초
 
 작성자 [@tonomisugi](https://x.com/tonomisugi) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-15#long-form-15)** · [원본 게시물](https://x.com/tonomisugi/status/2084117561629892824)
 
@@ -482,7 +483,7 @@ Seedance 2.5のText-to-Videoで、
 ```
 
 <a id="long-form-16"></a>
-### 152. 30초 울트라와이드 실사 시네마틱 시퀀스
+### 198. 30초 울트라와이드 실사 시네마틱 시퀀스
 
 작성자 [@martindacol](https://x.com/martindacol) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-16#long-form-16)** · [원본 게시물](https://x.com/martindacol/status/2084145439176036502)
 
@@ -497,7 +498,7 @@ A 30-second cinematic, ultra-wide photorealistic sequence. The camera
 ```
 
 <a id="long-form-17"></a>
-### 153. 사막 메가스트럭처 바이크 레이스 24fps 매치컷 사양
+### 199. 사막 메가스트럭처 바이크 레이스 24fps 매치컷 사양
 
 작성자 [@aidoga_lab](https://x.com/aidoga_lab) · 35초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-17#long-form-17)** · [원본 게시물](https://x.com/aidoga_lab/status/2084082360816136483)
 
@@ -523,6 +524,27 @@ Audio: ON / native sound effects only
 Music: none
 
 Editing: hard cuts and match-on-motion; no
+```
+
+<a id="long-form-18"></a>
+### 200. 거대 인면과 끓어오르는 눈동자 6연속 하드컷
+
+작성자 [@restofart](https://x.com/restofart) · 12초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-18#long-form-18)** · [원본 게시물](https://x.com/restofart/status/2089489745021747306)
+
+데크 구멍 아래 도시 규모의 거대한 얼굴과 트럭만 한 눈동자가 물을 끓이다 얼어붙는 과정을 6번의 하드컷으로 담은 12초 호러.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-18#long-form-18"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/long-form-18.webp" width="560" alt="거대 인면과 끓어오르는 눈동자 6연속 하드컷 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+12s, 16:9, 6 shots. Twelve-second drop through the hole. Make every cut reveal a new mechanical consequence.
+SPATIAL CONTINUITY: previous scene ended looking at a chewed one-meter hole in the corridor deck, a broken lip swallowed by black water from below.
+0:00–0:02.0: camera looks down through the meter hole; darkness resolves into a sleeping face of city-scale flesh and concrete. 0:02.0 HARD CUT to the open eye filling the hole, iris the size of a truck, pale seams across the lid-land like empty dry docks. 0:04.0 HARD CUT to the eye rolling, the truck-sized iris sliding toward the hole. 0:06.0 HARD CUT to water around the iris rim boiling in a complete ring, first heat in the picture, a thin steam collar. 0:08.0 HARD CUT to bubbles rising from that ring toward the hole. 0:10.0 HARD CUT to the bubbles locking into a solid frozen cap of foam over the iris. Last frame holds at 0:12.0 on the locked foam cap and the iris still turned toward the hole.
+PEOPLE: 0-0-0-0-0-0. No people in any frame. No other adult with long dark hair or a cybernetic arm appears anywhere.
+AUDIO: air down the hole; massive lid tissue shifting; water starting to boil; steam collar; bubbles rising; freeze-lock of foam. No other sounds.
+APPEARANCE CANON: no human figures. A sleeping face of flesh and dock-concrete; one open eye, truck-sized iris, dry-dock seams. Teal absent except any faint reflection from the hole-lip above. Coastal-megacity dawn light falling through the hole, cold grey-blue grade, first local heat at the boil ring.
+NOT IN THIS VIDEO: music, screams, crowds, signage, typography, adults, duplicate figures, facial close-ups of humans, extra saturated hues, whole-creature body, on-screen text, complex mechanisms.
 ```
 
 [← README로 돌아가기](../README_ko.md)

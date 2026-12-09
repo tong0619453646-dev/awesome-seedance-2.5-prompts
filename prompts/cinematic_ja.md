@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ja.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🎬 シネマティック · Awesome Seedance 2.5 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 40 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 42 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > レンズと光、そしてありえない出来事1つで見せる、アイデア1本勝負の映像です。
 
@@ -61,6 +61,8 @@
 - [低コスト運用を示す15秒ショーケース](#cinematic-38)
 - [湯気と赤提灯が揺れる東京の深夜ラーメン屋](#cinematic-39)
 - [CapCutタイムライン連携の10秒プレビュー](#cinematic-40)
+- [舞い変容する羽根彫刻のオートクチュール](#cinematic-41)
+- [巨大水滴に浮かぶミニ救助艇マクロ映像](#cinematic-42)
 
 <a id="cinematic-01"></a>
 ### 1. 19世紀の室内で起きる10秒の実写イリュージョン
@@ -1255,6 +1257,36 @@ No more switching between different tools — you can generate, edit, and refine
 A few updates I really liked:
 ✅ More control over video generation
 ✅ Timeline editing with
+```
+
+<a id="cinematic-41"></a>
+### 41. 舞い変容する羽根彫刻のオートクチュール
+
+作成者 [@TaliaAariz](https://x.com/TaliaAariz) · 30 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-41#cinematic-41)** · [元の投稿](https://x.com/TaliaAariz/status/2098169450830713007)
+
+純白のスタジオで白とロイヤルブルーの巨大な羽根造形が光輪や翼、星へと滑らかに変容する30秒縦型ファッション映画。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-41#cinematic-41"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-41.webp" width="320" alt="舞い変容する羽根彫刻のオートクチュール – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a surreal, ultra-realistic haute couture fashion film featuring an elegant woman in an elaborate white and deep royal-blue gown made entirely of delicate feather-like petals. She stands gracefully in a bright, minimalist white environment while enormous sculptural formations of white and blue feathers continuously transform around her, forming dramatic heart shapes, circular floral halos, wings, and a giant five-pointed star. The feather structures gently swirl, expand, and float through the air as the camera slowly pushes in and transitions between wide cinematic compositions and detailed close-ups of the flowing couture textures. The woman remains poised and regal, with subtle natural movements and a confident expression, creating a magical luxury-editorial atmosphere. Soft diffused studio lighting, pristine white background, elegant blue-and-white color palette, realistic fabric and feather physics, cinematic depth of field, smooth camera motion, high-fashion Vogue-style cinematography, 4K, highly detailed, dreamlike and sophisticated.
+```
+
+<a id="cinematic-42"></a>
+### 42. 巨大水滴に浮かぶミニ救助艇マクロ映像
+
+作成者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 10 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-42#cinematic-42)** · [元の投稿](https://x.com/Zarnab_with_Ai/status/2089906950192722017)
+
+一粒の巨大な水滴の中に波打つ海面や気泡、極小の救助艇とダイバーを閉じ込めた10秒縦型超リアル・マクロ表現。
+
+<a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-42#cinematic-42"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-42.webp" width="320" alt="巨大水滴に浮かぶミニ救助艇マクロ映像 – Seedance 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a cinematic macro video of a tiny rescue boat and diver floating inside a giant water droplet, with realistic bubbles, ocean waves, dramatic lighting, and smooth camera movement. Vertical 9:16, ultra-realistic.
 ```
 
 [← README に戻る](../README_ja.md)

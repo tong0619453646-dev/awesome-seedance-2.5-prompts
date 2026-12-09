@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🖼️ 참조 이미지 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 25개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 34개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 업로드한 이미지를 캐릭터에 연결하고 이미지마다 무엇을 가져올지 적는 프롬프트.
 
@@ -46,9 +46,18 @@
 - [구름 위 뾰족한 암봉 꼭대기 집으로 장 보러 올라가는 여인](#reference-24)
 - [2000년대 캠코더로 담은 서울의 첫눈 맞이 홈비디오](#reference-25)
 - [빛나는 지팡이를 짚고 참조 시장을 걸어 노점에 앉는 인물](#reference-26)
+- [흐린 해변 눈물 참기 미세표정 연기](#reference-27)
+- [폭우 속 일본 신사 금룡권 vs 그림자 발톱](#reference-28)
+- [손끝으로 여는 흑백 만화 차원문](#reference-29)
+- [원테이크 고대 신전 함정 돌파 향수 탈취](#reference-30)
+- [1980년대 일본 장애물 예능 진흙탕 추락](#reference-31)
+- [동일 인물 고정 하루 일상 매치컷 광고](#reference-32)
+- [콰이어트 럭셔리 골드 사각 시계 캠페인](#reference-33)
+- [기원전 2500년 이집트 서기관 마감 대참사 코미디](#reference-34)
+- [1998년 하이틴 VHS 4개 장소 캠코더 몽타주](#reference-35)
 
 <a id="reference-01"></a>
-### 154. 이미지 14장과 오디오로 만든 뮤직비디오
+### 201. 이미지 14장과 오디오로 만든 뮤직비디오
 
 작성자 [@rahulnanda86](https://x.com/rahulnanda86) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-01#reference-01)** · [원본 게시물](https://x.com/rahulnanda86/status/2083355736479052209)
 
@@ -71,7 +80,7 @@ Use the uploaded 30-second audio as the only soundtrack. Make it a powerful dubs
 ```
 
 <a id="reference-02"></a>
-### 155. R2V 모드: 캐릭터만 가져오기
+### 202. R2V 모드: 캐릭터만 가져오기
 
 작성자 [@roco_kn_roco](https://x.com/roco_kn_roco) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-02#reference-02)** · [원본 게시물](https://x.com/roco_kn_roco/status/2083326860579274866)
 
@@ -88,7 +97,7 @@ https://github.com/user-attachments/assets/0a8a92de-67e0-4b93-98da-8ec656c598f0
 ```
 
 <a id="reference-03"></a>
-### 156. 이미지 한 장이 이전 참조를 모두 대체
+### 203. 이미지 한 장이 이전 참조를 모두 대체
 
 작성자 [@EHuanglu](https://x.com/EHuanglu) · 30초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-03#reference-03)** · [원본 게시물](https://x.com/ehuanglu/status/2083246033761694117)
 
@@ -137,7 +146,7 @@ Finish on the full stadium bowl: tens of thousands of people across every tier p
 ```
 
 <a id="reference-04"></a>
-### 157. 첫 프레임에 인물 고정
+### 204. 첫 프레임에 인물 고정
 
 작성자 [@adilinthewild](https://x.com/adilinthewild) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-04#reference-04)** · [원본 게시물](https://x.com/adilinthewild/status/2083120787737972851)
 
@@ -155,7 +164,7 @@ image_1 — straight black hair, white short-sleeve collared shirt, navy pleated
 ```
 
 <a id="reference-05"></a>
-### 158. 캐릭터 시트 두 장으로 얼굴·의상 고정
+### 205. 캐릭터 시트 두 장으로 얼굴·의상 고정
 
 작성자 [@VictorInFocus](https://x.com/VictorInFocus) · 78초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-05#reference-05)** · [원본 게시물](https://x.com/victorinfocus/status/2084074611751186713)
 
@@ -172,7 +181,7 @@ Preserve the exact identity and wardrobe of the male target @target_character_sh
 ```
 
 <a id="reference-06"></a>
-### 159. 만화 불독 대 실사 복서
+### 206. 만화 불독 대 실사 복서
 
 작성자 [@BaBELL81](https://x.com/BaBELL81) · 24초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-06#reference-06)** · [원본 게시물](https://x.com/babell81/status/2083562978730029228)
 
@@ -241,7 +250,7 @@ Final slightly high-angle wide shot. The referee brings the bulldog to the cente
 ```
 
 <a id="reference-07"></a>
-### 160. 참조 이미지는 인물 정체성만 제공
+### 207. 참조 이미지는 인물 정체성만 제공
 
 작성자 [@opener_ai](https://x.com/opener_ai) · 30초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-07#reference-07)** · [원본 게시물](https://x.com/opener_ai/status/2083542433078624470)
 
@@ -260,7 +269,7 @@ IDENTITY: @Image1 supplies identity only — face, long black hair, low-brim cap
 ```
 
 <a id="reference-08"></a>
-### 161. 원화는 고정, 움직일 부분만 애니메이션
+### 208. 원화는 고정, 움직일 부분만 애니메이션
 
 작성자 [@AiMeowing](https://x.com/AiMeowing) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-08#reference-08)** · [원본 게시물](https://x.com/aimeowing/status/2083516822054175096)
 
@@ -301,7 +310,7 @@ Now completely full, the dragons happily fly back through sunset clouds carrying
 ```
 
 <a id="reference-09"></a>
-### 162. 참조 18장으로 만든 사이버 무협 예고편
+### 209. 참조 18장으로 만든 사이버 무협 예고편
 
 작성자 [@TanLuAI](https://x.com/TanLuAI) · 24초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-09#reference-09)** · [원본 게시물](https://x.com/tanluai/status/2083384465611800985)
 
@@ -343,7 +352,7 @@ https://github.com/user-attachments/assets/6dd7d6b4-75ff-4632-bdd4-44de9a7bbc8a
 ```
 
 <a id="reference-10"></a>
-### 163. 고딕 롤리타 쌍둥이, 역할이 다른 참조 3장
+### 210. 고딕 롤리타 쌍둥이, 역할이 다른 참조 3장
 
 작성자 [@Vtuber7144](https://x.com/Vtuber7144) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-10#reference-10)** · [원본 게시물](https://x.com/vtuber7144/status/2083356844941246879)
 
@@ -420,7 +429,7 @@ Image1の構図の複製。壁の十字架、磔刑像、宗教記号。流血�
 ```
 
 <a id="reference-11"></a>
-### 164. 일러스트는 고정, 30초간의 움직임
+### 211. 일러스트는 고정, 30초간의 움직임
 
 작성자 [@AiMeowing](https://x.com/AiMeowing) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-11#reference-11)** · [원본 게시물](https://x.com/aimeowing/status/2083332412558172377)
 
@@ -469,7 +478,7 @@ A majestic vertical drone shot rises high into the sky. The flood forms beautifu
 ```
 
 <a id="reference-12"></a>
-### 165. 암흑 마도사 셀레스티아, 이미지1 기준
+### 212. 암흑 마도사 셀레스티아, 이미지1 기준
 
 작성자 [@kantakanta1233](https://x.com/kantakanta1233) · 30초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-12#reference-12)** · [원본 게시물](https://x.com/kantakanta1233/status/2083291892163506584)
 
@@ -605,7 +614,7 @@ SFX：
 ```
 
 <a id="reference-13"></a>
-### 166. 이미지 한 장으로 전사·갑옷·검 고정
+### 213. 이미지 한 장으로 전사·갑옷·검 고정
 
 작성자 [@CharaspowerAI](https://x.com/CharaspowerAI) · 20초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-13#reference-13)** · [원본 게시물](https://x.com/charaspowerai/status/2083251609115468147)
 
@@ -643,7 +652,7 @@ Ultra-premium fantasy fashion editorial, sensual but powerful warrior energy, im
 ```
 
 <a id="reference-14"></a>
-### 167. 캐릭터 참조 1장을 가상 인물로 재구성
+### 214. 캐릭터 참조 1장을 가상 인물로 재구성
 
 작성자 [@sailorv321](https://x.com/sailorv321) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-14#reference-14)** · [원본 게시물](https://x.com/sailorv321/status/2083129374786949560)
 
@@ -766,7 +775,7 @@ VFXは衣装カラーに合わせて、光の線や粒子が控えめに反応�
 ```
 
 <a id="reference-15"></a>
-### 168. 2000년대 캠코더로 담은 서울 골목 여름밤 산책
+### 215. 2000년대 캠코더로 담은 서울 골목 여름밤 산책
 
 작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-15#reference-15)** · [원본 게시물](https://x.com/AIwithkhan/status/2092971211169100048)
 
@@ -783,7 +792,7 @@ Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinar
 ```
 
 <a id="reference-16"></a>
-### 169. 폐허 해안 50초 4샷 혈투: 노다치 여전사 vs 불타는 망령
+### 216. 폐허 해안 50초 4샷 혈투: 노다치 여전사 vs 불타는 망령
 
 작성자 [@Viniai_](https://x.com/Viniai_) · 50초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-16#reference-16)** · [원본 게시물](https://x.com/Viniai_/status/2122916879824306422)
 
@@ -818,7 +827,7 @@ SOUND (premium, loud, crisp, full-range, never muffled): deep epic orchestral sc
 ```
 
 <a id="reference-18"></a>
-### 170. 고정 앵글 화면 밖 환복·타자 자막 데스크톱 인터랙티브 영상
+### 217. 고정 앵글 화면 밖 환복·타자 자막 데스크톱 인터랙티브 영상
 
 작성자 [@cnyzgkc](https://x.com/cnyzgkc) · 29초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-18#reference-18)** · [원본 게시물](https://x.com/cnyzgkc/status/2099029556434985065)
 
@@ -910,7 +919,7 @@ SINGLE CONTINUOUS SHOT（00:00-00:29）
 ```
 
 <a id="reference-19"></a>
-### 171. 세 개 참조로 만드는 틱톡 UGC 제품 리뷰 프롬프트 템플릿
+### 218. 세 개 참조로 만드는 틱톡 UGC 제품 리뷰 프롬프트 템플릿
 
 작성자 [@maxxmalist](https://x.com/maxxmalist) · 20초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-19#reference-19)** · [원본 게시물](https://x.com/maxxmalist/status/2118433993486205051)
 
@@ -991,7 +1000,7 @@ MY VIDEO
 ```
 
 <a id="reference-20"></a>
-### 172. 심야 은행 ATM 로비 여주인공의 총기 제압 액션
+### 219. 심야 은행 ATM 로비 여주인공의 총기 제압 액션
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 29초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-20#reference-20)** · [원본 게시물](https://x.com/Just_sharon7/status/2124793660151603212)
 
@@ -1164,7 +1173,7 @@ FINAL SOUND: ATM confirmation beep followed by a dramatic bass hit.
 ```
 
 <a id="reference-21"></a>
-### 173. 끝 프레임 참조 3부작: 에메랄드 빛 수녀의 전기톱 천사 각성
+### 220. 끝 프레임 참조 3부작: 에메랄드 빛 수녀의 전기톱 천사 각성
 
 작성자 [@itsSaira_1](https://x.com/itsSaira_1) · 29초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-21#reference-21)** · [원본 게시물](https://x.com/itsSaira_1/status/2108049177259462719)
 
@@ -1201,7 +1210,7 @@ Negative prompt: cartoon, anime, low quality, blurry, face change, different per
 ```
 
 <a id="reference-22"></a>
-### 174. 안개 낀 폐허 도시에서 순록을 타고 맞서는 생존 액션
+### 221. 안개 낀 폐허 도시에서 순록을 타고 맞서는 생존 액션
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-22#reference-22)** · [원본 게시물](https://x.com/Xaroon_x/status/2120395099473322132)
 
@@ -1243,7 +1252,7 @@ Keep all characters, gear and locations consistent. Preserve @image1 identity ex
 ```
 
 <a id="reference-23"></a>
-### 175. 중력이 뒤집힌 맨해튼 마천루 사이 26초 옥상 추격전
+### 222. 중력이 뒤집힌 맨해튼 마천루 사이 26초 옥상 추격전
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 26초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-23#reference-23)** · [원본 게시물](https://x.com/Xaroon_x/status/2124806317655138351)
 
@@ -1270,7 +1279,7 @@ VISUAL DIRECTION: Photorealistic live-action cinematography, 4K, 24fps, 16:9 wid
 ```
 
 <a id="reference-24"></a>
-### 176. 구름 위 뾰족한 암봉 꼭대기 집으로 장 보러 올라가는 여인
+### 223. 구름 위 뾰족한 암봉 꼭대기 집으로 장 보러 올라가는 여인
 
 작성자 [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-24#reference-24)** · [원본 게시물](https://x.com/sophiaparkerr_/status/2107096810783461509)
 
@@ -1343,7 +1352,7 @@ Important: Keep the woman's identity perfectly consistent across every shot. No 
 ```
 
 <a id="reference-25"></a>
-### 177. 2000년대 캠코더로 담은 서울의 첫눈 맞이 홈비디오
+### 224. 2000년대 캠코더로 담은 서울의 첫눈 맞이 홈비디오
 
 작성자 [@nawalsehar](https://x.com/nawalsehar) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-25#reference-25)** · [원본 게시물](https://x.com/nawalsehar/status/2106251329085874184)
 
@@ -1372,7 +1381,7 @@ Negative prompt: inconsistent face, changing clothes, morphing, distorted hands,
 ```
 
 <a id="reference-26"></a>
-### 178. 빛나는 지팡이를 짚고 참조 시장을 걸어 노점에 앉는 인물
+### 225. 빛나는 지팡이를 짚고 참조 시장을 걸어 노점에 앉는 인물
 
 작성자 [@chrisfirst](https://x.com/chrisfirst) · 11초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-26#reference-26)** · [원본 게시물](https://x.com/chrisfirst/status/2084818925213065219)
 
@@ -1386,6 +1395,283 @@ Negative prompt: inconsistent face, changing clothes, morphing, distorted hands,
 
 ```text
 We see [Reference Image] walking through a market inspired by [Reference Image] His staff has a slight glow from the light at the top. He approaches the food stand and sits down at a chair outdoors with a small table in front of
+```
+
+<a id="reference-27"></a>
+### 226. 흐린 해변 눈물 참기 미세표정 연기
+
+작성자 [@PixelAigc](https://x.com/PixelAigc) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-27#reference-27)** · [원본 게시물](https://x.com/PixelAigc/status/2087325691918549391)
+
+첫 프레임 레퍼런스를 유지한 10초 핸드헬드 클로즈업으로, 눈물을 참다 오열하고 옷깃이 올라가는 섬세한 표정 변화.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-27#reference-27"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-27.webp" width="560" alt="흐린 해변 눈물 참기 미세표정 연기 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+使用参考图作为起始帧。保持角色完全一致：年轻东亚女性，灰色无袖上衣，大号细银圈耳环，柔和阴天光线，完全模糊的海岸背景。保持细微连续的手持镜头漂移。全程头发被风轻轻吹动。动作序列：
+主体强忍哭泣。嘴唇紧紧抿住，下巴颤抖，胸口因急剧吸气而起伏。泪水在眼中积聚但未落下。
+情绪崩溃。眼睛紧闭，嘴巴张开抽泣。泪水从双颊主动滑落。头部微微向下倾斜。
+灰色上衣前领从画面底部边缘被向上直接拉起，布料自然拉伸变形，覆盖住她的下巴、嘴巴和鼻子。布料在面部特征上自然变形。画面中不得出现任何手、手指或手臂。
+布料自然松开并落下，回到锁骨位置。她的脸重新露出，眼睛微微睁开向下看，嘴巴张开，沉重疲惫地喘息。
+```
+
+<a id="reference-28"></a>
+### 227. 폭우 속 일본 신사 금룡권 vs 그림자 발톱
+
+작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-28#reference-28)** · [원본 게시물](https://x.com/Xaroon_x/status/2126555812495806873)
+
+두 캐릭터 레퍼런스를 고정해 폭풍우 치는 신사 마당에서 일본어 대사와 황금 용 VFX로 맞붙는 30초 4K 다크 판타지.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-28#reference-28"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-28.webp" width="560" alt="폭우 속 일본 신사 금룡권 vs 그림자 발톱 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+GOLDEN DRAGON FIST vs. DEMONIC SHADOW CLAWS — 30-SECOND CINEMATIC DUEL
+
+DURATION: Exactly 30 seconds | 16:9 | 24 FPS | 4K UHD
+
+STYLE: Ultra-photorealistic Japanese dark-fantasy live-action cinema, Hollywood-level VFX, realistic martial arts, cinematic lighting, heavy rain, anamorphic cinematography, physically convincing destruction.
+
+AUDIO: Authentic Japanese dialogue, powerful impacts, thunder, supernatural energy sounds, environmental destruction. NO BACKGROUND MUSIC.
+
+CHARACTER LOCK:
+@image1 = Male Protagonist, Golden Dragon Warrior.
+@image2 = Male Antagonist, Demonic Shadow Warrior.
+
+Preserve both characters' exact faces, hairstyles, masculine appearance, body proportions, original outfits and accessories. No identity changes.
+
+A exclusively controls golden dragon energy and martial arts. B exclusively controls supernatural black shadow claws. No emerald lightning, no crescent sword attacks.
+
+ENVIRONMENT:
+An ancient Japanese mountain shrine at night during a violent thunderstorm. Rain-soaked stone courtyard, vermilion torii gates, wooden pillars, stone lanterns, carved statues and distant mountains. Maintain consistent geography, lighting and fighter positions.
+
+ACTION TIMELINE:
+
+00–04s: Establish the stormy shrine. B charges through the rain, manifests black shadow claws and attacks A with rapid diagonal and horizontal slashes. A dodges, blocks and counters with powerful punches. B shouts 「闇に沈め！」
+
+04–09s: Fast close-quarters martial arts. A evades B's claw combination and lands a devastating body punch. A plants his feet as brilliant golden energy erupts around his arms, forming a luminous Eastern dragon with glowing eyes, whiskers and detailed scales. A shouts 「金龍拳！」
+
+09–14s: A launches a devastating golden dragon-infused punch. B blocks with both shadow claws. Golden and black energies collide, creating explosive shockwaves, flying stone fragments and rainwater displacement. B is driven backward across the courtyard.
+
+14–19s: B rises and unleashes enormous curved shadow claws surrounded by dark tendrils. He shouts 「魔影爪！」 B attacks with three rapid claw strikes. A blocks, dodges and counters with concentrated golden energy.
+
+19–24s: Both fighters prepare their ultimate attacks. A's golden dragon coils around his striking arm. B crosses his shadow claws and charges forward. A shouts 「これで終わりだ！」 Their attacks collide, forming an unstable sphere of golden and black energy.
+
+24–30s: The sphere detonates into a colossal explosion. Stone paving fractures, lanterns shatter, wooden structures collapse and debris flies through the rain. The camera rapidly retreats as the shockwave approaches. Dense dust, smoke and debris completely engulf the lens by exactly 30 seconds. End abruptly with no fade or aftermath.
+
+CAMERA: Aggressive tracking, controlled orbital shots, motivated whip-pans, impact-reactive camera jolts and dramatic low angles. Maintain readable full-body choreography and realistic motion blur. No random movement or slow motion.
+
+VFX: Golden dragon energy remains luminous and distinct. Shadow claws remain black, smoky and razor-sharp. Both powers originate exclusively from their respective characters.
+
+NEGATIVE: No anime, cartoon, CGI-looking faces, duplicate fighters, altered outfits, teleportation, impossible physics, dead frames, subtitles, logos, watermarks or background music.
+
+FINAL PRIORITY: Exactly 30 seconds of continuous cinematic action. Two male fighters, two distinct supernatural powers, one catastrophic shrine explosion and complete dust occlusion at the final frame.
+```
+
+<a id="reference-29"></a>
+### 228. 손끝으로 여는 흑백 만화 차원문
+
+작성자 [@AIwithSynthia](https://x.com/AIwithSynthia) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-29#reference-29)** · [원본 게시물](https://x.com/AIwithSynthia/status/2089188362490200313)
+
+실사 공간 속 여성이 손가락으로 투명 포털을 벌리자 현실과 정확히 맞물린 흑백 만화 세계가 펼쳐지는 15초 연출.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-29#reference-29"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-29.webp" width="560" alt="손끝으로 여는 흑백 만화 차원문 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+A vertical cinematic shot of a woman wearing a pink short skirt in an indoor room manipulating an invisible portal with her fingertips. The space between her hands reveals a black-and-white manga illustrated version of her face and surroundings, perfectly aligned with the photorealistic world outside. The hand-drawn portal stretches, morphs across her face, and briefly expands full-screen before collapsing back into reality with a finger snap. Reference using GPT Image 2
+```
+
+<a id="reference-30"></a>
+### 229. 원테이크 고대 신전 함정 돌파 향수 탈취
+
+작성자 [@john87445528](https://x.com/john87445528) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-30#reference-30)** · [원본 게시물](https://x.com/john87445528/status/2086993311395443011)
+
+인물과 화이트 레이스 의상 레퍼런스를 고정한 채 30초 실시간 스테디캠 원테이크로 4개 신전 함정을 돌파하는 모험 액션.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-30#reference-30"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-30.webp" width="560" alt="원테이크 고대 신전 함정 돌파 향수 탈취 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+生成一段30秒、实时速度、无剪辑的一镜到底冒险动作影片。中心主体是参考角色@1，她全程严格穿着参考服装@2，连续突破地下古代神殿的四个机关区域，最终从祭坛取得一瓶现代瓶装香水。真实古代遗迹环境，无观众、无主持人、无演播室。 [全局设定] 参考图职责锁定
+仅作为人物参考：锁定同一名成年女性的脸部轮廓、五官比例、深棕色长卷发、红色唇妆、自然成熟气质、古铜色圆盘垂坠耳环和精致金色项链。禁止引用@1的白色背景、九宫格排版、拍摄角度和静态证件照姿势。
+图片_20260515073725_190_1403(1)
+仅作为服装参考：严格锁定白色缎面蕾丝连体服、立体蕾丝高领、胸前结构化蕾丝拼接、白色缎面腰带及正面蝴蝶结、半透明白色长袖披纱、拖曳式蕾丝纱摆、白色缎面长手套、白色蕾丝长筒袜与白色尖头高跟鞋。 禁止引用@2的大理石室内、暖色灯带、跪姿、无头人体展示方式。角色必须拥有@1的完整头部和身体，穿着@2的完整服装。 服装必须适合连续动作表现但不可擅自改款：披纱、腰结、长袜、高跟鞋始终存在。白色布料会逐渐沾染尘土和少量水渍，不能在不同阶段突然恢复洁白。 环境与质感 地下古代神殿内部：长满青苔的巨大石壁、龟裂石板、积水沟渠、半坍塌拱门、深渊石桥和雕刻祭坛。天顶缝隙漏下细窄的冷色光柱，壁面火把产生橙色暖光。空气中漂浮尘埃。石材磨损、青苔湿度、玻璃反光、缎面褶皱、蕾丝纤维、皮革划痕、汗水与灰尘均呈现极致写实的物理质感。 视觉风格 经典考古冒险电影实拍质感，电影级浅景深，暖橙火光与冷色天光混合照明，克制的胶片颗粒和自然运动模糊。不得呈现电子游戏、舞台表演、时装棚拍或香水广告片质感。 镜头语言 一个完整、不中断、实时速度的30秒斯坦尼康长镜头。摄影机必须通过实际移动完成所有角度变化：从3/4后方跟拍，降低至水面高度侧拍，沿回廊侧壁平移，再绕至低角度追逐，最后减速绕至3/4正面中近景。 禁止利用石柱遮挡、摆锤遮挡、黑暗、尘土、快速甩镜或披纱掠过镜头制造隐藏剪辑。角色绝不固定在画面中央，始终位于左右三分之一，行进方向前方保留空间。人物全程从画面左侧向右侧前进，不跳轴、不反向。 角色与道具 @1为唯一角色，穿完整@2服装。她右手持同一支燃烧火把，身体斜挎一只小型磨损棕色皮质探险包。火把、探险包、耳环、项链、腰结、高跟鞋和披纱全程保持一致。探险包用于最终收纳香水。 表演核心 机关触发时必须出现即时反射动作；通过复杂区域前先以眼神计算距离或节奏；急促呼吸和短暂回望表现真实压力。最终表情不是炫耀胜利，而是危险暂时解除后的安心、惊讶与兴奋各占一部分。 现代香水锁定 祭坛宝物是一瓶明确的现代香水：透明厚底切割玻璃方瓶，内部装有淡琥珀粉色液体，银色拉丝金属圆柱瓶盖，现代极简轮廓，无可读品牌文字。瓶体大小、形状、液体颜色和瓶盖必须稳定一致；禁止变成黄金神像、古代圣杯、宝石、魔法药水或其他器物。 [时间戳分镜] 0—5秒｜石门飞镖机关 @1穿着完整@2服装，右手举着火把穿过狭窄石门。摄影机从她的3/4后方贴身跟随，将她置于画面右侧三分之一；深棕色长卷发和白色半透明披纱在行走气流中自然摆动。 第二步落下时，白色尖头高跟鞋踩中一块松动石板。石板在鞋跟重量下发出清晰的“咔哒”声并突然下沉。她的视线瞬间向侧面移动，双肩收紧；左右墙壁孔洞紧接着连续射出飞镖，“嗖、嗖、嗖”交叉掠过。 她立即压低重心，左手撑地、下巴内收，将持火把的右臂向外上方伸开，完成一次沿肩背滚动的贴地前滚。高跟鞋短暂离地，腰间蝴蝶结、长发和蕾丝披纱顺着惯性翻卷，但没有脱落或缠住四肢。飞镖擦过披纱边缘，钉进身后的石壁。 **终态：**她单膝落地，左手撑住龟裂石板，右手火把仍在燃烧；白色手套和膝侧第一次沾上灰尘。她急促呼吸并短暂回头，身后数支飞镖仍在石壁上震动。 5—12秒｜地下水道踏石 承接单膝落地状态。她站起并继续向右，摄影机从后方沿连续弧线降低至水面高度，自然转为侧面轮廓平行跟拍。相机沿地下水道旁的狭窄石沿滑行，不穿墙、不跨越空间。 大厅地面在前方中断，一条黑色地下水道横亘其中，六块方形踏石以之字形排列。她位于画面左侧三分之一，前方留出完整的跳跃空间。 她的视线始终先锁定下一块踏石，然后才转移身体重心。每次起跳都控制在较低高度，以适应高跟鞋和拖曳披纱：前脚掌先落在石块干燥中心，膝盖弯曲吸收冲击，确认稳定后鞋跟才短暂落下。她随即蹬向下一块。 每块踏石承受重量后都会缓慢下沉，缝隙冒出气泡，水面发出低沉“咕噜”声。最后两次跳跃中，披纱末端扫过水面，留下少量湿痕；耳环、项链、腰结和探险包随动作产生真实惯性。 **终态：**她双脚落上对岸石台，前脚掌先接触、膝盖深度弯曲，左手短暂触地恢复平衡。最后一块踏石在她身后完全沉入黑水，披纱下缘沾有水迹，但服装结构完整。 12—18秒｜摆锤石刃回廊 她从落地姿势起身，直接进入与石台相连的狭窄回廊。摄影机绕过入口石柱后贴近同一侧墙壁，以侧面平移继续跟拍，保持一个连续镜头。 回廊天顶垂下三座巨大的半月形石制摆锤，交错摆动，发出沉重轴承摩擦和“嗖、嗖”的破风声。摆锤周期性横穿镜头前景，将她短暂遮挡后再次显露，但遮挡期间仍保持连续环境声和真实摄影机运动，绝不是隐藏转场。 她停一拍观察第一座摆锤的周期，目光在三座石刃之间迅速移动。第一道间隙出现，她提起前脚、身体前倾冲过；第二座摆锤返回时，她紧贴石墙停住，披纱和头发被气流吹向一侧；下一道间隙打开，她再次冲刺。 面对最后一座摆锤，她的后脚前掌牢牢压住石面，前膝弯曲，腰腹收紧，上半身迅速后仰。巨大石刃贴着她胸前和蕾丝领口上方掠过，风压掀起长发、耳环和半透明披纱。石刃没有接触身体，服装没有破裂。 **终态：**她恢复直立并踏出回廊，站在出口右侧三分之一，急促吸气；身后三座摆锤仍按原有节奏交错摆动。 18—24秒｜崩塌石桥冲刺 回廊出口直接连通一座横跨深渊的古老石桥。摄影机不中断地绕至她的3/4后方，并降低到接近膝盖高度；她位于画面右侧三分之一，左侧留给正在崩塌的桥体。 她的第一只高跟鞋踏上桥面，桥梁后端立即发出沉闷断裂声。石板从后方向前依次“轰隆、轰隆”塌落，碎石坠入黑暗。 她开始全力向右冲刺，但步幅保持短促而快速，主要以前脚掌触地，避免鞋跟卡进石缝。探险包撞击腰侧，披纱在身后形成连续拖曳轨迹。一次落脚时鞋跟擦过松动石块，她的身体向外偏斜；左臂立刻展开配重，右手抬高火把，重新找回轴线，继续冲刺。崩塌线始终紧追脚跟。 桥端最后一块石板开始倾斜，她用前脚掌奋力蹬出，向对岸完成一次低而远的跃出。双脚接触地面后膝盖压缩，她顺势侧肩翻滚卸力，避免高跟鞋承受垂直冲击。白色披纱和缎面服装卷起一层灰尘。 **终态：**她伏身停在对岸地面，火把仍握在右手；身后的石桥完全崩塌，只剩碎石落入深渊的回声。她的白色服装已经积尘，披纱下缘带有水渍，状态不重置。 24—30秒｜香水祭坛 她从伏身状态起身，继续向右进入与桥端直接相连的宝物室。摄影机随她升高并自然减速。正前方古老祭坛上，一道天顶冷色光柱照亮一瓶现代香水：透明厚底切割玻璃方瓶、淡琥珀粉色液体和银色拉丝圆柱瓶盖，在周围破败遗迹中形成明确但真实的时代反差。 香水仅受火把暖光与天顶冷光照亮，没有突然出现的摄影棚产品灯光。 她靠近祭坛，先将右手中的同一支火把插入祭坛侧面的空置铁环，确认火把稳定后才腾出双手。摄影机沿她肩后向侧前方移动，香水、双手和面部始终处于同一连续空间。 她戴着白色缎面长手套的双手从瓶体两侧靠近，手指避开瓶盖，稳稳托住厚重玻璃瓶底并将香水垂直捧起。瓶内液体因停止移动产生一次轻微晃动。 香水离开祭坛的瞬间，整座神殿发出低沉连续的“隆隆”震动。石台轻微摇晃，天顶开始落下尘埃。她立刻打开斜挎探险包，将香水保持直立放入包内，合上包盖并扣紧搭扣；香水不能复制、消失或留下一瓶在祭坛上。 摄影机继续沿短弧线来到她的3/4前侧。她转向镜头，却仍位于画面左侧三分之一。画面结束于中近景：火把暖光映亮@1沾着汗水和灰尘的侧脸，深色长发与古铜耳环轻微晃动。她在急促呼吸后露出一个克制的微笑——不是炫耀，而是安心、意外与兴奋各占一部分。背景冷色光柱中的尘埃持续落下。 **终态：**现代香水直立收纳在探险包中，包扣已经闭合；火把仍插在祭坛铁环内燃烧；@1穿着积尘但结构完整的@2服装，以3/4侧脸停留在画面左侧三分之一。 [一致性保持] 全程只能出现同一个@1成年女性角色，脸部、发型、妆容、身体比例和首饰不得改变。 全程严格穿着同一套@2服装；所有蕾丝结构、腰间蝴蝶结、披纱、手套、长袜和高跟鞋必须持续存在。 灰尘与水渍必须逐段累积：第一阶段手套和膝侧积尘；第二阶段披纱末端沾水；第四阶段整体积尘；禁止状态重置。 火把始终由她携带，直到第五阶段被明确插入祭坛铁环；禁止途中消失或自动换手。 探险包始终斜挎在身体同一侧；香水在24秒前位于祭坛，捧起后位于双手，最后唯一状态为直立收纳于包内。 香水始终保持同一透明切割玻璃方瓶、淡琥珀粉色液体和银色圆柱瓶盖，禁止变形、换色、复制或变成古代宝物。 行进方向始终为画面左→右。摄影机通过可见移动完成角度转换，保持同一行动轴线。 保持火把暖色光与天顶冷色光柱的照明逻辑，不出现来源不明的补光。 [音频] 仅使用真实环境声和动作音效：高跟鞋与石材接触声、急促呼吸、布料及蕾丝摩擦、火把燃烧、飞镖破风、石板下沉、水声、气泡、摆锤破风、石桥崩塌、玻璃瓶轻触手套、包扣闭合和神殿震动。 禁止BGM、旁白、人物台词、广告音效和胜利提示音。 [严格禁止] 禁止任何剪辑、蒙太奇、隐藏转场、时间跳跃、速度渐变、慢动作、镜头瞬移、穿墙、跳轴或无物理路径的角度变化；禁止利用石柱、黑暗、摆锤、尘土、披纱或甩镜掩盖剪辑。 禁止人物固定在画面中央、改变行进方向、换脸、发型变化、服装改款、布料无故恢复洁白、首饰消失、高跟鞋变成靴子、火把或探险包无故消失。
+图片_20260515073725_190_1403(1)
+禁止服装滑落、意外裸露、身体穿模、披纱穿过机关、头发穿过肩膀、鞋跟陷入脚部、关节扭曲、漂浮跳跃、失重动作和无冲击反馈的落地。 禁止香水瓶变成古代神器、黄金神像、宝石、酒瓶、药水或发光魔法物体；禁止香水复制、瓶盖漂浮、液体穿出瓶体、玻璃变软、标签乱码或出现可读品牌文字。 禁止字幕、标题、Logo、水印、UI、霓虹、摄影棚产品灯、香水广告转台、浮空包装文案、观众、主持人、演播室、游戏节目元素、现代家具、其他人物、怪物、血液、伤口和血腥内容。
+```
+
+<a id="reference-31"></a>
+### 230. 1980년대 일본 장애물 예능 진흙탕 추락
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-31#reference-31)** · [원본 게시물](https://x.com/Naiknelofar788/status/2088690280979718295)
+
+회전 통나무 위에서 대형 공을 피하다 진흙 구덩이로 빠지는 장면을 80년대 방송 카메라와 필름 그레인으로 재현한 30초 영상.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-31#reference-31"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-31.webp" width="560" alt="1980년대 일본 장애물 예능 진흙탕 추락 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a 30-second authentic 1980s Japanese game-show broadcast sequence inspired by classic Japanese obstacle-course television. Realistic live-action footage, broadcast-camera aesthetics, natural handheld movement, analog film grain, slightly washed colors, chaotic energy, practical stunt physics, and no modern visual artifacts. No reference images provided; generate everything from this description.
+
+0–5s — Wide Establishing Shot:
+A young Japanese man in his late 20s, wearing a red tracksuit and white safety helmet, sprints onto a massive horizontal rotating log above a deep muddy pit. The log spins continuously beneath him while several giant padded wrecking balls swing across the path. The camera tracks him with imperfect handheld broadcast movement.
+
+5–10s — Medium Action Shot:
+The first wrecking ball swings toward him. He ducks desperately, rapidly shuffling his feet to maintain balance as the rotating log accelerates. His arms flail naturally, and muddy water splashes below where other contestants have fallen.
+
+10–15s — Close Action Shot:
+A second padded wrecking ball strikes his shoulder, sending him spinning off balance. He drops onto his knees and desperately hugs the rotating log as his body slides around its wet wooden surface. Strong motion blur and realistic momentum.
+
+15–20s — Dynamic Tracking Shot:
+He ends up hanging underneath the rotating log, gripping it with both hands while his legs kick through the air. He struggles to crawl toward the opposite platform as the log continuously rotates. His grip gradually weakens and his fingers slip.
+
+20–25s — Major Impact:
+He finally loses his grip and falls into the deep muddy pit. He hits the water with a huge, physically realistic explosion of brown mud and water. The camera reacts with chaotic handheld movement as the splash briefly fills the frame.
+
+25–30s — Comedic Ending Shot:
+He resurfaces completely covered in mud, helmet crooked and face stunned. He slowly raises one defeated fist toward the camera while the rotating log continues spinning behind him and a wrecking ball swings overhead. Maintain the authentic chaotic game-show atmosphere.
+
+Visual requirements: High-fidelity realistic live action, accurate rotating-log physics, believable human movement and impacts, realistic mud and water simulation, practical-stunt appearance, coherent character identity throughout, 1980s Japanese television broadcast grain, subtle analog noise, imperfect exposure, natural motion blur, period-accurate camera movement, no CGI-looking surfaces, no modern cameras, no futuristic elements, no text overlays, no subtitles.
+```
+
+<a id="reference-32"></a>
+### 231. 동일 인물 고정 하루 일상 매치컷 광고
+
+작성자 [@mehvishs25](https://x.com/mehvishs25) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-32#reference-32)** · [원본 게시물](https://x.com/mehvishs25/status/2087007129849012374)
+
+레퍼런스 인물의 외모를 일관되게 유지하며 기상, 출근, 카페 점심, 퇴근 후까지 매치컷으로 잇는 30초 라이프스타일.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-32#reference-32"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-32.webp" width="320" alt="동일 인물 고정 하루 일상 매치컷 광고 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Use the attached reference image as the identity reference. Preserve the girl's face, hairstyle, body proportions, age, and overall appearance with near-perfect consistency across every shot. She wears realistic outfits appropriate for each scene while remaining clearly the same person throughout. Cinematic, photorealistic, premium lifestyle commercial, 4K, natural color grading, shallow depth of field, smooth camera movement, authentic facial expressions. Every scene flows logically through seamless match cuts and continuous time progression.
+Scene 1 (0–3s): Soft golden sunrise enters a cozy bedroom. A smartphone alarm rings on the bedside table. She slowly opens her eyes, stretches naturally under the blanket, smiles sleepily, and turns off the alarm.
+Scene 2 (3–6s): She gets out of bed, opens the curtains, morning sunlight fills the room. Match cut to brushing her teeth, washing her face, then applying light skincare while looking into the mirror.
+Scene 3 (6–9s): She changes into a smart office outfit. Quick elegant cuts of buttoning her blouse, fastening a watch, putting on earrings, grabbing her handbag, and checking herself in the mirror.
+Scene 4 (9–12s): Bright modern kitchen. She prepares a healthy breakfast, pours coffee, takes a few bites while checking her phone, then picks up her bag and leaves.
+Scene 5 (12–16s): Urban commute. Walking confidently through city streets toward a modern office building. Match cut to entering the office, greeting coworkers, typing on a laptop, participating in a meeting, smiling during productive work.
+Scene 6 (16–19s): Lunch break at a stylish café with colleagues. Everyone laughs naturally while eating and chatting. Warm candid atmosphere, genuine interactions.
+Scene 7 (19–22s): Late afternoon. She packs her laptop, says goodbye to coworkers, exits the office building into warm golden-hour light.
+Scene 8 (22–26s): Evening rooftop café with close friends. They enjoy drinks, laugh together, take a quick selfie, city lights gradually illuminate behind them as blue hour begins.
+Scene 9 (26–30s): Night. She returns home, gently places her keys on the table, changes into comfortable loungewear, sits by the bedroom window with a warm cup of tea while soft ambient lights glow. She exhales with a relaxed smile, curls up on the bed with a book, then turns off the bedside lamp. Fade to black.
+Style & Camera:
+Ultra-photorealistic cinematic lifestyle film.
+Natural, believable acting with subtle expressions.
+Smooth gimbal movement, gentle push-ins, tracking shots, and seamless match cuts.
+Soft morning light → bright daytime → golden hour → blue hour → warm cozy night, creating a natural day-to-night progression.
+Consistent facial identity and outfit continuity within each scene.
+Realistic environments, premium production quality, no jump cuts, no teleportation, no duplicated people, no distorted hands, no warped objects, no identity drift, no text, no logos, no watermarks.
+Emotional tone: calm, productive, joyful, and satisfying, a complete day in the life told through elegant visual storytelling.
+```
+
+<a id="reference-33"></a>
+### 232. 콰이어트 럭셔리 골드 사각 시계 캠페인
+
+작성자 [@codewithhajra](https://x.com/codewithhajra) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-33#reference-33)** · [원본 게시물](https://x.com/codewithhajra/status/2089547819103273211)
+
+레퍼런스 시계의 로마 숫자 다이얼과 골드 브레이슬릿 디테일을 살려 대리석·새틴 컷과 무표정 워킹으로 엮은 15초 광고.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-33#reference-33"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-33.webp" width="320" alt="콰이어트 럭셔리 골드 사각 시계 캠페인 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create an ultra-luxurious cinematic fashion campaign featuring the exact gold rectangular Fossil watch from the reference image. Preserve the watch’s exact case shape, gold bracelet, white dial, Roman numerals, hands, date window, logo, proportions, and fine details.
+
+1. Hero Still Life — Quiet Luxury
+The gold watch standing elegantly beside a sculptural cream ceramic cup on polished black marble. Surround it with subtle gold jewelry and luxury accessories. Warm champagne lighting, deep espresso shadows, soft reflections, cinematic bokeh, immaculate product styling.
+
+2. Extreme Macro — Craftsmanship
+An ultra-close macro shot of the watch face. Capture every detail of the Roman numerals, delicate hands, date window, polished gold case, crown, and bracelet links. Dramatic golden highlights and deep shadows, razor-sharp craftsmanship, luxurious shallow depth of field.
+
+3. Satin & Gold — Editorial Product Shot
+The watch resting across rich dark chocolate/champagne satin with elegant folds. Add a subtle glossy reflection underneath. Use a single dramatic spotlight with warm golden rim lighting, creating an expensive jewelry-advertisement atmosphere.
+
+4. Woman Walking — Faceless Luxury Lifestyle
+A sophisticated woman walking through an upscale architectural setting, photographed from slightly below and cropped from the neck down so her face is completely outside the frame. She wears an impeccably tailored black blazer and elegant trousers. Her arm naturally swings while walking, making the gold watch clearly visible on her wrist. Capture subtle motion in the fabric and hair without revealing her face. Cinematic low-angle photography, polished marble floor, warm architectural lighting, luxury hotel atmosphere.
+
+5. Sculptural Watch Display — Art Direction
+Place the watch against a dramatic natural stone sculpture on glossy black marble. Surround the scene with controlled pools of warm light and subtle reflections. Deep black background, sophisticated shadows, premium jewelry campaign styling, museum-like presentation.
+
+6. Wrist Fashion Close-Up — Quiet Luxury
+Close-up of a woman’s hand and wrist wearing the watch while she holds the edge of flowing chocolate-brown satin fabric. Minimal layered gold rings complement the watch. Elegant hand pose, realistic skin texture, soft directional lighting, rich brown and champagne-gold tones, luxurious editorial composition.
+
+Visual Direction:
+Ultra-realistic luxury advertising photography, cinematic fashion campaign, quiet luxury, old-money elegance, premium jewelry aesthetic, deep espresso and champagne-gold color palette, polished marble, silk and satin textures, dramatic studio lighting, soft golden glow, controlled reflections, realistic metal, natural skin texture, sophisticated styling, shallow depth of field, high contrast, impeccable composition, photorealistic 8K detail.
+
+Critical product consistency:
+The watch must remain identical to the reference in every frame. Do not redesign or alter the dial, logo, Roman numerals, date window, case proportions, bracelet structure, gold finish, or overall shape. No additional watch designs. No visible face in the walking shot. No text, captions, or watermarks.
+```
+
+<a id="reference-34"></a>
+### 233. 기원전 2500년 이집트 서기관 마감 대참사 코미디
+
+작성자 [@restofart](https://x.com/restofart) · 154초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-34#reference-34)** · [원본 게시물](https://x.com/restofart/status/2088415143663218756)
+
+여섯 개의 뼈다귀 마감 카운트다운 아래, 텅 빈 파피루스 위에 고양이가 잠들어 버린 고대 이집트 서기관의 무언 코미디 오프닝.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-34#reference-34"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-34.webp" width="560" alt="기원전 2500년 이집트 서기관 마감 대참사 코미디 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+REFERENCE-FIRST SHOT CONTRACT. A 6-second clip in multimodal reference mode. A scribal chamber at dawn inside the Giza construction complex. First frame snaps to an extreme close-up of a limestone deadline shelf: one long freshly painted red vertical line drops like an alarm bar, and beneath it a shallow stone shelf holds exactly six pale bones in a clean countdown row, each casting a hard charcoal shadow. The framing widens to reveal Henu at his low stone desk, hunched over a single clean papyrus with exhausted dread, glancing from the shelf to his empty page. A spotted Egyptian mau is curled asleep across the papyrus, blocking the work surface. Through the far colonnade an unfinished pyramid wrapped in wooden scaffolds fills the horizon. Dawn light from the right, cool in the shade, pale gold on the floor. Limestone beige, dusty ocher, faded linen, charcoal shadow, and the isolated red deadline line dominate.
+```
+
+<a id="reference-35"></a>
+### 234. 1998년 하이틴 VHS 4개 장소 캠코더 몽타주
+
+작성자 [@viperstudios4](https://x.com/viperstudios4) · 20초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-35#reference-35)** · [원본 게시물](https://x.com/viperstudios4/status/2089496531845980272)
+
+레퍼런스 여고생 킴이 교실, 사물함 복도 힙합 댄스, 급식실, 교정을 누비는 모습을 1998년 VHS 홈비디오로 담은 20초 영상.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-35#reference-35"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-35.webp" width="560" alt="1998년 하이틴 VHS 4개 장소 캠코더 몽타주 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+[Generation goal] Reference-to-video. One continuous 20-second handheld camcorder montage following a High school student named Kim through four locations, shot to look like 1998 consumer VHS home video.
+
+[Reference roles]
+@Image 1 defines Kim: East Asian woman, late teens, black shoulder-length waves, open red and white plaid flannel over a white ribbed tank, light-wash straight-leg jeans, white chunky sneakers, thin gold chain. Use her face, hair and wardrobe only. Do not inherit the gray studio backdrop, the four-panel layout, the corner inset, or the neutral expression.
+
+[Stage 1 — approximately 0-5s] The operator walks through a doorway into a school class room of seated students. Kim sits turned sideways in her chair mid-conversation with one classmate. She catches the lens, breaks off the sentence, opens into a wide open-mouth smile and waves with her whole hand. No backpack anywhere on her. End state: Kim still waving, the classmate turning toward the camera.
+
+[Stage 2 — approximately 5-10s] High school corridor. Lockers line both sides. Kim steps into the middle of the hall and drops into a four-count hip hop step: shoulder rolls, a quick two-step, one spin. She loses the beat coming out of the spin, laughs at herself, and keeps going anyway. Two students edge past along the wall. End state: Kim doubled over, hands on her knees, laughing.
+
+[Stage 3 — approximately 10-15s] School cafeteria. Kim at a long table with three friends, tray in front of her, black backpack on the floor beside her chair. She says something, the table laughs, she points at one friend. End state: Kim leaning back in her chair, grinning.
+
+[Stage 4 — approximately 15-20s] Outside, brick building of the high school behind her. Kim works a piece of gum and blows a pink bubble that grows past her chin. At 18s a friend's finger enters from frame left and pops it. Gum flattens across her lips, cheek and nose. Half a beat of stillness, then both fold into laughing. End state: Kim peeling gum off her cheek, still laughing.
+
+[Camera] Handheld throughout, operator walking, eye level to chest height. Each location change is a hard in-camera cut with one frame of motion blur and a tape glitch.
+
+[Visual style] 1998 consumer camcorder recorded to VHS. Soft focus, visible horizontal field lines, chroma bleed and smear on the red plaid, white dropout streaks, windows blown out by auto-exposure, heavy gain grain indoors, cool fluorescent inside and warm daylight outside.
+
+[Audio] (thin hip hop track from a boombox down the corridor, stage 2 only) <room chatter, footsteps on tile, tray clatter, wind on the mic outside> American English, casual and unrehearsed, spoken by Kim in stage 1: {Are you recording? Oh my god.} Camcorder mic character: mono, thin, slightly clipped.
+
+[Maintain consistency] One Kim throughout, same face, hair and outfit in all four locations. No backpack on her body in any stage; it appears only on the dining hall floor in stage 3. Gum appears only in stage 4. Flannel stays open. No wardrobe change, no on-screen text, no subtitles, no logos, no smartphones, no clean digital video look.
 ```
 
 [← README로 돌아가기](../README_ko.md)

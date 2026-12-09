@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.5 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](README_ja.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 はじめに
 
-**Seedance 2.5 のプロンプト集。コピーして使える動画プロンプト178件を、生成した動画付きで掲載。ワンカットのカメラワークから参照画像を使う場面まで、どれも APIKO で実行できます。**
+**Seedance 2.5 のプロンプト集。コピーして使える動画プロンプト234件を、生成した動画付きで掲載。ワンカットのカメラワークから参照画像を使う場面まで、どれも APIKO で実行できます。**
 
 Seedance 2.5 のプロンプトと、それで生成した動画を並べています。コピーするか、テキスト入力済みのモデルページに送って使えます。 すべての生成動画は GitHub ページ上でそのまま再生できます。
 
@@ -84,14 +84,14 @@ done
 ## 📑 目次
 
 - [⭐ おすすめ](#featured) (6)
-- [🎬 シネマティック](prompts/cinematic_ja.md) (40) — レンズと光、そしてありえない出来事1つで見せる、アイデア1本勝負の映像です。
+- [🎬 シネマティック](prompts/cinematic_ja.md) (42) — レンズと光、そしてありえない出来事1つで見せる、アイデア1本勝負の映像です。
 - [📹 ドキュメンタリー・vlog](prompts/documentary_ja.md) (18) — 手持ちカメラ、スマホ、ビデオカメラの質感で、実際に撮った映像に見えるものです。
-- [🥊 アクション](prompts/action_ja.md) (17) — 格闘、決闘、追跡をビート単位で組み立てた場面です。
-- [🧸 アニメ](prompts/animation_ja.md) (25) — フラットな 2D からファミリー映画風まで、アニメ、手描き、3D カートゥーンのルックです。
-- [💬 会話](prompts/dialogue_ja.md) (15) — 声、訛り、言語を指定した、人物が話す場面です。
-- [👟 商品・ファッション](prompts/product_ja.md) (21) — CM、ビューティー映像、ビートに合わせた衣装チェンジです。
-- [⏱️ 長尺](prompts/long-form_ja.md) (17) — タイムコードや一続きのショットでまとめた、30秒以上のクリップです。
-- [🖼️ 参照画像](prompts/reference_ja.md) (25) — アップロードした画像をキャラクターに結び付け、各画像から何を取り込むかを指定するプロンプトです。
+- [🥊 アクション](prompts/action_ja.md) (20) — 格闘、決闘、追跡をビート単位で組み立てた場面です。
+- [🧸 アニメ](prompts/animation_ja.md) (38) — フラットな 2D からファミリー映画風まで、アニメ、手描き、3D カートゥーンのルックです。
+- [💬 会話](prompts/dialogue_ja.md) (23) — 声、訛り、言語を指定した、人物が話す場面です。
+- [👟 商品・ファッション](prompts/product_ja.md) (41) — CM、ビューティー映像、ビートに合わせた衣装チェンジです。
+- [⏱️ 長尺](prompts/long-form_ja.md) (18) — タイムコードや一続きのショットでまとめた、30秒以上のクリップです。
+- [🖼️ 参照画像](prompts/reference_ja.md) (34) — アップロードした画像をキャラクターに結び付け、各画像から何を取り込むかを指定するプロンプトです。
 - [❓ よくある質問](#faq)
 - [🔗 関連リンク](#related)
 
@@ -99,7 +99,7 @@ done
 ## ⭐ おすすめ
 
 <a id="long-form-01"></a>
-### 137. ロンドンのテクノクラブで30秒、カットなし
+### 183. ロンドンのテクノクラブで30秒、カットなし
 
 作成者 [@JMSvid](https://x.com/JMSvid) · 30 秒 · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-01#long-form-01)** · [元の投稿](https://x.com/JMSvid/status/2083210992343756893)
 
@@ -189,7 +189,7 @@ Maintain one continuous uninterrupted shot, seamless transitions, consistent cha
 ```
 
 <a id="animation-02"></a>
-### 77. カットごとにレンズを変えるアニメ映画風
+### 82. カットごとにレンズを変えるアニメ映画風
 
 作成者 [@studio_oneroom](https://x.com/studio_oneroom) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [元の投稿](https://x.com/studio_oneroom/status/2083544722996686991)
 
@@ -431,7 +431,7 @@ capcutcpp & capcutseedance25
 ```
 
 <a id="documentary-01"></a>
-### 41. 手持ち DV の朝の犬散歩 vlog
+### 43. 手持ち DV の朝の犬散歩 vlog
 
 作成者 [@maxxmalist](https://x.com/maxxmalist) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [元の投稿](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -485,14 +485,14 @@ She smiles into the lens.
 She gives a small wave and ends the recording.
 ```
 
-- **[🎬 「シネマティック」の全 40 件を見る](prompts/cinematic_ja.md)**
+- **[🎬 「シネマティック」の全 42 件を見る](prompts/cinematic_ja.md)**
 - **[📹 「ドキュメンタリー・vlog」の全 18 件を見る](prompts/documentary_ja.md)**
-- **[🥊 「アクション」の全 17 件を見る](prompts/action_ja.md)**
-- **[🧸 「アニメ」の全 25 件を見る](prompts/animation_ja.md)**
-- **[💬 「会話」の全 15 件を見る](prompts/dialogue_ja.md)**
-- **[👟 「商品・ファッション」の全 21 件を見る](prompts/product_ja.md)**
-- **[⏱️ 「長尺」の全 17 件を見る](prompts/long-form_ja.md)**
-- **[🖼️ 「参照画像」の全 25 件を見る](prompts/reference_ja.md)**
+- **[🥊 「アクション」の全 20 件を見る](prompts/action_ja.md)**
+- **[🧸 「アニメ」の全 38 件を見る](prompts/animation_ja.md)**
+- **[💬 「会話」の全 23 件を見る](prompts/dialogue_ja.md)**
+- **[👟 「商品・ファッション」の全 41 件を見る](prompts/product_ja.md)**
+- **[⏱️ 「長尺」の全 18 件を見る](prompts/long-form_ja.md)**
+- **[🖼️ 「参照画像」の全 34 件を見る](prompts/reference_ja.md)**
 
 <a id="faq"></a>
 ## ❓ よくある質問

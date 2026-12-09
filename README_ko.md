@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 소개
 
-**Seedance 2.5 프롬프트 178개와 결과 영상. 원테이크·카메라 워크·참조 이미지 예시를 복사해 APIKO에서 실행하세요.**
+**Seedance 2.5 프롬프트 234개와 결과 영상. 원테이크·카메라 워크·참조 이미지 예시를 복사해 APIKO에서 실행하세요.**
 
 Seedance 2.5 프롬프트를 복사하고, 만들어진 영상을 확인한 뒤, 텍스트가 채워진 모델 페이지로 바로 보내세요. 결과 영상은 모두 GitHub에서 바로 재생됩니다.
 
@@ -84,14 +84,14 @@ done
 ## 📑 목차
 
 - [⭐ 추천](#featured) (6)
-- [🎬 시네마틱](prompts/cinematic_ko.md) (40) — 렌즈와 빛, 불가능한 사건 하나로 완성하는 단일 아이디어 영상.
+- [🎬 시네마틱](prompts/cinematic_ko.md) (42) — 렌즈와 빛, 불가능한 사건 하나로 완성하는 단일 아이디어 영상.
 - [📹 다큐·브이로그](prompts/documentary_ko.md) (18) — 핸드헬드, 휴대폰, 캠코더 질감으로 실제 촬영분처럼 보이는 영상.
-- [🥊 액션](prompts/action_ko.md) (17) — 싸움, 대결, 추격을 비트 단위로 설계한 장면.
-- [🧸 애니메이션](prompts/animation_ko.md) (25) — 플랫 2D부터 패밀리 애니 스타일까지, 애니메·손그림·3D 카툰 룩.
-- [💬 대사](prompts/dialogue_ko.md) (15) — 인물이 말하는 장면으로, 목소리·억양·언어를 지정한 예시.
-- [👟 제품·패션](prompts/product_ko.md) (21) — 광고 영상, 뷰티 필름, 비트에 맞춘 의상 체인지.
-- [⏱️ 장편 클립](prompts/long-form_ko.md) (17) — 30초 이상 길이를 타임코드나 연속 샷 하나로 이어 가는 프롬프트.
-- [🖼️ 참조 이미지](prompts/reference_ko.md) (25) — 업로드한 이미지를 캐릭터에 연결하고 이미지마다 무엇을 가져올지 적는 프롬프트.
+- [🥊 액션](prompts/action_ko.md) (20) — 싸움, 대결, 추격을 비트 단위로 설계한 장면.
+- [🧸 애니메이션](prompts/animation_ko.md) (38) — 플랫 2D부터 패밀리 애니 스타일까지, 애니메·손그림·3D 카툰 룩.
+- [💬 대사](prompts/dialogue_ko.md) (23) — 인물이 말하는 장면으로, 목소리·억양·언어를 지정한 예시.
+- [👟 제품·패션](prompts/product_ko.md) (41) — 광고 영상, 뷰티 필름, 비트에 맞춘 의상 체인지.
+- [⏱️ 장편 클립](prompts/long-form_ko.md) (18) — 30초 이상 길이를 타임코드나 연속 샷 하나로 이어 가는 프롬프트.
+- [🖼️ 참조 이미지](prompts/reference_ko.md) (34) — 업로드한 이미지를 캐릭터에 연결하고 이미지마다 무엇을 가져올지 적는 프롬프트.
 - [❓ 자주 묻는 질문](#faq)
 - [🔗 관련 링크](#related)
 
@@ -99,7 +99,7 @@ done
 ## ⭐ 추천
 
 <a id="long-form-01"></a>
-### 137. 런던 테크노 클럽 30초 무컷
+### 183. 런던 테크노 클럽 30초 무컷
 
 작성자 [@JMSvid](https://x.com/JMSvid) · 30초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-01#long-form-01)** · [원본 게시물](https://x.com/JMSvid/status/2083210992343756893)
 
@@ -189,7 +189,7 @@ Maintain one continuous uninterrupted shot, seamless transitions, consistent cha
 ```
 
 <a id="animation-02"></a>
-### 77. 컷마다 렌즈가 바뀌는 애니 영화 룩
+### 82. 컷마다 렌즈가 바뀌는 애니 영화 룩
 
 작성자 [@studio_oneroom](https://x.com/studio_oneroom) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [원본 게시물](https://x.com/studio_oneroom/status/2083544722996686991)
 
@@ -431,7 +431,7 @@ capcutcpp & capcutseedance25
 ```
 
 <a id="documentary-01"></a>
-### 41. 핸드헬드 DV 새벽 강아지 산책 브이로그
+### 43. 핸드헬드 DV 새벽 강아지 산책 브이로그
 
 작성자 [@maxxmalist](https://x.com/maxxmalist) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [원본 게시물](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -485,14 +485,14 @@ She smiles into the lens.
 She gives a small wave and ends the recording.
 ```
 
-- **[🎬 시네마틱 전체 40개 보기](prompts/cinematic_ko.md)**
+- **[🎬 시네마틱 전체 42개 보기](prompts/cinematic_ko.md)**
 - **[📹 다큐·브이로그 전체 18개 보기](prompts/documentary_ko.md)**
-- **[🥊 액션 전체 17개 보기](prompts/action_ko.md)**
-- **[🧸 애니메이션 전체 25개 보기](prompts/animation_ko.md)**
-- **[💬 대사 전체 15개 보기](prompts/dialogue_ko.md)**
-- **[👟 제품·패션 전체 21개 보기](prompts/product_ko.md)**
-- **[⏱️ 장편 클립 전체 17개 보기](prompts/long-form_ko.md)**
-- **[🖼️ 참조 이미지 전체 25개 보기](prompts/reference_ko.md)**
+- **[🥊 액션 전체 20개 보기](prompts/action_ko.md)**
+- **[🧸 애니메이션 전체 38개 보기](prompts/animation_ko.md)**
+- **[💬 대사 전체 23개 보기](prompts/dialogue_ko.md)**
+- **[👟 제품·패션 전체 41개 보기](prompts/product_ko.md)**
+- **[⏱️ 장편 클립 전체 18개 보기](prompts/long-form_ko.md)**
+- **[🖼️ 참조 이미지 전체 34개 보기](prompts/reference_ko.md)**
 
 <a id="faq"></a>
 ## ❓ 자주 묻는 질문

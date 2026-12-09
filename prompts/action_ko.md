@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-178_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🥊 액션 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 17개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 20개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 싸움, 대결, 추격을 비트 단위로 설계한 장면.
 
@@ -38,9 +38,12 @@
 - [매달린 구리 냄비 사이에서 벌이는 10초 주방 격투](#action-15)
 - [도로변 산불 현장에 먼저 도착한 순찰 경찰의 대피 유도](#action-16)
 - [지하 주차장 초광각 매크로 FPV 고양이 추격전](#action-17)
+- [설산 유적 거대 흰 독수리의 공중 구출](#action-18)
+- [폭풍 해변 고무 비행기 좀비 절벽 탈출](#action-19)
+- [1950년대 전후 히로시마·나가사키 1:1 흑백 다큐](#action-20)
 
 <a id="action-01"></a>
-### 59. 침수된 지하철 정비홀의 30초 근접전
+### 61. 침수된 지하철 정비홀의 30초 근접전
 
 작성자 [@lansenai](https://x.com/lansenai) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-01#action-01)** · [원본 게시물](https://x.com/lansenai/status/2083521805176988016)
 
@@ -145,7 +148,7 @@ https://github.com/user-attachments/assets/b677d7cf-1794-4a2c-95d7-75843c8a8533
 ```
 
 <a id="action-02"></a>
-### 60. 고풍 객잔 무협 액션 코미디
+### 62. 고풍 객잔 무협 액션 코미디
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-02#action-02)** · [원본 게시물](https://x.com/johnagi168/status/2083430135152209926)
 
@@ -193,7 +196,7 @@ A和B保持着帅气的接杀姿势僵在原地，剑和筷子还举着，齐刷
 ```
 
 <a id="action-03"></a>
-### 61. 호뢰관 대결, 인물은 참조 이미지에서
+### 63. 호뢰관 대결, 인물은 참조 이미지에서
 
 작성자 [@tanabe_fragm](https://x.com/tanabe_fragm) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-03#action-03)** · [원본 게시물](https://x.com/tanabe_fragm/status/2083350000743203080)
 
@@ -216,7 +219,7 @@ Image 3
 ```
 
 <a id="action-04"></a>
-### 62. 경기장 대결, 초 단위 비트별 작성
+### 64. 경기장 대결, 초 단위 비트별 작성
 
 작성자 [@WolfRiccardo](https://x.com/WolfRiccardo) · 15초 · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-04#action-04)** · [원본 게시물](https://x.com/wolfriccardo/status/2083340298944712973)
 
@@ -240,7 +243,7 @@ Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.
 ```
 
 <a id="action-05"></a>
-### 63. 일본 예능식 낙수 챌린지
+### 65. 일본 예능식 낙수 챌린지
 
 작성자 [@NexlowX](https://x.com/NexlowX) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-05#action-05)** · [원본 게시물](https://x.com/nexlowx/status/2083281796351881692)
 
@@ -277,7 +280,7 @@ Prompt 👇
 ```
 
 <a id="action-06"></a>
-### 64. 폭풍우 밤, 물에 잠기는 식물 타워 등반
+### 66. 폭풍우 밤, 물에 잠기는 식물 타워 등반
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-06#action-06)** · [원본 게시물](https://x.com/bmx_ai13/status/2083276955634589734)
 
@@ -292,7 +295,7 @@ Scene and Mood: A lone figure climbs upward through a flooding vertical botanica
 ```
 
 <a id="action-07"></a>
-### 65. 빗속 폐사원의 3분 무협 검극
+### 67. 빗속 폐사원의 3분 무협 검극
 
 작성자 [@baqiceloudezhu](https://x.com/baqiceloudezhu) · 180초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-07#action-07)** · [원본 게시물](https://x.com/baqiceloudezhu/status/2083105322919731519)
 
@@ -339,7 +342,7 @@ https://github.com/user-attachments/assets/988d611b-8739-49bd-93ef-a6feab052e89
 ```
 
 <a id="action-08"></a>
-### 66. 끊김 없는 30초 액션 원테이크
+### 68. 끊김 없는 30초 액션 원테이크
 
 작성자 [@tanabe_fragm](https://x.com/tanabe_fragm) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-08#action-08)** · [원본 게시물](https://x.com/tanabe_fragm/status/2083098671609241666)
 
@@ -472,7 +475,7 @@ Photorealistic live action, IMAX cinematic realism, ultra-detailed environments,
 ```
 
 <a id="action-09"></a>
-### 67. 장편 영화 규모의 공중 액션
+### 69. 장편 영화 규모의 공중 액션
 
 작성자 [@Artedeingenio](https://x.com/Artedeingenio) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-09#action-09)** · [원본 게시물](https://x.com/artedeingenio/status/2083573043322814869)
 
@@ -537,7 +540,7 @@ Sound design: soaring cinematic orchestra, thunderous percussion, deep brass, ro
 ```
 
 <a id="action-10"></a>
-### 68. 1차대전 공중전, 샷마다 카메라 지정
+### 70. 1차대전 공중전, 샷마다 카메라 지정
 
 작성자 [@df_reno](https://x.com/df_reno) · 29초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-10#action-10)** · [원본 게시물](https://x.com/df_reno/status/2083482898129449091)
 
@@ -586,7 +589,7 @@ https://github.com/user-attachments/assets/cca208f7-3424-442d-a870-bf1184ebf001
 ```
 
 <a id="action-11"></a>
-### 69. 로우앵글로 맞붙는 두 무술가
+### 71. 로우앵글로 맞붙는 두 무술가
 
 작성자 [@renataro9](https://x.com/renataro9) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-11#action-11)** · [원본 게시물](https://x.com/renataro9/status/2083455580690378792)
 
@@ -639,7 +642,7 @@ Maintain consistent faces, bodies and clothing throughout. Exactly two fighters,
 ```
 
 <a id="action-12"></a>
-### 70. 현대무용과 영체 검투의 결합
+### 72. 현대무용과 영체 검투의 결합
 
 작성자 [@aimikoda](https://x.com/aimikoda) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-12#action-12)** · [원본 게시물](https://x.com/aimikoda/status/2083371107755692388)
 
@@ -656,7 +659,7 @@ The performance begins mid-attack as a shadow wolf leaps through the smoke and t
 ```
 
 <a id="action-13"></a>
-### 71. 용암 나무 수호자를 소환하는 다크 판타지 혈투
+### 73. 용암 나무 수호자를 소환하는 다크 판타지 혈투
 
 작성자 [@itsSaira_1](https://x.com/itsSaira_1) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-13#action-13)** · [원본 게시물](https://x.com/itsSaira_1/status/2107685928647160275)
 
@@ -673,7 +676,7 @@ Cinematic dark fantasy battle, 16:9, photoreal, shallow depth of field, anamorph
 ```
 
 <a id="action-14"></a>
-### 72. 황혼의 주택가 감염 사태와 주민 반격 30초
+### 74. 황혼의 주택가 감염 사태와 주민 반격 30초
 
 작성자 [@auqibhabib](https://x.com/auqibhabib) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-14#action-14)** · [원본 게시물](https://x.com/auqibhabib/status/2107346452494381298)
 
@@ -744,7 +747,7 @@ Made with seedance 2.5 on @SocialSight
 ```
 
 <a id="action-15"></a>
-### 73. 매달린 구리 냄비 사이에서 벌이는 10초 주방 격투
+### 75. 매달린 구리 냄비 사이에서 벌이는 10초 주방 격투
 
 작성자 [@Alina_with_Ai](https://x.com/Alina_with_Ai) · 10초 · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-15#action-15)** · [원본 게시물](https://x.com/Alina_with_Ai/status/2113816556140675163)
 
@@ -778,7 +781,7 @@ Sound: impact thuds, fabric whooshes, shoes squeaking on tile, clattering pots a
 ```
 
 <a id="action-16"></a>
-### 74. 도로변 산불 현장에 먼저 도착한 순찰 경찰의 대피 유도
+### 76. 도로변 산불 현장에 먼저 도착한 순찰 경찰의 대피 유도
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-16#action-16)** · [원본 게시물](https://x.com/Strength04_X/status/2084820946595229811)
 
@@ -796,7 +799,7 @@ RESPONDING OFFICER: Male, late 30s. Standard patrol uniform. Chest-mounted
 ```
 
 <a id="action-17"></a>
-### 75. 지하 주차장 초광각 매크로 FPV 고양이 추격전
+### 77. 지하 주차장 초광각 매크로 FPV 고양이 추격전
 
 작성자 [@yesand_ai](https://x.com/yesand_ai) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-17#action-17)** · [원본 게시물](https://x.com/yesand_ai/status/2084129984202096937)
 
@@ -812,6 +815,205 @@ Seedance 2.5 vs MiniMax H3
 Prompt #5: Cat FPV Chase in Underground Garage 🐈
 
 Ultra-wide-angle macro FPV body-hugging tracking shot chasing a cat. The subject is never shown fully, only fragmented close-ups pass the lens: the tip of an ear, whiskers, the edge of a paw, fur on
+```
+
+<a id="action-18"></a>
+### 78. 설산 유적 거대 흰 독수리의 공중 구출
+
+작성자 [@laviniavelle](https://x.com/laviniavelle) · 28초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-18#action-18)** · [원본 게시물](https://x.com/laviniavelle/status/2126537953014886782)
+
+눈 덮인 사슬 유적 위에서 검은 독수리를 물리친 거대 흰 독수리가 여전사를 태우고 날아오르는 28초 3D 판타지.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-18#action-18"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-18.webp" width="560" alt="설산 유적 거대 흰 독수리의 공중 구출 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+High budget 3D CGI fantasy action sequence in a vast snowy mountain valley surrounded by jagged snow capped peaks, drifting snowfall, and ruined stone pillars anchored to the frozen ground by heavy iron chains under a moody overcast sky with cold slate-blue and white lighting The sequence opens with a giant black eagle with speckled dark plumage and a sharp hooked beak soaring over the chained stone ruins as a hooded female warrior in dark armor and a flowing red and black cloak looks up in shock The giant black eagle swoops down, grabs the warrior in its talons, and slams her hard onto the snow covered ground kicking up plumes of snow as she struggles on her back while the massive bird screeches and looms over her with wide wings. Suddenly, a giant white eagle with snow-white feathers and piercing eyes dives down and drives the black eagle back, triggering a fierce mid-air aerial battle between the black eagle and the white eagle above the snowy valley and chained pillars with dark feathers scattering through the air as they clash with beaks and talons After the black eagle retreats, the giant white eagle lands in a burst of snow before the warrior; she rises, mounts onto the white eagle's back, and the white eagle leaps into flight, carrying her high over the frozen landscape, snow-covered mountains and chained stone towers toward the distant horizon. Dynamic camera movement sweeping aerial tracking shots, dramatic low-angle action shots cinematic motion blur realistic snow spray and feather physics epic fantasy tone.
+```
+
+<a id="action-19"></a>
+### 79. 폭풍 해변 고무 비행기 좀비 절벽 탈출
+
+작성자 [@YourAlphaMom](https://x.com/YourAlphaMom) · 31초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-19#action-19)** · [원본 게시물](https://x.com/YourAlphaMom/status/2097754490652754080)
+
+어두운 폭풍 해변에서 여주인공이 고무 비행기에 바람을 넣고 밧줄을 끊어 임산부·할머니·반려견과 좀비 떼를 피해 탈출하는 31초 액션.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-19#action-19"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-19.webp" width="560" alt="폭풍 해변 고무 비행기 좀비 절벽 탈출 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+⬇️
+
+Create a 30-second cinematic realistic action video with serious dramatic tone, not comedy.
+
+Core visual tone
+
+A stormy beach at late evening before nightfall.
+It is dark and cloudy, with rain and thunder in the distance, but the scene must still be clearly visible.
+Do not make it night.
+Faces, characters, and action must remain readable the whole time.
+The style is intense, emotional, realistic, and cinematic.
+
+Main characters
+
+Main heroine: a very attractive athletic adult woman in her 20s, wearing an outfit clearly inspired by classic Tomb Raider adventurer clothing: fitted dark tank top, short shorts, belt, boots, practical adventure look, wet from rain, strong and heroic.
+
+Pregnant woman: visibly pregnant, adult, scared but mobile.
+
+Grandmother: elderly woman, frightened and slower.
+
+Dog: medium-sized loyal dog.
+
+Zombies: a large aggressive crowd appears later, not at the beginning.
+
+VERY IMPORTANT STORY RULES
+
+Do NOT show any zombies in the first shot.
+
+The first shot must clearly show all four main characters: the heroine, the pregnant woman, the grandmother, and the dog.
+
+Also show the large inflatable flying rubber airplane they are trying to escape in.
+
+The plane should be large enough to carry the pregnant woman, grandmother, and dog.
+
+The heroine must use a pump and inflate the aircraft urgently.
+
+The tether rope must be cut manually with a knife in a visible, believable way.
+
+The cliff at the end must be a huge steep coastal cliff, not a small rock.
+
+Structure / timing
+
+0:00–0:05
+
+Wide cinematic establishing shot on the rainy beach.
+Show the heroine pumping air rapidly into a large inflatable flying rubber airplane, while the pregnant woman, grandmother, and dog stand nearby, waiting in panic.
+No zombies are visible yet.
+The sky is stormy, wind blows, rain falls, waves crash.
+The heroine is urgent and focused.
+
+Use dynamic cuts:
+
+wide shot showing all characters and the inflatable aircraft
+
+medium shot of the heroine pumping quickly
+
+close-up of the pregnant woman and grandmother looking worried
+
+quick shot of the dog
+
+close-up of the inflatable plane expanding and becoming ready
+
+0:05–0:10
+
+The inflatable aircraft is now fully inflated and ready.
+The heroine urgently shouts: “Hurry! Get inside, now!”
+The pregnant woman, grandmother, and dog quickly climb into the inflatable flying plane.
+The heroine helps them in.
+The pregnant woman asks: “What about you?”
+The heroine replies: “I’ll hold them off. Go!”
+She closes the inflatable door firmly.
+
+0:10–0:16
+
+Now, for the first time, a large horde of zombies appears in the distance and runs toward the plane across the beach.
+The heroine grabs a thick tether rope that is holding the inflatable plane down.
+She pulls out a knife and visibly cuts through the rope by force.
+
+Show the effort clearly:
+
+she grabs the rope tightly
+
+she hacks / saws through it with the knife
+
+rope fibers tear gradually
+
+the rope finally snaps
+
+the plane jerks upward and starts lifting into the air
+
+This must feel physical and urgent, not magical or automatic.
+
+0:16–0:23
+
+As soon as the rope snaps, the inflatable plane rises into the stormy sky carrying the pregnant woman, grandmother, and dog safely away.
+The heroine turns and runs fast along the beach toward a massive steep coastal cliff.
+Zombies chase her closely.
+She begins climbing the wet rock face in a desperate, athletic way.
+It should feel like a real vertical scramble up a large cliff.
+
+0:23–0:28
+
+The zombies reach her as she climbs, but she gets high enough and kicks several zombies off the cliff with her legs, sending them falling back down.
+This moment should be intense and triumphant.
+The cliff must feel tall and dangerous.
+
+0:28–0:30
+
+At the top or near the top of the cliff, the heroine turns and looks out.
+She sees the inflatable plane flying away safely in the stormy sky.
+She smiles with relief, emotional and proud that she saved them.
+
+End on a strong cinematic final shot.
+
+Style / camera guidance
+
+realistic cinematic action
+
+serious tone
+
+dramatic weather
+
+readable lighting
+
+no comedy
+
+fast pacing
+
+frequent cuts
+
+strong visual storytelling
+
+no confusing extra side actions
+
+no extra characters beyond those described
+
+no zombies in the opening shot
+
+keep continuity clear and logical
+
+Negative instructions
+
+Do not make it night
+
+Do not hide the other characters in the first shot
+
+Do not show zombies in the first shot
+
+Do not make the rope snap by itself
+
+Do not make the cliff small
+
+Do not turn this into parody or slapstick
+
+Do not lose visibility because of darkness
+```
+
+<a id="action-20"></a>
+### 80. 1950년대 전후 히로시마·나가사키 1:1 흑백 다큐
+
+작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-20#action-20)** · [원본 게시물](https://x.com/bmx_ai13/status/2088069845980151897)
+
+1950년대 일본 기자의 시선으로 히로시마와 나가사키의 전후 유적을 조용히 걸으며 차분한 일본어 내레이션을 얹은 30초 흑백 다큐.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-20#action-20"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-20.webp" width="560" alt="1950년대 전후 히로시마·나가사키 1:1 흑백 다큐 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a 30 second photorealistic documentary style video in 1:1 aspect ratio, from a Japanese point of view, set in the early 1950s in Japan. The video should feel like authentic postwar Japanese documentary footage, as if filmed by a local reporter visiting Hiroshima and Nagasaki several years after the atomic bombings. Use black and white or slightly faded monochrome tones, soft contrast, visible film grain, light dust, minor scratches, subtle flicker, gentle handheld camera shake and realistic 1950s lens softness. No modern objects, no modern buildings, no text and no logos. The concept is a quiet spot review documentary. A Japanese male reporter in his late 30s walks through the preserved bombing areas, ruins, memorial remains and surrounding streets. He wears simple 1950s Japanese clothing, a dark jacket, plain trousers and worn leather shoes. His face should look serious, thoughtful and respectful. He speaks directly to camera in a calm documentary tone, as if showing the audience what remains of the bombing sites. The first part takes place in Hiroshima. Show broken walls, damaged foundations, memorial remains, open land, modest postwar reconstruction, bicycles, a few pedestrians and sparse trees. The reporter slowly walks through the site, looking around carefully. He gestures toward the remains and speaks quietly. Japanese dialogue “ここが広島の爆心地です。” “今も傷あとが残っています。” “静かですが、とても重い場所です。” The second part transitions naturally to Nagasaki. Show a different landscape with surviving ruins, damaged stone structures, memorial ground, hills in the distance and early postwar rebuilding. The reporter stands still for a moment, then continues walking and observing the surroundings. Japanese dialogue “こちらは長崎です。” “広島とはまた違う空気があります。” “ここに来ると、戦争の恐ろしさを強く感じます。” The final moments are reflective and emotional, not dramatic. The reporter faces the camera one last time while the background remains quiet and still. Japanese dialogue “この記憶を忘れてはいけません。” “二度と繰り返してはいけないと思います。” The camera style should feel like real 1950s Japanese documentary filmmaking. Slow pans, natural walking shots, simple compositions, respectful framing and realistic environmental detail. Focus on atmosphere, ruins, silence, human memory and postwar recovery. Keep the performance understated and natural. Audio should feel period accurate. Use outdoor ambience with light wind, distant footsteps, bicycle sounds, faint city movement and soft room tone like an old field recording. Add very subtle emotional documentary music underneath, using restrained strings, soft piano and minimal traditional Japanese tonal elements. Keep the music low so the reporter’s Japanese dialogue remains the main focus. Everything must feel historically grounded, realistic and respectful. No sensational action, no fantasy elements, no polished cinematic gloss and no exaggerated destruction. Preserve consistent character appearance, authentic 1950s Japan environment and believable documentary realism throughout.
 ```
 
 [← README로 돌아가기](../README_ko.md)
