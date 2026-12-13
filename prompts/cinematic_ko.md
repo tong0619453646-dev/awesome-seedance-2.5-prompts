@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](cinematic_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](cinematic_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](cinematic_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](cinematic_ja.md)
 
 </div>
 
 # 🎬 시네마틱 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 42개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 45개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 렌즈와 빛, 불가능한 사건 하나로 완성하는 단일 아이디어 영상.
 
@@ -63,6 +62,9 @@
 - [캡컷 타임라인 생성·보정 10초 미리보기](#cinematic-40)
 - [회전하는 깃털 조각 오트 쿠튀르 패션 필름](#cinematic-41)
 - [거대 물방울 속 미니어처 구조선 매크로](#cinematic-42)
+- [액체 금속에서 조립되는 매트 블랙 BMW](#cinematic-43)
+- [가시나무 인간과 무지개 유리 존재의 조우](#cinematic-44)
+- [황무지 거대 돌 모래시계와 시간 변이 여인](#cinematic-45)
 
 <a id="cinematic-01"></a>
 ### 1. 19세기 실내의 10초 실사 환영
@@ -1287,6 +1289,51 @@ Create a surreal, ultra-realistic haute couture fashion film featuring an elegan
 
 ```text
 Create a cinematic macro video of a tiny rescue boat and diver floating inside a giant water droplet, with realistic bubbles, ocean waves, dramatic lighting, and smooth camera movement. Vertical 9:16, ultra-realistic.
+```
+
+<a id="cinematic-43"></a>
+### 43. 액체 금속에서 조립되는 매트 블랙 BMW
+
+작성자 [@itsSaira_1](https://x.com/itsSaira_1) · 16초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-43#cinematic-43)** · [원본 게시물](https://x.com/itsSaira_1/status/2109495654607446267)
+
+어두운 지하 주차장 바닥의 검은 액체 금속 덩어리가 섀시와 엔진부터 패널까지 순식간에 조립되어 무광 블랙 BMW 스포츠카가 됩니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-43#cinematic-43"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-43.webp" width="560" alt="액체 금속에서 조립되는 매트 블랙 BMW – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+A hyper-realistic cinematic shot in a dimly lit underground concrete parking garage. A glossy, black liquid-metal blob pools on the ground, suddenly shooting out tendrils that rapidly assemble to build a high-performance matte black BMW sports car from the chassis and engine up. Body panels fold seamlessly into place, the LED headlights flash on, and the camera pans around the finished vehicle revealing blue brake calipers and custom black wheels. 4k resolution, photorealistic, smooth fluid motion.
+```
+
+<a id="cinematic-44"></a>
+### 44. 가시나무 인간과 무지개 유리 존재의 조우
+
+작성자 [@itsSaira_1](https://x.com/itsSaira_1) · 31초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-44#cinematic-44)** · [원본 게시물](https://x.com/itsSaira_1/status/2121100826894590435)
+
+버려진 빈티지 방 안에서 뒤틀린 나뭇가지와 가시로 이루어진 생명체가 영롱한 무지갯빛 유리 인간에게 다가가 분홍빛 에너지를 나눕니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-44#cinematic-44"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-44.webp" width="560" alt="가시나무 인간과 무지개 유리 존재의 조우 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+A surreal dark-fantasy cinematic scene featuring a mysterious humanoid creature made entirely of twisted branches, roots, and sharp thorns, encountering a beautiful translucent glass-like humanoid figure with an iridescent rainbow sheen inside an abandoned vintage room. The two figures slowly approach and interact with each other, creating an emotional and mysterious atmosphere. A glowing pink energy begins to emerge as the wooden creature reaches toward the transparent figure. Dreamlike movements, intricate organic textures, soft volumetric light, dramatic shadows, shallow depth of field, atmospheric cinematic lighting, photorealistic details, haunting visual storytelling, slow fluid camera movements, ultra-realistic fantasy filmmaking, 4K.
+```
+
+<a id="cinematic-45"></a>
+### 45. 황무지 거대 돌 모래시계와 시간 변이 여인
+
+작성자 [@itsSaira_1](https://x.com/itsSaira_1) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-45#cinematic-45)** · [원본 게시물](https://x.com/itsSaira_1/status/2106989829108207864)
+
+빌딩만 한 돌 모래시계들이 서 있는 메마른 황무지에서 여성이 손목 장치를 확인하자 한 컷 안에서 머리색이 시간에 따라 변합니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-45#cinematic-45"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-45.webp" width="560" alt="황무지 거대 돌 모래시계와 시간 변이 여인 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Cinematic wide shot of a cracked, dry wasteland under a flat grey overcast sky. Monumental weathered stone hourglasses, some as tall as buildings, stand across the plain; sand pours steadily inside their glass bulbs. A young woman in a muted blue-grey high-collar tunic with white embroidery, a two-tone grey and cream skirt, tall boots, and wide silver cuff bracelets walks toward the nearest hourglass. She stops, looks up at the falling sand, then checks a thick silver wrist device with growing alarm. Her appearance morphs mid-shot: long brown hair with bangs becomes windblown blonde, then a darker brown, while the outfit stays the same. Close-ups show wide eyes and hands pressed to her temples as small dark particles drift in the air. She turns away, then looks back over her shoulder with a faint, knowing smile. Desaturated earth tones, soft diffused light, shallow depth of field on close-ups, photorealistic, filmic, slow deliberate camera moves.
 ```
 
 [← README로 돌아가기](../README_ko.md)

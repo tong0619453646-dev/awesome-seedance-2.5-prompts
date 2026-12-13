@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](animation_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](animation_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](animation_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](animation_ja.md)
 
 </div>
 
 # 🧸 动画 · Awesome Seedance 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 38 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 59 条。提示词保持原文，未翻译。
 
 > 日系动画、手绘和 3D 卡通，从扁平 2D 到家庭动画风格。
 
@@ -59,9 +58,30 @@
 - [液态水银球体爆裂重塑概念电动超跑](#animation-36)
 - [4K 都市废墟蓝刃魂剑激战巨锤武魂](#animation-37)
 - [21:9 变形宽银幕沙漠星球科幻史诗预告](#animation-38)
+- [雪山日落哈士奇雪地邂逅两只小兔](#animation-39)
+- [迈阿密泳池派对巨型人鱼红唇蹦床](#animation-40)
+- [午夜废弃游乐园小丑与玩偶追逐惊魂](#animation-41)
+- [黄雨衣小人组团高压清洗公园巨女脸庞](#animation-42)
+- [微缩女侠浴室淋浴惊险求生记](#animation-43)
+- [雾夜黑甲骑士古堡守护受惊少女](#animation-44)
+- [哥特废墟修女觉醒天使圣翼斩除群魔](#animation-45)
+- [三十秒好莱坞八角笼MMA激战KO](#animation-46)
+- [韩式家庭院线电影风兄妹暖心日常](#animation-47)
+- [迷途少女持发光宝石逃离狼群步入空堡](#animation-49)
+- [海滨公路女骑手停车轻触黑豹肉垫](#animation-50)
+- [迷雾雨林黑衣女子丝滑变身绿眼黑豹](#animation-51)
+- [韩国高中走廊转校生武打救下被欺同学](#animation-52)
+- [金色高山草甸男孩结伴小狐狸奇幻动画](#animation-53)
+- [四只猫咪与孟加拉虎未来LED室齐舞](#animation-54)
+- [2003年首尔清晨买面包DV](#animation-55)
+- [霓虹东京夜市一镜追随橙色足球神进球](#animation-56)
+- [袖珍女侠巨型超市大冒险极限跑酷](#animation-57)
+- [周一到周六Q萌毛绒小鸟3D早教动画](#animation-58)
+- [手绘小厨娘在厨房爆巨型爆米花](#animation-59)
+- [暴雨竹林薄荷色汉服女侠格挡刺客围攻](#animation-60)
 
 <a id="animation-01"></a>
-### 81. 手绘动画，转场全程流动不硬切
+### 89. 手绘动画，转场全程流动不硬切
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 106 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-01#animation-01)** · [原帖](https://x.com/ciri_ai/status/2083956213113639013)
 
@@ -172,7 +192,7 @@ The glowing line disintegrates into hand-drawn dust particles that drift rhythmi
 ```
 
 <a id="animation-02"></a>
-### 82. 每个镜头换一支镜头的动画电影质感
+### 90. 每个镜头换一支镜头的动画电影质感
 
 作者 [@studio_oneroom](https://x.com/studio_oneroom) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [原帖](https://x.com/studio_oneroom/status/2083544722996686991)
 
@@ -414,7 +434,7 @@ capcutcpp & capcutseedance25
 ```
 
 <a id="animation-03"></a>
-### 83. 新复古扁平 2D 动画，只有环境声
+### 91. 新复古扁平 2D 动画，只有环境声
 
 作者 [@aiehon_aya](https://x.com/aiehon_aya) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-03#animation-03)** · [原帖](https://x.com/aiehon_aya/status/2083175095133237600)
 
@@ -583,7 +603,7 @@ capcutseedance25　capcutcpp　@capcutapp
 ```
 
 <a id="animation-04"></a>
-### 84. 大头设定的家庭动画风
+### 92. 大头设定的家庭动画风
 
 作者 [@jaynwabueze](https://x.com/jaynwabueze) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-04#animation-04)** · [原帖](https://x.com/jaynwabueze/status/2083166430522921048)
 
@@ -659,7 +679,7 @@ logos.
 ```
 
 <a id="animation-05"></a>
-### 85. 一镜飞越式的动画片头
+### 93. 一镜飞越式的动画片头
 
 作者 [@yachimat_manga](https://x.com/yachimat_manga) · 24 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-05#animation-05)** · [原帖](https://x.com/yachimat_manga/status/2083477858337591666)
 
@@ -674,7 +694,7 @@ type: anime_opening_continuous_camera_flythrough style: visual: dark fantasy ani
 ```
 
 <a id="animation-06"></a>
-### 86. 龙眼睁开，逐镜头计时
+### 94. 龙眼睁开，逐镜头计时
 
 作者 [@huyanimation](https://x.com/huyanimation) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-06#animation-06)** · [原帖](https://x.com/huyanimation/status/2083374858529120567)
 
@@ -701,7 +721,7 @@ Shot 12 (2.0s): A final tense close-up as @Boy presses his back against a frozen
 ```
 
 <a id="animation-07"></a>
-### 87. 大头设定的家庭动画风（另一场景）
+### 95. 大头设定的家庭动画风（另一场景）
 
 作者 [@jaynwabueze](https://x.com/jaynwabueze) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-07#animation-07)** · [原帖](https://x.com/jaynwabueze/status/2083137457000775828)
 
@@ -788,7 +808,7 @@ geometry.
 ```
 
 <a id="animation-08"></a>
-### 88. 作画级动画动作戏
+### 96. 作画级动画动作戏
 
 作者 [@Artedeingenio](https://x.com/Artedeingenio) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-08#animation-08)** · [原帖](https://x.com/artedeingenio/status/2083119776058970157)
 
@@ -885,7 +905,7 @@ Sound design: colossal cinematic orchestra blended with modern hybrid percussion
 ```
 
 <a id="animation-09"></a>
-### 89. 日本渔村海啸逃生：30 秒十段式快艇救援
+### 97. 日本渔村海啸逃生：30 秒十段式快艇救援
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 29 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-09#animation-09)** · [原帖](https://x.com/Aqsahere_/status/2118187360525414673)
 
@@ -954,7 +974,7 @@ The final video must feel like real disaster footage, full of tension, urgency a
 ```
 
 <a id="animation-10"></a>
-### 90. 中世纪农舍外，粉白巨龙帮忙喷火烤火鸡
+### 98. 中世纪农舍外，粉白巨龙帮忙喷火烤火鸡
 
 作者 [@Arzoo12sh](https://x.com/Arzoo12sh) · 27 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-10#animation-10)** · [原帖](https://x.com/Arzoo12sh/status/2113215535706198293)
 
@@ -987,7 +1007,7 @@ Create a 27-second photorealistic cinematic fantasy film set in a medieval count
 ```
 
 <a id="animation-11"></a>
-### 91. 1:5 迷你女跑酷：翻越零食货架与冰柜的便利店大冒险
+### 99. 1:5 迷你女跑酷：翻越零食货架与冰柜的便利店大冒险
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-11#animation-11)** · [原帖](https://x.com/AIwithkhan/status/2106397932304191969)
 
@@ -1014,7 +1034,7 @@ NEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated characte
 ```
 
 <a id="animation-12"></a>
-### 92. 中世纪石屋炉火边，悄悄投喂透明粉肤小龙
+### 100. 中世纪石屋炉火边，悄悄投喂透明粉肤小龙
 
 作者 [@Adnan_Ai2](https://x.com/Adnan_Ai2) · 25 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-12#animation-12)** · [原帖](https://x.com/Adnan_Ai2/status/2113451899013996748)
 
@@ -1041,7 +1061,7 @@ A warm, intimate scene continuing a dark-fantasy medieval drama, shot inside a r
 ```
 
 <a id="animation-13"></a>
-### 93. 破败哥特教堂里的金色圣盾骑士战恶魔
+### 101. 破败哥特教堂里的金色圣盾骑士战恶魔
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 31 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-13#animation-13)** · [原帖](https://x.com/itsSaira_1/status/2111672000200724504)
 
@@ -1086,7 +1106,7 @@ NEGATIVE PROMPT: Different shot order, altered camera angles, random cuts, chang
 ```
 
 <a id="animation-14"></a>
-### 94. 首尔雨夜窄巷以一敌三：写实韩国犯罪动作片
+### 102. 首尔雨夜窄巷以一敌三：写实韩国犯罪动作片
 
 作者 [@Hope_Ai01](https://x.com/Hope_Ai01) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-14#animation-14)** · [原帖](https://x.com/Hope_Ai01/status/2122330543719366996)
 
@@ -1141,7 +1161,7 @@ Important Requirements:
 ```
 
 <a id="animation-15"></a>
-### 95. 壮汉在哥特教堂当场变身魔法美少女战士
+### 103. 壮汉在哥特教堂当场变身魔法美少女战士
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 17 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-15#animation-15)** · [原帖](https://x.com/itsSaira_1/status/2109129359441457193)
 
@@ -1171,7 +1191,7 @@ low quality, low resolution, blurry, distorted face, extra limbs, bad anatomy, d
 ```
 
 <a id="animation-16"></a>
-### 96. 胸挂第一人称露营：河边甩竿钓鳟鱼到烤熟吃下
+### 104. 胸挂第一人称露营：河边甩竿钓鳟鱼到烤熟吃下
 
 作者 [@abxxai](https://x.com/abxxai) · 28 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-16#animation-16)** · [原帖](https://x.com/abxxai/status/2087189194720657649)
 
@@ -1241,7 +1261,7 @@ Same hands, sleeve and wrist cord across all four segments. Same rod, knife, boa
 ```
 
 <a id="animation-17"></a>
-### 97. 日本校园走廊紫电觉醒，女生一敌多打穿储物柜
+### 105. 日本校园走廊紫电觉醒，女生一敌多打穿储物柜
 
 作者 [@ItsMaryamAi](https://x.com/ItsMaryamAi) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-17#animation-17)** · [原帖](https://x.com/ItsMaryamAi/status/2117077642344284286)
 
@@ -1280,7 +1300,7 @@ high detail, no text, no subtitles
 ```
 
 <a id="animation-18"></a>
-### 98. 第一人称骑龙视角：悬崖俯冲贴海飞行再破浪冲天
+### 106. 第一人称骑龙视角：悬崖俯冲贴海飞行再破浪冲天
 
 作者 [@frametheory058](https://x.com/frametheory058) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-18#animation-18)** · [原帖](https://x.com/frametheory058/status/2087007818721423855)
 
@@ -1303,7 +1323,7 @@ Make it indistinguishable from expensive real live-action cinema. No AI look, ca
 ```
 
 <a id="animation-19"></a>
-### 99. 暖炉微光里的秘密羁绊：给桌面粉肤小龙喂食
+### 107. 暖炉微光里的秘密羁绊：给桌面粉肤小龙喂食
 
 作者 [@SadiaMalik182](https://x.com/SadiaMalik182) · 25 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-19#animation-19)** · [原帖](https://x.com/SadiaMalik182/status/2113908264387981758)
 
@@ -1334,7 +1354,7 @@ Photorealistic creature textures, realistic anatomy, natural human expressions, 
 ```
 
 <a id="animation-20"></a>
-### 100. 50 秒竖屏 3D 幼儿动物认知秀：草原八动物依次报名字
+### 108. 50 秒竖屏 3D 幼儿动物认知秀：草原八动物依次报名字
 
 作者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 50 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-20#animation-20)** · [原帖](https://x.com/Zarnab_with_Ai/status/2107293811714191628)
 
@@ -1407,7 +1427,7 @@ Overall feeling: cheerful, wholesome, educational, playful, colorful preschool a
 ```
 
 <a id="animation-21"></a>
-### 101. 万圣夜迷雾森林：复古小丑一棒球棍打爆南瓜灯
+### 109. 万圣夜迷雾森林：复古小丑一棒球棍打爆南瓜灯
 
 作者 [@iam_mian7](https://x.com/iam_mian7) · 10 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-21#animation-21)** · [原帖](https://x.com/iam_mian7/status/2116450954296074371)
 
@@ -1456,7 +1476,7 @@ Important: No cartoon aesthetics, no animation look, no plastic skin, no charact
 ```
 
 <a id="animation-22"></a>
-### 102. 意大利主厨崩溃名场面：往意面挤番茄酱被当场抓包
+### 110. 意大利主厨崩溃名场面：往意面挤番茄酱被当场抓包
 
 作者 [@Elvorya](https://x.com/Elvorya) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-22#animation-22)** · [原帖](https://x.com/Elvorya/status/2106974836887318797)
 
@@ -1475,7 +1495,7 @@ Style: polished cinematic 3D animation, expressive facial animation, charming fa
 ```
 
 <a id="animation-23"></a>
-### 103. 紧跟泡泡糖后 40 厘米一镜到底穿越纽约街头
+### 111. 紧跟泡泡糖后 40 厘米一镜到底穿越纽约街头
 
 作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-23#animation-23)** · [原帖](https://x.com/AIwithSynthia/status/2125224171328479697)
 
@@ -1514,7 +1534,7 @@ NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing obj
 ```
 
 <a id="animation-24"></a>
-### 104. 复古 VHS 怪物追逐：一枪把怪兽变成 Q 弹南瓜果冻
+### 112. 复古 VHS 怪物追逐：一枪把怪兽变成 Q 弹南瓜果冻
 
 作者 [@BlairHayesAi](https://x.com/BlairHayesAi) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-24#animation-24)** · [原帖](https://x.com/BlairHayesAi/status/2117905062303604976)
 
@@ -1567,7 +1587,7 @@ The handheld camera slowly moves toward her face, capturing the contrast between
 ```
 
 <a id="animation-25"></a>
-### 105. 粉色夜光网球场上的滑板高跟鞋网球秀
+### 113. 粉色夜光网球场上的滑板高跟鞋网球秀
 
 作者 [@AIwithNatalia](https://x.com/AIwithNatalia) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-25#animation-25)** · [原帖](https://x.com/AIwithNatalia/status/2107056982163402833)
 
@@ -1593,7 +1613,7 @@ Negative prompt: distorted face, changing identity, extra fingers, extra limbs, 
 ```
 
 <a id="animation-26"></a>
-### 106. 摩天大楼废墟绿黑战甲超英对决
+### 114. 摩天大楼废墟绿黑战甲超英对决
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-26#animation-26)** · [原帖](https://x.com/itsSaira_1/status/2126543654114267208)
 
@@ -1610,7 +1630,7 @@ IMPORTANT: Maintain consistent character designs, armor colors, helmets, and bod
 ```
 
 <a id="animation-27"></a>
-### 107. 哥特大教堂圣光修女激战熔岩恶魔
+### 115. 哥特大教堂圣光修女激战熔岩恶魔
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 26 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-27#animation-27)** · [原帖](https://x.com/itsSaira_1/status/2128715157291368803)
 
@@ -1673,7 +1693,7 @@ Maintain perfect character consistency throughout the video. The nun's face and 
 ```
 
 <a id="animation-28"></a>
-### 108. 平安夜巨型玩具店 1:6 微缩送礼大冒险
+### 116. 平安夜巨型玩具店 1:6 微缩送礼大冒险
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-28#animation-28)** · [原帖](https://x.com/doctorwasif/status/2128727855286915331)
 
@@ -1722,7 +1742,7 @@ No 3D, CGI, photorealism, live-action, anime, character duplication, outfit chan
 ```
 
 <a id="animation-29"></a>
-### 109. 现实巨型厨房里的 2D 迷你小厨师
+### 117. 现实巨型厨房里的 2D 迷你小厨师
 
 作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-29#animation-29)** · [原帖](https://x.com/AIwithSynthia/status/2128714816617644071)
 
@@ -1747,7 +1767,7 @@ Ending: A hilarious unexpected twist. 😂
 ```
 
 <a id="animation-30"></a>
-### 110. 写实荒漠郊狼与走鹃经典卡通弹射整蛊
+### 118. 写实荒漠郊狼与走鹃经典卡通弹射整蛊
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 20 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-30#animation-30)** · [原帖](https://x.com/mehvishs25/status/2128342031504445454)
 
@@ -1782,7 +1802,7 @@ Maintain consistent character appearance, realistic animal movement, clear physi
 ```
 
 <a id="animation-31"></a>
-### 111. 阳光厨房牛油果水波蛋吐司治愈动画
+### 119. 阳光厨房牛油果水波蛋吐司治愈动画
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 5 秒 · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-31#animation-31)** · [原帖](https://x.com/Sairah_0/status/2088827610902168020)
 
@@ -1802,7 +1822,7 @@ Anime-style video depicting the preparation of avocado toast in a sunlit kitchen
 ```
 
 <a id="animation-32"></a>
-### 112. 把精确时间轴写进提示词的动效方法论
+### 120. 把精确时间轴写进提示词的动效方法论
 
 作者 [@heymireia](https://x.com/heymireia) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-32#animation-32)** · [原帖](https://x.com/heymireia/status/2092730185409777846)
 
@@ -1825,7 +1845,7 @@ the taste moves up a level. the labour disappears.
 ```
 
 <a id="animation-33"></a>
-### 113. 2.5D 暮色竹林紫霜刀光十镜斩杀
+### 121. 2.5D 暮色竹林紫霜刀光十镜斩杀
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 20 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-33#animation-33)** · [原帖](https://x.com/itsPixieVerse/status/2089556209036575039)
 
@@ -1857,7 +1877,7 @@ Weighty natural character animation, cloth and hair reacting to momentum, filmic
 ```
 
 <a id="animation-34"></a>
-### 114. 月夜芒草原 2.5D 水粉风武士对峙
+### 122. 月夜芒草原 2.5D 水粉风武士对峙
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-34#animation-34)** · [原帖](https://x.com/itsPixieVerse/status/2087332331392733190)
 
@@ -1882,7 +1902,7 @@ NOT flat 2D cartoon, no bold outlines, no cel shading, not glossy CGI, not Unrea
 ```
 
 <a id="animation-35"></a>
-### 115. 2.5D 破败古刹白虎武僧对决赤刃匪首
+### 123. 2.5D 破败古刹白虎武僧对决赤刃匪首
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-35#animation-35)** · [原帖](https://x.com/itsPixieVerse/status/2092439850184249474)
 
@@ -1925,7 +1945,7 @@ Weighty natural character animation, cloth and fur reacting to momentum, filmic 
 ```
 
 <a id="animation-36"></a>
-### 116. 液态水银球体爆裂重塑概念电动超跑
+### 124. 液态水银球体爆裂重塑概念电动超跑
 
 作者 [@IqrasaifiAI](https://x.com/IqrasaifiAI) · 16 秒 · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-36#animation-36)** · [原帖](https://x.com/IqrasaifiAI/status/2097837462512951458)
 
@@ -1964,7 +1984,7 @@ Action & Animation Sequence
 ```
 
 <a id="animation-37"></a>
-### 117. 4K 都市废墟蓝刃魂剑激战巨锤武魂
+### 125. 4K 都市废墟蓝刃魂剑激战巨锤武魂
 
 作者 [@louis_vuis](https://x.com/louis_vuis) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-37#animation-37)** · [原帖](https://x.com/louis_vuis/status/2089153438366232919)
 
@@ -2151,7 +2171,7 @@ No anime 2D rendering, no cartoon appearance, no game UI, no text, no subtitles,
 ```
 
 <a id="animation-38"></a>
-### 118. 21:9 变形宽银幕沙漠星球科幻史诗预告
+### 126. 21:9 变形宽银幕沙漠星球科幻史诗预告
 
 作者 [@restofart](https://x.com/restofart) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-38#animation-38)** · [原帖](https://x.com/restofart/status/2088043186677542968)
 
@@ -2163,6 +2183,836 @@ No anime 2D rendering, no cartoon appearance, no game UI, no text, no subtitles,
 
 ```text
 A 15-second cinematic sci-fi epic movie-trailer montage on a vast desert planet, anamorphic widescreen 21:9, ultra-cinematic large-format look, vintage anamorphic lenses, shallow depth of field, thick atmospheric dust haze, strong horizontal lens flares, warm sand-amber highlights against deep teal shadows, filmic grade, fine 35mm grain, monumental awe-inspiring scale, no on-screen text, no watermark. A sequence of hard cuts like a prestige film trailer, accelerating toward a rapid-fire climax. SHOT 1 (0.0-2.0s): Near-black frame of slow-drifting golden dust and dark teal atmosphere, a single soft horizontal anamorphic light streak, faint glowing horizon far below, embers rising. Extremely slow push-in. Then it SLOWLY DISSOLVES (not a cut) into: SHOT 2 (2.0-4.5s): Tight low-angle portrait of a bald, weathered desert leader in coarse pale robes, sun-cracked skin, calm powerful gaze; behind him, out of focus, a monumental sand-colored ruined desert city dissolving in haze. Very slow dolly-in, warm rim light, drifting particles. SHOT 3 (4.5-5.6s): HARD CUT to a colossal circular arched portal hall, perfectly symmetrical, a long central causeway to a giant glowing round gate, rows of tiny robed figures lining both sides, warm god-rays and dust. Static wide, overwhelming scale. SHOT 4 (5.6-6.6s): HARD CUT to a dark-haired bearded man in a pale robe on a pure black background, one hard side light, he slowly bows his head, dust motes in the beam. Chiaroscuro, intimate. SHOT 5 (6.6-7.5s): HARD CUT to a single lone hooded robed figure standing in an almost pitch-black void, one faint edge of cold light on the robe, drifting dust. Minimal, ominous, still. SHOT 6 (7.5-8.6s): HARD CUT to a vast cathedral-like hall, hundreds of robed figures in two long symmetrical rows flanking a white central aisle, a small group of hooded figures walking slowly toward camera down the middle, towering angular architecture, god-rays and haze. Slow dolly. SHOT 7 (8.6-9.5s): HARD CUT to a woman in flowing white robes walking across open desert toward a sleek curved chrome-white aircraft on the sand, crowds of robed people, blinding sun flare off the hull. Tracking from behind, blowing sand. SHOT 8 (9.5-10.85s): HARD CUT to an extreme close-up of the heroine's face wrapped in a dark desert scarf, only her eyes and cheekbones lit, an intense determined stare into the lens, a bright circular halo of backlight glowing behind her head, soft anamorphic bokeh. Barely-moving push-in. Emotional center. SHOT 9 (10.85-12.4s): HARD CUT to a dark elongated bird-like aircraft skimming fast and low over rolling dunes at golden dusk, silhouetted against the sun, sand kicked up in its wake. RAPID CLIMAX MONTAGE (12.4-15.0s) — a burst of very short hard cuts, roughly 0.3s each, escalating impact: 12.4s: wide smoking battlefield across the desert, a crashed burning airship, soldier silhouettes, thick smoke. 13.1s: same battlefield closer, a dark human silhouette in the foreground, scattered fires. 13.6s: a searing red energy beam lancing down with a burst of streaking sparks. 13.8s: a fiery ground explosion erupting, long sparks streaking outward. 14.1s: a bigger explosion, debris and embers flying across the frame in slow-building force. 14.55s: the whole frame washes into a deep glowing red haze of smoke and fire, the trailer peaks. 15.0s: fade toward black. Consistency: one coherent desert-planet world, one warm-amber-and-teal anamorphic grade, constant fine film grain and dust haze in every shot, monumental scale, prestige-trailer pacing that accelerates into the final montage. Photoreal, no cartoon look, no captions, no logos. Audio: deep sub-bass "braam" trailer horns building in intensity, a low ominous choir swelling, constant desert wind, distant crowd murmur under the hall shots, a sharp sub-bass impact hit on every hard cut, rapid stacked impacts through the climax, a searing energy-beam whoosh and a huge low explosion boom at the peak. No dialogue, no lyrics.
+```
+
+<a id="animation-39"></a>
+### 127. 雪山日落哈士奇雪地邂逅两只小兔
+
+作者 [@RizwanAly07](https://x.com/RizwanAly07) · 82 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-39#animation-39)** · [原帖](https://x.com/RizwanAly07/status/2110654938472952253)
+
+金黄夕阳下的雪山松林间，一只蓝眼哈士奇在粉雪中循迹而行，温柔注视着岩石后探头的两只小兔。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-39#animation-39"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-39.webp" width="560" alt="雪山日落哈士奇雪地邂逅两只小兔 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create an ultra-realistic cinematic video of a beautiful black-and-white Siberian Husky with striking blue eyes exploring a snowy mountain landscape at sunset. The environment features pristine white snow, snow-covered pine trees, enormous snow-covered rocks, distant blue mountains, and warm golden sunlight illuminating the snow. Every animal must look completely realistic, with detailed fur, natural movements, and believable interactions.
+
+SCENE 1 — THE HUSKY APPROACHES 
+A beautiful black-and-white Siberian Husky walks slowly through deep, powdery snow. Its paws sink naturally into the snow, sending tiny snow particles into the air. The camera follows the dog from a low angle as it lowers its head and sniffs the ground curiously. Warm sunset light illuminates its fur.
+
+SCENE 2 — SOMETHING MOVES 
+The Husky suddenly notices movement near a large snow-covered rock. It stops, raises its head, and turns its blue eyes toward the rock. Its ears stand upright, and its nose twitches as it investigates. The camera smoothly moves closer to capture its curious expression.
+
+SCENE 3 — THE SURPRISE 
+A tiny, fluffy brown bunny cautiously peeks out from behind the rock. A second, smaller white bunny appears just behind it. Both rabbits have realistic fur, twitching noses, upright ears, and tiny paws. The Husky watches them with curiosity while maintaining a natural, relaxed posture.
+
+SCENE 4 — THE ADORABLE MOMENT 
+The brown bunny hops forward through the fresh snow, followed by the tiny white bunny. The Husky gently lowers its head toward them, sniffing the snow nearby. The rabbits pause and look toward the dog. Their contrasting sizes create a beautiful cinematic composition.
+
+SCENE 5 — THE HEARTWARMING ENDING 
+Both bunnies hop closer to the Husky. The dog remains calm and gently tilts its head, watching their movements with curious blue eyes. The camera slowly pulls back to reveal the three animals together in the glowing snowy landscape, surrounded by majestic mountains and warm sunset light.
+
+🎥 Camera & Quality Instructions
+
+Photorealistic animal fur, eyes, whiskers, paws, and facial expressions.
+
+Natural animal anatomy and believable movement.
+
+Smooth cinematic tracking shots with realistic depth of field.
+
+Golden-hour lighting with cool blue shadows across the snow.
+
+Realistic snow particles, pawprints, and subtle wind.
+
+Natural ambient audio: soft winter wind, paws crunching in snow, and gentle rabbit movements.
+
+No dialogue, text, subtitles, logos, or watermarks.
+
+No cartoon appearance, artificial CGI look, distorted anatomy, duplicated animals, or sudden scene transitions.
+
+Maintain consistent animal appearances throughout the entire video.
+```
+
+<a id="animation-40"></a>
+### 128. 迈阿密泳池派对巨型人鱼红唇蹦床
+
+作者 [@devgetsit](https://x.com/devgetsit) · 19 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-40#animation-40)** · [原帖](https://x.com/devgetsit/status/2127416878171562468)
+
+凌晨两点手机闪光灯夜拍，派对男子接连助跑跃入泳池，弹跳在巨型金发人鱼丰润红唇上引发全场尖叫。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-40#animation-40"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-40.webp" width="320" alt="迈阿密泳池派对巨型人鱼红唇蹦床 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Amateur vertical iPhone video, 9:16, filmed at 2am at a Miami hotel pool party with the phone's harsh built-in flash, shaky handheld, grainy, slight motion blur, auto-exposure flicker, candid real home video look, not cinematic, no music. The person filming stands in the shallow water at the left edge of the pool, camera close to the giant face. Layout locked for the whole video: a giant mermaid's head and shoulders rise out of the water in the foreground, filling the lower half of the frame; her head is tilted back, face turned up to the night sky, her giant lips pointing upward like a target; only her head and shoulders are ever visible, no tail, no body below the water. Behind her head the lit pool deck where a crowd of real partygoers in swimsuits holding red cups and phones stands and films; behind them palm trees, white lounge chairs and the hotel building with balconies. The men always run and jump from the pool deck behind her head, landing on her upturned lips from above.
+
+Realism: everything looks like real phone footage, not CGI, not cartoon. The giant mermaid's head looks exactly like a real woman's head filmed up close, just enormous: natural human proportions, a real beautiful face, not a 3D model, not a doll, not a statue. Wet skin with real pores, tiny freckles and fine baby hairs at giant scale, water drops running down her face, wet hair stuck to her shoulders, her lips glossy and wet with real lip texture. The men are real people with real weight: they jump, fall and splash with real physics. Real water splashes, real wet footprints on the deck.
+
+The giant mermaid: a stunningly beautiful glamorous blonde mermaid, her head as big as a small car, long wet platinum-blonde hair with darker roots spread on the water with a real orange starfish stuck in it, bright blue eyes, long fake lashes, a light tan, soft pearly glitter scales on her cheekbones and shoulders, big shell earrings, with hugely overfilled, giant, glossy cherry-red duck lips, so swollen and bouncy that they work like a trampoline. Her lips stay giant and glossy the whole video. Nobody is ever swallowed: no man ever goes inside her mouth beyond his waist.
+
+The men: different real guys at the party, each clearly different: GUY 1 in plaid swim shorts holding a red cup; GUY 2 big guy in a tank top; GUY 3 skinny guy in neon trunks; then several others; FINAL GUY in a Hawaiian shirt.
+
+Important: nobody laughs at any point, not the mermaid, not the crowd. The crowd behind reacts the whole time, never in sync: gasping, screaming, filming, pointing, holding their heads, grabbing each other. The giant mermaid is alive every second: blinking, glancing up to follow each jumper, rubbing her lips together, puckering, puffing her cheeks, raising an eyebrow, sighing.
+
+0-2s: first frame, the giant mermaid's upturned face close to the lens, her giant cherry-red lips fully visible, her eyes glancing up toward the deck behind her; GUY 1 with a red cup is already running along the deck toward her, the crowd shouting.
+2-4s: GUY 1 leaps off the deck and lands belly-first on her giant upturned lips; the lips squash down like a trampoline and launch him high into the air, he flies off to the right and lands with a huge splash in the middle of the pool, his red cup spinning through the air; she blinks, surprised, and rubs her lips together.
+4-6.5s: GUY 2 runs and cannonballs onto her lips; this time her lips close around his waist and he gets stuck: his legs and butt in swim shorts stick up out of her lips, legs kicking wildly in the air; her eyes go wide, her cheeks bulge.
+6.5-9s: two friends jump into the water next to her cheek, grab GUY 2's kicking legs and pull hard; with a loud wet POP he shoots out of her lips covered in shiny red lip gloss from the waist up, and all three fall backward into the water with a splash; she smacks her lips, unbothered.
+9-12s: GUY 3 does a backflip off the deck and lands in her lips; she puffs up her cheeks and spits him up and back like a champagne cork, he flies high over the deck and lands in a palm tree behind the crowd, hanging from the leaves; girls on the deck scream and film.
+12-15s: total chaos: several guys jump one after another from different spots on the deck, bouncing off her lips in different directions and splashing into the pool, one bounces off her nose, one lands on her forehead and slides down into the water; once they are all in the water she shakes her giant head like a wet dog and a huge wave of water flies off her hair and drenches the screaming crowd on the deck.
+15-18s: final: FINAL GUY in a Hawaiian shirt dives off the deck toward her; she puckers her giant lips and gives him a huge loud "MWAH" kiss in mid-air; he sticks to her lips; she slowly lowers her face toward the camera with him hanging from her lips, legs dangling, his whole face and shirt covered in a giant cherry-red lipstick print, stunned; she looks into the camera and winks, up to the last second.
+
+Sound: party chatter, crowd gasps and screams, bare feet slapping on the wet deck, rubbery "boing" bounces off her lips, a muffled kicking struggle, a loud wet POP, a champagne-cork spit sound, rustling palm leaves, big splashes, a huge whoosh of water from her hair, a huge wet "MWAH" kiss, the filmer's stunned breathing. No laughter. No music. Faces stay sharp and lit by the flash the whole time.
+```
+
+<a id="animation-41"></a>
+### 129. 午夜废弃游乐园小丑与玩偶追逐惊魂
+
+作者 [@zachkry_](https://x.com/zachkry_) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-41#animation-41)** · [原帖](https://x.com/zachkry_/status/2120052525374308840)
+
+午夜浓雾笼罩的废弃游乐园中，身穿校服的韩国女生被小丑与巨型诡异动物人偶围堵，拼命逃向摩天轮隧道。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-41#animation-41"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-41.webp" width="560" alt="午夜废弃游乐园小丑与玩偶追逐惊魂 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+THE LAST RIDE – ESCAPE FROM JOKER'S JOYLAND
+Duration: 30 Seconds | Genre: Cinematic Horror Thriller | Setting: Abandoned Joyland Amusement Park at Midnight
+Main Character:
+A young Korean high school girl wearing a traditional Korean school uniform: dark fitted blazer, white collared shirt, neat tie, pleated skirt, knee-high socks, and black school shoes. She has long, dark, slightly messy hair and carries a school backpack. Her facial expressions should show extreme fear, panic, and desperation. Maintain consistent facial features, hairstyle, and clothing throughout the entire video.
+0–5 SECONDS | THE NIGHTMARE BEGINS
+
+Establish an abandoned Joyland amusement park at midnight. Broken carnival rides, a motionless Ferris wheel, flickering neon signs, rusty gates, scattered balloons, and thick ground-level fog create an eerie atmosphere. The Korean schoolgirl runs desperately through the empty park, crying and constantly looking behind her. Her backpack bounces as she runs. A terrifying laugh echoes from somewhere behind her.
+Camera: Cinematic wide establishing shot, followed by a fast handheld tracking shot facing the running girl. Extreme close-up of her trembling eyes and tear-covered face.
+
+5–10 SECONDS | JOKER'S ARRIVAL
+Reveal the Joker standing beside an abandoned carousel. He wears a disturbing clown costume, white makeup, dark exaggerated eyes, and a sinister red smile. Behind him stand his creepy followers dressed in oversized animal mascot costumes: a giant white rabbit with long floppy ears, a creepy brown bear, a fox, and a grey wolf. Their costumes are worn, dirty, and unsettling.
+
+The Joker slowly tilts his head, bursts into sinister laughter, and signals his followers to chase the girl. All the animal mascots suddenly start running toward her.
+
+Camera: Low-angle villain reveal, slow cinematic zoom toward Joker's face, followed by a dramatic whip-pan toward the approaching mascots.
+
+10–15 SECONDS | THE CHASE
+The schoolgirl screams and runs faster between abandoned carnival stalls. The giant rabbit and other animal mascots chase her, laughing hysterically. Their oversized costume heads bounce unnaturally as they run. The girl looks over her shoulder, crying and struggling to breathe.
+
+Camera: Dynamic 360-degree rotating shot around the girl while she runs, fast backward tracking shot, shaky handheld side tracking, and quick close-ups of the chasing rabbit.
+
+15–20 SECONDS | SURROUNDED
+
+An overhead cinematic shot reveals the girl trapped between abandoned amusement rides. She desperately changes direction and runs through a narrow passage. Suddenly, the Joker appears at the far end, slowly walking toward her with a terrifying grin. His animal-costumed followers approach from behind, holding strange oversized carnival props.
+
+Camera: Dramatic overhead shot, Dutch-angle framing, rapid cuts between the girl's terrified expression, Joker's evil smile, and the approaching animal mascots.
+20–25 SECONDS | NO WAY OUT
+
+The girl trips and falls beside an abandoned children's train ride. Her schoolbag slips off her shoulder. She crawls backward on the ground, crying uncontrollably. The giant rabbit slowly approaches her, tilting its oversized head from side to side. The bear and fox stand behind it, laughing in creepy distorted voices. The Joker watches from a distance, enjoying the terrifying moment.
+
+Camera: Ground-level close-up, slow-motion fall, extreme close-up of trembling hands and tearful eyes, followed by a slow push-in toward the rabbit's expressionless mascot face.
+
+25–30 SECONDS | THE FINAL NIGHTMARE
+The girl suddenly gets up and runs toward a dark tunnel underneath the Ferris wheel. The animal mascots sprint after her. The camera performs a fast 360-degree orbit around the running girl before switching to a dramatic POV shot of the rabbit chasing her. The Joker stands in the background, spreading his arms and laughing loudly.
+
+Joker's Dialogue (deep, distorted, sinister voice):
+
+"Run, little girl... the fun has only just begun!"
+
+End with a sudden close-up of the giant rabbit emerging from the darkness, followed by Joker's terrifying laughter and an abrupt cut to complete blackness.
+VISUAL & CINEMATIC DIRECTION:
+
+Ultra-realistic cinematic horror-thriller aesthetic.
+
+Korean schoolgirl with consistent face, uniform, hairstyle, and backpack.
+
+Joker remains the central villain throughout.
+Giant rabbit is the most recognizable and frightening mascot follower.
+
+Realistic running, stumbling, crying, and frightened facial expressions.
+
+Dynamic 360-degree camera rotations and cinematic tracking shots.
+
+Handheld camera movements, Dutch angles, overhead shots, and dramatic POV sequences.
+
+Thick atmospheric fog, flickering carnival lights, deep shadows, eerie green and red lighting.
+
+Distorted laughter, echoing footsteps, heavy breathing, distant carnival music, and suspenseful background sound.
+
+Photorealistic character details, realistic physics, cinematic motion blur, dramatic lighting, and 4K visual quality.
+CONTINUITY REQUIREMENT: Every character must maintain the same appearance throughout the video. The Korean schoolgirl must remain in her school uniform in every scene. No random costume changes, no face changes, no additional characters, and no cartoon-style visuals.
+```
+
+<a id="animation-42"></a>
+### 130. 黄雨衣小人组团高压清洗公园巨女脸庞
+
+作者 [@devgetsit](https://x.com/devgetsit) · 21 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-42#animation-42)** · [原帖](https://x.com/devgetsit/status/2131404233379353037)
+
+晴朗草坪上，三名身穿黄雨衣的袖珍工人用泡沫炮与高压水枪帮巨型女子洗脸，不料她一转头另半张脸满是泥巴。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-42#animation-42"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-42.webp" width="560" alt="黄雨衣小人组团高压清洗公园巨女脸庞 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Horizontal 16:9 video, 20 seconds, a series of handheld close-up shots with hard cuts, filmed on a bright sunny day in a city park. Real documentary phone footage: slight shake, natural sunlight, real shadows, slight video compression, everything sharp, photorealistic, like real footage, not CGI, not a 3D render, not cartoon, not stylized, no music, only real sound: water hissing from hoses, foam spraying, squeaky brushes, workers shouting, birds.
+
+The scene: a giant woman, a real living giantess as tall as a ten-story building, lies flat on her back on the huge green grass lawn of the park, relaxed, her whole body stretched out on the grass, her head resting on the grass, turned slightly to one side: her left cheek lies on the muddy wet grass and is hidden from view, her right cheek and her face point up at the sky. She wears a simple light summer tank top and denim shorts, barefoot. Her head alone is as big as a house. She is a gorgeous woman with hugely overfilled, giant, plump rosy-red lips, three times the size of normal lips, the most striking thing on her face, long lashes, light glam makeup, long hair spread out on the grass. Her mouth is sealed shut the entire video: her lips are pressed tightly together with no gap, her teeth are never visible, not even for a moment.
+
+Her face is fully alive in every single shot, never frozen for even a second: she blinks, her eyes move and follow the workers, her eyebrows move, her nostrils flare, her cheeks twitch, and she reacts to every touch instantly with a new facial expression.
+
+Her skin is real human skin in extreme close-up, not rubber, not plastic, not smooth: visible pores, fine lines, fine vertical lip creases, soft peach fuzz on her cheeks, slightly uneven natural skin tone, real water droplets beading and running down her skin. The soft skin dents under the workers' boots and tools and springs back.
+
+The same giant woman with the same face in every shot. The workers: three real adult men over 25 with normal human proportions, in crinkled yellow raincoats and rubber boots, real people, not toy figurines. Three clearly different men: a tall bald guy with a black beard, a short stocky redhead, a skinny guy in a backwards cap. They use ladders, hoses, a foam cannon, push brooms, mops, a pressure washer and a window squeegee. The foam is light pink car wash suds, airy bubbles that pop and run off with the water.
+
+Shot 1 (0-2.5s), low handheld shot from the grass right behind the running workers: the three tiny workers in yellow raincoats sprint along her giant bare shoulder and the strap of her tank top toward her face, dragging hoses and carrying ladders and a foam cannon, like a rescue crew rushing to help. Her shoulder in the foreground, her neck rising from it, her giant face above seen from the side; next to her the workers are no bigger than her eyelashes. Her eye turns toward them and she raises one eyebrow suspiciously, lips pressed closed.
+
+Shot 2 (2.5-5s), over the shoulder of a worker, close-up of her forehead: the foam cannon covers her forehead in suds. She frowns, her eyebrows pull together, her forehead wrinkles into folds and the worker standing on it sways on the wrinkles. She rolls her eyes.
+
+Shot 3 (5-7.5s), extreme macro close-up of one eye: a push broom sweeps through her long lashes. Her eye blinks fast and gets watery, her pupil darts after the broom, her lashes flap and push the worker back.
+
+Shot 4 (7.5-10s), three-quarter side close-up of her nose: a pressure washer jet hits the tip of her nose. She wrinkles her nose, her nostrils flare, her whole face scrunches up like she is about to sneeze; instead she blows out hard through her nose and the worker's cap flies off.
+
+Shot 5 (10-12s), side profile close-up of her lips: two workers scrub her lips with mops, the lip skin dents under the mops. Her lips twitch and the corners curl down in annoyance, her lips stay pressed flat together, never puckered; her eyes glance down at the workers.
+
+Shot 6 (12-14.5s), close-up of her right cheek and eye: a worker drags a squeegee down her wet right cheek. It tickles: her eye squints with a held-back laugh, her cheek lifts into a smile while her lips stay pressed shut, and the worker slides down her rising cheek.
+
+Shot 7 (14.5-20s), medium shot from above of her whole face: her face is clean and glistening, the workers next to her head high-five, proud. Then she slowly turns her head the other way, and the left side of her face that was lying on the ground comes into view: her left cheek, temple and jaw are covered in thick brown mud, dirt and stuck blades of grass, while her lips stay clean. The workers freeze and drop their mops. She looks straight into the camera and flutters her lashes innocently.
+
+Realistic physics: real water, real mud, real body weight, people slip and fall naturally. Never gross: no spitting, no drool, no snot, her mouth never opens, nobody goes into her mouth or nostrils.
+```
+
+<a id="animation-43"></a>
+### 131. 微缩女侠浴室淋浴惊险求生记
+
+作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-43#animation-43)** · [原帖](https://x.com/AIwithkhan/status/2110699529041310046)
+
+五分之一体型的袖珍女子在开启的花洒瀑布中狂奔逃生，脚踏香皂滑板、顺着洗发水滑道冲刺并死抓瓷砖缝逃过排水口。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-43#animation-43"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-43.webp" width="560" alt="微缩女侠浴室淋浴惊险求生记 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 30-second, photorealistic live-action miniature-person VFX comedy video showing an ordinary shower turning into an extreme survival adventure. Use cinematic macro photography, ultra-shallow depth of field, realistic water physics, dynamic handheld camera movements, dramatic lighting, and spectacular scale contrast. The video should feel like a premium Hollywood miniature-action sequence filmed inside a real bathroom, with hilarious near-disasters and visually satisfying moments. Ultra-detailed 4K quality, realistic textures, natural motion blur, and physically believable interactions.
+
+CHARACTER CONSISTENCY
+
+The main character is a tiny adult woman approximately 1:5 human scale, with realistic facial features, expressive eyes, shoulder-length dark hair tied in a small ponytail, a pastel-blue sleeveless top, dark shorts, and tiny white sneakers. Keep her face, hairstyle, clothing, body proportions, and scale perfectly consistent throughout the entire video. She must look like a real miniature person, not an animated or cartoon character.
+
+SCENE SEQUENCE
+
+Scene 1 — The Danger Begins
+A tiny woman stands on the edge of a bathroom floor beside a giant shower area, confidently preparing for a shower. The camera slowly pushes in as she looks up at the enormous showerhead above her. Suddenly, the shower turns on, and her confident expression changes to pure terror.
+
+Scene 2 — The First Waterfall
+A massive stream of water crashes down like a powerful waterfall. She runs for cover as giant droplets explode against the tiles around her. One enormous droplet splashes beside her, sending her tumbling backward across the wet floor.
+
+Scene 3 — Soap Bar Avalanche
+She climbs onto a giant soap bar to escape the rushing water. The slippery soap suddenly slides across the floor like a runaway skateboard. She desperately balances on top, waving her arms while racing toward the drain.
+
+Scene 4 — The Shampoo Bottle Collapse
+She jumps off the soap bar and grabs the edge of a giant shampoo bottle for safety. The bottle wobbles, tips over, and releases a thick stream of shampoo onto the floor. She slides down the slippery shampoo trail like a water slide, barely avoiding a giant puddle.
+
+Scene 5 — The Drain Escape
+The water begins flowing rapidly toward the bathroom drain. She runs in the opposite direction as tiny waves chase her feet. At the last moment, she leaps onto a raised tile edge and grabs a small grout line, dangling dramatically above the rushing water.
+
+Scene 6 — The Final Victory
+She pulls herself onto a dry bathmat, exhausted but triumphant. Behind her, the shower suddenly releases one final giant splash that sends her flying forward onto the soft mat. She slowly lifts her head, gives the showerhead an angry look, and shakes her fist at it. End with a dramatic close-up of her soaked, furious face.
+
+CAMERA AND VISUAL STYLE
+
+- Cinematic macro close-ups emphasizing the tiny woman's scale against oversized bathroom objects.
+- Low-angle tracking shots following her frantic escape.
+- Fast whip pans, subtle handheld shake, and brief slow motion during major splashes and jumps.
+- Realistic water droplets, splashes, wet surfaces, reflections, and slippery soap physics.
+- Sharp focus on the character with beautiful background bokeh.
+- Comedic timing, expressive facial reactions, and seamless transitions between action beats.
+- Maintain consistent bathroom layout, lighting, character appearance, and object positions.
+
+SOUND DESIGN
+
+Use synchronized, exaggerated but realistic sound effects: shower valve click, thunderous rushing water, heavy splashes, slippery soap squeaks, shampoo bottle thud, wet sliding sounds, frantic footsteps, dramatic whooshes, and a final soft bathmat landing. Add playful, suspenseful instrumental background music that builds during the chase and ends with a funny musical sting.
+```
+
+<a id="animation-44"></a>
+### 132. 雾夜黑甲骑士古堡守护受惊少女
+
+作者 [@itsSaira_1](https://x.com/itsSaira_1) · 20 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-44#animation-44)** · [原帖](https://x.com/itsSaira_1/status/2125830511646081486)
+
+迷雾笼罩的中世纪石桥与残破古堡内，黑甲骑士持剑踏步而入，沉稳挡在木门后瑟瑟发抖的小女孩身前。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-44#animation-44"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-44.webp" width="560" alt="雾夜黑甲骑士古堡守护受惊少女 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+THE KNIGHT WHO SAVED THE LAST LITTLE GIRL ⚔️
+
+Made With Seedance 2.5 
+
+PROMPT
+
+Create a breathtaking, dark medieval fantasy cinematic animation featuring a mysterious armored knight who discovers a frightened little girl trapped inside an ancient kingdom.
+
+SCENE 1 (0–3 SECONDS):
+A mysterious black-armored knight stands on an ancient stone bridge in a fog-covered medieval kingdom. Close-up of his gloved hand gripping a medieval sword. Cinematic camera movement, cold atmosphere, dramatic lighting.
+
+SCENE 2 (3–6 SECONDS):
+The knight slowly raises his sword and walks toward a massive ancient castle gate. His metal armor reflects the dim light as thick fog moves around him. Show powerful cinematic camera angles.
+
+SCENE 3 (6–9 SECONDS):
+Inside the castle courtyard, an old hanging rope swings gently beside a massive wooden gate. The atmosphere is dark, mysterious, and emotional.
+
+SCENE 4 (9–12 SECONDS):
+A terrified little girl with innocent eyes suddenly appears behind an old wooden door. She looks toward the approaching knight with fear and hope. Emotional close-up of her face.
+
+SCENE 5 (12–15 SECONDS):
+The mysterious knight stands protectively in front of the little girl, holding his sword while facing the ruined castle entrance. Final dramatic close-up of his mysterious helmet and eyes. End with a powerful cinematic moment.
+
+VISUAL QUALITY
+
+Ultra-detailed medieval armor, realistic metal textures, expressive facial animation, atmospheric fog, cinematic depth of field, dramatic lighting, beautiful environmental details, smooth character movements, professional camera transitions, consistent character appearance throughout the video.
+
+AUDIO DIRECTION
+
+Epic emotional orchestral soundtrack, deep cinematic atmosphere, subtle medieval wind ambience, metallic armor sounds, dramatic sword sound effects. No narration, no dialogue, no subtitles.
+
+NEGATIVE PROMPT
+
+Low quality, blurry visuals, distorted faces, extra fingers, extra limbs, inconsistent characters, changing armor, unrealistic movements, flickering, poor lighting, cartoonish appearance, glitches, text, watermarks, logos, static images.
+```
+
+<a id="animation-45"></a>
+### 133. 哥特废墟修女觉醒天使圣翼斩除群魔
+
+作者 [@itsSaira_1](https://x.com/itsSaira_1) · 29 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-45#animation-45)** · [原帖](https://x.com/itsSaira_1/status/2108765927194198397)
+
+满月照耀的废墟哥特教堂内，被恶魔包围的跪地修女胸口迸发炽焰，化身蓝金圣袍羽翼天使挥剑净化教堂。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-45#animation-45"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-45.webp" width="560" alt="哥特废墟修女觉醒天使圣翼斩除群魔 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+A cinematic 30-second sequence starting in a dark, ruined gothic cathedral at night with a full moon. A woman dressed as a nun is kneeling inside a glowing magical rune circle on a stone floor, holding a bloodied sword, surrounded by hordes of terrifying demonic creatures. She pulls the sword to her chest, bursting with fiery light from her ribcage, and transforms into a powerful entity with large white glowing angelic wings and a halo, her clothes changing into an ornate dark blue gown with golden embroidery. She wields glowing magical swords, fighting off and defeating the demons with fiery energy and brilliant flashes of light in an epic action sequence. Finally, she plants her glowing sword into the ground, creating a protective circle with giant glowing crosses, standing victorious as the cathedral clears.
+
+Negative Prompt:
+blurry, low quality, distorted, deformed, bad anatomy, extra limbs, poorly drawn face, poorly drawn hands, watermark, signature, ugly, low resolution, choppy animation
+```
+
+<a id="animation-46"></a>
+### 134. 三十秒好莱坞八角笼MMA激战KO
+
+作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-46#animation-46)** · [原帖](https://x.com/Xaroon_x/status/2107412153577935128)
+
+灯光迷雾笼罩的深夜八角笼内，主角从被压制铁网边反击肝部重拳与上勾拳，最终以极速慢镜右直拳KO劲敌。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-46#animation-46"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-46.webp" width="560" alt="三十秒好莱坞八角笼MMA激战KO – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Duration: 30 seconds | Aspect Ratio: 16:9 | Style: Ultra-photorealistic live-action Hollywood MMA action.
+
+HERO: Use image1 as the exact hero identity. Preserve his face, facial structure, hairstyle, physique and proportions consistently in every shot. He wears black MMA shorts with a red waistband, black fingerless MMA gloves, bare feet and wrist tape. His skin becomes naturally sweaty during the fight.
+
+RIVAL: Tall, heavily muscular bald fighter with a short dark beard, tribal tattoo covering the left shoulder/upper arm, white-and-royal-blue MMA shorts, blue gloves and bare feet. After Shot 03, maintain a small realistic cut above his right eyebrow.
+
+LOCATION: Packed night arena, eight-sided steel cage, overhead rig lights through haze, cool blue cinematic palette with warm skin highlights, realistic crowd, sweat and atmospheric depth. Referee wears a white shirt and black trousers and remains mostly at frame edges.
+
+SEQUENCE:
+00:00–02 High-angle 24mm wide, bell rings, both fighters leave corners, slow crane descent.
+02–04 35mm Steadicam arc, fighters circle; rival throws a probing jab.
+04–06 FAST 50mm handheld, hero slips and lands jab-cross, opening a small cut on rival's right eyebrow.
+06–08 FAST 40mm OTS, rival throws hook-cross-hook; hero blocks and parries.
+08–10 SLOW-MO 85mm close-up, heavy hook snaps hero's head, sweat sprays; speed ramp as he hits cage.
+10–12 40mm handheld, hero pinned against fence, rival flurries; rack focus to hero's determined eyes.
+12–14 FAST 28mm tracking, hero slips hook, lands liver shot and spins away.
+14–16 SLOW-MO 85mm, hero's uppercut lifts rival's chin, sweat suspended in rim light.
+16–18 FAST 35mm, rival throws wild cross; hero ducks and lands three-punch combo.
+18–20 65mm slow orbit, both exhausted fighters trade heavy close-range punches.
+20–22 FAST 28mm push-in, hero unleashes four-punch barrage, driving rival to fence.
+22–24 EXTREME SLOW-MO 100mm profile, hero slips overhand and lands decisive right cross to jaw; brief silence, then massive impact.
+24–27 Ground-level 24mm wide, rival collapses, referee waves off fight, hero steps back.
+27–30 35mm low-angle Steadicam push-in, hero raises gloves in exhausted relief; crane pull-up reveals roaring arena, cut to black.
+
+SOUND: Crowd roar, bell, breathing, canvas footsteps, realistic glove impacts. Low drone, cello, taiko and strings build toward knockout, brief silence at impact, then orchestral hit and emotional piano/strings finale.
+
+QUALITY: Realistic physics, anatomy, sweat, skin texture, cinematic motion blur and subtle film grain. No cartoon, CGI look, plastic skin, face changes, wardrobe changes, duplicated fighters, extra limbs/fingers, deformed hands, warped faces, impossible punches, jitter, flicker, oversaturation, text, watermark or logos.
+```
+
+<a id="animation-47"></a>
+### 135. 韩式家庭院线电影风兄妹暖心日常
+
+作者 [@Hope_Ai01](https://x.com/Hope_Ai01) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-47#animation-47)** · [原帖](https://x.com/Hope_Ai01/status/2120162089880940636)
+
+六段韩影级细腻叙事串联兄妹从清晨抢三明治、帮背书包、秋叶街散步买泰迪熊到夕阳公园牵手同行的温情时光。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-47#animation-47"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-47.webp" width="560" alt="韩式家庭院线电影风兄妹暖心日常 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 30-second ultra-realistic South Korean family drama movie scene. It must look like an actual professionally directed Korean theatrical film, not an AI-generated montage.
+
+CHARACTERS — KEEP IDENTICAL THROUGHOUT:
+
+OLDER BROTHER:
+A 25-year-old Korean man, handsome natural face, short black hair, clean-shaven, wearing a dark navy jacket, white T-shirt and black trousers.
+
+YOUNGER SISTER:
+An 11-year-old Korean girl, cute natural appearance, shoulder-length dark brown hair, wearing a pastel pink jacket, white top and blue jeans.
+
+Maintain exactly the same faces, hairstyles, ages and clothing in all six scenes.
+
+SCENE 1 — 00:00–00:05
+MORNING PLAYFUL MOMENT
+
+Inside a beautiful modern Korean apartment kitchen. Brother is eating breakfast. His little sister suddenly steals the last sandwich from his plate and runs away laughing. Brother looks surprised and smiles.
+
+Sister dialogue:
+"오빠, 내 거 줘!"
+English: Brother, give me mine!
+
+Camera: Natural medium shot transitioning into a cinematic close-up.
+
+SCENE 2 — 00:05–00:10
+BROTHER'S CARE
+
+Outside their apartment. The little sister struggles with her schoolbag. Her brother gently takes the bag, fixes her jacket and smiles at her. She looks at him happily.
+
+No dialogue. Natural expressions and beautiful cinematic acting.
+
+SCENE 3 — 00:10–00:15
+SIBLING BOND
+
+Brother and sister walk together through a beautiful autumn street in Seoul. The sister playfully teases her brother. He shakes his head and laughs.
+
+Brother dialogue:
+"넌 정말 못 말려."
+English: You're impossible!
+
+Camera: Smooth cinematic tracking shot with beautiful autumn leaves.
+
+SCENE 4 — 00:15–00:20
+A LITTLE SURPRISE
+
+Inside a charming gift shop. Brother secretly buys a beautiful teddy bear and gives it to his little sister. She opens the gift and her eyes light up with happiness.
+
+No dialogue. Capture her genuine excitement and brother's proud smile.
+
+SCENE 5 — 00:20–00:25
+BEST FRIENDS
+
+At a beautiful Korean street-food market at sunset. Brother and sister share delicious Korean snacks, laugh together and playfully compete over the last bite.
+
+No dialogue. Natural laughter and warm cinematic atmosphere.
+
+SCENE 6 — 00:25–00:30
+FOREVER TOGETHER
+
+Beautiful wide cinematic shot of brother and sister walking hand in hand through a golden sunset park. The sister looks up at her brother and smiles.
+
+Sister dialogue:
+"오빠가 최고야!"
+English: You're the best, brother!
+
+Camera slowly pulls back. Both characters remain visible.
+
+Final movie title:
+MY LITTLE SISTER
+
+CINEMATIC DIRECTION:
+
+- Authentic South Korean theatrical movie quality.
+- Realistic Korean human actors, not animated characters.
+- Natural facial expressions and body movements.
+- Consistent faces and clothing across every scene.
+- Professional anamorphic cinema lens look.
+- Beautiful natural lighting and cinematic color grading.
+- Shallow depth of field and realistic skin texture.
+- Smooth professional camera movements.
+- Natural Korean lip synchronization.
+- Beautiful emotional orchestral piano soundtrack.
+- 24 FPS, 4K quality, vertical 9:16.
+- Every scene must connect naturally to the next.
+
+SOUND DESIGN:
+
+Opening: Soft piano and morning kitchen ambience.
+Middle: Gentle cinematic orchestral music, natural laughter and Seoul street ambience.
+Ending: Emotional piano melody with a beautiful cinematic finish.
+
+NEGATIVE PROMPT:
+
+No cartoon, no anime, no CGI appearance, no artificial faces, no changing actors, no inconsistent clothing, no distorted hands, no exaggerated expressions, no random extra characters, no horror, no violence, no slideshow, no watermark.
+
+FINAL REQUIREMENT:
+
+Exactly THREE spoken dialogues in the entire film. All other scenes must tell the story through natural acting, expressions, gestures and cinematic visuals. Make this feel like a real Korean family movie trailer with professional storytelling and emotional warmth.
+```
+
+<a id="animation-49"></a>
+### 136. 迷途少女持发光宝石逃离狼群步入空堡
+
+作者 [@martinleblanc](https://x.com/martinleblanc) · 45 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-49#animation-49)** · [原帖](https://x.com/martinleblanc/status/2129923000984015019)
+
+暗夜密林传来狼嚎，少女紧握发光宝石翻越倒木狂奔逃至荒凉城堡前，厚重古堡大门竟在她走近时自行缓缓开启。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-49#animation-49"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-49.webp" width="560" alt="迷途少女持发光宝石逃离狼群步入空堡 – Seedance 2.5"></a>
+
+> 📎 这条需要你自己上传参考图或参考视频。
+
+**提示词:**
+
+```text
+a lost girl runs through the forest. she hears wolves in the distance. she takes out a glowing jewel and says she will make sure she gets it back. extreme close up of jewel. then focus back to the girl's face as she notices the wolves. she puts the jewel back and runs. shots of her jumping over fallen tree. she arrives at a large castle. It looks empty. As she approaches the door, it opens by itself. The girl is frightened, but she tells herself, it's ok.
+
+action sequence. fantasy. night time.
+
+animation. extreme close ups. alternative camera angles. Wide angle shots.
+```
+
+<a id="animation-50"></a>
+### 137. 海滨公路女骑手停车轻触黑豹肉垫
+
+作者 [@itsSaira_1](https://x.com/itsSaira_1) · 13 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-50#animation-50)** · [原帖](https://x.com/itsSaira_1/status/2121817354279510226)
+
+沿山海盘山公路疾驰的女机车手偶遇护栏旁的野生黑豹，停车温柔俯身与其轻触前爪对视，随后继续驶向远方海景。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-50#animation-50"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-50.webp" width="560" alt="海滨公路女骑手停车轻触黑豹肉垫 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a hyper-realistic cinematic 4K video in 16:9 aspect ratio, 24 FPS, featuring a beautiful female motorcycle rider on a winding coastal mountain highway.
+
+Scene 1 (0–2 seconds): Begin with a wide cinematic rear tracking shot of a female rider wearing a red and black striped sweater and black pants, riding a powerful black sport motorcycle along a winding mountain coastal highway. Rocky cliffs, metal guardrails, ocean views and several vehicles are visible in the distance. Her long dark hair flows naturally in the wind.
+
+Scene 2 (2–4 seconds): Transition into a dynamic low-angle tracking shot from behind and beside the motorcycle as she accelerates and leans into a sharp road curve. The red LED taillight glows brightly. Other motorcycles and cars travel along the highway. Realistic tire movement, natural road motion and cinematic motion blur.
+
+Scene 3 (4–6 seconds): Cut to a roadside cinematic shot revealing a large, beautiful black panther standing beside the metal guardrail on the rocky roadside. The panther calmly watches the approaching motorcycles. Its muscular body, glossy black fur and realistic facial details are clearly visible.
+
+Scene 4 (6–8 seconds): The female rider notices the panther, gradually slows down and carefully stops her black motorcycle beside it. She turns toward the animal with a surprised but gentle expression. Use a smooth medium-wide camera shot showing both the woman and the panther.
+
+Scene 5 (8–10 seconds): The woman carefully leans toward the panther and slowly extends her right hand. The panther calmly raises one front paw and gently touches her fingers. Capture this emotional interaction with a cinematic close-up, showing realistic hand movement, detailed fur and natural animal behavior.
+
+Scene 6 (10–12 seconds): Show an intimate close-up of the panther gently touching the woman's hand. She looks at the animal with amazement and affection. The panther slowly withdraws its paw and turns its head. Soft wind moves her long hair. Beautiful cinematic depth of field.
+
+Scene 7 (12–15 seconds): Finish with a wide cinematic shot of the coastal highway. The woman returns to her motorcycle and rides away along the winding road while other motorcycles continue ahead. The black panther remains near the roadside. Camera smoothly follows the glowing red taillight as the motorcycle disappears into the scenic distance.
+
+Visual Style: Ultra-photorealistic, Hollywood-style cinematography, natural cloudy daylight, realistic physics, detailed textures, smooth camera transitions, cinematic color grading, professional action-film quality.
+
+Character Consistency: Maintain exactly the same female face, long dark hair, red and black striped sweater, black pants and black sport motorcycle throughout the entire video. Keep the same black panther with consistent body proportions and appearance in every scene.
+
+Negative Prompt: Cartoon, animation, CGI look, unrealistic anatomy, deformed hands, extra fingers, extra limbs, duplicate animals, changing faces, changing clothes, different motorcycles, flickering, unnatural movements, distorted objects, low resolution, excessive motion blur, inconsistent backgrounds.
+```
+
+<a id="animation-51"></a>
+### 138. 迷雾雨林黑衣女子丝滑变身绿眼黑豹
+
+作者 [@itsSaira_1](https://x.com/itsSaira_1) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-51#animation-51)** · [原帖](https://x.com/itsSaira_1/status/2106596983565898079)
+
+湿润雨林薄雾中，身穿黑色紧身衣的女子缓缓伏低身躯，瞳孔转为荧光绿竖瞳并丝滑幻化为生出黑尾利爪的矫健黑豹。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-51#animation-51"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-51.webp" width="560" alt="迷雾雨林黑衣女子丝滑变身绿眼黑豹 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Cinematic realistic jungle scene, misty rainforest, soft natural light. A tall woman with long black hair in a glossy black bodysuit walks forward, then crouches low. Extreme close-up of her eyes turning from brown-green to glowing yellow-green with slit pupils. Overhead shot: her body bends forward onto the leaf-covered ground as a black tail appears. Close-up of huge black paws with sharp claws pressing into dry leaves. Final close-up of a black panther's face with glowing green eyes staring at the camera. Smooth morph transformation, shallow depth of field, 4K, ultra detailed. Negative: blurry, deformed, extra limbs, text, watermark, cartoon.
+```
+
+<a id="animation-52"></a>
+### 139. 韩国高中走廊转校生武打救下被欺同学
+
+作者 [@aiwithleo1](https://x.com/aiwithleo1) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-52#animation-52)** · [原帖](https://x.com/aiwithleo1/status/2129946534368223536)
+
+现代韩国高中储物柜走廊内，新来的男转校生霸气拦截三名校园恶霸，以凌厉拳脚与过肩摔完胜并将抢走的钱还给同学。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-52#animation-52"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-52.webp" width="560" alt="韩国高中走廊转校生武打救下被欺同学 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 30-second ultra-realistic Korean high-school action movie scene.
+
+1. SUBJECT
+
+An 18-year-old Korean male transfer student with natural black hair, realistic facial features, and an athletic build, wearing a dark navy Korean school uniform. Three aggressive students surround a frightened classmate. Maintain consistent faces, hairstyles, and clothing throughout.
+
+2. ACTION OR EVENT
+
+Three bullies intimidate a weaker student and steal his money. The transfer student rushes toward them, grabs the leader's wrist, and demands that they leave the student alone.
+
+The bullies attack together. A fast-paced martial arts fight begins, featuring realistic punches, kicks, dodges, blocks, counterattacks, and powerful takedowns.
+
+The hero defeats all three attackers, returns the stolen money to the frightened student, and calmly walks away.
+
+3. SCENE AND ENVIRONMENT
+
+A modern Korean high-school hallway with metal lockers, classroom doors, polished floors, school bags, and students watching the confrontation.
+
+4. VISUAL STYLE
+
+Photorealistic live-action Korean action cinema, natural human faces, realistic skin textures, authentic school uniforms, Hollywood-quality cinematography, believable fighting physics, dramatic lighting, and professional color grading.
+
+No anime, cartoon effects, supernatural powers, or artificial-looking characters.
+
+5. CAMERA MOVEMENT / CUT
+
+Dynamic tracking shots, fast action cuts, clear fight sequences, brief close-ups of punches and facial reactions, realistic camera movement, and cinematic transitions. Keep every movement fast, smooth, and visually clear. No unnecessary slow motion.
+
+6. AUDIO
+
+Realistic school ambience, footsteps, punches, kicks, clothing movement, synchronized fight impacts, and intense cinematic background music. Include natural English dialogue with accurate lip synchronization.
+
+Duration: 30 Seconds.
+```
+
+<a id="animation-53"></a>
+### 140. 金色高山草甸男孩结伴小狐狸奇幻动画
+
+作者 [@Elvorya](https://x.com/Elvorya) · 30 秒 · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-53#animation-53)** · [原帖](https://x.com/Elvorya/status/2114235357961306286)
+
+3D动画电影质感，金黄落日下的高山花海草甸间，黑发少年小心蹲身伸手靠近灵动小狐狸，随后一同踏上蜿蜒山径。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-53#animation-53"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-53.webp" width="560" alt="金色高山草甸男孩结伴小狐狸奇幻动画 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 30-second cinematic, ultra-detailed 3D animated fantasy adventure set in a beautiful mountain meadow during golden hour. Show a close-up of a young boy with dark hair and a tiny fox-like creature nestled beside his face → camera pulls back to reveal the boy standing in a vast field of golden grass surrounded by majestic blue mountains → show the boy noticing a small fox in the distance as warm sunlight illuminates the meadow → transition to a close-up of the boy crouching down and gently reaching toward the fox with curiosity and kindness → show the boy kneeling in the tall grass, carefully approaching the little fox as it looks at him with bright, expressive eyes → the fox comes closer, creating a heartwarming moment of connection → show the boy gently interacting with the fox in the golden grass → end with a wide cinematic shot of the boy standing on a winding mountain path while the little fox walks nearby, surrounded by endless golden meadows and breathtaking mountain scenery. Warm golden-hour lighting, soft atmospheric mountain haze, detailed grass movement, expressive animated characters, realistic fur textures, natural body movements, beautiful environmental depth, smooth cinematic camera transitions, rich colors, emotional storytelling, high-quality 3D animation, polished feature-film aesthetic, magical yet natural atmosphere. Maintain consistent character designs, clothing, and fox appearance throughout the entire sequence. No text, subtitles, logos or watermark.
+```
+
+<a id="animation-54"></a>
+### 141. 四只猫咪与孟加拉虎未来LED室齐舞
+
+作者 [@RizwanAly07](https://x.com/RizwanAly07) · 30 秒 · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-54#animation-54)** · [原帖](https://x.com/RizwanAly07/status/2113513297190511082)
+
+4:3复古比例未来感几何灯带白屋内，橘猫、白猫、奶牛猫、三花猫与孟加拉虎排排站立，踩着节拍跳起魔性同步舞步。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-54#animation-54"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-54.webp" width="560" alt="四只猫咪与孟加拉虎未来LED室齐舞 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+DURATION: 30 seconds
+FORMAT: 4:3
+STYLE: Ultra-realistic animals, funny viral dance, cinematic lighting, smooth motion, 4K, 24fps.
+
+Create a 30-second ultra-realistic viral dance video featuring five adorable animals: a fluffy orange cat, a white cat, a black-and-white cat, a calico cat, and an orange Bengal tiger. All animals have realistic fur, natural feline faces, and upright dancing poses. They perform together inside a futuristic minimalist white room with a glossy gray floor and bright geometric LED strips covering the walls and ceiling.
+
+0–4 seconds: All five animals stand close together facing the camera. They look curiously into the lens, move their heads to the beat, and begin preparing for the dance. The camera slowly pulls backward to reveal the futuristic room.
+
+4–8 seconds: The animals turn around together, briefly showing their backs. The fluffy orange cat turns back toward the camera, raises one front paw, and begins a playful dance gesture.
+
+8–12 seconds: The white cat and calico cat sway their bodies from side to side. The orange cat waves its front paws rhythmically while the tiger begins moving in sync with the group.
+
+12–16 seconds: All five animals perform coordinated side steps, swinging their front paws and shifting their bodies rhythmically. The camera smoothly tracks their movements.
+
+16–20 seconds: The tiger steps forward for a funny solo dance, raising its front paws and moving its shoulders. The other cats dance behind it, maintaining their natural animal appearance.
+
+20–24 seconds: The fluffy orange cat takes the spotlight, performing playful paw movements and a short body turn. The tiger and other cats continue dancing in the background.
+
+24–27 seconds: All five animals turn and perform synchronized arm-like paw gestures, side steps, and playful body sways. Their movements become faster and more energetic.
+
+27–30 seconds: The camera moves closer as all five animals gather together in a final synchronized dance pose, facing the camera. They finish with playful expressions and a slight head tilt.
+
+VISUAL QUALITY: Photorealistic fur detail, realistic feline anatomy, consistent animal identities, smooth coordinated movements, stable environment, cinematic wide-angle camera, reflective floor, bright futuristic LED lighting.
+
+STRICT RULES: Keep exactly five animals throughout the video. Do not change their fur colors or identities. No humans, no clothing, no extra animals, no deformed paws, no duplicated bodies, no morphing, no sudden teleportation, no cartoon or CGI appearance, no text, no logos, and no watermark. All movements must flow naturally from one dance sequence to the next.
+```
+
+<a id="animation-55"></a>
+### 142. 2003年首尔清晨买面包DV
+
+作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-55#animation-55)** · [原帖](https://x.com/AIwithkhan/status/2110223635667439793)
+
+如翻出的2003年旧磁带般真实，记录韩国女生清晨刷牙洗脸、拎袋去巷口小店买面包牛奶并在老式阳台浇花吃早餐。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-55#animation-55"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-55.webp" width="560" alt="2003年首尔清晨买面包DV – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 30-second,  ultra-realistic Korean home video from around 2003, recorded casually by a friend on an early-2000s consumer DV camcorder. It must feel like raw personal footage of an ordinary morning, never a professionally directed film.
+
+CHARACTER: A young adult Korean woman in her early 20s, natural beauty, realistic skin texture, minimal makeup and long black hair loosely tied in a messy side ponytail. She wears a fitted pastel-blue short top, loose cream pajama-style pants, black sneakers and a simple silver necklace. Keep her face, hairstyle, outfit and proportions consistent throughout.
+
+STORY: She brushes her teeth in a small bathroom, rinses her face and dries it with a towel. She grabs a reusable shopping bag and leaves home to visit a nearby neighborhood shop. She buys fresh bread and a bottle of milk, then walks back home carrying the groceries.
+
+In the kitchen, she places the groceries on the counter and prepares a simple breakfast. She steps onto the balcony, casually waves to a couple of neighbors and waters her potted plants. Some water spills onto the concrete, and she laughs softly before moving a plant into the sunlight.
+
+She returns to the kitchen, pours a glass of milk and eats bread near the open window. Before the video ends, she notices her friend filming, smiles naturally, gives a small wave and says, “Have a nice day!”
+
+CAMERA & FOOTAGE: Raw personal footage casually recorded by a friend on an early-2000s consumer DV camcorder. Authentic 4:3 MiniDV recording, handheld shake, imperfect framing, late camera reactions, accidental zooms, autofocus hunting, exposure fluctuations, soft digital detail, faded colors, mild compression noise, blown highlights and natural motion blur. The operator occasionally frames things awkwardly or misses a moment. No deliberate cinematic compositions, no smooth tracking shots and no professional camera movements.
+
+SETTING: An older Seoul residential neighborhood circa 2003, modest apartment interiors, small kitchens, tiled rooftops, tangled overhead wires, narrow lanes, neighborhood shops and balconies filled with potted plants.
+
+AUDIO: Raw built-in camcorder microphone audio: toothbrush and running water, footsteps, shop door chime, coins, grocery bags rustling, birds, distant scooters, neighbors chatting, watering plants and kitchen sounds. Natural dialogue only. No music or narration.
+
+REALISM & CONTINUITY: Unposed behavior, spontaneous expressions, realistic movement and believable everyday interactions. Maintain consistent character appearance, clothing and surroundings. The entire video should feel like a forgotten home recording made by a friend who happened to capture her morning.
+
+NEGATIVE: No cinematic commercial look, professional lighting, gimbal shots, modern stabilization, artificial VHS effects, beauty filters, plastic skin, CGI, anime, cartoon, exaggerated acting, posing for the camera, changing faces, outfit changes, duplicated objects, distorted hands, morphing objects, teleportation, subtitles, captions, watermark or background music.
+```
+
+<a id="animation-56"></a>
+### 143. 霓虹东京夜市一镜追随橙色足球神进球
+
+作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-56#animation-56)** · [原帖](https://x.com/AIwithkhan/status/2124859693214662830)
+
+镜头紧跟飞驰橙色足球40厘米一镜穿过东京霓虹商街，钻过摊位与送货自行车、撞倒保龄球瓶后借坡弹入街机门口篮筐。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-56#animation-56"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-56.webp" width="560" alt="霓虹东京夜市一镜追随橙色足球神进球 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 30-second photorealistic cinematic one-take chase through a crowded neon-lit Tokyo shopping street at night. A stylish young adult woman with long black hair, wearing a black leather jacket, white top, blue jeans, and white sneakers, kicks an orange football down the street.
+
+The camera follows just 40 cm behind the ball in one continuous uninterrupted shot.
+
+ACTION:
+
+* 0–5s: She kicks the ball powerfully. It races past surprised pedestrians and neon shopfronts.
+
+* 5–10s: The ball rolls underneath a street-food counter, scattering empty cups and napkins.
+
+* 10–15s: It passes perfectly underneath a moving delivery bicycle without touching it.
+
+* 15–20s: The ball enters an arcade, knocks over a row of empty bowling pins, and exits through the opposite door.
+
+* 20–25s: It crosses a busy pedestrian street as people jump aside in surprise.
+
+* 25–30s: The ball bounces off a small pavement ramp and drops perfectly through a basketball hoop outside an arcade. Everyone cheers as the woman celebrates in the distance.
+
+CAMERA: One continuous tracking shot, always 40 cm behind the football. Realistic movement, natural motion blur, no cuts or teleportation.
+
+VISUALS: Detailed Tokyo streets, colorful neon signs, wet pavement reflections, realistic pedestrians, cinematic lighting, authentic street atmosphere.
+
+AUDIO: Football impacts, bicycle bells, food-stall sounds, arcade ambience, surprised reactions, and cheering. No added music.
+
+NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing objects, character morphing, animation, subtitles, logos, or watermarks.
+```
+
+<a id="animation-57"></a>
+### 144. 袖珍女侠巨型超市大冒险极限跑酷
+
+作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-57#animation-57)** · [原帖](https://x.com/AIwithkhan/status/2111657888733442529)
+
+五分之一体型的袖珍运动女孩攀爬巨型购物车、滑下麦片盒、躲避滚落橙子雪崩并乘塑料托盘横渡倾倒的牛奶洪流。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-57#animation-57"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-57.webp" width="560" alt="袖珍女侠巨型超市大冒险极限跑酷 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 30-second photorealistic live-action miniature adventure featuring one athletic miniature woman at approximately 1- 5 scale inside a modern supermarket. She wears a fitted red athletic top, black cargo shorts and white sneakers. Maintain her exact face, hairstyle, outfit, body proportions and scale throughout.
+
+She climbs the metal frame of a giant shopping cart, leaps onto a towering cereal box and slides down its cardboard surface. Suddenly, enormous oranges roll toward her like an avalanche. She sprints across the counter, jumps onto a rolling orange and leaps onto a giant banana bunch. She then races across a moving checkout conveyor belt as a massive milk carton tips over, sending milk flowing across the surface. She escapes on a floating plastic produce tray, grabs a shopping bag and swings onto a rolling shopping cart. Dodging bouncing vegetables and falling snack packets, she leaps onto a towering stack of shopping bags and stands triumphantly as the camera pulls backward, revealing her tiny size in the enormous supermarket.
+
+STYLE: Cinematic macro photography, ultra-shallow depth of field, dynamic handheld tracking, dramatic low angles, realistic fabric and liquid physics, detailed grocery textures, natural supermarket lighting, strong foreground parallax, believable human movement and premium viral commercial aesthetics.
+
+SFX: Shopping cart wheels, footsteps, packaging crinkles, rolling fruit, conveyor motor, milk splashing, groceries tumbling and metal impacts. No music or narration.
+
+NEGATIVE: Cartoon, anime, toy-like appearance, plastic skin, duplicated character, face or outfit changes, inconsistent scale, floating objects, impossible physics, teleportation, distorted anatomy, excessive motion blur, subtitles, logos, watermark.
+```
+
+<a id="animation-58"></a>
+### 145. 周一到周六Q萌毛绒小鸟3D早教动画
+
+作者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 10 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-58#animation-58)** · [原帖](https://x.com/Zarnab_with_Ai/status/2107426089652117759)
+
+9:16柔光粉彩背景中，猫头鹰、金丝雀、蓝鸟与粉色火烈鸟等六只毛绒圆滚3D幼鸟轮流登场，对应周一到周六英文泡泡字。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-58#animation-58"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-58.webp" width="320" alt="周一到周六Q萌毛绒小鸟3D早教动画 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a cute 3D animated weekly video featuring adorable fluffy baby birds, one bird for each day from Monday to Saturday. Each scene has a different colorful bird standing in the center against a soft pastel background, with the day name displayed clearly at the top in large playful bubble letters. Monday: a tiny fluffy owl, Tuesday: a cute orange-breasted bird, Wednesday: a bright yellow canary, Thursday: a fluffy blue bird, Friday: a cute wide-eyed owl, Saturday: an adorable pink flamingo. Use soft studio lighting, rounded cartoon proportions, big expressive eyes, fluffy detailed feathers, charming innocent expressions, subtle sparkling particles, smooth gentle movements, clean minimal background, cute children’s animation style, high-quality 3D rendering. End with the pink flamingo happily waving its wings with “Bye Bye” text at the top. Vertical 9:16, smooth animation, consistent character quality.
+```
+
+<a id="animation-59"></a>
+### 146. 手绘小厨娘在厨房爆巨型爆米花
+
+作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-59#animation-59)** · [原帖](https://x.com/AIwithSynthia/status/2105619247393321169)
+
+虚实结合趣味定格风，迷你手绘女孩在真实厨房里推玉米粒、滑黄油块、骑大爆米花并撒盐，刚堆满一大碗却被一只大手端走。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-59#animation-59"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-59.webp" width="560" alt="手绘小厨娘在厨房爆巨型爆米花 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+A miniature hand-drawn 2D animated girl with curly black hair, a pink apron, yellow sneakers, and a tiny wooden spatula, making a giant bowl of popcorn inside a realistic full-sized kitchen.
+
+Style
+Mixed-reality hybrid animation combining playful 2D hand-drawn doodle character art with a photorealistic live-action kitchen. Whimsical stop-motion physics, expressive line animation, exaggerated scale, warm cinematic lighting, playful food-preparation energy, and detailed cooking sound effects.
+
+Camera & Framing
+Macro close-ups, dramatic low angles, overhead kitchen perspectives, fast tracking shots, extreme close-ups, and shallow depth of field emphasizing the tiny chef against gigantic kitchen objects.
+
+Audio & Scene Breakdown
+
+Visual: The tiny chef struggles to drag a giant corn kernel across the countertop, finally pushing it toward an enormous glass bowl.
+
+Visual: She climbs onto a giant butter cube, slides down its smooth surface, and lands beside the bowl as kernels begin bouncing around her.
+
+Visual: She jumps onto a giant wooden spoon and uses it as a seesaw, launching herself directly into the bowl.
+
+Visual: The kernels suddenly begin popping around her. She dodges exploding popcorn pieces while using the spoon to push them into a growing pile.
+
+Visual: One enormous popcorn piece launches her into the air. She lands on top of it and rides it across the countertop like a tiny fluffy vehicle.
+
+Visual: She grabs a giant salt shaker, struggles to tilt it, and accidentally creates a huge shower of salt that covers the popcorn and sends her sliding across the counter.
+
+Visual: She reaches the finished bowl, climbs a giant popcorn piece, and proudly places a tiny piece of caramel on top.
+
+Visual: The camera pulls back to reveal the giant bowl of popcorn. The tiny chef sits beside it, exhausted and proud—until a huge hand suddenly grabs the entire bowl and walks away.
+
+She stares at the empty countertop in complete disbelief.
+
+Audio: Kernel rattles, spoon clinks, popcorn popping, tiny footsteps, bowl vibrations, salt shaker sounds, sliding effects, comedic impacts, playful upbeat music, no dialogue.
+```
+
+<a id="animation-60"></a>
+### 147. 暴雨竹林薄荷色汉服女侠格挡刺客围攻
+
+作者 [@Zoyavelle](https://x.com/Zoyavelle) · 20 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-60#animation-60)** · [原帖](https://x.com/Zoyavelle/status/2110235870473461970)
+
+冷冽青灰的暴雨暗夜竹林中，浅薄荷绿汉服女侠沉静立于黑衣刺客包围圈，贴眼闪过长枪后旋身施展行云流水般武侠剑招。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-60#animation-60"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-60.webp" width="560" alt="暴雨竹林薄荷色汉服女侠格挡刺客围攻 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create an ultra-realistic, cinematic Chinese Wuxia martial arts action scene set in a dark bamboo forest during heavy rain. A beautiful young East Asian woman with long black hair, delicate facial features, floral hair ornaments, and an elegant flowing pale mint-green traditional Hanfu dress stands calmly surrounded by masked black-clad assassins holding swords and spears.
+
+Scene 1 (0–3 seconds): Low-angle cinematic tracking shot of the woman's flowing silk dress and the muddy forest floor covered in rainwater. Black-clad warriors surround her in a threatening formation. Heavy rain falls continuously, creating realistic splashes and reflections.
+
+Scene 2 (3–6 seconds): Slow camera push-in toward the mysterious woman as she stands fearlessly. Her long wet black hair moves gently in the wind. Assassins approach from the background, holding their weapons ready to attack.
+
+Scene 3 (6–9 seconds): Extreme close-up of her beautiful face, expressive dark eyes, wet eyelashes, and realistic raindrops on her skin. Her expression remains calm, confident, and emotionless. Shallow depth of field, cinematic lighting, highly detailed skin texture.
+
+Scene 4 (9–11 seconds): An assassin thrusts a sharp metal spear toward her face. Extreme close-up of the rain-covered spear blade passing dangerously close to her eyes. Dramatic slow motion, realistic water droplets sliding across the metal, intense suspense.
+
+Scene 5 (11–15 seconds): Dynamic overhead camera shot as the woman suddenly performs an elegant martial arts dodge and spins through the attacking warriors. Her flowing silk sleeves and long hair move naturally with her motion. Smooth camera rotation, realistic sword choreography, cinematic motion blur.
+
+Scene 6 (15–18 seconds): Fast, graceful sword-fighting sequence in the rain. She deflects an incoming weapon with precise movements, pivots sideways, and counters the attackers with fluid Wuxia martial arts techniques. The camera follows her movement with a sweeping tracking shot.
+
+Visual Style: Photorealistic Chinese historical fantasy, premium Wuxia movie cinematography, dark bamboo forest, cold teal and muted green color grading, soft mist, volumetric lighting, realistic heavy rain, detailed wet silk fabric, natural human anatomy, realistic facial expressions, shallow depth of field, 4K cinematic quality, 24fps, dramatic atmosphere.
+
+Camera: Low-angle tracking shots, slow dolly-in, extreme facial close-ups, overhead action shots, dynamic tracking movements, smooth cinematic transitions, controlled slow motion.
+
+Audio: Heavy rainfall, footsteps on wet mud, metallic sword clashes, sharp weapon whooshes, flowing fabric sounds, subtle tense orchestral background music.
+
+Consistency: Maintain the same woman's face, hairstyle, pale mint-green Hanfu outfit, and body proportions throughout the video. Keep all warriors dressed in black traditional assassin clothing. Natural physics, coherent action, realistic weapon movements.
+
+Negative Prompt: Cartoon, anime, CGI appearance, plastic skin, blurry faces, distorted anatomy, extra fingers, extra limbs, duplicate characters, floating weapons, unrealistic fighting, inconsistent clothing, face morphing, flickering, low resolution, oversaturated colors, text, subtitles, watermark.
 ```
 
 [← 返回 README](../README_zh-CN.md)

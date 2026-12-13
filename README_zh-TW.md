@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](README_zh-TW.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,7 +11,6 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -20,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 簡介
 
-**Seedance 2.5 提示詞：234 條可複製的影片提示詞，附成品範例，涵蓋一鏡到底、運鏡、參考圖等寫法，可直接在 APIKO 執行。**
+**Seedance 2.5 提示詞：297 條可複製的影片提示詞，附成品範例，涵蓋一鏡到底、運鏡、參考圖等寫法，可直接在 APIKO 執行。**
 
 複製一條 Seedance 2.5 提示詞，看它產生的影片，再帶著文字一鍵送到模型頁執行。 所有成品影片都能在 GitHub 頁面上直接播放。
 
@@ -84,14 +83,14 @@ done
 ## 📑 目錄
 
 - [⭐ 精選](#featured) (6)
-- [🎬 電影感](prompts/cinematic_zh-TW.md) (42) — 一個點子撐起一部短片，靠鏡頭、光線與一個不可能的事件。
+- [🎬 電影感](prompts/cinematic_zh-TW.md) (45) — 一個點子撐起一部短片，靠鏡頭、光線與一個不可能的事件。
 - [📹 紀實與 vlog](prompts/documentary_zh-TW.md) (18) — 手持、手機與攝影機質感，看起來像真實拍攝的素材。
-- [🥊 動作](prompts/action_zh-TW.md) (20) — 打鬥、對決與追逐，依節拍逐段設計。
-- [🧸 動畫](prompts/animation_zh-TW.md) (38) — 日系動畫、手繪與 3D 卡通，從扁平 2D 到家庭動畫風格。
+- [🥊 動作](prompts/action_zh-TW.md) (25) — 打鬥、對決與追逐，依節拍逐段設計。
+- [🧸 動畫](prompts/animation_zh-TW.md) (59) — 日系動畫、手繪與 3D 卡通，從扁平 2D 到家庭動畫風格。
 - [💬 對白](prompts/dialogue_zh-TW.md) (23) — 人物開口說話的場景，指定了聲音、口音或語言。
-- [👟 產品與時尚](prompts/product_zh-TW.md) (41) — 商業宣傳片、美妝短片，以及踩著節拍的換裝。
+- [👟 產品與時尚](prompts/product_zh-TW.md) (65) — 商業宣傳片、美妝短片，以及踩著節拍的換裝。
 - [⏱️ 長影片](prompts/long-form_zh-TW.md) (18) — 30 秒以上的片段，靠時間碼或一個連續鏡頭維持連貫。
-- [🖼️ 參考圖](prompts/reference_zh-TW.md) (34) — 把上傳的圖片綁定到角色，並寫清楚每張圖只提供什麼。
+- [🖼️ 參考圖](prompts/reference_zh-TW.md) (44) — 把上傳的圖片綁定到角色，並寫清楚每張圖只提供什麼。
 - [❓ 常見問題](#faq)
 - [🔗 相關連結](#related)
 
@@ -99,7 +98,7 @@ done
 ## ⭐ 精選
 
 <a id="long-form-01"></a>
-### 183. 倫敦地下電音俱樂部 30 秒不切鏡
+### 236. 倫敦地下電音俱樂部 30 秒不切鏡
 
 作者 [@JMSvid](https://x.com/JMSvid) · 30 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-01#long-form-01)** · [原帖](https://x.com/JMSvid/status/2083210992343756893)
 
@@ -189,7 +188,7 @@ Maintain one continuous uninterrupted shot, seamless transitions, consistent cha
 ```
 
 <a id="animation-02"></a>
-### 82. 每個鏡頭換一支鏡頭的動畫電影質感
+### 90. 每個鏡頭換一支鏡頭的動畫電影質感
 
 作者 [@studio_oneroom](https://x.com/studio_oneroom) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [原帖](https://x.com/studio_oneroom/status/2083544722996686991)
 
@@ -431,7 +430,7 @@ capcutcpp & capcutseedance25
 ```
 
 <a id="documentary-01"></a>
-### 43. 手持 DV 清晨遛狗 vlog
+### 46. 手持 DV 清晨遛狗 vlog
 
 作者 [@maxxmalist](https://x.com/maxxmalist) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [原帖](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -485,14 +484,14 @@ She smiles into the lens.
 She gives a small wave and ends the recording.
 ```
 
-- **[🎬 查看「電影感」全部 42 則](prompts/cinematic_zh-TW.md)**
+- **[🎬 查看「電影感」全部 45 則](prompts/cinematic_zh-TW.md)**
 - **[📹 查看「紀實與 vlog」全部 18 則](prompts/documentary_zh-TW.md)**
-- **[🥊 查看「動作」全部 20 則](prompts/action_zh-TW.md)**
-- **[🧸 查看「動畫」全部 38 則](prompts/animation_zh-TW.md)**
+- **[🥊 查看「動作」全部 25 則](prompts/action_zh-TW.md)**
+- **[🧸 查看「動畫」全部 59 則](prompts/animation_zh-TW.md)**
 - **[💬 查看「對白」全部 23 則](prompts/dialogue_zh-TW.md)**
-- **[👟 查看「產品與時尚」全部 41 則](prompts/product_zh-TW.md)**
+- **[👟 查看「產品與時尚」全部 65 則](prompts/product_zh-TW.md)**
 - **[⏱️ 查看「長影片」全部 18 則](prompts/long-form_zh-TW.md)**
-- **[🖼️ 查看「參考圖」全部 34 則](prompts/reference_zh-TW.md)**
+- **[🖼️ 查看「參考圖」全部 44 則](prompts/reference_zh-TW.md)**
 
 <a id="faq"></a>
 ## ❓ 常見問題
@@ -568,6 +567,7 @@ Seedance 2.5 最多接受 30 張圖片、10 段影片與 10 段音訊，皆以�
 
 **更多提示詞合集**
 
+- [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts/blob/main/README_zh-TW.md)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts/blob/main/README_zh-TW.md)
 - [Awesome Kling 4.0 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.0-prompts/blob/main/README_zh-TW.md)
 - [Awesome GPT Image 2.6 Prompts](https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/README_zh-TW.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](reference_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](reference_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](reference_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](reference_ja.md)
 
 </div>
 
 # 🖼️ Reference images · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 34 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 44 cases on this page. The prompts are not translated.
 
 > Prompts that bind uploaded pictures to characters and say what each picture may supply.
 
@@ -55,9 +54,19 @@
 - [Quiet-luxury gold watch product campaign](#reference-33)
 - [2500 BC Egypt scribe cat-on-papyrus comedy](#reference-34)
 - [1998 VHS high school four-location montage](#reference-35)
+- [2000s Seoul Neighborhood DV Home Video](#reference-36)
+- [FPV Drone Chases Cyclist Toward White Megacity](#reference-37)
+- [Playful Pizza Pinch and Frying Pan Bonk](#reference-38)
+- [Cozy Seoul Apartment Handheld Daily Vlog](#reference-39)
+- [2003 Korean MiniDV Blind-Date Prep Vlog](#reference-40)
+- [Luxury Garage Editorial With Modified BMW M40](#reference-41)
+- [White Infinity Studio Chair & Lollipop Editorial](#reference-42)
+- [129 BPM Night Street Dance Choreography](#reference-44)
+- [Korean Cinema Multiplex Zombie Outbreak Horror](#reference-45)
+- [Forest Ranger Archer Rescues Woman From Bandits](#reference-46)
 
 <a id="reference-01"></a>
-### 201. Fourteen images and one audio track into a music video
+### 254. Fourteen images and one audio track into a music video
 
 by [@rahulnanda86](https://x.com/rahulnanda86) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-01#reference-01)** · [Original post](https://x.com/rahulnanda86/status/2083355736479052209)
 
@@ -80,7 +89,7 @@ Use the uploaded 30-second audio as the only soundtrack. Make it a powerful dubs
 ```
 
 <a id="reference-02"></a>
-### 202. R2V mode: take only the character, nothing else
+### 255. R2V mode: take only the character, nothing else
 
 by [@roco_kn_roco](https://x.com/roco_kn_roco) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-02#reference-02)** · [Original post](https://x.com/roco_kn_roco/status/2083326860579274866)
 
@@ -97,7 +106,7 @@ https://github.com/user-attachments/assets/0a8a92de-67e0-4b93-98da-8ec656c598f0
 ```
 
 <a id="reference-03"></a>
-### 203. One image overrides every earlier performer reference
+### 256. One image overrides every earlier performer reference
 
 by [@EHuanglu](https://x.com/EHuanglu) · 30s · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-03#reference-03)** · [Original post](https://x.com/ehuanglu/status/2083246033761694117)
 
@@ -146,7 +155,7 @@ Finish on the full stadium bowl: tens of thousands of people across every tier p
 ```
 
 <a id="reference-04"></a>
-### 204. Identity locked to the first frame
+### 257. Identity locked to the first frame
 
 by [@adilinthewild](https://x.com/adilinthewild) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-04#reference-04)** · [Original post](https://x.com/adilinthewild/status/2083120787737972851)
 
@@ -164,7 +173,7 @@ image_1 — straight black hair, white short-sleeve collared shirt, navy pleated
 ```
 
 <a id="reference-05"></a>
-### 205. Two character sheets, identity and wardrobe locked
+### 258. Two character sheets, identity and wardrobe locked
 
 by [@VictorInFocus](https://x.com/VictorInFocus) · 78s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-05#reference-05)** · [Original post](https://x.com/victorinfocus/status/2084074611751186713)
 
@@ -181,7 +190,7 @@ Preserve the exact identity and wardrobe of the male target @target_character_sh
 ```
 
 <a id="reference-06"></a>
-### 206. Cartoon bulldog versus live-action boxer
+### 259. Cartoon bulldog versus live-action boxer
 
 by [@BaBELL81](https://x.com/BaBELL81) · 24s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-06#reference-06)** · [Original post](https://x.com/babell81/status/2083562978730029228)
 
@@ -250,7 +259,7 @@ Final slightly high-angle wide shot. The referee brings the bulldog to the cente
 ```
 
 <a id="reference-07"></a>
-### 207. The reference supplies identity only, nothing else
+### 260. The reference supplies identity only, nothing else
 
 by [@opener_ai](https://x.com/opener_ai) · 30s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-07#reference-07)** · [Original post](https://x.com/opener_ai/status/2083542433078624470)
 
@@ -269,7 +278,7 @@ IDENTITY: @Image1 supplies identity only — face, long black hair, low-brim cap
 ```
 
 <a id="reference-08"></a>
-### 208. Lock the artwork, animate only what moves
+### 261. Lock the artwork, animate only what moves
 
 by [@AiMeowing](https://x.com/AiMeowing) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-08#reference-08)** · [Original post](https://x.com/aimeowing/status/2083516822054175096)
 
@@ -310,7 +319,7 @@ Now completely full, the dragons happily fly back through sunset clouds carrying
 ```
 
 <a id="reference-09"></a>
-### 209. Cyber-wuxia trailer built from eighteen references
+### 262. Cyber-wuxia trailer built from eighteen references
 
 by [@TanLuAI](https://x.com/TanLuAI) · 24s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-09#reference-09)** · [Original post](https://x.com/tanluai/status/2083384465611800985)
 
@@ -352,7 +361,7 @@ https://github.com/user-attachments/assets/6dd7d6b4-75ff-4632-bdd4-44de9a7bbc8a
 ```
 
 <a id="reference-10"></a>
-### 210. Gothic-lolita twins, three references with distinct jobs
+### 263. Gothic-lolita twins, three references with distinct jobs
 
 by [@Vtuber7144](https://x.com/Vtuber7144) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-10#reference-10)** · [Original post](https://x.com/vtuber7144/status/2083356844941246879)
 
@@ -429,7 +438,7 @@ Image1の構図の複製。壁の十字架、磔刑像、宗教記号。流血�
 ```
 
 <a id="reference-11"></a>
-### 211. Illustration locked, thirty seconds of motion
+### 264. Illustration locked, thirty seconds of motion
 
 by [@AiMeowing](https://x.com/AiMeowing) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-11#reference-11)** · [Original post](https://x.com/aimeowing/status/2083332412558172377)
 
@@ -478,7 +487,7 @@ A majestic vertical drone shot rises high into the sky. The flood forms beautifu
 ```
 
 <a id="reference-12"></a>
-### 212. Celestia the dark mage, identity from image1
+### 265. Celestia the dark mage, identity from image1
 
 by [@kantakanta1233](https://x.com/kantakanta1233) · 30s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-12#reference-12)** · [Original post](https://x.com/kantakanta1233/status/2083291892163506584)
 
@@ -614,7 +623,7 @@ SFX：
 ```
 
 <a id="reference-13"></a>
-### 213. One image holds the warrior, armour and sword
+### 266. One image holds the warrior, armour and sword
 
 by [@CharaspowerAI](https://x.com/CharaspowerAI) · 20s · 4:5 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-13#reference-13)** · [Original post](https://x.com/charaspowerai/status/2083251609115468147)
 
@@ -652,7 +661,7 @@ Ultra-premium fantasy fashion editorial, sensual but powerful warrior energy, im
 ```
 
 <a id="reference-14"></a>
-### 214. One character reference, rebuilt as a fictional person
+### 267. One character reference, rebuilt as a fictional person
 
 by [@sailorv321](https://x.com/sailorv321) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-14#reference-14)** · [Original post](https://x.com/sailorv321/status/2083129374786949560)
 
@@ -775,7 +784,7 @@ VFXは衣装カラーに合わせて、光の線や粒子が控えめに反応�
 ```
 
 <a id="reference-15"></a>
-### 215. Old Seoul summer evening walk on a 2000s DV camcorder
+### 268. Old Seoul summer evening walk on a 2000s DV camcorder
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-15#reference-15)** · [Original post](https://x.com/AIwithkhan/status/2092971211169100048)
 
@@ -792,7 +801,7 @@ Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinar
 ```
 
 <a id="reference-16"></a>
-### 216. Fifty-second nodachi heroine vs molten-ribcage wraith on a war shore
+### 269. Fifty-second nodachi heroine vs molten-ribcage wraith on a war shore
 
 by [@Viniai_](https://x.com/Viniai_) · 50s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-16#reference-16)** · [Original post](https://x.com/Viniai_/status/2122916879824306422)
 
@@ -827,7 +836,7 @@ SOUND (premium, loud, crisp, full-range, never muffled): deep epic orchestral sc
 ```
 
 <a id="reference-18"></a>
-### 217. Interactive desktop wallpaper with off-screen JK outfit swaps
+### 270. Interactive desktop wallpaper with off-screen JK outfit swaps
 
 by [@cnyzgkc](https://x.com/cnyzgkc) · 29s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-18#reference-18)** · [Original post](https://x.com/cnyzgkc/status/2099029556434985065)
 
@@ -919,7 +928,7 @@ SINGLE CONTINUOUS SHOT（00:00-00:29）
 ```
 
 <a id="reference-19"></a>
-### 218. Three-reference TikTok UGC ad prompt generator template
+### 271. Three-reference TikTok UGC ad prompt generator template
 
 by [@maxxmalist](https://x.com/maxxmalist) · 20s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-19#reference-19)** · [Original post](https://x.com/maxxmalist/status/2118433993486205051)
 
@@ -1000,7 +1009,7 @@ MY VIDEO
 ```
 
 <a id="reference-20"></a>
-### 219. Late-night Korean ATM lobby disarm and beatdown
+### 272. Late-night Korean ATM lobby disarm and beatdown
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 29s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-20#reference-20)** · [Original post](https://x.com/Just_sharon7/status/2124793660151603212)
 
@@ -1173,7 +1182,7 @@ FINAL SOUND: ATM confirmation beep followed by a dramatic bass hit.
 ```
 
 <a id="reference-21"></a>
-### 220. Three-part nun-to-chainsaw-angel cathedral battle
+### 273. Three-part nun-to-chainsaw-angel cathedral battle
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 29s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-21#reference-21)** · [Original post](https://x.com/itsSaira_1/status/2108049177259462719)
 
@@ -1210,7 +1219,7 @@ Negative prompt: cartoon, anime, low quality, blurry, face change, different per
 ```
 
 <a id="reference-22"></a>
-### 221. Reindeer-mounted rifleman fighting mutants in a foggy ruined city
+### 274. Reindeer-mounted rifleman fighting mutants in a foggy ruined city
 
 by [@Xaroon_x](https://x.com/Xaroon_x) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-22#reference-22)** · [Original post](https://x.com/Xaroon_x/status/2120395099473322132)
 
@@ -1252,7 +1261,7 @@ Keep all characters, gear and locations consistent. Preserve @image1 identity ex
 ```
 
 <a id="reference-23"></a>
-### 222. Gravity-bending Manhattan chase through rotating skyscrapers
+### 275. Gravity-bending Manhattan chase through rotating skyscrapers
 
 by [@Xaroon_x](https://x.com/Xaroon_x) · 26s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-23#reference-23)** · [Original post](https://x.com/Xaroon_x/status/2124806317655138351)
 
@@ -1279,7 +1288,7 @@ VISUAL DIRECTION: Photorealistic live-action cinematography, 4K, 24fps, 16:9 wid
 ```
 
 <a id="reference-24"></a>
-### 223. Burgundy heels climbing a cloud-piercing spire house with groceries
+### 276. Burgundy heels climbing a cloud-piercing spire house with groceries
 
 by [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-24#reference-24)** · [Original post](https://x.com/sophiaparkerr_/status/2107096810783461509)
 
@@ -1352,7 +1361,7 @@ Important: Keep the woman's identity perfectly consistent across every shot. No 
 ```
 
 <a id="reference-25"></a>
-### 224. Seoul's first snow on a 2000s DV camcorder
+### 277. Seoul's first snow on a 2000s DV camcorder
 
 by [@nawalsehar](https://x.com/nawalsehar) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-25#reference-25)** · [Original post](https://x.com/nawalsehar/status/2106251329085874184)
 
@@ -1381,7 +1390,7 @@ Negative prompt: inconsistent face, changing clothes, morphing, distorted hands,
 ```
 
 <a id="reference-26"></a>
-### 225. Glowing-staff traveler sitting down at a reference-guided market
+### 278. Glowing-staff traveler sitting down at a reference-guided market
 
 by [@chrisfirst](https://x.com/chrisfirst) · 11s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-26#reference-26)** · [Original post](https://x.com/chrisfirst/status/2084818925213065219)
 
@@ -1398,7 +1407,7 @@ We see [Reference Image] walking through a market inspired by [Reference Image] 
 ```
 
 <a id="reference-27"></a>
-### 226. Coastal overcast crying micro-expression study
+### 279. Coastal overcast crying micro-expression study
 
 by [@PixelAigc](https://x.com/PixelAigc) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-27#reference-27)** · [Original post](https://x.com/PixelAigc/status/2087325691918549391)
 
@@ -1419,7 +1428,7 @@ by [@PixelAigc](https://x.com/PixelAigc) · 10s · 16:9 · **[▶ Run on APIKO](
 ```
 
 <a id="reference-28"></a>
-### 227. Rainy mountain shrine dragon vs. shadow duel
+### 280. Rainy mountain shrine dragon vs. shadow duel
 
 by [@Xaroon_x](https://x.com/Xaroon_x) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-28#reference-28)** · [Original post](https://x.com/Xaroon_x/status/2126555812495806873)
 
@@ -1475,7 +1484,7 @@ FINAL PRIORITY: Exactly 30 seconds of continuous cinematic action. Two male figh
 ```
 
 <a id="reference-29"></a>
-### 228. Fingertip black-and-white manga portal
+### 281. Fingertip black-and-white manga portal
 
 by [@AIwithSynthia](https://x.com/AIwithSynthia) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-29#reference-29)** · [Original post](https://x.com/AIwithSynthia/status/2089188362490200313)
 
@@ -1490,7 +1499,7 @@ A vertical cinematic shot of a woman wearing a pink short skirt in an indoor roo
 ```
 
 <a id="reference-30"></a>
-### 229. One-take ancient temple perfume heist
+### 282. One-take ancient temple perfume heist
 
 by [@john87445528](https://x.com/john87445528) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-30#reference-30)** · [Original post](https://x.com/john87445528/status/2086993311395443011)
 
@@ -1512,7 +1521,7 @@ by [@john87445528](https://x.com/john87445528) · 30s · 16:9 · **[▶ Run on A
 ```
 
 <a id="reference-31"></a>
-### 230. 1980s Japanese TV obstacle-course splashdown
+### 283. 1980s Japanese TV obstacle-course splashdown
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-31#reference-31)** · [Original post](https://x.com/Naiknelofar788/status/2088690280979718295)
 
@@ -1549,7 +1558,7 @@ Visual requirements: High-fidelity realistic live action, accurate rotating-log 
 ```
 
 <a id="reference-32"></a>
-### 231. Identity-locked full-day career lifestyle reel
+### 284. Identity-locked full-day career lifestyle reel
 
 by [@mehvishs25](https://x.com/mehvishs25) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-32#reference-32)** · [Original post](https://x.com/mehvishs25/status/2087007129849012374)
 
@@ -1583,7 +1592,7 @@ Emotional tone: calm, productive, joyful, and satisfying, a complete day in the 
 ```
 
 <a id="reference-33"></a>
-### 232. Quiet-luxury gold watch product campaign
+### 285. Quiet-luxury gold watch product campaign
 
 by [@codewithhajra](https://x.com/codewithhajra) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-33#reference-33)** · [Original post](https://x.com/codewithhajra/status/2089547819103273211)
 
@@ -1624,7 +1633,7 @@ The watch must remain identical to the reference in every frame. Do not redesign
 ```
 
 <a id="reference-34"></a>
-### 233. 2500 BC Egypt scribe cat-on-papyrus comedy
+### 286. 2500 BC Egypt scribe cat-on-papyrus comedy
 
 by [@restofart](https://x.com/restofart) · 154s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-34#reference-34)** · [Original post](https://x.com/restofart/status/2088415143663218756)
 
@@ -1639,7 +1648,7 @@ REFERENCE-FIRST SHOT CONTRACT. A 6-second clip in multimodal reference mode. A s
 ```
 
 <a id="reference-35"></a>
-### 234. 1998 VHS high school four-location montage
+### 287. 1998 VHS high school four-location montage
 
 by [@viperstudios4](https://x.com/viperstudios4) · 20s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-35#reference-35)** · [Original post](https://x.com/viperstudios4/status/2089496531845980272)
 
@@ -1672,6 +1681,456 @@ by [@viperstudios4](https://x.com/viperstudios4) · 20s · 4:3 · **[▶ Run on 
 [Audio] (thin hip hop track from a boombox down the corridor, stage 2 only) <room chatter, footsteps on tile, tray clatter, wind on the mic outside> American English, casual and unrehearsed, spoken by Kim in stage 1: {Are you recording? Oh my god.} Camcorder mic character: mono, thin, slightly clipped.
 
 [Maintain consistency] One Kim throughout, same face, hair and outfit in all four locations. No backpack on her body in any stage; it appears only on the dining hall floor in stage 3. Gum appears only in stage 4. Flannel stays open. No wardrobe change, no on-screen text, no subtitles, no logos, no smartphones, no clean digital video look.
+```
+
+<a id="reference-36"></a>
+### 288. 2000s Seoul Neighborhood DV Home Video
+
+by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-36#reference-36)** · [Original post](https://x.com/AIwithkhan/status/2105860239375638663)
+
+Early-2000s handheld DV camcorder footage follows a young Korean woman kicking back a park football, eating sweet corn, and dropping her bottle.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-36#reference-36"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-36.webp" width="560" alt="2000s Seoul Neighborhood DV Home Video – Seedance 2.5"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+Create a ultra-realistic early-2000s consumer DV camcorder home video of a young Korean woman enjoying a simple day in an older Seoul residential neighborhood. Use the attached image as the character reference and keep her face and appearance consistent. She wears a pink fitted crop top, white casual shorts, simple slippers, and a small bracelet, carrying a clear water bottle.
+
+She steps out of her home, closes the door and walks through the quiet neighborhood with the bottle in hand. Along the way, she greets a few friendly neighbors with natural smiles and small waves.
+
+She reaches a neighborhood park and sits on a bench, casually watching children playing football. Suddenly, the football rolls toward her. She picks it up, smiles, kicks it gently back to the children and says, “Enjoy!” The children laugh and continue playing.
+
+She leaves the park and walks down the street, still carrying her water bottle. She stops at a small street vendor selling sweet corn, buys one and happily takes her first bite while walking.
+
+While eating, her water bottle accidentally slips from her hand and falls onto the sidewalk. She pauses, looks down, laughs softly, picks it up, takes another bite of the sweet corn and continues walking home.
+
+Near the end, she walks slowly down the residential lane with the water bottle in one hand and sweet corn in the other, enjoying her snack. She looks toward the camera, smiles naturally and says “Bye bye!”, then walks away.
+
+Use raw early-2000s consumer DV-camera footage: handheld shake, imperfect framing, autofocus hunting, slight exposure shifts, soft digital detail, mild digital noise, natural motion blur and occasional awkward zooms. Authentic home-video feeling, realistic skin, natural expressions and believable movement.
+
+Natural neighborhood audio only: footsteps, birds, distant traffic, children playing football, neighbors talking, bicycle sounds, vendor ambience, water bottle movement and light wind. No music, narration, subtitles, beauty filters, CGI, cinematic commercial look or polished camera movement.
+```
+
+<a id="reference-37"></a>
+### 289. FPV Drone Chases Cyclist Toward White Megacity
+
+by [@EianLu](https://x.com/EianLu) · 7s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-37#reference-37)** · [Original post](https://x.com/EianLu/status/2124843353774735472)
+
+A one-take FPV drone hugs a flower-dotted green slope, chasing a white-clad boy with a streaming red scarf speeding toward a white megacity.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-37#reference-37"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-37.webp" width="560" alt="FPV Drone Chases Cyclist Toward White Megacity – Seedance 2.5"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+不要生成音乐，不要生成字幕。
+【画风】奇幻插画质感，整段的画面、颜色、人物和巨城，与首帧一致。天是深钴蓝，草是发亮的嫩绿，阴影偏蓝紫，红围巾是画面里唯一的暖色。
+【镜头】整段 7 秒，穿越机贴地高速追拍，运镜又快又顺，中途不减速。
+【约束】一镜到底，不切镜。没有文字、字幕、水印。
+镜头 1｜开头和首帧一模一样：白衣少年骑着自行车，红围巾向后飘，沿着开满白色小花的陡草坡全速往下冲，右边远处是白色巨城。车越骑越快。穿越机离地两米，紧跟在他左后方追拍，机身倾斜，地平线是歪的。随后穿越机加速，从他左后方绕到正后方，又甩向右后方，地平线跟着往另一边歪。最后穿越机向上抬升、往后拉开，整座巨城露出来，少年变小，还在往坡下冲。脚下的草一直糊成一道道速度线，红围巾被风拉直。焦点一直在少年身上。阳光从左上方照下来，草地发亮，阴影偏蓝紫。
+```
+
+<a id="reference-38"></a>
+### 290. Playful Pizza Pinch and Frying Pan Bonk
+
+by [@YourAlphaMom](https://x.com/YourAlphaMom) · 18s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-38#reference-38)** · [Original post](https://x.com/YourAlphaMom/status/2131142850716762126)
+
+A 16mm DV domestic comedy follows a husband teasing his wife while eating pizza until she returns from the kitchen with a prop frying pan.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-38#reference-38"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-38.webp" width="560" alt="Playful Pizza Pinch and Frying Pan Bonk – Seedance 2.5"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+15 seconds. Nine shots with clean cuts. Photorealistic live-action domestic comedy with two adult actors. No reference images needed. No dialogue, music, captions or logos.
+
+CAMERA AND LOOK
+
+Handheld DV 16mm tape camcorder feel. Film the scene as if a friend standing near the television caught a private joke between a couple. Tiny natural hand tremors, slightly imperfect framing, soft tape texture, restrained highlights. The first frame already shows both faces and both pizza slices. It starts just a touch soft; focus settles on his eyes as he glances sideways. Keep the pinch, her reaction and the final gag clearly in focus.
+
+Late-afternoon light comes through one window beside the sofa. Soft shadows under their chins, fine facial hair visible in the sidelight, natural skin texture, a few loose hairs, real fabric creases. The same light and skin tones carry across every cut. Their expressions are small enough to feel private. The close-ups let us catch them.
+
+THE COUPLE
+
+MILA is a striking 20-year-old American brunette. Long dark-brown hair in a high, slightly messy ponytail, expressive brown eyes, softly defined lashes, natural matte skin and tiny stud earrings. She has a slim athletic figure with a very large, full bust, very full rounded buttocks, a narrow waist, a flat stomach and lean arms and legs. Preserve these proportions in every shot, seated and standing.
+
+She wears a fitted pale-pink cropped camisole with thin lavender straps, a low scoop neckline and tiny purple hearts. Matching short pajama shorts with lavender piping, a small bow at the waistband and cream fluffy slippers. A strip of bare waist is visible between her top and shorts. When she sits leaning slightly toward him, her skin makes a small natural crease on the side where her waist bends.
+
+Her husband is in his twenties, with wavy dark-brown hair, thick eyebrows, brown eyes, light stubble and an athletic build. Black ribbed tank top, navy lounge shorts with white piping and a white drawstring, gray slippers. His sense of humor is written all over his face. He thinks this is going to be funny.
+
+ROOM AND POSITIONS
+
+A beige sofa faces an offscreen television. From the television side, he sits on screen left and Mila sits close beside him on screen right. His RIGHT hand holds his pizza. His free LEFT hand rests between them, beside Mila’s RIGHT hip. Mila holds her own pizza in her LEFT hand. A small oval coffee table and one empty white plate sit in front of her. The kitchen doorway is just beyond her end of the sofa on screen right. Keep this geography consistent.
+
+THE 15 SECONDS
+
+0.0–0.8 — THE GLANCE. Frontal medium two-shot at seated eye level. They are already eating pepperoni pizza and watching television. Mila chews, absorbed in the show. He looks sideways at her, then drops his gaze to the little crease above her waistband. Only his eyes move. Cut on that downward glance.
+
+0.8–2.8 — THE PINCH. Close-up of Mila’s bare right side, with the lavender waistband at the bottom of frame. His left hand enters from screen left. Thumb and fingertips gently catch a small fold of skin, give it one short sideways tug toward him, then release it. Show the whole gesture in one take. Her side flinches at the touch. His fingers open and withdraw. The little crease settles immediately. Her clothes stay where they are.
+
+2.8–4.0 — THE INSULT LANDS. Tight two-shot. Mila turns toward him, still holding her slice. He deliberately looks at the pizza in HER hand, then straight into her eyes. One eyebrow lifts. The corner of his mouth curls into a smug little grin. His own piece is still plainly visible in his right hand. Let that pointed look carry the entire joke.
+
+4.0–5.4 — MILA GETS IT. Close on her face with the tip of her pizza low in frame. She follows his glance down to her slice. Her chewing stops halfway through. She looks back up at him from under her brows, lips pressed together. Hold on her genuinely offended stare for half a beat. She stays silent.
+
+5.4–7.9 — SHE LEAVES. Back to the frontal two-shot. Without taking another bite, Mila leans forward, sets her slice on the white plate, lets go, then stands. Two brisk steps take her out through the kitchen doorway on screen right. Her ponytail swings with the turn. He watches her leave. His grin lingers.
+
+7.9–10.2 — HIS BITE. Stay with him alone. He settles deeper into the cushion, closes his eyes and takes a particularly generous bite of HIS OWN pizza. He pulls the slice away, leaving a clear bite mark. A blissful little smile as he chews. Give him one full, unhurried beat to enjoy it. A faint metallic clink comes from the kitchen. He keeps chewing.
+
+10.2–12.0 — SHE’S BACK. Wider frontal shot. Mila steps back in from screen right holding a black frying pan low beside her right thigh. She stops next to his left knee. He opens his eyes. First he sees her face, then his gaze drops to the pan. His chewing slows to a stop. One audible gulp. His bitten slice hangs halfway to his mouth.
+
+12.0–13.0 — HIS VIEW. From his seated eye level, look up at Mila. The edge of his bitten pizza is visible in the lower-right foreground. She looks him straight in the eye with the same offended expression, puts her other hand on the handle and lifts the pan overhead. Cut at the top of the lift.
+
+13.0–15.0 — THE BONK. Three-quarter two-shot from the television side. He is seated left, Mila stands right, the pan already raised. One quick, playful stage bonk with a lightweight foam prop that looks like a black frying pan. From this angle the base briefly overlaps his curls. One hollow metallic CLONK lands exactly as he flinches and his shoulders jump. The pan immediately bounces clear. Mila lowers it to her side.
+
+He sits perfectly still, eyes open, suddenly very serious. He still has the pizza in his hand. As the metallic ring dies away, the soft tip of his slice slowly droops. Mila watches him, still annoyed. Hold both faces and the drooping pizza in the final frame.
+
+SOUND AND CONTINUITY
+
+Quiet room tone, faint indistinct television ambience, chewing, the little tap of her plate, slippers on the floor, kitchen clink, gulp, then the single comic bonk. Exactly two pizza slices throughout. Hers stays on the plate after she leaves. His stays in his right hand and keeps its bite mark. Mila’s expression stays offended through the ending. The only smile after the pinch belongs to him, right up until he sees the pan.
+```
+
+<a id="reference-39"></a>
+### 291. Cozy Seoul Apartment Handheld Daily Vlog
+
+by [@doctorwasif](https://x.com/doctorwasif) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-39#reference-39)** · [Original post](https://x.com/doctorwasif/status/2107824210899055039)
+
+Natural afternoon light fills a modern Korean apartment as a woman does face yoga, mists plants, folds laundry, and admires freshly painted nails.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-39#reference-39"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-39.webp" width="560" alt="Cozy Seoul Apartment Handheld Daily Vlog – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+image = Main Subject. Preserve her exact identity, face, hairstyle, skin tone, proportions, and reference outfit throughout.
+
+Authentic Korean woman in a cozy, modern Korean apartment. RAW handheld vlog realism, natural afternoon light, subtle camera shake, imperfect framing, realistic autofocus, and natural colors.
+
+00:00–00:07: In front of a mirror, she makes exaggerated face yoga expressions, notices her reflection, and laughs shyly.
+
+00:07–00:13: She mists windowsill plants, gently inspecting a leaf with a satisfied smile.
+
+00:13–00:20: Sitting cross-legged on the living room floor, she folds laundry beside a basket, briefly reacting to a TV show.
+
+00:20–00:27: At a desk by the window, she carefully paints her nails, then blows on them to dry.
+
+00:27–00:30: She admires her freshly painted nails in sunlight, turns her hand, and smiles softly at the camera.
+
+Natural movements and ambient sounds only: spray bottle, distant TV, fabric, nail polish, and breathing. No music. 16:9.
+```
+
+<a id="reference-40"></a>
+### 292. 2003 Korean MiniDV Blind-Date Prep Vlog
+
+by [@doctorwasif](https://x.com/doctorwasif) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-40#reference-40)** · [Original post](https://x.com/doctorwasif/status/2112049724396310833)
+
+Authentic 2003 home-video footage follows a nervous young Korean woman styling stubborn bangs, fixing smudged lipstick, and rushing out for her blind date.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-40#reference-40"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-40.webp" width="560" alt="2003 Korean MiniDV Blind-Date Prep Vlog – Seedance 2.5"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+GETTING READY FOR A BLIND DATE  SOUTH KOREA, 2003
+
+Ultra-realistic early-2000s home-video footage of the same young Korean woman (reference image) preparing nervously for her first blind date in a modest Korean bedroom.
+
+Scene 1 (0–5s): She compares outfits on her bed, reads a handwritten meeting note, checks the clock, and smiles nervously at the camera.
+
+Scene 2 (5–10s): She brushes her shoulder-length hair, struggles with stubborn bangs while using a curling iron, then smiles with relief.
+
+Scene 3 (10–15s): She applies subtle makeup and rosy lipstick, accidentally smudges the corner, giggles, and fixes it with a tissue.
+
+Scene 4 (15–20s): She chooses a pastel cardigan, changes naturally, adjusts her knee-length skirt, puts on small earrings, and grabs her shoulder bag.
+
+Scene 5 (20–26s): She checks herself in a full-length mirror, fixes her hair and bag strap, attempts a confident smile, then laughs awkwardly at herself.
+
+Scene 6 (26–30s): She heads out, remembers her forgotten purse, rushes back, grabs it, and hurries through the apartment hallway toward daylight. End with a shaky, abrupt camcorder cut.
+
+Visual style: Genuine 2003 South Korean consumer MiniDV footage, standard-definition softness, mild video noise, imperfect autofocus, shaky handheld framing, natural exposure shifts, and unpolished colors. Modest period-authentic bedroom with wooden furniture, printed photos, magazines, a CD player, and a corded landline. Natural daylight, realistic ambient sounds, minimal spontaneous laughter.
+
+Continuity: Preserve the exact reference face, age, proportions, room layout, and realistic movements. Maintain identical final outfit, hairstyle, makeup, and accessories from Scene 4 onward. Every change must occur physically and naturally.
+
+Avoid: Modern electronics, cinematic grading, 4K sharpness, beauty filters, glamorous posing, VHS overlays, face morphing, duplicated fingers, teleportation, and unexplained outfit changes.
+
+Mood: Charming, intimate, slightly clumsy, and genuinely human—like a real memory recorded by a friend in 2003.
+```
+
+<a id="reference-41"></a>
+### 293. Luxury Garage Editorial With Modified BMW M40
+
+by [@MissDelulu9](https://x.com/MissDelulu9) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-41#reference-41)** · [Original post](https://x.com/MissDelulu9/status/2122893591681085545)
+
+Seven fast ARRI Alexa match cuts pair an identity-locked fashion model with a glossy black modified BMW 318i M40 inside an industrial parking garage.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-41#reference-41"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-41.webp" width="560" alt="Luxury Garage Editorial With Modified BMW M40 – Seedance 2.5"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+Create a 10-second, 16:9 widescreen cinematic luxury automotive fashion video in Full HD. Use the uploaded character sheet as the exact identity reference. Maintain identical face, hairstyle, body, outfit, and accessories throughout.
+
+Feature the same glossy black modified BMW 318i M40 in every shot. No vehicle changes or extra people.
+
+7 fast cinematic shots: Rearview mirror close-up, driver-seat pose, backseat fashion pose, sitting on hood, overhead roof pose, leaning against open door, and final portrait beside the front wheel.
+
+Style: Luxury fashion editorial, ARRI Alexa look, dramatic industrial parking garage, glossy reflections, cinematic lighting, shallow depth of field.
+
+Camera: Fast push-ins, tracking shots, low-angle orbits, overhead movements, whip pans, speed ramps, and seamless match cuts.
+```
+
+<a id="reference-42"></a>
+### 294. White Infinity Studio Chair & Lollipop Editorial
+
+by [@MissDelulu9](https://x.com/MissDelulu9) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-42#reference-42)** · [Original post](https://x.com/MissDelulu9/status/2127976693298352393)
+
+Shot in 9:16 Kodak Vision3 style, a model poses playfully in an endless white studio with a red lollipop, necktie, and a black-padded wooden chair.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-42#reference-42"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-42.webp" width="320" alt="White Infinity Studio Chair &amp; Lollipop Editorial – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+FORMAT: 10 seconds, vertical 9:16, 24 FPS. Ultra-photorealistic cinematic fashion editorial, ARRI Alexa 35 look, Kodak Vision3 500T, teal-orange grading, premium lighting.
+
+CHARACTER: Use uploaded reference. Preserve exact facial identity, hairstyle, skin tone and body proportions.
+
+ENVIRONMENT: Endless white infinity studio with glossy reflective floor and soft shadows. One wooden chair with black padded seat and backrest.
+
+CINEMATIC SEQUENCE:
+
+0–1.5s: Extreme close-up. Character lies face-down, head on bent arm, slides a finger across the floor. Red lollipop between lips. Playful eye contact with camera.
+
+1.5–3.3s: Low-angle runway tracking shot. Character walks confidently with elegant model-like steps, dragging the same chair upside down with one hand while holding the lollipop in the other.
+
+3.3–5s: Wide editorial shot. Character sits backward on the chair, one hand holding the lollipop, the other resting over the backrest. Confident direct gaze.
+
+5–6.4s: Medium close-up. Character stands beside the chair, leans against it, grips the backrest, playfully bites the red necktie and winks.
+
+6.4–8s: Low-angle shot. Character leans backward against the chair, arms resting on its backrest, legs crossed, lollipop between lips. Camera performs a cinematic orbit and push-in.
+
+8–10s: Extreme beauty close-up. Character pulls the lollipop away, winks, then gives an intense gaze and mischievous smirk. Finish with a dramatic push-in toward the eyes.
+
+CAMERA & STYLE: Fast whip pans, motion blur, match cuts, Dutch angles, dynamic tracking, cinematic orbits and rapid push-ins. Use 35mm, 50mm and 85mm lens aesthetics.
+```
+
+<a id="reference-44"></a>
+### 295. 129 BPM Night Street Dance Choreography
+
+by [@MissDelulu9](https://x.com/MissDelulu9) · 19s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-44#reference-44)** · [Original post](https://x.com/MissDelulu9/status/2123258038459273373)
+
+In a single full-body shot synced to a 129 BPM street beat, an identity-locked braided dancer performs crisp urban footwork on a neon city street.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-44#reference-44"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-44.webp" width="560" alt="129 BPM Night Street Dance Choreography – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Duration: 19 seconds
+Aspect Ratio: 16:9
+Style: Photorealistic, cinematic nighttime street photography.
+
+Use IMAGE 1 as the only character reference. Preserve her exact face, identity, dark brown eyes, two long black braids, gray cropped hoodie, striped sleeves, beige baggy trousers, navy waist wrap, black wrist accessories, and black-and-white sneakers. No appearance or outfit changes.
+
+ENVIRONMENT: Realistic nighttime city street with illuminated buildings, storefronts, traffic lights, vehicles, and concrete pavement. One dancer only.
+
+DANCE CHOREOGRAPHY:
+
+- 00:00–00:02: Start facing camera, rhythmic steps, alternating legs and body bounce.
+- 00:02–00:04: Knee lift, wide stance, low side lunge.
+- 00:04–00:06: Hand beside head, other near waist, hip and shoulder movements.
+- 00:06–00:08: Quick arm gestures, knee bends and rhythmic bouncing.
+- 00:08–00:10: Hand across chest, weight shifts, sharp shoulder and hip accents.
+- 00:10–00:12: Slight body lowering, downward arm swing and rhythmic step.
+- 00:12–00:14: One arm diagonally upward, opposite arm downward, controlled bounce.
+- 00:14–00:16: Both arms at chest level, elbows outward, quick shoulder movements.
+- 00:16–00:19: Synchronized arm movements, knee bends, slight turn, finish with crossed arms and a confident final pose.
+
+MUSIC: Energetic upbeat street dance music, approximately 129 BPM. Synchronize every movement naturally with the beat.
+
+CAMERA: Vertical full-body shot, slight low angle, front-facing, entire body and shoes visible, stable framing, no cuts or excessive zoom.
+
+REALISM: Natural anatomy, realistic foot contact, balanced movements, natural braid and clothing motion, cinematic nighttime lighting.
+```
+
+<a id="reference-45"></a>
+### 296. Korean Cinema Multiplex Zombie Outbreak Horror
+
+by [@john_my07](https://x.com/john_my07) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-45#reference-45)** · [Original post](https://x.com/john_my07/status/2125121857737388449)
+
+A quiet movie screening erupts into a chaotic Korean zombie outbreak until the fleeing heroine sees dark veins and a chilling smile in a stairwell mirror.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-45#reference-45"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-45.webp" width="560" alt="Korean Cinema Multiplex Zombie Outbreak Horror – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+THE LAST SHOWING | KOREAN ZOMBIE HORROR
+
+Create an exactly 30-second ultra-photorealistic live-action Korean zombie-horror sequence set inside a fictional modern cinema complex during a busy evening screening. The environment, architecture, characters and events must be entirely original. No references to existing films, franchises, celebrities, public personalities or recognizable real-world entertainment properties.
+
+FORMAT: 16:9 widescreen, cinematic live-action, photorealistic, realistic human performances, high-end practical horror effects.
+
+MAIN CHARACTER:
+A beautiful adult Korean woman in her early twenties with long naturally flowing black hair, wearing a fitted dark burgundy knit top, a charcoal-grey pleated mini skirt, black tights and casual black sneakers. Maintain her exact facial identity, hairstyle, outfit and body proportions throughout the entire sequence.
+
+SCENE 1 — SOMETHING IN THE DARK (0–6 SECONDS)
+
+Inside a large modern cinema auditorium, a movie screening is underway. Rows of people sit facing a huge illuminated screen. Soft screen light moves across their faces as they quietly eat snacks and whisper.
+
+The Korean girl sits beside her female friend, holding a paper popcorn container. She leans over to whisper something and laughs quietly.
+
+A few seats behind them, a young male audience member begins coughing violently. His popcorn spills onto the floor. He grips the armrest as his body begins trembling.
+
+The girl notices him from the corner of her eye.
+
+SCENE 2 — THE FIRST ATTACK (6–12 SECONDS)
+
+The coughing man suddenly stands up, knocking his drink onto the seats. His face looks unnaturally pale, with dark veins spreading from his neck toward his jaw. His eyes gradually turn completely black.
+
+A nearby audience member tries to help him.
+
+Without warning, the infected man violently lunges forward and knocks the person into the row of seats.
+
+People scream and jump out of their chairs. Popcorn flies through the air. Someone drops a phone. The cinema erupts into chaos.
+
+The girl grabs her friend's hand and rushes toward the side exit.
+
+SCENE 3 — THE LOBBY OUTBREAK (12–20 SECONDS)
+
+The camera follows the girl as she pushes through the auditorium exit into a dimly illuminated cinema lobby.
+
+Emergency lights begin flashing red.
+
+People are running in every direction. A cinema employee stands frozen near the concession counter as another infected person slowly approaches him.
+
+The girl turns toward the main entrance, but a group of panicked people suddenly rushes past her.
+
+An infected woman crawls over the counter and crashes onto the floor.
+
+The girl stumbles backward. Her friend disappears into the crowd.
+
+She runs toward a narrow emergency staircase while hearing aggressive growls and footsteps behind her.
+
+SCENE 4 — THE INFECTION (20–27 SECONDS)
+
+She reaches the staircase and pulls the heavy fire door shut.
+
+Breathing heavily, she looks down and notices bloodless dark scratch marks on her forearm. Thin black veins slowly spread outward beneath her skin.
+
+Her fingers begin twitching.
+
+She looks at the small rectangular safety mirror mounted beside the staircase.
+
+Her reflection appears normal for a moment.
+
+Then her pupils disappear into complete darkness.
+
+She slowly raises her face toward the mirror. Her frightened expression changes into a strange, unnatural smile.
+
+SCENE 5 — FINAL HORROR REVEAL (27–30 SECONDS)
+
+A distant banging sound echoes from the other side of the door.
+
+The girl slowly turns toward it.
+
+Her head tilts unnaturally. Her smile widens.
+
+Suddenly, she rushes directly toward the camera with a terrifying infected expression.
+
+CUT TO BLACK.
+
+AUDIO DESIGN:
+Use immersive, realistic environmental audio only: muffled cinema screening ambience, audience whispers.
+```
+
+<a id="reference-46"></a>
+### 297. Forest Ranger Archer Rescues Woman From Bandits
+
+by [@Xaroon_x](https://x.com/Xaroon_x) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-46#reference-46)** · [Original post](https://x.com/Xaroon_x/status/2123291707462807715)
+
+A 30-second Hollywood forest sequence uses reference characters as a hooded ranger shoots a slow-motion arrow and defeats four bandits in hand-to-hand combat.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-46#reference-46"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-46.webp" width="560" alt="Forest Ranger Archer Rescues Woman From Bandits – Seedance 2.5"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+THE FOREST GUARDIAN — CapCut SEEDANCE 2.5 4K. 
+
+Create an exactly 30-second, photorealistic Hollywood action sequence, 16:9 widescreen, 60fps target, with cinematic camera movements, realistic stunts, extreme macro shots and dramatic slow motion.
+
+VISUAL REFERENCES
+
+@image1: Preserve protagonist's exact face, hairstyle, skin tone, facial features and body proportions. No identity changes.
+
+@image2: Four consistent male forest bandits with distinct faces and outfits:
+Bandit 1: Muscular, brown leather vest, black shirt, messy hair.
+Bandit 2: Heavy muscular build, beard, sleeveless charcoal leather vest.
+Bandit 3: Lean build, grey shirt, brown waistcoat.
+Bandit 4: Stocky build, olive-brown hooded jacket.
+
+@image3: Dense beautiful green forest, natural woodland clearing, giant oak tree on the right, golden afternoon sunlight, moss, dry leaves and realistic forest atmosphere.
+
+PROTAGONIST OUTFIT
+
+Dark forest-green leather ranger jacket, charcoal shirt, brown leather archery gloves, dark rugged trousers, brown wilderness boots, leather utility belt and back-mounted quiver. Traditional dark walnut wooden recurve bow with black-feathered arrows.
+
+WOMAN
+
+Beautiful adult woman wearing a modest cream-beige outfit and brown scarf, carrying a tan leather shoulder bag.
+
+TIMELINE
+
+00:00–00:03 | ROBBERY
+Wide cinematic forest reveal. Four bandits surround the frightened woman and aggressively pull her shoulder bag. Close-up of her frightened face.
+
+00:03–00:06 | HERO REVEAL
+Jump cut to protagonist's extreme facial close-up using @image1. He hides behind a tree, retrieves an arrow and draws his wooden bow.
+
+00:06–00:09 | ARROW SLOW MOTION
+Extreme macro of fingers releasing the bowstring. Show vibrating strings, flexing bow limbs, spinning arrow, feather details and metallic arrowhead. Cinematic tracking follows its flight through sunlight. Arrow strikes Bandit 1's upper shoulder. He falls.
+
+00:09–00:12 | HEROIC JUMP
+Remaining bandits turn. Protagonist sprints toward them. Low-angle tracking shot transitions into slow motion as he jumps and extends his leg for an airborne side kick.
+
+00:12–00:15 | IMPACT
+Extreme slow-motion close-up of boot contacting Bandit 2. Wide side shot shows him crashing against the large oak tree and falling.
+
+00:15–00:18 | FIGHT BEGINS
+Bandit 3 attacks. Hero blocks his punch, catches his arm and counterattacks.
+
+00:18–00:21 | FINAL FIGHT
+Hero dodges, pivots and performs realistic martial arts takedowns against Bandits 3 and 4. Dynamic tracking, close-up impacts and scattering leaves.
+
+00:21–00:24 | VICTORY
+Low-angle hero shot. All four bandits defeated in their established positions. Close-up of protagonist's unchanged face.
+
+00:24–00:27 | RESCUE
+Hero picks up the original tan leather bag and respectfully returns it to the woman.
+
+00:27–00:30 | FINAL SHOT
+Woman receives her bag with relief. Hero gives a reassuring nod. Camera slowly pulls back, revealing the beautiful golden forest and both characters.
+
+AUDIO
+
+Original Hollywood orchestral action music, tense strings, powerful cinematic drums, realistic bowstring snap, arrow whistle, footsteps, clothing movement, martial arts impacts, tree collision, leaves and natural forest ambience. Finish with emotional piano and orchestral strings.
+
+CONTINUITY AND NEGATIVE PROMPT
+
+Maintain exact character identities, costumes, weapons, bag and forest geography. Realistic anatomy, weight, momentum and stunt physics. Use slow motion selectively for arrow release, arrow flight, impact, jump and kick. No face changes, duplicated characters, distorted limbs, teleportation, floating bodies, cartoon effects, artificial CGI appearance, random costume changes, excessive motion blur, text, logos or watermarks.
 ```
 
 [← Back to the README](../README.md)

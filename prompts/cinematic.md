@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](cinematic_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](cinematic_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](cinematic_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](cinematic_ja.md)
 
 </div>
 
 # 🎬 Cinematic · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 42 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 45 cases on this page. The prompts are not translated.
 
 > Single-idea films where lens, light and one impossible event do the work.
 
@@ -63,6 +62,9 @@
 - [Ten-second CapCut timeline integration preview](#cinematic-40)
 - [Haute couture swirling feather sculpture film](#cinematic-41)
 - [Rescue boat & diver inside a giant water droplet](#cinematic-42)
+- [Liquid-Metal Blob Assembles Matte Black BMW](#cinematic-43)
+- [Thorny Wood Creature Meets Iridescent Glass Being](#cinematic-44)
+- [Monumental Stone Hourglasses in Cracked Wasteland](#cinematic-45)
 
 <a id="cinematic-01"></a>
 ### 1. Ten-second live-action illusion in a 19th-century interior
@@ -1287,6 +1289,51 @@ by [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 10s · 9:16 · **[▶ Run 
 
 ```text
 Create a cinematic macro video of a tiny rescue boat and diver floating inside a giant water droplet, with realistic bubbles, ocean waves, dramatic lighting, and smooth camera movement. Vertical 9:16, ultra-realistic.
+```
+
+<a id="cinematic-43"></a>
+### 43. Liquid-Metal Blob Assembles Matte Black BMW
+
+by [@itsSaira_1](https://x.com/itsSaira_1) · 16s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-43#cinematic-43)** · [Original post](https://x.com/itsSaira_1/status/2109495654607446267)
+
+In a dim concrete parking garage, a glossy black liquid-metal pool shoots out tendrils that rapidly assemble into a matte-black BMW sports car.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-43#cinematic-43"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-43.webp" width="560" alt="Liquid-Metal Blob Assembles Matte Black BMW – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+A hyper-realistic cinematic shot in a dimly lit underground concrete parking garage. A glossy, black liquid-metal blob pools on the ground, suddenly shooting out tendrils that rapidly assemble to build a high-performance matte black BMW sports car from the chassis and engine up. Body panels fold seamlessly into place, the LED headlights flash on, and the camera pans around the finished vehicle revealing blue brake calipers and custom black wheels. 4k resolution, photorealistic, smooth fluid motion.
+```
+
+<a id="cinematic-44"></a>
+### 44. Thorny Wood Creature Meets Iridescent Glass Being
+
+by [@itsSaira_1](https://x.com/itsSaira_1) · 31s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-44#cinematic-44)** · [Original post](https://x.com/itsSaira_1/status/2121100826894590435)
+
+Inside an abandoned vintage room, a humanoid of twisted roots and thorns reaches out toward a translucent rainbow-sheen glass figure with glowing pink light.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-44#cinematic-44"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-44.webp" width="560" alt="Thorny Wood Creature Meets Iridescent Glass Being – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+A surreal dark-fantasy cinematic scene featuring a mysterious humanoid creature made entirely of twisted branches, roots, and sharp thorns, encountering a beautiful translucent glass-like humanoid figure with an iridescent rainbow sheen inside an abandoned vintage room. The two figures slowly approach and interact with each other, creating an emotional and mysterious atmosphere. A glowing pink energy begins to emerge as the wooden creature reaches toward the transparent figure. Dreamlike movements, intricate organic textures, soft volumetric light, dramatic shadows, shallow depth of field, atmospheric cinematic lighting, photorealistic details, haunting visual storytelling, slow fluid camera movements, ultra-realistic fantasy filmmaking, 4K.
+```
+
+<a id="cinematic-45"></a>
+### 45. Monumental Stone Hourglasses in Cracked Wasteland
+
+by [@itsSaira_1](https://x.com/itsSaira_1) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-45#cinematic-45)** · [Original post](https://x.com/itsSaira_1/status/2106989829108207864)
+
+Walking among building-sized stone hourglasses in a grey wasteland, a woman checks her wrist device as her hair shifts color mid-shot across time.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-45#cinematic-45"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-45.webp" width="560" alt="Monumental Stone Hourglasses in Cracked Wasteland – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Cinematic wide shot of a cracked, dry wasteland under a flat grey overcast sky. Monumental weathered stone hourglasses, some as tall as buildings, stand across the plain; sand pours steadily inside their glass bulbs. A young woman in a muted blue-grey high-collar tunic with white embroidery, a two-tone grey and cream skirt, tall boots, and wide silver cuff bracelets walks toward the nearest hourglass. She stops, looks up at the falling sand, then checks a thick silver wrist device with growing alarm. Her appearance morphs mid-shot: long brown hair with bangs becomes windblown blonde, then a darker brown, while the outfit stays the same. Close-ups show wide eyes and hands pressed to her temples as small dark particles drift in the air. She turns away, then looks back over her shoulder with a faint, knowing smile. Desaturated earth tones, soft diffused light, shallow depth of field on close-ups, photorealistic, filmic, slow deliberate camera moves.
 ```
 
 [← Back to the README](../README.md)

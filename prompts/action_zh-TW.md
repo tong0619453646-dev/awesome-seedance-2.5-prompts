@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](action_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](action_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](action_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](action_ja.md)
 
 </div>
 
 # 🥊 動作 · Awesome Seedance 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 20 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 25 則。提示詞保持原文，未翻譯。
 
 > 打鬥、對決與追逐，依節拍逐段設計。
 
@@ -41,9 +40,14 @@
 - [雪山鎖鏈遺跡巨鷹空中激戰救援](#action-18)
 - [暴風雨海灘充氣飛機懸崖絕境逃生](#action-19)
 - [1950 年代廣島長崎戰後遺跡 1:1 黑白紀實](#action-20)
+- [夜間露天演唱會活屍爆發吉他手護場](#action-21)
+- [六鏡硬切機能少女超巨型光效武器秀](#action-22)
+- [維多利亞溫室一鏡到底銀色飛鏢穿梭](#action-23)
+- [賣掉前任停放半年SUV的反轉喜劇廣告](#action-24)
+- [夕陽斷橋女戰士電漿步槍衝擊波清場活屍](#action-25)
 
 <a id="action-01"></a>
-### 61. 積水地鐵檢修廳裡的 30 秒近身格鬥
+### 64. 積水地鐵檢修廳裡的 30 秒近身格鬥
 
 作者 [@lansenai](https://x.com/lansenai) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-01#action-01)** · [原帖](https://x.com/lansenai/status/2083521805176988016)
 
@@ -148,7 +152,7 @@ https://github.com/user-attachments/assets/b677d7cf-1794-4a2c-95d7-75843c8a8533
 ```
 
 <a id="action-02"></a>
-### 62. 古風客棧裡的武俠動作喜劇
+### 65. 古風客棧裡的武俠動作喜劇
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-02#action-02)** · [原帖](https://x.com/johnagi168/status/2083430135152209926)
 
@@ -196,7 +200,7 @@ A和B保持着帅气的接杀姿势僵在原地，剑和筷子还举着，齐刷
 ```
 
 <a id="action-03"></a>
-### 63. 虎牢關對決，人物取自參考圖
+### 66. 虎牢關對決，人物取自參考圖
 
 作者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-03#action-03)** · [原帖](https://x.com/tanabe_fragm/status/2083350000743203080)
 
@@ -219,7 +223,7 @@ Image 3
 ```
 
 <a id="action-04"></a>
-### 64. 競技場對決，依秒逐拍寫
+### 67. 競技場對決，依秒逐拍寫
 
 作者 [@WolfRiccardo](https://x.com/WolfRiccardo) · 15 秒 · 2:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-04#action-04)** · [原帖](https://x.com/wolfriccardo/status/2083340298944712973)
 
@@ -243,7 +247,7 @@ Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.
 ```
 
 <a id="action-05"></a>
-### 65. 日本綜藝風落水挑戰
+### 68. 日本綜藝風落水挑戰
 
 作者 [@NexlowX](https://x.com/NexlowX) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-05#action-05)** · [原帖](https://x.com/nexlowx/status/2083281796351881692)
 
@@ -280,7 +284,7 @@ Prompt 👇
 ```
 
 <a id="action-06"></a>
-### 66. 暴雨夜攀爬灌水植物塔
+### 69. 暴雨夜攀爬灌水植物塔
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-06#action-06)** · [原帖](https://x.com/bmx_ai13/status/2083276955634589734)
 
@@ -295,7 +299,7 @@ Scene and Mood: A lone figure climbs upward through a flooding vertical botanica
 ```
 
 <a id="action-07"></a>
-### 67. 雨中破廟三分鐘武俠劍戲
+### 70. 雨中破廟三分鐘武俠劍戲
 
 作者 [@baqiceloudezhu](https://x.com/baqiceloudezhu) · 180 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-07#action-07)** · [原帖](https://x.com/baqiceloudezhu/status/2083105322919731519)
 
@@ -342,7 +346,7 @@ https://github.com/user-attachments/assets/988d611b-8739-49bd-93ef-a6feab052e89
 ```
 
 <a id="action-08"></a>
-### 68. 三十秒不間斷的動作長鏡頭
+### 71. 三十秒不間斷的動作長鏡頭
 
 作者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-08#action-08)** · [原帖](https://x.com/tanabe_fragm/status/2083098671609241666)
 
@@ -475,7 +479,7 @@ Photorealistic live action, IMAX cinematic realism, ultra-detailed environments,
 ```
 
 <a id="action-09"></a>
-### 69. 電影規模的空中動作奇觀
+### 72. 電影規模的空中動作奇觀
 
 作者 [@Artedeingenio](https://x.com/Artedeingenio) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-09#action-09)** · [原帖](https://x.com/artedeingenio/status/2083573043322814869)
 
@@ -540,7 +544,7 @@ Sound design: soaring cinematic orchestra, thunderous percussion, deep brass, ro
 ```
 
 <a id="action-10"></a>
-### 70. 一戰空戰，逐鏡頭寫明攝影參數
+### 73. 一戰空戰，逐鏡頭寫明攝影參數
 
 作者 [@df_reno](https://x.com/df_reno) · 29 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-10#action-10)** · [原帖](https://x.com/df_reno/status/2083482898129449091)
 
@@ -589,7 +593,7 @@ https://github.com/user-attachments/assets/cca208f7-3424-442d-a870-bf1184ebf001
 ```
 
 <a id="action-11"></a>
-### 71. 低機位下兩名武者對撞
+### 74. 低機位下兩名武者對撞
 
 作者 [@renataro9](https://x.com/renataro9) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-11#action-11)** · [原帖](https://x.com/renataro9/status/2083455580690378792)
 
@@ -642,7 +646,7 @@ Maintain consistent faces, bodies and clothing throughout. Exactly two fighters,
 ```
 
 <a id="action-12"></a>
-### 72. 現代舞與幽靈刀戰的融合
+### 75. 現代舞與幽靈刀戰的融合
 
 作者 [@aimikoda](https://x.com/aimikoda) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-12#action-12)** · [原帖](https://x.com/aimikoda/status/2083371107755692388)
 
@@ -659,7 +663,7 @@ The performance begins mid-attack as a shadow wolf leaps through the smoke and t
 ```
 
 <a id="action-13"></a>
-### 73. 暗黑奇幻團戰：喚出熔岩巨樹迎戰角魔群
+### 76. 暗黑奇幻團戰：喚出熔岩巨樹迎戰角魔群
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-13#action-13)** · [原帖](https://x.com/itsSaira_1/status/2107685928647160275)
 
@@ -676,7 +680,7 @@ Cinematic dark fantasy battle, 16:9, photoreal, shallow depth of field, anamorph
 ```
 
 <a id="action-14"></a>
-### 74. 黃昏社區突發感染：30 秒鄰里防衛戰
+### 77. 黃昏社區突發感染：30 秒鄰里防衛戰
 
 作者 [@auqibhabib](https://x.com/auqibhabib) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-14#action-14)** · [原帖](https://x.com/auqibhabib/status/2107346452494381298)
 
@@ -747,7 +751,7 @@ Made with seedance 2.5 on @SocialSight
 ```
 
 <a id="action-15"></a>
-### 75. 餐廳後廚 10 秒近身打鬥：搖晃銅鍋與不鏽鋼台面交鋒
+### 78. 餐廳後廚 10 秒近身打鬥：搖晃銅鍋與不鏽鋼台面交鋒
 
 作者 [@Alina_with_Ai](https://x.com/Alina_with_Ai) · 10 秒 · 2:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-15#action-15)** · [原帖](https://x.com/Alina_with_Ai/status/2113816556140675163)
 
@@ -781,7 +785,7 @@ Sound: impact thuds, fabric whooshes, shoes squeaking on tile, clattering pots a
 ```
 
 <a id="action-16"></a>
-### 76. 巡警先期處置路邊灌木火警並疏散行人
+### 79. 巡警先期處置路邊灌木火警並疏散行人
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-16#action-16)** · [原帖](https://x.com/Strength04_X/status/2084820946595229811)
 
@@ -799,7 +803,7 @@ RESPONDING OFFICER: Male, late 30s. Standard patrol uniform. Chest-mounted
 ```
 
 <a id="action-17"></a>
-### 77. 地下停車場超廣角微距 FPV 追貓
+### 80. 地下停車場超廣角微距 FPV 追貓
 
 作者 [@yesand_ai](https://x.com/yesand_ai) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-17#action-17)** · [原帖](https://x.com/yesand_ai/status/2084129984202096937)
 
@@ -818,7 +822,7 @@ Ultra-wide-angle macro FPV body-hugging tracking shot chasing a cat. The subject
 ```
 
 <a id="action-18"></a>
-### 78. 雪山鎖鏈遺跡巨鷹空中激戰救援
+### 81. 雪山鎖鏈遺跡巨鷹空中激戰救援
 
 作者 [@laviniavelle](https://x.com/laviniavelle) · 28 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-18#action-18)** · [原帖](https://x.com/laviniavelle/status/2126537953014886782)
 
@@ -833,7 +837,7 @@ High budget 3D CGI fantasy action sequence in a vast snowy mountain valley surro
 ```
 
 <a id="action-19"></a>
-### 79. 暴風雨海灘充氣飛機懸崖絕境逃生
+### 82. 暴風雨海灘充氣飛機懸崖絕境逃生
 
 作者 [@YourAlphaMom](https://x.com/YourAlphaMom) · 31 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-19#action-19)** · [原帖](https://x.com/YourAlphaMom/status/2097754490652754080)
 
@@ -1002,7 +1006,7 @@ Do not lose visibility because of darkness
 ```
 
 <a id="action-20"></a>
-### 80. 1950 年代廣島長崎戰後遺跡 1:1 黑白紀實
+### 83. 1950 年代廣島長崎戰後遺跡 1:1 黑白紀實
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-20#action-20)** · [原帖](https://x.com/bmx_ai13/status/2088069845980151897)
 
@@ -1014,6 +1018,185 @@ Do not lose visibility because of darkness
 
 ```text
 Create a 30 second photorealistic documentary style video in 1:1 aspect ratio, from a Japanese point of view, set in the early 1950s in Japan. The video should feel like authentic postwar Japanese documentary footage, as if filmed by a local reporter visiting Hiroshima and Nagasaki several years after the atomic bombings. Use black and white or slightly faded monochrome tones, soft contrast, visible film grain, light dust, minor scratches, subtle flicker, gentle handheld camera shake and realistic 1950s lens softness. No modern objects, no modern buildings, no text and no logos. The concept is a quiet spot review documentary. A Japanese male reporter in his late 30s walks through the preserved bombing areas, ruins, memorial remains and surrounding streets. He wears simple 1950s Japanese clothing, a dark jacket, plain trousers and worn leather shoes. His face should look serious, thoughtful and respectful. He speaks directly to camera in a calm documentary tone, as if showing the audience what remains of the bombing sites. The first part takes place in Hiroshima. Show broken walls, damaged foundations, memorial remains, open land, modest postwar reconstruction, bicycles, a few pedestrians and sparse trees. The reporter slowly walks through the site, looking around carefully. He gestures toward the remains and speaks quietly. Japanese dialogue “ここが広島の爆心地です。” “今も傷あとが残っています。” “静かですが、とても重い場所です。” The second part transitions naturally to Nagasaki. Show a different landscape with surviving ruins, damaged stone structures, memorial ground, hills in the distance and early postwar rebuilding. The reporter stands still for a moment, then continues walking and observing the surroundings. Japanese dialogue “こちらは長崎です。” “広島とはまた違う空気があります。” “ここに来ると、戦争の恐ろしさを強く感じます。” The final moments are reflective and emotional, not dramatic. The reporter faces the camera one last time while the background remains quiet and still. Japanese dialogue “この記憶を忘れてはいけません。” “二度と繰り返してはいけないと思います。” The camera style should feel like real 1950s Japanese documentary filmmaking. Slow pans, natural walking shots, simple compositions, respectful framing and realistic environmental detail. Focus on atmosphere, ruins, silence, human memory and postwar recovery. Keep the performance understated and natural. Audio should feel period accurate. Use outdoor ambience with light wind, distant footsteps, bicycle sounds, faint city movement and soft room tone like an old field recording. Add very subtle emotional documentary music underneath, using restrained strings, soft piano and minimal traditional Japanese tonal elements. Keep the music low so the reporter’s Japanese dialogue remains the main focus. Everything must feel historically grounded, realistic and respectful. No sensational action, no fantasy elements, no polished cinematic gloss and no exaggerated destruction. Preserve consistent character appearance, authentic 1950s Japan environment and believable documentary realism throughout.
+```
+
+<a id="action-21"></a>
+### 84. 夜間露天演唱會活屍爆發吉他手護場
+
+作者 [@auqibhabib](https://x.com/auqibhabib) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-21#action-21)** · [原帖](https://x.com/auqibhabib/status/2108459477649543194)
+
+夜間戶外音樂節台下突發感染騷亂，台上皮衣吉他手拿起道具刀逼退衝上舞台的感染者並掩護樂團撤離。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-21#action-21"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-21.webp" width="560" alt="夜間露天演唱會活屍爆發吉他手護場 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Cinematic horror-action short film set at an outdoor music concert at night, opens with an instant hook, grounded realistic style, maximum dynamic camera work. Setting: a concert stage with lights and speakers, a large crowd of attendees facing the stage, a live band performing. CHARACTER LOCK: the main character is a guitarist on stage, mid-20s, leather jacket, consistent in every shot. Muted concert-lighting color grading with colorful stage lights cutting through darkness, natural diegetic sound throughout, tension score entering immediately.
+>
+> **[0-1s]** Hard cut: a man in the crowd suddenly collapses, convulsing hard near the front barrier.
+>
+> **[1-2s]** Nearby fans back away in confusion as his skin pales and veins darken rapidly.
+>
+> **[2-3s]** He rises fast, lunging at the person beside him, pulling her down into the crowd.
+>
+> **[3-4s]** Screaming erupts near the stage, the crowd pushing back in a wave of panic.
+>
+> **[4-5s]** She convulses hard, rising seconds later alongside him, both turning toward the crowd.
+>
+> **[5-6s]** The guitarist on stage stops playing, staring down in alarm as the chaos spreads below.
+>
+> **[6-7s]** More people fall and rise infected, the front section of the crowd dissolving into chaos.
+>
+> **[7-8s]** Security guards rush in, trying to hold a line, but the infected break through fast.
+>
+> **[8-9s]** One infected climbs onto the stage, lunging toward the drummer.
+>
+> **[9-10s]** The guitarist grabs a stage prop knife used in their performance, gripping it tightly.
+>
+> **[10-11s]** He steps in, driving the infected back with a firm strike, giving the drummer room to escape.
+>
+> **[11-12s]** A second infected climbs up from the side, lunging toward the guitarist.
+>
+> **[12-13s]** He pivots fast, deflecting its grab and countering with a sharp strike.
+>
+> **[13-14s]** It staggers back off the stage edge, falling into the crowd below.
+>
+> **[14-15s]** SLOW MOTION insert: a third infected lunges at him from the opposite side.
+>
+> **[15-16s]** He spins, striking it down with a decisive motion, clearing the stage.
+>
+> **[16-17s]** Wide shot: security finally regains ground, pushing the remaining infected back from the stage area.
+>
+> **[17-18s]** The guitarist helps the rest of the band off the stage through a side exit.
+>
+> **[18-19s]** Fans stream out through the venue's main gates, security guiding them to safety.
+>
+> **[19-21s]** Wide shot: the stage now empty except for scattered equipment, lights still flashing colorfully overhead.
+>
+> **[21-23s]** The guitarist checks on his bandmates backstage, all accounted for and safe.
+>
+> **[23-25s]** He sets the prop knife down, hands trembling slightly, catching his breath.
+>
+> **[25-27s]** Security personnel secure the venue perimeter, confirming the area is clear.
+>
+> **[27-29s]** The band stands together backstage, exchanging exhausted but relieved glances.
+>
+> **[29-30s]** Final shot: the guitarist looks out at the now-empty stage through a gap in the curtain, stage lights still glowing. Cut to black.
+>
+> Natural diegetic sound throughout — convulsing, screaming, music cutting out, crowd noise, heavy breathing — layered with a tense instrumental score building through the chaos and easing into relief at the end. No text overlay, no watermark. Maximum dynamic camera variety — close-ups, wide shots, tracking shots, slow motion reserved for the final stage encounter. Realistic shake only during physical impacts, colorful concert stage lighting against darkness. @SocialSight
+```
+
+<a id="action-22"></a>
+### 85. 六鏡硬切機能少女超巨型光效武器秀
+
+作者 [@iamzvai](https://x.com/iamzvai) · 25 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-22#action-22)** · [原帖](https://x.com/iamzvai/status/2126141464404971857)
+
+六位參考圖東方少女各自駕馭雷刃太刀、裂地晶劍、熔岩巨劍、音爆長弓、浮游羽翼與魔導重書，展現物理光追硬派斬擊。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-22#action-22"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-22.webp" width="560" alt="六鏡硬切機能少女超巨型光效武器秀 – Seedance 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖或參考影片。
+
+**提示詞:**
+
+```text
+【全局视觉、物理光效与合规总控】
+16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶片微粒，全程24fps电影帧率与物理运动模糊。六镜严格单图锚定@图1至@图6东方少女冷艳骨相、自然清晰眼部（眼白清澈、瞳孔虹膜分明且严禁单色发光糊眼）、绝对恒定发色、低饱和极简现代高定机能时装与超巨型机械或光学圣器；严禁2D扁平化、巴洛克重甲或塑料人偶质感；全程依托实景废墟地面走位发力，杜绝脚踏虚空魔法。全片粒子与元素特效强制执行高阶物理光学管线：采用Emissive自发光三层亮度独立受控，内核炽白凝练、过渡层色彩通透、外缘柔雾弥散且绝不污染主体与冷灰废墟背景；雷电分支闪烁、寒霜下沉气流、烈焰热浪扭曲、音爆风环浮纸、苍穹圣光脉冲与荧光光蝶轨迹严格契合对应物理特征；每镜收势均触发Afterglow余辉滞留分层衰减，滞留微粒随自然气流缓慢飘散；高光折射仅作用于建筑废墟、整体剪影、发丝轮廓、衣摆外缘与空气微尘。
+
+【镜头一 0.0s-5.0s｜单图绑定@图1｜断桥雷刃·高频脉冲太刀】
+[0.0s-1.6s] 35mm贴地低位动态中近景起幅，精准承接@图1坍塌混凝土石阶废墟、炽烈顶逆光与漫天暗灰飞灰。她黑短发在疾风中凌乱飞舞，银十字耳坠轻晃反光，象牙白宽袖丝衫、黑战术背带与高腰黑百褶长裙紧绷蓄力；清冷双眸锋利锁死前景，双手紧握黑银脉冲太刀顺残破石阶疾步俯冲前踏，刀脊晶槽骤然引爆Emissive三层亮度独立受控的炽白冰青核心强光。
+[1.6s-3.4s] 镜头紧贴刀锋轨迹极速向右横向甩镜跟拍，速度张力瞬间拉满。她拧腰挥刀凌厉横斩，极细锯齿状钻白与冰蓝高压电弧遵循雷电分支跳跃与高频闪烁物理特征沿刀锋狂暴拉弧，伴随高速旋转的半透明压缩风刃气旋切开前方空气；强劲刀气令周遭暗色纸灰与碎石粒呈现极短瞬慢镜悬停质感，数十道微距虚化电火花与青白光丝擦镜飞掠，在废墟断柱投下高频冷光。
+[3.4s-5.0s] 机位猛然急停回拉锁定她冷冽定势侧颜。一道锋锐通透的青白横向变形镜头耀斑横扫画幅中央，残存刀光电弧触发Afterglow余辉滞留分层衰减，化作细碎银青静电光尘随冷风缓缓飘散。音效：利刃破空尖啸接高压电流噼啪爆鸣与气浪撕裂声，04.9s干脆硬断。
+
+【5.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头二 5.0s-10.0s｜单图绑定@图2｜天台寒域·裂地晶剑】
+[5.0s-6.6s] 28mm史诗广角强逆光远中景切入，精准对齐@图2苍白迷雾笼罩的开裂混凝土巨构天台与头顶刺目双翼太阳星芒。她侧身挺立、暗栗高马尾与深炭短斗篷猎猎扬起，暗红衬衣、深灰百褶短裙与黑皮中筒靴剪影修长利落；微垂冷眸双手紧握垂直插地的银晶巨剑剑柄向下猛压，笔直凝练的炽白苍穹天光光柱精准贯落剑身。
+[6.6s-8.4s] 镜头压低贴地极速前冲并向右弧形环绕，震撼质感爆发。天光灌注瞬间，剑身引爆Emissive三层亮度独立受控的冰白强光，脚下混凝土天台轰然呈放射状剧烈崩裂，成百上千片风化金属残刃与多面透明寒冰碎晶随垂直冲击波失重悬空震颤；大股零下冰青寒雾严格遵循冰系空气结晶与气流下沉物理特征，贴开裂水泥地面高速向外平推扩散成清晰圆形雾环，瞬间在废墟地面凝出霜迹。
+[8.4s-10.0s] 机位微升稳住定格于逆光绝美剪影。垂直天光与满地悬停碎刃同步触发Afterglow余辉滞留，冷白光晕分层衰减淡出，细密晶莹寒霜尘埃随下沉气流缓缓沉降落地，发丝与斗篷外缘镀上耀眼银白轮廓光。音效：天光贯地低频闷爆接金属残刃齐颤脆响、寒冰爆裂声与天台凛风，09.9s干脆硬断。
+
+【10.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头三 10.0s-15.0s｜单图绑定@图3｜废都星翼·黑金解构巨剑】
+[10.0s-11.6s] 50mm极浅景深中近景切入，精准对齐@图3低饱和冷灰都市摩天楼废墟与乳白柔雾顶逆光。她银白微乱短发配低侧马尾随风轻扬，双层细黑项圈、极简露肩哑黑西装短裙利落高级，冷灰双眸平静直视前景；肩扛的超巨型黑钛金机械巨剑发出重金属液压解锁轰鸣，剑身外层数十块焦黑装甲片脱离剑骨悬浮错位解构展开。
+[11.6s-13.4s] 镜头高速向后拉远并压低角度弧形甩轨至35mm中全景，火焰压迫感轰然炸裂。解构巨剑内部引爆Emissive三层亮度独立受控的炽白内核与熔岩赤橙等离子烈焰，严格呈现火系热浪蔓延与空气折射扭曲物理特征，将背景冷灰废墟大楼剧烈扭曲；她单手振剑斜挥，两股流畅螺旋赤金烈焰光带裹挟焦黑金属碎屑紧贴镜头前景呼啸翻卷掠过，迸出震撼暖橙拉伸散景与微距飞火。
+[13.4s-15.0s] 机位急刹微推回中近景锁死冷艳面庞。巨剑悬浮装甲伴清脆咬合声微幅收拢，双股螺旋烈焰丝带触发Afterglow余辉滞留，火痕分层衰减渐隐，化作满屏密集璀璨的暖金余烬火星随上升热气流缓缓飘升。音效：重装甲解构金属轰鸣接赤焰双螺旋呼啸与火星哔剥，14.9s干脆硬断。
+
+【15.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头四 15.0s-20.0s｜单图绑定@图4｜断桥风环·机械复合长弓】
+[15.0s-16.6s] 50mm动态斜角中景切入，精准对齐@图4雾中坍塌现代混凝土大桥废墟与冷灰通透日光。她铂金狼尾短发在强风中剧烈飞舞，宽松炭灰长风衣翻涌如翼，白高领无袖内搭、黑褶裙与黑皮手套极具凌厉美感；冷冽眼眸锐利瞄准右侧，双臂将巨型白灰骨架机械复合长弓拉至满弦，弓轴滑轮高速咬合，弦间骤然凝结通透锋利的炽白青蓝压缩风箭。
+[16.6s-18.4s] 镜头紧贴箭簇随松弦产生极速微震向前猛冲跟拍。箭身外围叠套绽开三层高速反向旋转的半透明音爆风环与纤细螺旋发光风丝，Emissive三层控光令风箭核心刺目冰白而绝不污染冷灰背景；黑手套纤指干脆松弦，压缩风箭化作撕裂空气的青白音爆流光呼啸激射出画，狂暴真空涡流将周遭数十张焦边失重白纸页狠狠卷起，贴镜头前景高速翻飞穿掠，留下强烈空气涡流痕迹。
+[18.4s-20.0s] 机位平滑回拉定格拉弓余势的凌厉神态。半空三层透明音爆气环与漫天焦边白纸同步进入Afterglow余辉滞留，风痕青光分层衰减消融，数缕细密冰青风尘与纸灰在强逆光散景中缓缓飘散。音效：复合弓滑轮紧绷脆响接弓弦破空锐啸、惊雷音爆与漫天纸页狂舞，19.9s干脆硬断。
+
+【20.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头五 20.0s-25.0s｜单图绑定@图5｜白日星翼·浮游机械羽阵】
+[20.0s-21.6s] 35mm低位仰拍中景切入，精准对齐@图5苍白荒凉废土巨构遗迹与右上角刺目烈日星芒。她灰棕凌乱短发随热风狂舞，象牙白短夹克、罗纹黑挂脖连衣裙、飘逸黑纱不对称长摆与黑皮过膝靴轮廓惊艳；极细锐的炽白暖金垂直苍穹圣光束精准贯落胸口，引爆Emissive三层亮度独立受控，在胸前凌空凝结出锋利璀璨的八芒星十字星光徽记。
+[21.6s-23.4s] 镜头高速向后拉远大幅仰摇至24mm史诗广角，神圣机械压迫感爆发。随八芒星光爆闪一帧，斜横身后的黑钛重枪与数十片分离悬浮的哑白钛金机械翼刃发出清脆金属齐鸣，沿精密扇形阵列全角度展开为遮天蔽日的十米浮游机械圣翼；强劲金色光压气浪向外猛烈扩散，剧烈掀动灰棕短发与黑纱裙摆，漫天璀璨流金星尘贴镜狂飙并扫亮荒原巨构轮廓。
+[23.4s-25.0s] 机位在极高仰角中稳稳定格展现苍穹尺度。机械翼刃边缘金白光晕与胸前八芒星光柱同步触发Afterglow余辉滞留，光芒由外向内分层衰减渐隐且绝不糊脸，亿万细腻金尘在乳白日光柔雾中缓缓飘升。音效：神圣光束贯落清鸣接白钛机械翼刃齐展脆响与浩瀚气浪，24.9s干脆硬断。
+
+【25.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头六 25.0s-30.0s｜单图绑定@图6｜寂光典录·悬浮魔导重书】
+[25.0s-26.6s] 50mm低位仰拍中近景切入，精准对齐@图6破损宏伟玻璃铁艺穹顶大厅、碎裂天窗炽烈逆光星芒与静谧空气尘埃。她浅紫银直发柔顺飘扬，酒红高领针织衫、炭黑高腰银扣百褶裙与黑皮手套质感高级，清冷眼眸垂望左手方向；纤细裸手优雅微抬虚引，身侧悬浮的黑银骨架机械魔导重书自行急速翻页，发光纸页投射层层旋转的精致金色几何光学铭文。
+[26.6s-28.4s] 镜头沿柔美弧线平滑前推缓慢环绕，全片由极烈收归于极度梦幻华丽的视觉余韵。魔导重书书脊机械卡扣微展释放Emissive三层亮度独立受控能量，数十只通体剔透、泛电光青蓝荧光的晶体光蝶自铭文中源源不断振翅涌出，紧随数道纤细液态鎏金光带绕书与镜头前景优美盘旋穿掠，在奶油般极浅景深前景化作惊艳青金微距流光与梦幻散景。
+[28.4s-30.0s] 机位温柔减速稳稳定格于沉静绝美的逆光半身肖像。漫天荧光青蝶群与螺旋液态金带在穿透玻璃穹顶的斜向白色丁达尔光柱中同步触发Afterglow余辉滞留，翼痕与金轨由内向外精细分层衰减消融，化作满屏失重飘散的青金星尘微粒；右上角通透十字星芒点亮浅紫银发梢，画面在高级科幻浪漫中稳稳收尾。音效：古书翻页脆响接空灵水晶风铃共振、万蝶振翅微风与悠远大殿余韵，29.9s柔和收束。
+```
+
+<a id="action-23"></a>
+### 86. 維多利亞溫室一鏡到底銀色飛鏢穿梭
+
+作者 [@Aqsahere_](https://x.com/Aqsahere_) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-23#action-23)** · [原帖](https://x.com/Aqsahere_/status/2127386601680687114)
+
+鏡頭緊跟飛鏢45公分一鏡直穿維多利亞玻璃花房，掠過蝴蝶群、水弧、蒲公英與炸開橘子，精準命中彩繪花窗。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-23#action-23"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-23.webp" width="560" alt="維多利亞溫室一鏡到底銀色飛鏢穿梭 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+A little magic in every frame!
+
+Viral Dart & Arrow trend with Seedance 2.5 on @ElevenCreative
+
+ 
+
+Prompt 
+Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24fps in one continuous take. Inside a giant Victorian glass greenhouse filled with palms, orchids, ferns and colorful flowers, the girl from image1 stands at the entrance and throws a small silver dart. The camera follows 45 cm behind the dart as it flies in a perfectly straight line along the center of the wet stone path. It passes through a gap in a cloud of monarch butterflies, cuts through a water arc, flies through a hanging flower planter, passes through dandelion seeds, bursts a tossed orange, slips safely through a swarm of bees, slices one falling rose petal and travels through sparkling mist that creates a small rainbow. Visitors and gardeners react with genuine surprise but remain unharmed, and no animals are hurt. Finally, the dart hits the center of a large round red-and-gold stained-glass flower window at the far end. The camera stops behind it as the window gently vibrates without breaking. Maintain the girl's exact face, hair and outfit from image1, consistent greenhouse layout, realistic physics, natural human reactions, soft daylight, vivid floral colors, detailed textures and smooth camera movement. Keep the dart and camera on the same straight path throughout, with no cuts, turns, teleportation or scene changes. Natural greenhouse ambience and realistic sound effects only, no music.
+```
+
+<a id="action-24"></a>
+### 87. 賣掉前任停放半年SUV的反轉喜劇廣告
+
+作者 [@aniyaintel](https://x.com/aniyaintel) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-24#action-24)** · [原帖](https://x.com/aniyaintel/status/2131037048337559717)
+
+女生被前任傳訊討回停放半年的黑色SUV，乾脆下單到府檢測賣車並秒收款交車，前任趕到現場只能傻眼目送愛車開走。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-24#action-24"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-24.webp" width="560" alt="賣掉前任停放半年SUV的反轉喜劇廣告 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+A stylish young woman discovers a message from her ex-boyfriend asking to collect his black SUV, which he left at her house six months ago. She rolls her eyes and decides to sell it through Cars24. She books an inspection using the Cars24 app. A Cars24-branded inspection vehicle arrives, and two inspectors wearing navy uniforms with clearly visible CARS24 logos inspect the SUV, check its engine, tyres, interior, documents, and vehicle condition using tablets and diagnostic equipment. They present the valuation, she accepts the offer, completes the digital paperwork, and receives payment confirmation. Just then, her ex-boyfriend arrives and shouts, "That's MY car!" She smiles and replies, "You remembered it six months too late!" The Cars24 team completes the handover and drives the SUV away while he stands speechless. End with: "Don't let your old car sit around. Sell it with Cars24!"
+
+Hyper-realistic live-action comedy advertisement, expressive acting, natural dialogue, consistent characters and vehicle, prominent Cars24 branding on uniforms and inspection vehicle. Focus on storytelling, character interactions, and the complete inspection process rather than repetitive cinematic car close-ups.
+```
+
+<a id="action-25"></a>
+### 88. 夕陽斷橋女戰士電漿步槍衝擊波清場活屍
+
+作者 [@laviniavelle](https://x.com/laviniavelle) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-25#action-25)** · [原帖](https://x.com/laviniavelle/status/2121460273374802326)
+
+落日餘暉下的擁堵廢棄跨海大橋中央，黑色皮衣女戰士面對洶湧活屍潮舉起藍光科幻電漿步槍，轟出擴散衝擊波橫掃全場。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-25#action-25"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-25.webp" width="560" alt="夕陽斷橋女戰士電漿步槍衝擊波清場活屍 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Cinematic action shot in 4K, photorealistic style a fierce East Asian female warrior with long dark hair wearing a tactical black leather jacket stands alone in the middle of a jammed abandoned multi lane bridge resembling the Brooklyn Bridge at sunset with a city skyline in the background Abandoned cars and debris are scattered everywhere with fallen zombies on the ground She faces a massive horde of approaching zombies, suddenly raises a futuristic high-tech sci-fi plasma rifle that glows with intense blue electrical energy rings, and fires a massive expanding shockwave blast that knocks back and clears the zombie horde. Smooth camera movement, dramatic lighting, highly detailed textures, cinematic blockbuster look.
 ```
 
 [← 回到 README](../README_zh-TW.md)

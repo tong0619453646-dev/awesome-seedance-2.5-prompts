@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,7 +11,6 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -20,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**Seedance 2.5 prompts: 234 copyable video prompts with their result clips, from one-take camera moves to reference-image scenes. Run any of them on APIKO.**
+**Seedance 2.5 prompts: 297 copyable video prompts with their result clips, from one-take camera moves to reference-image scenes. Run any of them on APIKO.**
 
 Seedance 2.5 prompts with the clips they made: copy one, or send it to the model page with the text already filled in. Every result video plays right here on GitHub.
 
@@ -84,14 +83,14 @@ Patterns that repeat across the examples below, each with a template you can fil
 ## 📑 Menu
 
 - [⭐ Featured](#featured) (6)
-- [🎬 Cinematic](prompts/cinematic.md) (42) — Single-idea films where lens, light and one impossible event do the work.
+- [🎬 Cinematic](prompts/cinematic.md) (45) — Single-idea films where lens, light and one impossible event do the work.
 - [📹 Documentary and vlog](prompts/documentary.md) (18) — Handheld, phone and camcorder looks that pass for real footage.
-- [🥊 Action](prompts/action.md) (20) — Fights, duels and chases planned beat by beat.
-- [🧸 Animation](prompts/animation.md) (38) — Anime, hand-drawn and 3D cartoon looks, from flat 2D to family-film style.
+- [🥊 Action](prompts/action.md) (25) — Fights, duels and chases planned beat by beat.
+- [🧸 Animation](prompts/animation.md) (59) — Anime, hand-drawn and 3D cartoon looks, from flat 2D to family-film style.
 - [💬 Dialogue](prompts/dialogue.md) (23) — Scenes where people talk, with voices, accents or languages specified.
-- [👟 Product and fashion](prompts/product.md) (41) — Commercial spots, beauty films and outfit changes timed to a beat.
+- [👟 Product and fashion](prompts/product.md) (65) — Commercial spots, beauty films and outfit changes timed to a beat.
 - [⏱️ Long form](prompts/long-form.md) (18) — Clips of 30 seconds and more, held together by timecodes or one continuous shot.
-- [🖼️ Reference images](prompts/reference.md) (34) — Prompts that bind uploaded pictures to characters and say what each picture may supply.
+- [🖼️ Reference images](prompts/reference.md) (44) — Prompts that bind uploaded pictures to characters and say what each picture may supply.
 - [❓ FAQ](#faq)
 - [🔗 Related](#related)
 
@@ -99,7 +98,7 @@ Patterns that repeat across the examples below, each with a template you can fil
 ## ⭐ Featured
 
 <a id="long-form-01"></a>
-### 183. Thirty seconds inside a London techno club, no cuts
+### 236. Thirty seconds inside a London techno club, no cuts
 
 by [@JMSvid](https://x.com/JMSvid) · 30s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-01#long-form-01)** · [Original post](https://x.com/JMSvid/status/2083210992343756893)
 
@@ -189,7 +188,7 @@ Maintain one continuous uninterrupted shot, seamless transitions, consistent cha
 ```
 
 <a id="animation-02"></a>
-### 82. Anime film look with a different lens on every cut
+### 90. Anime film look with a different lens on every cut
 
 by [@studio_oneroom](https://x.com/studio_oneroom) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [Original post](https://x.com/studio_oneroom/status/2083544722996686991)
 
@@ -431,7 +430,7 @@ capcutcpp & capcutseedance25
 ```
 
 <a id="documentary-01"></a>
-### 43. Handheld DV morning dog-walk vlog
+### 46. Handheld DV morning dog-walk vlog
 
 by [@maxxmalist](https://x.com/maxxmalist) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [Original post](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -485,14 +484,14 @@ She smiles into the lens.
 She gives a small wave and ends the recording.
 ```
 
-- **[🎬 All 42 Cinematic cases](prompts/cinematic.md)**
+- **[🎬 All 45 Cinematic cases](prompts/cinematic.md)**
 - **[📹 All 18 Documentary and vlog cases](prompts/documentary.md)**
-- **[🥊 All 20 Action cases](prompts/action.md)**
-- **[🧸 All 38 Animation cases](prompts/animation.md)**
+- **[🥊 All 25 Action cases](prompts/action.md)**
+- **[🧸 All 59 Animation cases](prompts/animation.md)**
 - **[💬 All 23 Dialogue cases](prompts/dialogue.md)**
-- **[👟 All 41 Product and fashion cases](prompts/product.md)**
+- **[👟 All 65 Product and fashion cases](prompts/product.md)**
 - **[⏱️ All 18 Long form cases](prompts/long-form.md)**
-- **[🖼️ All 34 Reference images cases](prompts/reference.md)**
+- **[🖼️ All 44 Reference images cases](prompts/reference.md)**
 
 <a id="faq"></a>
 ## ❓ FAQ
@@ -568,6 +567,7 @@ Yes, with first_image_url. The video keeps that frame's aspect ratio, so leave a
 
 **More prompt collections**
 
+- [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts)
 - [Awesome Kling 4.0 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.0-prompts)
 - [Awesome GPT Image 2.6 Prompts](https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts)

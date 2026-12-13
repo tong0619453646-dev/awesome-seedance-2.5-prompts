@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](cinematic_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](cinematic_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](cinematic_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](cinematic_ja.md)
 
 </div>
 
 # 🎬 电影感 · Awesome Seedance 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 42 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 45 条。提示词保持原文，未翻译。
 
 > 一个创意撑起一部短片，靠镜头、光线和一个不可能的事件。
 
@@ -63,6 +62,9 @@
 - [剪映时间线内生成与微调 10 秒预览](#cinematic-40)
 - [蓝白高定羽毛礼服悬浮雕塑时尚大片](#cinematic-41)
 - [巨型水滴内部的微型救援艇微距奇观](#cinematic-42)
+- [车库黑液态金属聚合哑光宝马](#cinematic-43)
+- [枯枝荆棘人与虹彩玻璃人废屋梦幻相遇](#cinematic-44)
+- [裂土荒原巨型石沙漏女子时空发色异变](#cinematic-45)
 
 <a id="cinematic-01"></a>
 ### 1. 19 世纪室内的十秒真人幻象
@@ -1287,6 +1289,51 @@ Create a surreal, ultra-realistic haute couture fashion film featuring an elegan
 
 ```text
 Create a cinematic macro video of a tiny rescue boat and diver floating inside a giant water droplet, with realistic bubbles, ocean waves, dramatic lighting, and smooth camera movement. Vertical 9:16, ultra-realistic.
+```
+
+<a id="cinematic-43"></a>
+### 43. 车库黑液态金属聚合哑光宝马
+
+作者 [@itsSaira_1](https://x.com/itsSaira_1) · 16 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-43#cinematic-43)** · [原帖](https://x.com/itsSaira_1/status/2109495654607446267)
+
+昏暗水泥地下车库地面一滩乌黑液态金属伸出触须，由底盘引擎至车身面板无缝合拢成哑光黑宝马跑车并点亮车灯。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-43#cinematic-43"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-43.webp" width="560" alt="车库黑液态金属聚合哑光宝马 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+A hyper-realistic cinematic shot in a dimly lit underground concrete parking garage. A glossy, black liquid-metal blob pools on the ground, suddenly shooting out tendrils that rapidly assemble to build a high-performance matte black BMW sports car from the chassis and engine up. Body panels fold seamlessly into place, the LED headlights flash on, and the camera pans around the finished vehicle revealing blue brake calipers and custom black wheels. 4k resolution, photorealistic, smooth fluid motion.
+```
+
+<a id="cinematic-44"></a>
+### 44. 枯枝荆棘人与虹彩玻璃人废屋梦幻相遇
+
+作者 [@itsSaira_1](https://x.com/itsSaira_1) · 31 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-44#cinematic-44)** · [原帖](https://x.com/itsSaira_1/status/2121100826894590435)
+
+破败复古房间光影中，浑身缠绕扭曲树根尖刺的人形生物缓缓走近泛着七彩微光的透明玻璃人，指尖触碰迸发粉芒。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-44#cinematic-44"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-44.webp" width="560" alt="枯枝荆棘人与虹彩玻璃人废屋梦幻相遇 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+A surreal dark-fantasy cinematic scene featuring a mysterious humanoid creature made entirely of twisted branches, roots, and sharp thorns, encountering a beautiful translucent glass-like humanoid figure with an iridescent rainbow sheen inside an abandoned vintage room. The two figures slowly approach and interact with each other, creating an emotional and mysterious atmosphere. A glowing pink energy begins to emerge as the wooden creature reaches toward the transparent figure. Dreamlike movements, intricate organic textures, soft volumetric light, dramatic shadows, shallow depth of field, atmospheric cinematic lighting, photorealistic details, haunting visual storytelling, slow fluid camera movements, ultra-realistic fantasy filmmaking, 4K.
+```
+
+<a id="cinematic-45"></a>
+### 45. 裂土荒原巨型石沙漏女子时空发色异变
+
+作者 [@itsSaira_1](https://x.com/itsSaira_1) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-45#cinematic-45)** · [原帖](https://x.com/itsSaira_1/status/2106989829108207864)
+
+阴翳干裂荒原伫立着高耸如楼的石质沙漏，女子仰望流沙并焦急查看银色腕表，镜头中她的长发随飘散黑尘悄然变换发色。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-45#cinematic-45"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-45.webp" width="560" alt="裂土荒原巨型石沙漏女子时空发色异变 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Cinematic wide shot of a cracked, dry wasteland under a flat grey overcast sky. Monumental weathered stone hourglasses, some as tall as buildings, stand across the plain; sand pours steadily inside their glass bulbs. A young woman in a muted blue-grey high-collar tunic with white embroidery, a two-tone grey and cream skirt, tall boots, and wide silver cuff bracelets walks toward the nearest hourglass. She stops, looks up at the falling sand, then checks a thick silver wrist device with growing alarm. Her appearance morphs mid-shot: long brown hair with bangs becomes windblown blonde, then a darker brown, while the outfit stays the same. Close-ups show wide eyes and hands pressed to her temples as small dark particles drift in the air. She turns away, then looks back over her shoulder with a faint, knowing smile. Desaturated earth tones, soft diffused light, shallow depth of field on close-ups, photorealistic, filmic, slow deliberate camera moves.
 ```
 
 [← 返回 README](../README_zh-CN.md)

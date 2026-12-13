@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -11,7 +11,6 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](long-form_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](long-form_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](long-form_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](long-form_ja.md)
 
 </div>
 
@@ -41,7 +40,7 @@
 - [Six-cut descent onto a sleeping colossus eye](#long-form-18)
 
 <a id="long-form-01"></a>
-### 183. Thirty seconds inside a London techno club, no cuts
+### 236. Thirty seconds inside a London techno club, no cuts
 
 by [@JMSvid](https://x.com/JMSvid) · 30s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-01#long-form-01)** · [Original post](https://x.com/JMSvid/status/2083210992343756893)
 
@@ -76,7 +75,7 @@ The overall image should feel raw, naturalistic and grounded, with visible film 
 ```
 
 <a id="long-form-02"></a>
-### 184. Epic fantasy long take in one continuous move
+### 237. Epic fantasy long take in one continuous move
 
 by [@VeraVCreates](https://x.com/VeraVCreates) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-02#long-form-02)** · [Original post](https://x.com/aicanvas_frames/status/2083383374840787223)
 
@@ -194,7 +193,7 @@ Keep the protagonist, broom, flying direction, city geography, and lighting tran
 ```
 
 <a id="long-form-03"></a>
-### 185. Thirty seconds from one camera that never moves
+### 238. Thirty seconds from one camera that never moves
 
 by [@sebatheepan](https://x.com/sebatheepan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-03#long-form-03)** · [Original post](https://x.com/sebatheepan/status/2083290634731864190)
 
@@ -209,7 +208,7 @@ A 30 second film from ONE completely locked, static camera position that never m
 ```
 
 <a id="long-form-04"></a>
-### 186. A day in New York, filmed entirely by herself
+### 239. A day in New York, filmed entirely by herself
 
 by [@noman23761](https://x.com/noman23761) · 29s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-04#long-form-04)** · [Original post](https://x.com/noman23761/status/2083235536530202710)
 
@@ -228,7 +227,7 @@ SCENE A day in New York shot entirely by the subject herself: waking in her hote
 ```
 
 <a id="long-form-05"></a>
-### 187. Hard cuts at exact timecodes, and nowhere else
+### 240. Hard cuts at exact timecodes, and nowhere else
 
 by [@digitalwindai](https://x.com/digitalwindai) · 59s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-05#long-form-05)** · [Original post](https://x.com/digitalwindai/status/2083219991856304394)
 
@@ -284,7 +283,7 @@ The video ends on the held profile of the rider stopped at the cliff edge, facin
 ```
 
 <a id="long-form-06"></a>
-### 188. Morning commute in coastal Japan, one unbroken POV
+### 241. Morning commute in coastal Japan, one unbroken POV
 
 by [@jaynwabueze](https://x.com/jaynwabueze) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-06#long-form-06)** · [Original post](https://x.com/jaynwabueze/status/2083475368955072983)
 
@@ -313,7 +312,7 @@ Technical spec: continuous POV, first-person, no cuts or transitions, natural ha
 ```
 
 <a id="long-form-07"></a>
-### 189. Timestamped script and storyboard, beat by beat
+### 242. Timestamped script and storyboard, beat by beat
 
 by [@mumaren_2](https://x.com/mumaren_2) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-07#long-form-07)** · [Original post](https://x.com/mumaren_2/status/2083194831569121554)
 
@@ -329,7 +328,7 @@ https://github.com/user-attachments/assets/419bcd52-c1f1-408d-bb7b-971c33dca46f
 ```
 
 <a id="long-form-08"></a>
-### 190. CapCut workflow showcase with 50-reference timeline control
+### 243. CapCut workflow showcase with 50-reference timeline control
 
 by [@KICHOCHEZI](https://x.com/KICHOCHEZI) · 12s · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-08#long-form-08)** · [Original post](https://x.com/KICHOCHEZI/status/2084145973937524747)
 
@@ -346,7 +345,7 @@ Now creators can generate and edit videos without leaving the app. Key features:
 ```
 
 <a id="long-form-09"></a>
-### 191. Streamlined generation-to-edit workflow with green-screen output
+### 244. Streamlined generation-to-edit workflow with green-screen output
 
 by [@JibrilQanqadar](https://x.com/JibrilQanqadar) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-09#long-form-09)** · [Original post](https://x.com/JibrilQanqadar/status/2084150826222948384)
 
@@ -361,7 +360,7 @@ CapCut just unlocked Seedance 2.5, combining video generation and editing into a
 ```
 
 <a id="long-form-10"></a>
-### 192. Single-app 90-second video extension and viewport preview
+### 245. Single-app 90-second video extension and viewport preview
 
 by [@ColawMide](https://x.com/ColawMide) · 15s · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-10#long-form-10)** · [Original post](https://x.com/ColawMide/status/2084145909919850753)
 
@@ -378,7 +377,7 @@ Generate and edit your videos in one place with more controllable video generati
 ```
 
 <a id="long-form-11"></a>
-### 193. Thirty-second photoreal portrait realism showcase
+### 246. Thirty-second photoreal portrait realism showcase
 
 by [@Ciri_ai](https://x.com/Ciri_ai) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-11#long-form-11)** · [Original post](https://x.com/Ciri_ai/status/2084090838318305697)
 
@@ -395,7 +394,7 @@ At this point, you really can't trust gorgeous photos you see online anymore. An
 ```
 
 <a id="long-form-12"></a>
-### 194. Thirty-second summer chill-out vertical clip
+### 247. Thirty-second summer chill-out vertical clip
 
 by [@picassong_art](https://x.com/picassong_art) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-12#long-form-12)** · [Original post](https://x.com/picassong_art/status/2084115359028891940)
 
@@ -414,7 +413,7 @@ This video was created in just 30 seconds using Seedance 2.5 @dreamina_ai
 ```
 
 <a id="long-form-13"></a>
-### 195. Thirty-second workflow breakdown: blocking and green screen
+### 248. Thirty-second workflow breakdown: blocking and green screen
 
 by [@nexusai_techs](https://x.com/nexusai_techs) · 42s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-13#long-form-13)** · [Original post](https://x.com/nexusai_techs/status/2084098073945620911)
 
@@ -433,7 +432,7 @@ Full NexusAI analysis:
 ```
 
 <a id="long-form-14"></a>
-### 196. Japanese summer ad-style 30-second text-to-video clip
+### 249. Japanese summer ad-style 30-second text-to-video clip
 
 by [@tonomisugi](https://x.com/tonomisugi) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-14#long-form-14)** · [Original post](https://x.com/tonomisugi/status/2084113609240801655)
 
@@ -459,7 +458,7 @@ Text-to-Videoで30秒まるごと一発生成しています。
 ```
 
 <a id="long-form-15"></a>
-### 197. Japanese summer memories with native BGM and fireworks SFX
+### 250. Japanese summer memories with native BGM and fireworks SFX
 
 by [@tonomisugi](https://x.com/tonomisugi) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-15#long-form-15)** · [Original post](https://x.com/tonomisugi/status/2084117561629892824)
 
@@ -483,7 +482,7 @@ Seedance 2.5のText-to-Videoで、
 ```
 
 <a id="long-form-16"></a>
-### 198. Thirty-second ultra-wide cinematic landscape sequence
+### 251. Thirty-second ultra-wide cinematic landscape sequence
 
 by [@martindacol](https://x.com/martindacol) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-16#long-form-16)** · [Original post](https://x.com/martindacol/status/2084145439176036502)
 
@@ -498,7 +497,7 @@ A 30-second cinematic, ultra-wide photorealistic sequence. The camera
 ```
 
 <a id="long-form-17"></a>
-### 199. Desert megastructure bike race in 24fps match-on-motion cuts
+### 252. Desert megastructure bike race in 24fps match-on-motion cuts
 
 by [@aidoga_lab](https://x.com/aidoga_lab) · 35s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-17#long-form-17)** · [Original post](https://x.com/aidoga_lab/status/2084082360816136483)
 
@@ -527,7 +526,7 @@ Editing: hard cuts and match-on-motion; no
 ```
 
 <a id="long-form-18"></a>
-### 200. Six-cut descent onto a sleeping colossus eye
+### 253. Six-cut descent onto a sleeping colossus eye
 
 by [@restofart](https://x.com/restofart) · 12s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-18#long-form-18)** · [Original post](https://x.com/restofart/status/2089489745021747306)
 
