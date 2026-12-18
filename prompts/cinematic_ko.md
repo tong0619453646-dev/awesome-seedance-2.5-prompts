@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🎬 시네마틱 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 45개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 46개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 렌즈와 빛, 불가능한 사건 하나로 완성하는 단일 아이디어 영상.
 
@@ -65,6 +65,7 @@
 - [액체 금속에서 조립되는 매트 블랙 BMW](#cinematic-43)
 - [가시나무 인간과 무지개 유리 존재의 조우](#cinematic-44)
 - [황무지 거대 돌 모래시계와 시간 변이 여인](#cinematic-45)
+- [설원 궁궐 말 위 물구나무 활쏘기](#cinematic-46)
 
 <a id="cinematic-01"></a>
 ### 1. 19세기 실내의 10초 실사 환영
@@ -1334,6 +1335,27 @@ A surreal dark-fantasy cinematic scene featuring a mysterious humanoid creature 
 
 ```text
 Cinematic wide shot of a cracked, dry wasteland under a flat grey overcast sky. Monumental weathered stone hourglasses, some as tall as buildings, stand across the plain; sand pours steadily inside their glass bulbs. A young woman in a muted blue-grey high-collar tunic with white embroidery, a two-tone grey and cream skirt, tall boots, and wide silver cuff bracelets walks toward the nearest hourglass. She stops, looks up at the falling sand, then checks a thick silver wrist device with growing alarm. Her appearance morphs mid-shot: long brown hair with bangs becomes windblown blonde, then a darker brown, while the outfit stays the same. Close-ups show wide eyes and hands pressed to her temples as small dark particles drift in the air. She turns away, then looks back over her shoulder with a faint, knowing smile. Desaturated earth tones, soft diffused light, shallow depth of field on close-ups, photorealistic, filmic, slow deliberate camera moves.
+```
+
+<a id="cinematic-46"></a>
+### 46. 설원 궁궐 말 위 물구나무 활쏘기
+
+작성자 [@EugBass](https://x.com/EugBass) · 16초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-46#cinematic-46)** · [원본 게시물](https://x.com/EugBass/status/2133177417275453805)
+
+눈 내리는 전통 궁궐 마당에서 백마 위 물구나무 자세로 활을 쏴 풍선을 맞히는 원테이크 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-46#cinematic-46"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-46.webp" width="320" alt="설원 궁궐 말 위 물구나무 활쏘기 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Young woman in red and white traditional Chinese outfit with white stockings is doing a handstand on a white horse in a snowy courtyard
+
+She is bent backwards in an extreme flexible pose, drawing a large bow and aiming at a pink balloon floating in the air
+
+She releases the arrow and hits the balloon
+
+Traditional Chinese palace architecture in the background, falling snow, cinematic lighting, realistic, continuous shot
 ```
 
 [← README로 돌아가기](../README_ko.md)

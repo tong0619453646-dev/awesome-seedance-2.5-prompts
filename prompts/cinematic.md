@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🎬 Cinematic · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 45 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 46 cases on this page. The prompts are not translated.
 
 > Single-idea films where lens, light and one impossible event do the work.
 
@@ -65,6 +65,7 @@
 - [Liquid-Metal Blob Assembles Matte Black BMW](#cinematic-43)
 - [Thorny Wood Creature Meets Iridescent Glass Being](#cinematic-44)
 - [Monumental Stone Hourglasses in Cracked Wasteland](#cinematic-45)
+- [Snowy Palace Horseback Handstand Archery](#cinematic-46)
 
 <a id="cinematic-01"></a>
 ### 1. Ten-second live-action illusion in a 19th-century interior
@@ -1334,6 +1335,27 @@ Walking among building-sized stone hourglasses in a grey wasteland, a woman chec
 
 ```text
 Cinematic wide shot of a cracked, dry wasteland under a flat grey overcast sky. Monumental weathered stone hourglasses, some as tall as buildings, stand across the plain; sand pours steadily inside their glass bulbs. A young woman in a muted blue-grey high-collar tunic with white embroidery, a two-tone grey and cream skirt, tall boots, and wide silver cuff bracelets walks toward the nearest hourglass. She stops, looks up at the falling sand, then checks a thick silver wrist device with growing alarm. Her appearance morphs mid-shot: long brown hair with bangs becomes windblown blonde, then a darker brown, while the outfit stays the same. Close-ups show wide eyes and hands pressed to her temples as small dark particles drift in the air. She turns away, then looks back over her shoulder with a faint, knowing smile. Desaturated earth tones, soft diffused light, shallow depth of field on close-ups, photorealistic, filmic, slow deliberate camera moves.
+```
+
+<a id="cinematic-46"></a>
+### 46. Snowy Palace Horseback Handstand Archery
+
+by [@EugBass](https://x.com/EugBass) · 16s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-46#cinematic-46)** · [Original post](https://x.com/EugBass/status/2133177417275453805)
+
+A continuous shot of a woman in traditional attire performing a backbend handstand on a white horse to shoot a floating balloon in falling snow.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-46#cinematic-46"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-46.webp" width="320" alt="Snowy Palace Horseback Handstand Archery – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Young woman in red and white traditional Chinese outfit with white stockings is doing a handstand on a white horse in a snowy courtyard
+
+She is bent backwards in an extreme flexible pose, drawing a large bow and aiming at a pink balloon floating in the air
+
+She releases the arrow and hits the balloon
+
+Traditional Chinese palace architecture in the background, falling snow, cinematic lighting, realistic, continuous shot
 ```
 
 [← Back to the README](../README.md)

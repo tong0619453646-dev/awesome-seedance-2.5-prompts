@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🧸 Animation · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 59 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 67 cases on this page. The prompts are not translated.
 
 > Anime, hand-drawn and 3D cartoon looks, from flat 2D to family-film style.
 
@@ -79,9 +79,17 @@
 - [Cute 3D Baby Birds Monday-to-Saturday Series](#animation-58)
 - [2D Doodle Chef Makes Giant Popcorn Bowl](#animation-59)
 - [Rainy Bamboo Forest Wuxia Swordswoman Clash](#animation-60)
+- [Shipwrecked Giantess Island Rescue Film](#animation-61)
+- [Watercolor Sketchbook Fox Comes Alive](#animation-62)
+- [Pocket Watch Miniature Civilization Time-Lapse](#animation-63)
+- [Magical Santa Perfume Christmas Commercial](#animation-64)
+- [Seoul Street Ice Cream Prank Revenge](#animation-65)
+- [Watercolor Sketchbook Baby Penguin Adventure](#animation-66)
+- [Baby Pink Dragon Countryside Baking Fantasy](#animation-67)
+- [Wild Nature Three-Scene Landscape Timelapse](#animation-68)
 
 <a id="animation-01"></a>
-### 89. Hand-drawn animation with fluid transitions, no hard cuts
+### 93. Hand-drawn animation with fluid transitions, no hard cuts
 
 by [@Ciri_ai](https://x.com/Ciri_ai) · 106s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-01#animation-01)** · [Original post](https://x.com/ciri_ai/status/2083956213113639013)
 
@@ -192,7 +200,7 @@ The glowing line disintegrates into hand-drawn dust particles that drift rhythmi
 ```
 
 <a id="animation-02"></a>
-### 90. Anime film look with a different lens on every cut
+### 94. Anime film look with a different lens on every cut
 
 by [@studio_oneroom](https://x.com/studio_oneroom) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [Original post](https://x.com/studio_oneroom/status/2083544722996686991)
 
@@ -434,7 +442,7 @@ capcutcpp & capcutseedance25
 ```
 
 <a id="animation-03"></a>
-### 91. Neo-retro flat 2D anime, ambient sound only
+### 95. Neo-retro flat 2D anime, ambient sound only
 
 by [@aiehon_aya](https://x.com/aiehon_aya) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-03#animation-03)** · [Original post](https://x.com/aiehon_aya/status/2083175095133237600)
 
@@ -603,7 +611,7 @@ capcutseedance25　capcutcpp　@capcutapp
 ```
 
 <a id="animation-04"></a>
-### 92. Family-animation look, oversized heads
+### 96. Family-animation look, oversized heads
 
 by [@jaynwabueze](https://x.com/jaynwabueze) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-04#animation-04)** · [Original post](https://x.com/jaynwabueze/status/2083166430522921048)
 
@@ -679,7 +687,7 @@ logos.
 ```
 
 <a id="animation-05"></a>
-### 93. Anime opening as one continuous fly-through
+### 97. Anime opening as one continuous fly-through
 
 by [@yachimat_manga](https://x.com/yachimat_manga) · 24s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-05#animation-05)** · [Original post](https://x.com/yachimat_manga/status/2083477858337591666)
 
@@ -694,7 +702,7 @@ type: anime_opening_continuous_camera_flythrough style: visual: dark fantasy ani
 ```
 
 <a id="animation-06"></a>
-### 94. A dragon's eye opens, timed shot by shot
+### 98. A dragon's eye opens, timed shot by shot
 
 by [@huyanimation](https://x.com/huyanimation) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-06#animation-06)** · [Original post](https://x.com/huyanimation/status/2083374858529120567)
 
@@ -721,7 +729,7 @@ Shot 12 (2.0s): A final tense close-up as @Boy presses his back against a frozen
 ```
 
 <a id="animation-07"></a>
-### 95. Family-animation look, oversized heads, second take
+### 99. Family-animation look, oversized heads, second take
 
 by [@jaynwabueze](https://x.com/jaynwabueze) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-07#animation-07)** · [Original post](https://x.com/jaynwabueze/status/2083137457000775828)
 
@@ -808,7 +816,7 @@ geometry.
 ```
 
 <a id="animation-08"></a>
-### 96. Sakuga-grade anime action
+### 100. Sakuga-grade anime action
 
 by [@Artedeingenio](https://x.com/Artedeingenio) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-08#animation-08)** · [Original post](https://x.com/artedeingenio/status/2083119776058970157)
 
@@ -905,7 +913,7 @@ Sound design: colossal cinematic orchestra blended with modern hybrid percussion
 ```
 
 <a id="animation-09"></a>
-### 97. Thirty-second tsunami motorboat rescue in a coastal village
+### 101. Thirty-second tsunami motorboat rescue in a coastal village
 
 by [@Aqsahere_](https://x.com/Aqsahere_) · 29s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-09#animation-09)** · [Original post](https://x.com/Aqsahere_/status/2118187360525414673)
 
@@ -974,7 +982,7 @@ The final video must feel like real disaster footage, full of tension, urgency a
 ```
 
 <a id="animation-10"></a>
-### 98. Pale pink dragon roasting turkey outside a medieval cottage
+### 102. Pale pink dragon roasting turkey outside a medieval cottage
 
 by [@Arzoo12sh](https://x.com/Arzoo12sh) · 27s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-10#animation-10)** · [Original post](https://x.com/Arzoo12sh/status/2113215535706198293)
 
@@ -1007,7 +1015,7 @@ Create a 27-second photorealistic cinematic fantasy film set in a medieval count
 ```
 
 <a id="animation-11"></a>
-### 99. 1:5 miniature runner sprinting through a giant convenience store
+### 103. 1:5 miniature runner sprinting through a giant convenience store
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-11#animation-11)** · [Original post](https://x.com/AIwithkhan/status/2106397932304191969)
 
@@ -1034,7 +1042,7 @@ NEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated characte
 ```
 
 <a id="animation-12"></a>
-### 100. Hiding and hand-feeding a baby dragon by firelight
+### 104. Hiding and hand-feeding a baby dragon by firelight
 
 by [@Adnan_Ai2](https://x.com/Adnan_Ai2) · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-12#animation-12)** · [Original post](https://x.com/Adnan_Ai2/status/2113451899013996748)
 
@@ -1061,7 +1069,7 @@ A warm, intimate scene continuing a dark-fantasy medieval drama, shot inside a r
 ```
 
 <a id="animation-13"></a>
-### 101. Golden sun-shield knight defending a ruined Gothic cathedral
+### 105. Golden sun-shield knight defending a ruined Gothic cathedral
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 31s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-13#animation-13)** · [Original post](https://x.com/itsSaira_1/status/2111672000200724504)
 
@@ -1106,7 +1114,7 @@ NEGATIVE PROMPT: Different shot order, altered camera angles, random cuts, chang
 ```
 
 <a id="animation-14"></a>
-### 102. Rainy Seoul alley 3-on-1 grounded thriller brawl
+### 106. Rainy Seoul alley 3-on-1 grounded thriller brawl
 
 by [@Hope_Ai01](https://x.com/Hope_Ai01) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-14#animation-14)** · [Original post](https://x.com/Hope_Ai01/status/2122330543719366996)
 
@@ -1161,7 +1169,7 @@ Important Requirements:
 ```
 
 <a id="animation-15"></a>
-### 103. Bearded warrior's magical sailor-guardian transformation in a cathedral
+### 107. Bearded warrior's magical sailor-guardian transformation in a cathedral
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 17s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-15#animation-15)** · [Original post](https://x.com/itsSaira_1/status/2109129359441457193)
 
@@ -1191,7 +1199,7 @@ low quality, low resolution, blurry, distorted face, extra limbs, bad anatomy, d
 ```
 
 <a id="animation-16"></a>
-### 104. Chest-mounted POV trout catch, fillet, grill, and taste
+### 108. Chest-mounted POV trout catch, fillet, grill, and taste
 
 by [@abxxai](https://x.com/abxxai) · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-16#animation-16)** · [Original post](https://x.com/abxxai/status/2087189194720657649)
 
@@ -1261,7 +1269,7 @@ Same hands, sleeve and wrist cord across all four segments. Same rod, knife, boa
 ```
 
 <a id="animation-17"></a>
-### 105. Japanese school corridor brawl with violet lightning
+### 109. Japanese school corridor brawl with violet lightning
 
 by [@ItsMaryamAi](https://x.com/ItsMaryamAi) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-17#animation-17)** · [Original post](https://x.com/ItsMaryamAi/status/2117077642344284286)
 
@@ -1300,7 +1308,7 @@ high detail, no text, no subtitles
 ```
 
 <a id="animation-18"></a>
-### 106. First-person dragon rider plunging from cliff into the ocean
+### 110. First-person dragon rider plunging from cliff into the ocean
 
 by [@frametheory058](https://x.com/frametheory058) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-18#animation-18)** · [Original post](https://x.com/frametheory058/status/2087007818721423855)
 
@@ -1323,7 +1331,7 @@ Make it indistinguishable from expensive real live-action cinema. No AI look, ca
 ```
 
 <a id="animation-19"></a>
-### 107. Secret cottage bond with a pink-skinned baby dragon
+### 111. Secret cottage bond with a pink-skinned baby dragon
 
 by [@SadiaMalik182](https://x.com/SadiaMalik182) · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-19#animation-19)** · [Original post](https://x.com/SadiaMalik182/status/2113908264387981758)
 
@@ -1354,7 +1362,7 @@ Photorealistic creature textures, realistic anatomy, natural human expressions, 
 ```
 
 <a id="animation-20"></a>
-### 108. Fifty-second 3D preschool meadow animal vocabulary parade
+### 112. Fifty-second 3D preschool meadow animal vocabulary parade
 
 by [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 50s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-20#animation-20)** · [Original post](https://x.com/Zarnab_with_Ai/status/2107293811714191628)
 
@@ -1427,7 +1435,7 @@ Overall feeling: cheerful, wholesome, educational, playful, colorful preschool a
 ```
 
 <a id="animation-21"></a>
-### 109. Halloween clown smashing a glowing jack-o'-lantern in slow-mo
+### 113. Halloween clown smashing a glowing jack-o'-lantern in slow-mo
 
 by [@iam_mian7](https://x.com/iam_mian7) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-21#animation-21)** · [Original post](https://x.com/iam_mian7/status/2116450954296074371)
 
@@ -1476,7 +1484,7 @@ Important: No cartoon aesthetics, no animation look, no plastic skin, no charact
 ```
 
 <a id="animation-22"></a>
-### 110. Italian chef shocked by ketchup on spaghetti in 3D comedy
+### 114. Italian chef shocked by ketchup on spaghetti in 3D comedy
 
 by [@Elvorya](https://x.com/Elvorya) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-22#animation-22)** · [Original post](https://x.com/Elvorya/status/2106974836887318797)
 
@@ -1495,7 +1503,7 @@ Style: polished cinematic 3D animation, expressive facial animation, charming fa
 ```
 
 <a id="animation-23"></a>
-### 111. One-take chase 40 cm behind a giant pink bubble-gum bubble
+### 115. One-take chase 40 cm behind a giant pink bubble-gum bubble
 
 by [@AIwithSynthia](https://x.com/AIwithSynthia) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-23#animation-23)** · [Original post](https://x.com/AIwithSynthia/status/2125224171328479697)
 
@@ -1534,7 +1542,7 @@ NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing obj
 ```
 
 <a id="animation-24"></a>
-### 112. Monster chase turned into bouncy pumpkin jellies on VHS
+### 116. Monster chase turned into bouncy pumpkin jellies on VHS
 
 by [@BlairHayesAi](https://x.com/BlairHayesAi) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-24#animation-24)** · [Original post](https://x.com/BlairHayesAi/status/2117905062303604976)
 
@@ -1587,7 +1595,7 @@ The handheld camera slowly moves toward her face, capturing the contrast between
 ```
 
 <a id="animation-25"></a>
-### 113. Playing tennis on a skateboard across a pink night court
+### 117. Playing tennis on a skateboard across a pink night court
 
 by [@AIwithNatalia](https://x.com/AIwithNatalia) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-25#animation-25)** · [Original post](https://x.com/AIwithNatalia/status/2107056982163402833)
 
@@ -1613,7 +1621,7 @@ Negative prompt: distorted face, changing identity, extra fingers, extra limbs, 
 ```
 
 <a id="animation-26"></a>
-### 114. Green vs. black armored duel in ruined skyscraper
+### 118. Green vs. black armored duel in ruined skyscraper
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-26#animation-26)** · [Original post](https://x.com/itsSaira_1/status/2126543654114267208)
 
@@ -1630,7 +1638,7 @@ IMPORTANT: Maintain consistent character designs, armor colors, helmets, and bod
 ```
 
 <a id="animation-27"></a>
-### 115. Warrior nun vs. demon in gothic cathedral
+### 119. Warrior nun vs. demon in gothic cathedral
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 26s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-27#animation-27)** · [Original post](https://x.com/itsSaira_1/status/2128715157291368803)
 
@@ -1693,7 +1701,7 @@ Maintain perfect character consistency throughout the video. The nun's face and 
 ```
 
 <a id="animation-28"></a>
-### 116. Miniature 2D Christmas toy-store delivery
+### 120. Miniature 2D Christmas toy-store delivery
 
 by [@doctorwasif](https://x.com/doctorwasif) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-28#animation-28)** · [Original post](https://x.com/doctorwasif/status/2128727855286915331)
 
@@ -1742,7 +1750,7 @@ No 3D, CGI, photorealism, live-action, anime, character duplication, outfit chan
 ```
 
 <a id="animation-29"></a>
-### 117. Tiny 2D chef in a giant photoreal kitchen
+### 121. Tiny 2D chef in a giant photoreal kitchen
 
 by [@AIwithSynthia](https://x.com/AIwithSynthia) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-29#animation-29)** · [Original post](https://x.com/AIwithSynthia/status/2128714816617644071)
 
@@ -1767,7 +1775,7 @@ Ending: A hilarious unexpected twist. 😂
 ```
 
 <a id="animation-30"></a>
-### 118. Photoreal coyote vs. roadrunner slapstick trap
+### 122. Photoreal coyote vs. roadrunner slapstick trap
 
 by [@mehvishs25](https://x.com/mehvishs25) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-30#animation-30)** · [Original post](https://x.com/mehvishs25/status/2128342031504445454)
 
@@ -1802,7 +1810,7 @@ Maintain consistent character appearance, realistic animal movement, clear physi
 ```
 
 <a id="animation-31"></a>
-### 119. Sunlit anime avocado toast breakfast
+### 123. Sunlit anime avocado toast breakfast
 
 by [@Sairah_0](https://x.com/Sairah_0) · 5s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-31#animation-31)** · [Original post](https://x.com/Sairah_0/status/2088827610902168020)
 
@@ -1822,7 +1830,7 @@ Anime-style video depicting the preparation of avocado toast in a sunlit kitchen
 ```
 
 <a id="animation-32"></a>
-### 120. Millisecond-timed motion director brief
+### 124. Millisecond-timed motion director brief
 
 by [@heymireia](https://x.com/heymireia) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-32#animation-32)** · [Original post](https://x.com/heymireia/status/2092730185409777846)
 
@@ -1845,7 +1853,7 @@ the taste moves up a level. the labour disappears.
 ```
 
 <a id="animation-33"></a>
-### 121. 2.5D dusk bamboo forest sword ambush
+### 125. 2.5D dusk bamboo forest sword ambush
 
 by [@itsPixieVerse](https://x.com/itsPixieVerse) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-33#animation-33)** · [Original post](https://x.com/itsPixieVerse/status/2089556209036575039)
 
@@ -1877,7 +1885,7 @@ Weighty natural character animation, cloth and hair reacting to momentum, filmic
 ```
 
 <a id="animation-34"></a>
-### 122. Moonlit pampas grass 2.5D samurai standoff
+### 126. Moonlit pampas grass 2.5D samurai standoff
 
 by [@itsPixieVerse](https://x.com/itsPixieVerse) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-34#animation-34)** · [Original post](https://x.com/itsPixieVerse/status/2087332331392733190)
 
@@ -1902,7 +1910,7 @@ NOT flat 2D cartoon, no bold outlines, no cel shading, not glossy CGI, not Unrea
 ```
 
 <a id="animation-35"></a>
-### 123. White tiger monk vs. warlord 2.5D monastery duel
+### 127. White tiger monk vs. warlord 2.5D monastery duel
 
 by [@itsPixieVerse](https://x.com/itsPixieVerse) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-35#animation-35)** · [Original post](https://x.com/itsPixieVerse/status/2092439850184249474)
 
@@ -1945,7 +1953,7 @@ Weighty natural character animation, cloth and fur reacting to momentum, filmic 
 ```
 
 <a id="animation-36"></a>
-### 124. Mercury sphere morphing into obsidian-floor EV
+### 128. Mercury sphere morphing into obsidian-floor EV
 
 by [@IqrasaifiAI](https://x.com/IqrasaifiAI) · 16s · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-36#animation-36)** · [Original post](https://x.com/IqrasaifiAI/status/2097837462512951458)
 
@@ -1984,7 +1992,7 @@ Action & Animation Sequence
 ```
 
 <a id="animation-37"></a>
-### 125. Soul Sword vs. Soul Hammer 4K urban fantasy duel
+### 129. Soul Sword vs. Soul Hammer 4K urban fantasy duel
 
 by [@louis_vuis](https://x.com/louis_vuis) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-37#animation-37)** · [Original post](https://x.com/louis_vuis/status/2089153438366232919)
 
@@ -2171,7 +2179,7 @@ No anime 2D rendering, no cartoon appearance, no game UI, no text, no subtitles,
 ```
 
 <a id="animation-38"></a>
-### 126. 21:9 anamorphic desert-planet sci-fi trailer
+### 130. 21:9 anamorphic desert-planet sci-fi trailer
 
 by [@restofart](https://x.com/restofart) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-38#animation-38)** · [Original post](https://x.com/restofart/status/2088043186677542968)
 
@@ -2186,7 +2194,7 @@ A 15-second cinematic sci-fi epic movie-trailer montage on a vast desert planet,
 ```
 
 <a id="animation-39"></a>
-### 127. Husky Meets Tiny Bunnies in Sunset Snow
+### 131. Husky Meets Tiny Bunnies in Sunset Snow
 
 by [@RizwanAly07](https://x.com/RizwanAly07) · 82s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-39#animation-39)** · [Original post](https://x.com/RizwanAly07/status/2110654938472952253)
 
@@ -2236,7 +2244,7 @@ Maintain consistent animal appearances throughout the entire video.
 ```
 
 <a id="animation-40"></a>
-### 128. Giant Mermaid Lip Trampoline Pool Party
+### 132. Giant Mermaid Lip Trampoline Pool Party
 
 by [@devgetsit](https://x.com/devgetsit) · 19s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-40#animation-40)** · [Original post](https://x.com/devgetsit/status/2127416878171562468)
 
@@ -2269,7 +2277,7 @@ Sound: party chatter, crowd gasps and screams, bare feet slapping on the wet dec
 ```
 
 <a id="animation-41"></a>
-### 129. Midnight Escape From Joker's Abandoned Park
+### 133. Midnight Escape From Joker's Abandoned Park
 
 by [@zachkry_](https://x.com/zachkry_) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-41#animation-41)** · [Original post](https://x.com/zachkry_/status/2120052525374308840)
 
@@ -2344,7 +2352,7 @@ CONTINUITY REQUIREMENT: Every character must maintain the same appearance throug
 ```
 
 <a id="animation-42"></a>
-### 130. Tiny Crew Pressure-Washes Giantess's Face
+### 134. Tiny Crew Pressure-Washes Giantess's Face
 
 by [@devgetsit](https://x.com/devgetsit) · 21s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-42#animation-42)** · [Original post](https://x.com/devgetsit/status/2131404233379353037)
 
@@ -2383,7 +2391,7 @@ Realistic physics: real water, real mud, real body weight, people slip and fall 
 ```
 
 <a id="animation-43"></a>
-### 131. Miniature Woman's Extreme Bathroom Shower Survival
+### 135. Miniature Woman's Extreme Bathroom Shower Survival
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-43#animation-43)** · [Original post](https://x.com/AIwithkhan/status/2110699529041310046)
 
@@ -2436,7 +2444,7 @@ Use synchronized, exaggerated but realistic sound effects: shower valve click, t
 ```
 
 <a id="animation-44"></a>
-### 132. Armored Knight Rescues Girl in Foggy Castle
+### 136. Armored Knight Rescues Girl in Foggy Castle
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-44#animation-44)** · [Original post](https://x.com/itsSaira_1/status/2125830511646081486)
 
@@ -2484,7 +2492,7 @@ Low quality, blurry visuals, distorted faces, extra fingers, extra limbs, incons
 ```
 
 <a id="animation-45"></a>
-### 133. Cathedral Nun Transforms Into Angelic Warrior
+### 137. Cathedral Nun Transforms Into Angelic Warrior
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 29s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-45#animation-45)** · [Original post](https://x.com/itsSaira_1/status/2108765927194198397)
 
@@ -2502,7 +2510,7 @@ blurry, low quality, distorted, deformed, bad anatomy, extra limbs, poorly drawn
 ```
 
 <a id="animation-46"></a>
-### 134. 30-Second Octagon MMA Championship Knockout
+### 138. 30-Second Octagon MMA Championship Knockout
 
 by [@Xaroon_x](https://x.com/Xaroon_x) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-46#animation-46)** · [Original post](https://x.com/Xaroon_x/status/2107412153577935128)
 
@@ -2543,7 +2551,7 @@ QUALITY: Realistic physics, anatomy, sweat, skin texture, cinematic motion blur 
 ```
 
 <a id="animation-47"></a>
-### 135. Warm Korean Sibling Bond Drama Trailer
+### 139. Warm Korean Sibling Bond Drama Trailer
 
 by [@Hope_Ai01](https://x.com/Hope_Ai01) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-47#animation-47)** · [Original post](https://x.com/Hope_Ai01/status/2120162089880940636)
 
@@ -2654,7 +2662,7 @@ Exactly THREE spoken dialogues in the entire film. All other scenes must tell th
 ```
 
 <a id="animation-49"></a>
-### 136. Lost Girl Flees Wolves Toward Empty Castle
+### 140. Lost Girl Flees Wolves Toward Empty Castle
 
 by [@martinleblanc](https://x.com/martinleblanc) · 45s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-49#animation-49)** · [Original post](https://x.com/martinleblanc/status/2129923000984015019)
 
@@ -2675,7 +2683,7 @@ animation. extreme close ups. alternative camera angles. Wide angle shots.
 ```
 
 <a id="animation-50"></a>
-### 137. Coastal Biker Gently Touches Roadside Black Panther
+### 141. Coastal Biker Gently Touches Roadside Black Panther
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 13s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-50#animation-50)** · [Original post](https://x.com/itsSaira_1/status/2121817354279510226)
 
@@ -2710,7 +2718,7 @@ Negative Prompt: Cartoon, animation, CGI look, unrealistic anatomy, deformed han
 ```
 
 <a id="animation-51"></a>
-### 138. Rainforest Woman Morphs Into Black Panther
+### 142. Rainforest Woman Morphs Into Black Panther
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-51#animation-51)** · [Original post](https://x.com/itsSaira_1/status/2106596983565898079)
 
@@ -2725,7 +2733,7 @@ Cinematic realistic jungle scene, misty rainforest, soft natural light. A tall w
 ```
 
 <a id="animation-52"></a>
-### 139. Korean High-School Hallway Martial-Arts Rescue
+### 143. Korean High-School Hallway Martial-Arts Rescue
 
 by [@aiwithleo1](https://x.com/aiwithleo1) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-52#animation-52)** · [Original post](https://x.com/aiwithleo1/status/2129946534368223536)
 
@@ -2772,7 +2780,7 @@ Duration: 30 Seconds.
 ```
 
 <a id="animation-53"></a>
-### 140. Boy Befriends Tiny Fox in Golden Meadow
+### 144. Boy Befriends Tiny Fox in Golden Meadow
 
 by [@Elvorya](https://x.com/Elvorya) · 30s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-53#animation-53)** · [Original post](https://x.com/Elvorya/status/2114235357961306286)
 
@@ -2787,7 +2795,7 @@ Create a 30-second cinematic, ultra-detailed 3D animated fantasy adventure set i
 ```
 
 <a id="animation-54"></a>
-### 141. Four Cats and Tiger LED Room Viral Dance
+### 145. Four Cats and Tiger LED Room Viral Dance
 
 by [@RizwanAly07](https://x.com/RizwanAly07) · 30s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-54#animation-54)** · [Original post](https://x.com/RizwanAly07/status/2113513297190511082)
 
@@ -2826,7 +2834,7 @@ STRICT RULES: Keep exactly five animals throughout the video. Do not change thei
 ```
 
 <a id="animation-55"></a>
-### 142. 2003 Seoul Morning MiniDV Home Video
+### 146. 2003 Seoul Morning MiniDV Home Video
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-55#animation-55)** · [Original post](https://x.com/AIwithkhan/status/2110223635667439793)
 
@@ -2859,7 +2867,7 @@ NEGATIVE: No cinematic commercial look, professional lighting, gimbal shots, mod
 ```
 
 <a id="animation-56"></a>
-### 143. Neon Tokyo One-Take Football Trick Chase
+### 147. Neon Tokyo One-Take Football Trick Chase
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-56#animation-56)** · [Original post](https://x.com/AIwithkhan/status/2124859693214662830)
 
@@ -2898,7 +2906,7 @@ NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing obj
 ```
 
 <a id="animation-57"></a>
-### 144. Miniature Woman's Giant Supermarket Parkour
+### 148. Miniature Woman's Giant Supermarket Parkour
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-57#animation-57)** · [Original post](https://x.com/AIwithkhan/status/2111657888733442529)
 
@@ -2921,7 +2929,7 @@ NEGATIVE: Cartoon, anime, toy-like appearance, plastic skin, duplicated characte
 ```
 
 <a id="animation-58"></a>
-### 145. Cute 3D Baby Birds Monday-to-Saturday Series
+### 149. Cute 3D Baby Birds Monday-to-Saturday Series
 
 by [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-58#animation-58)** · [Original post](https://x.com/Zarnab_with_Ai/status/2107426089652117759)
 
@@ -2936,7 +2944,7 @@ Create a cute 3D animated weekly video featuring adorable fluffy baby birds, one
 ```
 
 <a id="animation-59"></a>
-### 146. 2D Doodle Chef Makes Giant Popcorn Bowl
+### 150. 2D Doodle Chef Makes Giant Popcorn Bowl
 
 by [@AIwithSynthia](https://x.com/AIwithSynthia) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-59#animation-59)** · [Original post](https://x.com/AIwithSynthia/status/2105619247393321169)
 
@@ -2979,7 +2987,7 @@ Audio: Kernel rattles, spoon clinks, popcorn popping, tiny footsteps, bowl vibra
 ```
 
 <a id="animation-60"></a>
-### 147. Rainy Bamboo Forest Wuxia Swordswoman Clash
+### 151. Rainy Bamboo Forest Wuxia Swordswoman Clash
 
 by [@Zoyavelle](https://x.com/Zoyavelle) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-60#animation-60)** · [Original post](https://x.com/Zoyavelle/status/2110235870473461970)
 
@@ -3013,6 +3021,305 @@ Audio: Heavy rainfall, footsteps on wet mud, metallic sword clashes, sharp weapo
 Consistency: Maintain the same woman's face, hairstyle, pale mint-green Hanfu outfit, and body proportions throughout the video. Keep all warriors dressed in black traditional assassin clothing. Natural physics, coherent action, realistic weapon movements.
 
 Negative Prompt: Cartoon, anime, CGI appearance, plastic skin, blurry faces, distorted anatomy, extra fingers, extra limbs, duplicate characters, floating weapons, unrealistic fighting, inconsistent clothing, face morphing, flickering, low resolution, oversaturated colors, text, subtitles, watermark.
+```
+
+<a id="animation-61"></a>
+### 152. Shipwrecked Giantess Island Rescue Film
+
+by [@devgetsit](https://x.com/devgetsit) · 27s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-61#animation-61)** · [Original post](https://x.com/devgetsit/status/2132132872106414101)
+
+An eight-shot 35mm adventure sequence where island villagers tend to a sleeping giantess washed ashore and free her tiny ship dog.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-61#animation-61"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-61.webp" width="560" alt="Shipwrecked Giantess Island Rescue Film – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Horizontal 16:9 video, 26 seconds, eight shots with hard cuts, a scene from a live-action adventure feature film shot on location on a remote tropical island. Shot on 35mm film with real lenses by a professional cinematographer: subtle film grain, natural muted colors, rich contrast, soft natural highlights, slow careful handheld camera with the small movements of a real operator. Natural sunlight filtered through palm leaves, warm dappled light and real shadows on skin, a dark green dense jungle softly out of focus in the background. Photorealistic, everything looks physically built and filmed for real, not CGI, not a 3D render, not a video game, not cartoon, no tilt-shift miniature effect. No music, only real sound: waves, wind in the palms, insects, wet sand, water, breathing, quiet voices.
+
+The scene: after a shipwreck the sea has washed a giant woman ashore. She is a real living giantess, her head alone is as big as a house, a gorgeous adult woman, 27 years old, with full, plump natural rosy lips, long lashes, green eyes and long wet dark auburn hair. She wears a simple torn dark navy linen dress. She is peacefully asleep and unharmed on wet sand at the edge of the jungle. At the start she lies on her side, facing the sea and the camera, her head on the left, her body stretching to the right, the jungle behind her back. One arm is under her body and hidden from view, the other arm is on top. She never sits up and never stands up. Her mouth stays closed the entire video: her lips rest together with no gap, never puckered, her teeth are never visible.
+
+Her skin is real human skin in extreme close-up, not rubber, not plastic, not airbrushed: visible pores, fine vertical lip creases, soft peach fuzz on her cheeks, light freckles, slightly uneven natural skin tone, grains of wet sand and real water drops on it. It is the healthy skin of a beautiful young woman, without wrinkles or blemishes. The soft skin dents under hands and tools and springs back. Her skin tone stays the same natural fair tone in every shot.
+
+Her face is alive like a great film actress: she breathes, her eyelids, eyebrows, nostrils and cheeks move in small natural reactions.
+
+The people: three members of a fictional island tribe, played like real film characters, all adults over 35, normal human proportions, real people, not toy figurines, the same three in every shot. The elder: a thin man around 70 with a gray beard, a long woven bark cloak and a carved wooden staff. The hunter: a strong man around 40 with short dark hair, a sleeveless tunic of woven plant fiber. The healer: a woman around 45 with a long dark braid, a wrapped woven dress and a shell necklace. Their clothes are handmade, worn, sun-faded and dirty from real use. No feathers, no face paint, no weapons. They behave seriously and carefully, with dignity. In shot 5 about twenty more adult villagers in similar clothes join them.
+
+Shot 1 (0-4.5s), low camera just above the wet sand, right behind the three running people, thin sea foam sliding across the sand from the right: from the very first frame her giant sleeping face rises in front of them like a hill and fills most of the frame, the dark jungle behind it. The three run up to her cheek and stop dead. The elder slowly reaches out with his staff and gently touches her cheek, the skin dents. Her eye opens and looks down at them, and all three step back in fright.
+
+Shot 2 (4.5-7s), close-up of her cheek and eye, her cheek covered with wet sand: the healer, seen from behind at the edge of the frame, slowly pours water from half a coconut shell onto the cheek. The water runs down and carries the sand away, leaving clean wet skin. She flinches softly, and her eye slowly closes again.
+
+Shot 3 (7-10s), close shot along the sand: her long wet dark hair is spread over the sand like heavy fishing nets. The healer and two villagers slowly pull wooden rakes and an oar through a thick strand, and long green seaweed slides out of it. Right behind them her giant sleeping face fills the background, her eyes closed. Her eyebrows relax with pleasure.
+
+Shot 4 (10-13.5s), over the elder's shoulder, close-up of her forehead and eyebrows: the elder points his staff confidently at her forehead, and the hunter slowly draws a wide brush of coconut fiber across it, leaving a smooth layer of translucent golden balm. She frowns, and her skin gathers into soft folds under the brush.
+
+Shot 5 (13.5-17s), camera on the sea side, close to her face and shoulder: thick ropes are tied softly around the wrist of her upper arm and run over her shoulder to the jungle side behind her back. There, behind her, the twenty villagers lean back with their feet digging into the sand and pull the ropes toward the jungle, away from the camera, the elder raises his staff and gives the command. Her upper arm goes back, her shoulder slowly rises, and she rolls heavily away from the camera onto her back, her face turning from the camera up to the sky. Wet sand and shallow water ripple under her real weight.
+
+Shot 6 (17-20.5s), close-up on the sand: the hand that was hidden under her body is now visible, lying on the wet sand palm up, the giant fingers clenched tightly into a fist. The elder gently touches the fist with his staff. The hunter and the healer put their arms around one giant finger and slowly bend it open, and then the other fingers relax and open by themselves.
+
+Shot 7 (20.5-24s), close-up of the open giant palm, real skin lines and wet sand on it: in the middle of the palm sits a small soaking wet scruffy brown ship's dog, a real normal-sized dog, alive and well. It looks up at the people, blinks in the sun and shakes itself, water drops fly onto the elder. The elder slowly lowers his staff, his stern face softens.
+
+Shot 8 (24-26s), extreme close-up of her face lying on its back, seen from the side: the wet dog stands on her cheek next to her nose and licks the side of her nose, wagging its tail. Her nose wrinkles, her eyes slowly open and turn to the dog, they become wet with relief, and a warm closed-lip smile spreads across her face, lifting the cheek with the dog on it.
+
+Realistic physics: real weight, real water, real ropes, real fur, real fabric. Nobody gets hurt. Her mouth never opens, nobody touches her lips.
+```
+
+<a id="animation-62"></a>
+### 153. Watercolor Sketchbook Fox Comes Alive
+
+by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-62#animation-62)** · [Original post](https://x.com/AIwithkhan/status/2129802151841177818)
+
+A continuous magical shot of a hand-painted watercolor fox adventuring across sketchbook pages before stepping onto a wooden desk in 3D.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-62#animation-62"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-62.webp" width="560" alt="Watercolor Sketchbook Fox Comes Alive – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+One continuous magical shot, no cuts. A tiny adorable 2D ink-and-watercolor orange fox wearing a red scarf comes alive on a cream sketchbook page. A real hand with a watercolor brush paints everything, and every brushstroke instantly transforms into living animation. The fox explores a blooming meadow, plays with a giant butterfly, sails in a tiny hot-air balloon, discovers a magical floating castle, and chases glowing fireflies. Finally, he climbs out of the sketchbook onto a real wooden desk, transforms into a tiny 3D paper-crafted character, and curls up beside a real coffee cup.
+
+Beautiful watercolor textures, visible paper grain, magical transitions, expressive character animation, consistent fox appearance, cinematic camera movement.
+
+Sound: Gentle orchestral music, soft brush strokes, birds chirping, magical chimes. No dialogue, no text.
+```
+
+<a id="animation-63"></a>
+### 154. Pocket Watch Miniature Civilization Time-Lapse
+
+by [@itxabdullaa](https://x.com/itxabdullaa) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-63#animation-63)** · [Original post](https://x.com/itxabdullaa/status/2125206906918838398)
+
+A macro tilt-shift diorama inside an antique brass pocket watch evolving from medieval castles to a futuristic city and reversing back.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-63#animation-63"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-63.webp" width="560" alt="Pocket Watch Miniature Civilization Time-Lapse – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+{
+  "type": "video_prompt",
+  "title": "THE CLOCKMAKER OF TIME",
+  "duration": "10 seconds",
+  "aspect_ratio": "16:9",
+  "resolution": "4K",
+  "style": "Ultra-photorealistic cinematic miniature diorama, intricate mechanical craftsmanship",
+  "camera": {
+    "style": "Macro tilt-shift photography",
+    "depth_of_field": "Very shallow",
+    "focus": "Sharp miniature details, realistic bokeh",
+    "movement": "Smooth continuous motion"
+  },
+  "environment": {
+    "surface": "Dark walnut workbench with brass gears and precision tools",
+    "world": "Living miniature civilization inside an antique brass pocket watch",
+    "materials": "Aged brass, copper, glass and realistic miniature textures"
+  },
+  "main_subject": "A giant realistic human hand controlling time inside a miniature civilization",
+  "timeline": [
+    {
+      "time": "0-2s",
+      "scene": "An open pocket watch contains a frozen medieval city with castles and tiny villagers.",
+      "action": "A giant hand rotates a brass winding key. An electric-blue pulse activates the golden gears, bringing the city to life.",
+      "camera": "Extreme macro tracking shot."
+    },
+    {
+      "time": "2-4s",
+      "scene": "The medieval civilization accelerates through centuries.",
+      "action": "Castles unfold into Renaissance buildings. Wooden bridges become iron structures. Steam trains emerge along assembling tracks.",
+      "camera": "Smooth clockwise orbit."
+    },
+    {
+      "time": "4-6s",
+      "scene": "The civilization evolves into a futuristic metropolis.",
+      "action": "Buildings telescope into glass skyscrapers. Blue transportation tracks assemble. Magnetic trains glide between towers. A glowing crystalline tower rises.",
+      "camera": "Continuous macro push-in."
+    },
+    {
+      "time": "6-8s",
+      "scene": "The giant fingertip touches the brass rim, reversing time.",
+      "action": "Skyscrapers retract, tracks coil backward and buildings dissolve into golden sand, forming a glowing blue seed above the central gear.",
+      "camera": "Smooth cinematic pull-back."
+    },
+    {
+      "time": "8-10s",
+      "scene": "The hand closes the transparent watch cover.",
+      "action": "The camera pulls backward, revealing the entire workbench inside a much larger antique clock. An enormous second hand sweeps across the foreground.",
+      "camera": "Continuous macro-to-wide hero shot."
+    }
+  ],
+  "lighting": {
+    "style": "Cinematic volumetric lighting",
+    "effects": [
+      "Warm amber reflections",
+      "Electric-blue energy",
+      "Realistic glass refraction",
+      "Illuminated windows",
+      "Atmospheric dust"
+    ]
+  },
+  "hand_details": {
+    "appearance": "Photorealistic human hand",
+    "skin": "Natural pores and wrinkles",
+    "interaction": "Physically believable contact",
+    "continuity": "Identical hand throughout"
+  },
+  "motion": {
+    "style": "Satisfying mechanical transformations",
+    "physics": "Realistic gravity and gear rotation",
+    "feel": "Cinematic ASMR",
+    "transitions": "Seamless transformations without cuts"
+  },
+  "final_frame": {
+    "subject": "Colossal antique clock containing the miniature workbench and glowing pocket watch",
+    "composition": "Symmetrical nested-scale illusion",
+    "hold": "Brief cinematic hold"
+  },
+  "audio": {
+    "style": "Mechanical ASMR",
+    "sound_effects": "Winding clicks, ticking gears, electrical resonance and deep final clock tick",
+    "music": "Mysterious orchestral ambience",
+    "dialogue": "None"
+  },
+  "negative_prompt": [
+    "Cartoon visuals",
+    "Plastic textures",
+    "Extra fingers",
+    "Broken anatomy",
+    "Inconsistent watch design",
+    "Random cuts",
+    "Camera shaking",
+    "Blurry subjects",
+    "Text overlays",
+    "Watermarks"
+  ]
+}
+```
+
+<a id="animation-64"></a>
+### 155. Magical Santa Perfume Christmas Commercial
+
+by [@Xaroon_x](https://x.com/Xaroon_x) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-64#animation-64)** · [Original post](https://x.com/Xaroon_x/status/2130312395847238038)
+
+A 30-second Hollywood-style holiday perfume ad following Santa from a snowy workshop dance to a reindeer sleigh flight over a festive city.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-64#animation-64"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-64.webp" width="560" alt="Magical Santa Perfume Christmas Commercial – Seedance 2.5"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+Create a spectacular 30-second Hollywood-quality Christmas commercial titled "SANTA'S MAGICAL CHRISTMAS SURPRISE" for AURORA ETERNAL CHRISTMAS luxury perfume.
+
+IMPORTANT: Follow the uploaded 3×4 storyboard exactly. Recreate all 12 panels in their original order, preserving their scenes, actions, compositions and transitions. Do not skip or rearrange any scene.
+
+SANTA: A charming elderly Santa with a long white beard, expressive face, luxurious red velvet suit with golden embroidery and white fur. Maintain identical appearance throughout.
+
+PRODUCT: A premium transparent crystal perfume bottle containing golden liquid, elegant gold cap and black-and-gold label reading AURORA ETERNAL CHRISTMAS. Keep its design identical in every shot.
+
+SCENE 1 (0–5s): Show Santa's magnificent snowy mountain workshop filled with Christmas lights, presents and busy elves. One elf drops presents while another hilariously slides across the floor. Santa watches with a surprised expression.
+
+SCENE 2 (5–10s): Santa discovers a mysterious golden gift box containing the AURORA perfume. Capture beautiful macro product shots as he opens it and sprays the fragrance.
+
+SCENE 3 (10–17s): Golden magical particles surround Santa. His white beard begins glowing with sparkling lights, making him hilariously surprised. The workshop transforms into a magical Christmas wonderland. Presents float, Christmas trees illuminate and gingerbread characters come alive and dance with the elves. Santa joins their funny dance.
+
+SCENE 4 (17–24s): Santa jumps onto his magnificent red-and-gold flying sleigh with eight reindeer. They race through a magical portal and fly above a spectacular snow-covered city. Golden particles spread everywhere, illuminating thousands of Christmas lights.
+
+SCENE 5 (24–30s): Santa lands beside an enormous illuminated Christmas tree and proudly presents the AURORA perfume to the camera with a playful smile and wink. Finish with a premium cinematic product close-up on a black marble pedestal.
+
+END CARD:
+AURORA ETERNAL CHRISTMAS
+ONE SPRAY. A THOUSAND CHRISTMAS DREAMS.
+
+VISUAL STYLE: Photorealistic Hollywood cinematography, ARRI Alexa 65 aesthetic, anamorphic lenses, dynamic camera movements, macro product photography, beautiful golden lighting, realistic snowfall, magical VFX, premium reflections and cinematic color grading.
+
+AUDIO: Playful Christmas orchestral music, funny workshop sounds, magical bells, fragrance spray effects and an epic Christmas finale.
+
+STRICT RULES: Follow all 12 storyboard panels faithfully. Maintain Santa's face, costume and beard, consistent perfume packaging, natural movements and seamless transitions. No cartoon visuals, distorted faces, flickering or random text.
+
+Create an entertaining, luxurious, magical and unforgettable Christmas TV commercial with premium Hollywood production quality.
+```
+
+<a id="animation-65"></a>
+### 156. Seoul Street Ice Cream Prank Revenge
+
+by [@AIwithSynthia](https://x.com/AIwithSynthia) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-65#animation-65)** · [Original post](https://x.com/AIwithSynthia/status/2129809291804819585)
+
+A realistic 15-second Korean street comedy where a woman immediately gets hilarious water-pouring payback on a prankster who stole her ice cream.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-65#animation-65"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-65.webp" width="560" alt="Seoul Street Ice Cream Prank Revenge – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+A photorealistic Korean revenge-comedy scene on a busy Seoul street. A stylish young Korean woman in a white crop top and denim shorts walks happily, eating a soft-serve ice cream. A mischievous young man approaches from behind and suddenly pours water from a bottle over her head and back. Laughing, he snatches her ice cream and takes a big bite. The woman turns around, gives him a furious look, then suddenly grabs a nearby cup of water and pours it over his head. He stands shocked, completely soaked, while pedestrians burst into laughter. She takes back her ice cream, smiles confidently and walks away. Cinematic handheld camera, hilarious facial expressions, realistic water physics, natural movements, authentic Korean street atmosphere, 4K live-action quality. Exactly 15 seconds, no animation, no subtitles, no watermark.
+```
+
+<a id="animation-66"></a>
+### 157. Watercolor Sketchbook Baby Penguin Adventure
+
+by [@AIwithSynthia](https://x.com/AIwithSynthia) · 29s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-66#animation-66)** · [Original post](https://x.com/AIwithSynthia/status/2130190595054608751)
+
+One continuous magical shot of a hand-painted baby penguin sliding across watercolor ice hills under northern lights before stepping out in 3D.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-66#animation-66"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-66.webp" width="560" alt="Watercolor Sketchbook Baby Penguin Adventure – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a magical watercolor storybook animation in one continuous shot, with no cuts. A tiny adorable baby penguin with fluffy black-and-white feathers, sparkling blue eyes, orange feet, and a red knitted scarf magically comes alive on a cream sketchbook page. A real artist's hand paints the snowy world, and every brushstroke transforms into living animation. The penguin slides down sparkling ice hills, plays with baby seals, glides across a frozen lake, discovers a glowing ice castle, and dances beneath colorful northern lights. Finally, the camera pulls back to reveal a real wooden desk, where the penguin steps out of the illustration and transforms into a tiny 3D paper-crafted figure beside a warm cup of cocoa.
+
+Beautiful hand-painted watercolor textures, delicate ink outlines, visible paper grain, dreamy pastel colors, expressive movements, magical transformations, consistent character design, and smooth cinematic camera movement.
+
+Sound: Gentle orchestral music, winter wind, tiny footsteps, playful animal sounds, and magical chimes. No dialogue, no text.
+```
+
+<a id="animation-67"></a>
+### 158. Baby Pink Dragon Countryside Baking Fantasy
+
+by [@AizaAi12](https://x.com/AizaAi12) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-67#animation-67)** · [Original post](https://x.com/AizaAi12/status/2131207404570509423)
+
+A 3D animated fantasy short of a young woman and an adorable baby pink dragon baking outdoors amidst a sparkling cloud of pink flour.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-67#animation-67"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-67.webp" width="560" alt="Baby Pink Dragon Countryside Baking Fantasy – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a magical, ultra-realistic 3D animated fantasy video featuring a cute baby pink dragon and a beautiful young woman baking together outdoors in a peaceful countryside setting.
+
+A beautiful young woman wearing a white blouse sits at a rustic wooden table with a basket full of freshly baked treats. Beside her is an adorable baby pink dragon with soft detailed scales, big expressive golden eyes, tiny horns, and beautiful pink wings.
+
+The little dragon playfully helps the woman prepare food on the wooden table. Suddenly, a magical cloud of pink flour and sparkling dust bursts into the air, surprising the woman. She laughs joyfully while the baby dragon looks curious and playful.
+
+The dragon then rests its tiny head on the table before proudly standing up, spreading its beautiful wings and celebrating its little cooking adventure.
+
+Visual Style: Cinematic 3D animation, ultra-detailed textures, adorable fantasy characters, realistic facial expressions, smooth natural movements, soft daylight, magical pink particles, beautiful green countryside, shallow depth of field, and professional cinematic camera movements.
+
+Quality: 4K Ultra HD, highly detailed, realistic lighting, smooth animation, expressive characters, magical atmosphere, 24 FPS.
+```
+
+<a id="animation-68"></a>
+### 159. Wild Nature Three-Scene Landscape Timelapse
+
+by [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 8s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-68#animation-68)** · [Original post](https://x.com/Alyssa4aicreate/status/2130820388313571433)
+
+An 8-second nature-documentary timelapse cutting across dawn granite spires, aurora over a black-sand beach, and cloud shadows sweeping red mesas.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-68#animation-68"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-68.webp" width="560" alt="Wild Nature Three-Scene Landscape Timelapse – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+16:9, 8 seconds. Nature-documentary-grade, photoreal landscape timelapse: real camera, natural light, no CG game look, no oversaturated dreamy rendering, no subtitles, no readable text. Wild Western landscapes, fast-motion timelapse, three scenes in hard cuts.
+
+0–3 s | Granite spires at dawn: jagged granite towers rise over a glacial valley, low cloud streams between the peaks, and pink light turns to gold on the rock faces.
+3–6 s | Black-sand coast aurora: green and violet aurora curtains dance over a dark volcanic beach, waves rush in and out, and chunks of ice glitter in the wet sand.
+6–8 s | Red mesa cloud shadows: cumulus races across a high desert plain, cloud shadows sweep over red rock mesas, and the sky deepens from amber to indigo as the first stars appear.
+
+Audio: wind over rock, surf and ice crackle, open desert air; no voiceover, no music.
+Avoid: CG look, cartoon, people, buildings, readable text, subtitles, watermarks.
+
+Inspired by AI art gallery
 ```
 
 [← Back to the README](../README.md)

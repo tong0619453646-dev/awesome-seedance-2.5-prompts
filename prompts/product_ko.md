@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 👟 제품·패션 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 65개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 77개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 광고 영상, 뷰티 필름, 비트에 맞춘 의상 체인지.
 
@@ -85,9 +85,21 @@
 - [해안 도시 커피 산책과 유람선 언덕 필름](#product-65)
 - [알프스 호수 상공 1인칭 고대 드래곤 비행](#product-66)
 - [폐허 빗길 소녀의 화이트·오렌지 메카 변신](#product-67)
+- [공항 이별 감성 한국 드라마 장면](#product-69)
+- [노을빛 공원 로맨틱 웨딩 영상](#product-71)
+- [럭셔리 남성복 스튜디오·야간 거리 광고](#product-72)
+- [심야 도쿄 레트로 MiniDV 거리 브이로그](#product-73)
+- [푸른 발광 나비 오트쿠튀르 패션 필름](#product-74)
+- [눈길 철도 건널목 트랙터 긴급 구조](#product-77)
+- [황금빛 가을 거리 패션 모델 화보](#product-78)
+- [일본 교실 창가 공부와 야구공 해프닝](#product-79)
+- [공항 수하물 컨베이어 여행가방 돌발 상황](#product-81)
+- [도심 옥상 미래형 플라잉카 이륙 목격 영상](#product-82)
+- [빗속 빨간 우산 한국 학원 드라마 신](#product-83)
+- [붉은 후드 드레스와 부유하는 황금 구체](#product-84)
 
 <a id="product-01"></a>
-### 171. 척추 교정 클리닉 SNS 홍보 영상
+### 183. 척추 교정 클리닉 SNS 홍보 영상
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-01#product-01)** · [원본 게시물](https://x.com/bmx_ai13/status/2083501494150574415)
 
@@ -118,7 +130,7 @@ Audio should feel captured on location with soft room ambience, distant clinic m
 ```
 
 <a id="product-02"></a>
-### 172. 실사 패션 변신 영상
+### 184. 실사 패션 변신 영상
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-02#product-02)** · [원본 게시물](https://x.com/bmx_ai13/status/2083372393649832355)
 
@@ -145,7 +157,7 @@ Music should be an upbeat polished fashion pop instrumental at about 112 beats p
 ```
 
 <a id="product-03"></a>
-### 173. 8초 비트 맞춤 의상 체인지
+### 185. 8초 비트 맞춤 의상 체인지
 
 작성자 [@blocktom](https://x.com/blocktom) · 8초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-03#product-03)** · [원본 게시물](https://x.com/blocktom/status/2083361106027061344)
 
@@ -209,7 +221,7 @@ https://github.com/user-attachments/assets/3963dc69-6548-432f-a69e-4591eb1405c9
 ```
 
 <a id="product-04"></a>
-### 174. 실버 앞머리와 글리터 뷰티 필름
+### 186. 실버 앞머리와 글리터 뷰티 필름
 
 작성자 [@maxescu](https://x.com/maxescu) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-04#product-04)** · [원본 게시물](https://x.com/maxescu/status/2083252910540857429)
 
@@ -303,7 +315,7 @@ Diegetic SFX: silence drops completely; only faint room resonance remains
 ```
 
 <a id="product-05"></a>
-### 175. 지하철 유리문 격파와 쓰레기통 엔딩 복수극
+### 187. 지하철 유리문 격파와 쓰레기통 엔딩 복수극
 
 작성자 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-05#product-05)** · [원본 게시물](https://x.com/AIwithSynthia/status/2108760866422415701)
 
@@ -326,7 +338,7 @@ Maintain identical faces, hairstyles, outfits, and location throughout. Include 
 ```
 
 <a id="product-06"></a>
-### 176. 1950년대 다이너 공중 정지·역재생 커피 소동
+### 188. 1950년대 다이너 공중 정지·역재생 커피 소동
 
 작성자 [@techhalla](https://x.com/techhalla) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-06#product-06)** · [원본 게시물](https://x.com/techhalla/status/2083389002552664385)
 
@@ -353,7 +365,7 @@ Photorealistic, ultra-detailed fluid physics, perfect motion blur only on moving
 ```
 
 <a id="product-07"></a>
-### 177. 하트 빵 굽기에 도전하는 어설픈 거대 드래곤
+### 189. 하트 빵 굽기에 도전하는 어설픈 거대 드래곤
 
 작성자 [@ElsaSofia__AI](https://x.com/ElsaSofia__AI) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-07#product-07)** · [원본 게시물](https://x.com/ElsaSofia__AI/status/2113089111699673461)
 
@@ -374,7 +386,7 @@ Cinematic lighting, detailed scales, realistic flames, expressive acting. No sub
 ```
 
 <a id="product-08"></a>
-### 178. 아빠 면도 따라 하다 비누 거품 수염을 만든 아기
+### 190. 아빠 면도 따라 하다 비누 거품 수염을 만든 아기
 
 작성자 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 21초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-08#product-08)** · [원본 게시물](https://x.com/Zarnab_with_Ai/status/2106560621932384657)
 
@@ -406,7 +418,7 @@ Keep the characters consistent throughout the entire video. Preserve the toddler
 ```
 
 <a id="product-09"></a>
-### 179. 480p 시안 생성 후 1080p 업스케일로 크레딧 아끼는 법
+### 191. 480p 시안 생성 후 1080p 업스케일로 크레딧 아끼는 법
 
 작성자 [@antibokeh_](https://x.com/antibokeh_) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-09#product-09)** · [원본 게시물](https://x.com/antibokeh_/status/2122009890436636795)
 
@@ -429,7 +441,7 @@ the prompt i use below:
 ```
 
 <a id="product-10"></a>
-### 180. 아기 드래곤의 장난 불꽃에 황금 아프로 헤어가 된 소녀
+### 192. 아기 드래곤의 장난 불꽃에 황금 아프로 헤어가 된 소녀
 
 작성자 [@mehwishkiran07](https://x.com/mehwishkiran07) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-10#product-10)** · [원본 게시물](https://x.com/mehwishkiran07/status/2113088659658612746)
 
@@ -460,7 +472,7 @@ Audio: gentle fireplace crackling, soft dragon chirps, a magical sparkling sound
 ```
 
 <a id="product-11"></a>
-### 181. 롤러코스터 가발 추락을 시간 정지·껌으로 수습하는 코미디
+### 193. 롤러코스터 가발 추락을 시간 정지·껌으로 수습하는 코미디
 
 작성자 [@techhalla](https://x.com/techhalla) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-11#product-11)** · [원본 게시물](https://x.com/techhalla/status/2083585132917579834)
 
@@ -489,7 +501,7 @@ Photorealistic, ultra-detailed wind and hair physics, perfect motion blur only o
 ```
 
 <a id="product-12"></a>
-### 182. 도검 서바이벌 방송 패러디: 정원 요정 인형 3연타 테스트
+### 194. 도검 서바이벌 방송 패러디: 정원 요정 인형 3연타 테스트
 
 작성자 [@techhalla](https://x.com/techhalla) · 26초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-12#product-12)** · [원본 게시물](https://x.com/techhalla/status/2084112771533189499)
 
@@ -520,7 +532,7 @@ Realistic TV broadcast quality, detailed ceramic shatter physics, sharp edge det
 ```
 
 <a id="product-13"></a>
-### 183. 오픈카·커플 시트 고정으로 만든 골든아워 로드트립 몽타주
+### 195. 오픈카·커플 시트 고정으로 만든 골든아워 로드트립 몽타주
 
 작성자 [@AIwithNatalia](https://x.com/AIwithNatalia) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-13#product-13)** · [원본 게시물](https://x.com/AIwithNatalia/status/2119757627689431448)
 
@@ -656,7 +668,7 @@ FINAL FEELING: A fun, effortlessly romantic road-trip memory. Two people in love
 ```
 
 <a id="product-14"></a>
-### 184. 회중시계 한 번의 틱으로 50년 전으로 돌아간 다카 시계방
+### 196. 회중시계 한 번의 틱으로 50년 전으로 돌아간 다카 시계방
 
 작성자 [@0xDripz](https://x.com/0xDripz) · 29초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-14#product-14)** · [원본 게시물](https://x.com/0xDripz/status/2124847642455036396)
 
@@ -681,7 +693,7 @@ The prompt behind the flashback:
 ```
 
 <a id="product-15"></a>
-### 185. 천장 선풍기 너머 고정 부감 샷의 4벌 심리스 의상 전환
+### 197. 천장 선풍기 너머 고정 부감 샷의 4벌 심리스 의상 전환
 
 작성자 [@Zoyavelle](https://x.com/Zoyavelle) · 17초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-15#product-15)** · [원본 게시물](https://x.com/Zoyavelle/status/2108060187840180394)
 
@@ -700,7 +712,7 @@ Style: photorealistic cinematic fashion video, warm cozy atmosphere, seamless tr
 ```
 
 <a id="product-16"></a>
-### 186. 1초마다 종목이 바뀌는 15초 스포츠 브랜드 광고 몽타주
+### 198. 1초마다 종목이 바뀌는 15초 스포츠 브랜드 광고 몽타주
 
 작성자 [@iam_mian7](https://x.com/iam_mian7) · 13초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-16#product-16)** · [원본 게시물](https://x.com/iam_mian7/status/2125519396420432258)
 
@@ -746,7 +758,7 @@ premium sports commercial, Nike-style ad, athletic performance, cinematic realis
 ```
 
 <a id="product-17"></a>
-### 187. 비 젖은 사이버펑크 옥상 결투: 은빛 액체금속 총 vs 보라 수정검
+### 199. 비 젖은 사이버펑크 옥상 결투: 은빛 액체금속 총 vs 보라 수정검
 
 작성자 [@whizz_xD](https://x.com/whizz_xD) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-17#product-17)** · [원본 게시물](https://x.com/whizz_xD/status/2124775736351367301)
 
@@ -774,7 +786,7 @@ Their effects never mix: silver/white-gold for A, blue-violet for B.
 ```
 
 <a id="product-18"></a>
-### 188. 엘리베이터 휴대폰 액정 속 웃는 도플갱어 한국 호러 속편
+### 200. 엘리베이터 휴대폰 액정 속 웃는 도플갱어 한국 호러 속편
 
 작성자 [@navi_Ai2](https://x.com/navi_Ai2) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-18#product-18)** · [원본 게시물](https://x.com/navi_Ai2/status/2115811148796678209)
 
@@ -803,7 +815,7 @@ No existing movie references, no copyrighted characters, no logos, no watermarks
 ```
 
 <a id="product-19"></a>
-### 189. 90년대 홍콩·한국 느와르 감성의 지하 마작방 12컷 난투
+### 201. 90년대 홍콩·한국 느와르 감성의 지하 마작방 12컷 난투
 
 작성자 [@ElsaSofia__AI](https://x.com/ElsaSofia__AI) · 21초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-19#product-19)** · [원본 게시물](https://x.com/ElsaSofia__AI/status/2114538463605498112)
 
@@ -839,7 +851,7 @@ Audio: heavy thuds, bone-crunching punches, glass shattering, wood splintering, 
 ```
 
 <a id="product-20"></a>
-### 190. 멀티 씬 K-드라마 5단계 간편 제작 세팅
+### 202. 멀티 씬 K-드라마 5단계 간편 제작 세팅
 
 작성자 [@Hope_Ai01](https://x.com/Hope_Ai01) · 25초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-20#product-20)** · [원본 게시물](https://x.com/Hope_Ai01/status/2125572326796488764)
 
@@ -863,7 +875,7 @@ and open Video AI (Text to Video)
 ```
 
 <a id="product-21"></a>
-### 191. 눈 덮인 통나무집 베란다 겨울 패딩 광고 6컷
+### 203. 눈 덮인 통나무집 베란다 겨울 패딩 광고 6컷
 
 작성자 [@ClaraOnAI](https://x.com/ClaraOnAI) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-21#product-21)** · [원본 게시물](https://x.com/ClaraOnAI/status/2125225700336517601)
 
@@ -892,7 +904,7 @@ Photorealistic cinematic commercial, consistent character and outfit in every sh
 ```
 
 <a id="product-22"></a>
-### 192. 60초 원테이크 전면 카메라 헬스장 브이로그
+### 204. 60초 원테이크 전면 카메라 헬스장 브이로그
 
 작성자 [@ZaraIrahh](https://x.com/ZaraIrahh) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-22#product-22)** · [원본 게시물](https://x.com/ZaraIrahh/status/2089569072526823464)
 
@@ -995,7 +1007,7 @@ All dialogue must be naturally spoken with visible lip movement. Use only dieget
 ```
 
 <a id="product-23"></a>
-### 193. 사막 파이프라인 로켓 버기 폭파 추격전
+### 205. 사막 파이프라인 로켓 버기 폭파 추격전
 
 작성자 [@Zyrellix](https://x.com/Zyrellix) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-23#product-23)** · [원본 게시물](https://x.com/Zyrellix/status/2092438692820295703)
 
@@ -1010,7 +1022,7 @@ Cinematic 3D render, post-apocalyptic action sequence. A heavily modified dune b
 ```
 
 <a id="product-24"></a>
-### 194. 2000년대 한국 골목길 수박 홈비디오
+### 206. 2000년대 한국 골목길 수박 홈비디오
 
 작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 28초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-24#product-24)** · [원본 게시물](https://x.com/AIwithkhan/status/2092087220207493341)
 
@@ -1043,7 +1055,7 @@ Goal: Feel like an ordinary summer afternoon accidentally captured by a friend o
 ```
 
 <a id="product-25"></a>
-### 195. 85mm f/1.8 럭셔리 두바이 여행 브이로그
+### 207. 85mm f/1.8 럭셔리 두바이 여행 브이로그
 
 작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 31초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-25#product-25)** · [원본 게시물](https://x.com/Ziha_ai/status/2088113339851546923)
 
@@ -1134,7 +1146,7 @@ Lip Sync: "I have absolutely nothing left. Worth it though. Tomorrow again.
 ```
 
 <a id="product-26"></a>
-### 196. 두바이 블루아워 원테이크 다트 추적 샷
+### 208. 두바이 블루아워 원테이크 다트 추적 샷
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-26#product-26)** · [원본 게시물](https://x.com/MissDelulu9/status/2126559245584003409)
 
@@ -1171,7 +1183,7 @@ CAMERA & AUDIO: One continuous take, no cuts, no transitions. Camera follows the
 ```
 
 <a id="product-27"></a>
-### 197. 미니멀 스튜디오 럭셔리 향수 광고
+### 209. 미니멀 스튜디오 럭셔리 향수 광고
 
 작성자 [@TaliaAariz](https://x.com/TaliaAariz) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-27#product-27)** · [원본 게시물](https://x.com/TaliaAariz/status/2097791048147677313)
 
@@ -1186,7 +1198,7 @@ A cinematic luxury perfume commercial featuring an elegant woman in a minimalist
 ```
 
 <a id="product-28"></a>
-### 198. 아이폰 GRWM에서 축구 경기장 직관까지
+### 210. 아이폰 GRWM에서 축구 경기장 직관까지
 
 작성자 [@ZunairaSaeedAi](https://x.com/ZunairaSaeedAi) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-28#product-28)** · [원본 게시물](https://x.com/ZunairaSaeedAi/status/2097870562349744351)
 
@@ -1219,7 +1231,7 @@ Audio: Ice clinking, lip gloss application, fabric rustle, apartment ambience ev
 ```
 
 <a id="product-29"></a>
-### 199. 일본 여름 저녁 골목 파란 아이스바 일상
+### 211. 일본 여름 저녁 골목 파란 아이스바 일상
 
 작성자 [@RizwanAly07](https://x.com/RizwanAly07) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-29#product-29)** · [원본 게시물](https://x.com/RizwanAly07/status/2092808426024022269)
 
@@ -1252,7 +1264,7 @@ Important: Keep character appearance, clothing, environment and lighting consist
 ```
 
 <a id="product-30"></a>
-### 200. 남아시아 여대생의 아침 등교 준비 브이로그
+### 212. 남아시아 여대생의 아침 등교 준비 브이로그
 
 작성자 [@HaniaAi12](https://x.com/HaniaAi12) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-30#product-30)** · [원본 게시물](https://x.com/HaniaAi12/status/2098216888908341418)
 
@@ -1291,7 +1303,7 @@ Overall mood: Decent, confident, youthful, elegant, productive college morning. 
 ```
 
 <a id="product-31"></a>
-### 201. 3초마다 중력이 반전되는 네온 바이크 추격
+### 213. 3초마다 중력이 반전되는 네온 바이크 추격
 
 작성자 [@NoOneIsHere2603](https://x.com/NoOneIsHere2603) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-31#product-31)** · [원본 게시물](https://x.com/NoOneIsHere2603/status/2092093059454681420)
 
@@ -1346,7 +1358,7 @@ The gravity field collapses for one final moment. The entire city appears suspen
 ```
 
 <a id="product-32"></a>
-### 202. 4D 극장 스크린을 뚫고 나온 드래곤 화염
+### 214. 4D 극장 스크린을 뚫고 나온 드래곤 화염
 
 작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-32#product-32)** · [원본 게시물](https://x.com/Ziha_ai/status/2089169790237814791)
 
@@ -1378,7 +1390,7 @@ A deep fantasy dragon roar building through the scene, the leathery beat of gian
 ```
 
 <a id="product-33"></a>
-### 203. 북극 드론 다이브와 아기 북극곰 조우
+### 215. 북극 드론 다이브와 아기 북극곰 조우
 
 작성자 [@jzaib4269](https://x.com/jzaib4269) · 12초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-33#product-33)** · [원본 게시물](https://x.com/jzaib4269/status/2092079387072250075)
 
@@ -1453,7 +1465,7 @@ Ultra-realistic cinematic travel documentary • photorealistic 4K HDR • physi
 ```
 
 <a id="product-34"></a>
-### 204. 달빛 숲 크리처 변신 및 슬로모션 혈투
+### 216. 달빛 숲 크리처 변신 및 슬로모션 혈투
 
 작성자 [@auqibhabib](https://x.com/auqibhabib) · 26초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-34#product-34)** · [원본 게시물](https://x.com/auqibhabib/status/2098103270086725812)
 
@@ -1496,7 +1508,7 @@ Cinematic Hollywood-style creature-transformation short film, dramatic and emoti
 ```
 
 <a id="product-35"></a>
-### 205. K-POP 댄스 연습실 비하인드 셀피 브이로그
+### 217. K-POP 댄스 연습실 비하인드 셀피 브이로그
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-35#product-35)** · [원본 게시물](https://x.com/mehvishs25/status/2087373534985412906)
 
@@ -1531,7 +1543,7 @@ Maintain one consistent identity and outfit throughout. Make hands, faces, hair,
 ```
 
 <a id="product-36"></a>
-### 206. 군중 모션 블러 중심 고정 음악 스트리밍 광고
+### 218. 군중 모션 블러 중심 고정 음악 스트리밍 광고
 
 작성자 [@AliceAICreator](https://x.com/AliceAICreator) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-36#product-36)** · [원본 게시물](https://x.com/AliceAICreator/status/2089173407971811749)
 
@@ -1546,7 +1558,7 @@ Create a product video ad from [image1],[image2], script "9:16, 24fps, 15 second
 ```
 
 <a id="product-37"></a>
-### 207. 심야 주방 광각 라면 끓이기 먹방 브이로그
+### 219. 심야 주방 광각 라면 끓이기 먹방 브이로그
 
 작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-37#product-37)** · [원본 게시물](https://x.com/Ziha_ai/status/2088447546230546444)
 
@@ -1603,7 +1615,7 @@ Lip Sync: "Yeah, worth staying up for. Night.
 ```
 
 <a id="product-38"></a>
-### 208. 공원 연못 수상 부표 판자 건너기 챌린지
+### 220. 공원 연못 수상 부표 판자 건너기 챌린지
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-38#product-38)** · [원본 게시물](https://x.com/bmx_ai13/status/2088114138258223248)
 
@@ -1618,7 +1630,7 @@ Create a 15 second natural live action video in a 16:9 landscape frame, based on
 ```
 
 <a id="product-39"></a>
-### 209. 선회하는 빛 속 무대사 주방 감정 클로즈업
+### 221. 선회하는 빛 속 무대사 주방 감정 클로즈업
 
 작성자 [@clarkrhuz](https://x.com/clarkrhuz) · 16초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-39#product-39)** · [원본 게시물](https://x.com/clarkrhuz/status/2087723707443843262)
 
@@ -1633,7 +1645,7 @@ Close-up of an emotional monologue. The woman in @(image1) its at a wooden dinin
 ```
 
 <a id="product-40"></a>
-### 210. 고글 쓴 오토바이 뒷좌석 개 로켓·미니건 추격전
+### 222. 고글 쓴 오토바이 뒷좌석 개 로켓·미니건 추격전
 
 작성자 [@justcamilleing](https://x.com/justcamilleing) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-40#product-40)** · [원본 게시물](https://x.com/justcamilleing/status/2089899904252747793)
 
@@ -1652,7 +1664,7 @@ The camera stays locked to the speeding motorcycle for the whole fifteen seconds
 ```
 
 <a id="product-41"></a>
-### 211. 가슴 액션캠 1인칭 레드 드래곤 비행·화염 브레스
+### 223. 가슴 액션캠 1인칭 레드 드래곤 비행·화염 브레스
 
 작성자 [@aiagencykz](https://x.com/aiagencykz) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-41#product-41)** · [원본 게시물](https://x.com/aiagencykz/status/2087671010703409279)
 
@@ -1681,7 +1693,7 @@ Camera: handheld POV, natural micro-shake, motion blur on fast movement, lens fl
 ```
 
 <a id="product-42"></a>
-### 212. 16mm 캠코더 감성 헬스장 줄넘기 브이로그
+### 224. 16mm 캠코더 감성 헬스장 줄넘기 브이로그
 
 작성자 [@YourAlphaMom](https://x.com/YourAlphaMom) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-42#product-42)** · [원본 게시물](https://x.com/YourAlphaMom/status/2121715884666360217)
 
@@ -1748,7 +1760,7 @@ Keep MILA's face, proportions, outfit, hairstyle, lighting and surroundings cons
 ```
 
 <a id="product-43"></a>
-### 213. 심야 빈 헬스장 16mm 빈티지 운동 브이로그
+### 225. 심야 빈 헬스장 16mm 빈티지 운동 브이로그
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-43#product-43)** · [원본 게시물](https://x.com/MissDelulu9/status/2129550089215672533)
 
@@ -1782,7 +1794,7 @@ FINAL QUALITY: Photorealistic, candid Instagram fitness influencer vlog, confide
 ```
 
 <a id="product-44"></a>
-### 214. 새벽 2시 호텔 수영장 인어들의 캐비아 먹방
+### 226. 새벽 2시 호텔 수영장 인어들의 캐비아 먹방
 
 작성자 [@devgetsit](https://x.com/devgetsit) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-44#product-44)** · [원본 게시물](https://x.com/devgetsit/status/2118405187211608328)
 
@@ -1814,7 +1826,7 @@ Sound: pool filter hum, water splashes, wet chewing, muffled slurred voices, ice
 ```
 
 <a id="product-45"></a>
-### 215. 사이버 퓨전 터키 FPV 하이퍼랩스 여행 필름
+### 227. 사이버 퓨전 터키 FPV 하이퍼랩스 여행 필름
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-45#product-45)** · [원본 게시물](https://x.com/Naiknelofar788/status/2106439652278411435)
 
@@ -1852,7 +1864,7 @@ AUDIO: cinematic electronic pulse building with the speed of the visuals, Istanb
 ```
 
 <a id="product-46"></a>
-### 216. 클로즈업 반전 컨트리 바 기계 황소 Vlog
+### 228. 클로즈업 반전 컨트리 바 기계 황소 Vlog
 
 작성자 [@YourAlphaMom](https://x.com/YourAlphaMom) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-46#product-46)** · [원본 게시물](https://x.com/YourAlphaMom/status/2128229134140575984)
 
@@ -1915,7 +1927,7 @@ Use each spoken line exactly once, from its assigned speaker. Keep the little si
 ```
 
 <a id="product-47"></a>
-### 217. 서울 강남 K-패션 스트리트 에디토리얼 릴스
+### 229. 서울 강남 K-패션 스트리트 에디토리얼 릴스
 
 작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-47#product-47)** · [원본 게시물](https://x.com/AIwithkhan/status/2113244959990329635)
 
@@ -1960,7 +1972,7 @@ SHOT 15 ECU to WS, 85mm pull-out / Final beauty close-up of her eyes, glossy lip
 ```
 
 <a id="product-48"></a>
-### 218. 16mm DV 나이트 투 모닝 스킨케어 UGC 브이로그
+### 230. 16mm DV 나이트 투 모닝 스킨케어 UGC 브이로그
 
 작성자 [@QAiStudio](https://x.com/QAiStudio) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-48#product-48)** · [원본 게시물](https://x.com/QAiStudio/status/2118337407657644323)
 
@@ -1983,7 +1995,7 @@ Keep the narration relaxed and conversational, like chatting with a friend. Incl
 ```
 
 <a id="product-49"></a>
-### 219. 트리거 기반 다중 캐릭터 영상 교체 템플릿
+### 231. 트리거 기반 다중 캐릭터 영상 교체 템플릿
 
 작성자 [@imtheboboo](https://x.com/imtheboboo) · 50초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-49#product-49)** · [원본 게시물](https://x.com/imtheboboo/status/2108131744008519943)
 
@@ -2014,7 +2026,7 @@ Technical Alignment: Maintain the original video's camera movement, focal length
 ```
 
 <a id="product-51"></a>
-### 220. 할머니의 수제 파스타를 돕는 사신의 만찬
+### 232. 할머니의 수제 파스타를 돕는 사신의 만찬
 
 작성자 [@SadiaMalik182](https://x.com/SadiaMalik182) · 45초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-51#product-51)** · [원본 게시물](https://x.com/SadiaMalik182/status/2130956583073165475)
 
@@ -2079,7 +2091,7 @@ Photorealistic details, realistic skeletal hands, natural human movements, detai
 ```
 
 <a id="product-52"></a>
-### 221. 펭귄과 빙하를 담은 20초 남극 탐험 필름
+### 233. 펭귄과 빙하를 담은 20초 남극 탐험 필름
 
 작성자 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 23초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-52#product-52)** · [원본 게시물](https://x.com/ChillaiKalan__/status/2128022699192803586)
 
@@ -2184,7 +2196,7 @@ Profile medium close-up. Woman stands at the snowy railing, red scarf, looking u
 ```
 
 <a id="product-53"></a>
-### 222. 대낮 도심 교차로 카타나 대 뿔 괴수 혈투
+### 234. 대낮 도심 교차로 카타나 대 뿔 괴수 혈투
 
 작성자 [@laviniavelle](https://x.com/laviniavelle) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-53#product-53)** · [원본 게시물](https://x.com/laviniavelle/status/2125096392628560268)
 
@@ -2199,7 +2211,7 @@ High budget live-action urban fantasy action sequence set on a wide city interse
 ```
 
 <a id="product-54"></a>
-### 223. 비 오는 서울 거리 검은 우산 산책 브이로그
+### 235. 비 오는 서울 거리 검은 우산 산책 브이로그
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 27초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-54#product-54)** · [원본 게시물](https://x.com/Lianaalane/status/2106951270380802264)
 
@@ -2214,7 +2226,7 @@ A beautiful Korean girl in a realistic cinematic lifestyle vlog, starting inside
 ```
 
 <a id="product-55"></a>
-### 224. AURA 무선 헤드폰 도심 라이프스타일 광고
+### 236. AURA 무선 헤드폰 도심 라이프스타일 광고
 
 작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-55#product-55)** · [원본 게시물](https://x.com/AIwithkhan/status/2107081013583089797)
 
@@ -2241,7 +2253,7 @@ Negative: No headphone morphing, identity drift, outfit changes, distorted anato
 ```
 
 <a id="product-56"></a>
-### 225. 부산 해안도로 60fps 여자친구 시점 데이트
+### 237. 부산 해안도로 60fps 여자친구 시점 데이트
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-56#product-56)** · [원본 게시물](https://x.com/MissDelulu9/status/2113151262103621812)
 
@@ -2264,7 +2276,7 @@ Scene 4 (7.5–10s): She playfully reaches for the camera, laughs, and ends with
 ```
 
 <a id="product-58"></a>
-### 226. 파리 펜트하우스 5가지 룩 무한 루프 패션 릴스
+### 238. 파리 펜트하우스 5가지 룩 무한 루프 패션 릴스
 
 작성자 [@codewithhajra](https://x.com/codewithhajra) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-58#product-58)** · [원본 게시물](https://x.com/codewithhajra/status/2117859525734674842)
 
@@ -2364,7 +2376,7 @@ MOST IMPORTANT: Design the reel as a continuous circular camera journey. The fin
 ```
 
 <a id="product-59"></a>
-### 227. 쇼핑몰 커피 복수 슬랩스틱 코미디
+### 239. 쇼핑몰 커피 복수 슬랩스틱 코미디
 
 작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-59#product-59)** · [원본 게시물](https://x.com/AIwithkhan/status/2111296614904336739)
 
@@ -2391,7 +2403,7 @@ Maintain identical faces, hairstyles, outfits, and location throughout. Include 
 ```
 
 <a id="product-60"></a>
-### 228. 손바닥 스와이프 도우인 메이크업 변신
+### 240. 손바닥 스와이프 도우인 메이크업 변신
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-60#product-60)** · [원본 게시물](https://x.com/MissDelulu9/status/2108101531426083045)
 
@@ -2414,7 +2426,7 @@ Creare 10-second ultra-realistic Douyin-style makeup transformation of the same 
 ```
 
 <a id="product-61"></a>
-### 229. 오래된 골목 여름 오후 스마트폰 홈비디오
+### 241. 오래된 골목 여름 오후 스마트폰 홈비디오
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-61#product-61)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2130202225259733403)
 
@@ -2429,7 +2441,7 @@ Create a 30-second, 1080p ultra-realistic summer lifestyle home video featuring 
 ```
 
 <a id="product-62"></a>
-### 230. 달리는 사람에서 흑표범·불사조·고래·곰 변신
+### 242. 달리는 사람에서 흑표범·불사조·고래·곰 변신
 
 작성자 [@itsSaira_1](https://x.com/itsSaira_1) · 27초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-62#product-62)** · [원본 게시물](https://x.com/itsSaira_1/status/2109857577920344375)
 
@@ -2448,7 +2460,7 @@ low quality, blurry, distorted anatomy, jittery motion, abrupt cuts, poor lighti
 ```
 
 <a id="product-63"></a>
-### 231. 파스텔 핑크 후디 한국 스트릿 룩북 릴스
+### 243. 파스텔 핑크 후디 한국 스트릿 룩북 릴스
 
 작성자 [@ZaidVex](https://x.com/ZaidVex) · 31초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-63#product-63)** · [원본 게시물](https://x.com/ZaidVex/status/2122541444124885193)
 
@@ -2514,7 +2526,7 @@ MOOD: Dreamy Korean street-fashion aesthetic, youthful lifestyle photography, so
 ```
 
 <a id="product-64"></a>
-### 232. 노을 진 항구 헬기 로프 도주 폭파 액션
+### 244. 노을 진 항구 헬기 로프 도주 폭파 액션
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 35초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-64#product-64)** · [원본 게시물](https://x.com/Just_sharon7/status/2119088751699763477)
 
@@ -2631,7 +2643,7 @@ SOUND DESIGN: Thunderous helicopter rotor blades, aggressive cinematic percussio
 ```
 
 <a id="product-65"></a>
-### 233. 해안 도시 커피 산책과 유람선 언덕 필름
+### 245. 해안 도시 커피 산책과 유람선 언덕 필름
 
 작성자 [@aiwithaayat](https://x.com/aiwithaayat) · 25초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-65#product-65)** · [원본 게시물](https://x.com/aiwithaayat/status/2110600258871013510)
 
@@ -2646,7 +2658,7 @@ Created a 25 second video, beautiful Korean girls, cinematic lifestyle film set 
 ```
 
 <a id="product-66"></a>
-### 234. 알프스 호수 상공 1인칭 고대 드래곤 비행
+### 246. 알프스 호수 상공 1인칭 고대 드래곤 비행
 
 작성자 [@xnouraya](https://x.com/xnouraya) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-66#product-66)** · [원본 게시물](https://x.com/xnouraya/status/2126173280969331071)
 
@@ -2667,7 +2679,7 @@ Bright natural daylight, volumetric clouds, realistic shadows, photorealistic wa
 ```
 
 <a id="product-67"></a>
-### 235. 폐허 빗길 소녀의 화이트·오렌지 메카 변신
+### 247. 폐허 빗길 소녀의 화이트·오렌지 메카 변신
 
 작성자 [@laviniavelle](https://x.com/laviniavelle) · 33초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-67#product-67)** · [원본 게시물](https://x.com/laviniavelle/status/2127273617645789496)
 
@@ -2679,6 +2691,415 @@ Bright natural daylight, volumetric clouds, realistic shadows, photorealistic wa
 
 ```text
 Cinematic sci-fi action sequence set in a post apocalyptic rain-slicked city street surrounded by ruined buildings rubble abandoned buses, and distant mountains under an overcast sky a young East Asian woman with long dark hair wearing a white and blue cropped sporty jacket black crop top dark shorts blue straps, and chunky sneakers fights a heavy grey armored robot in close combat, delivering a high kick and dodging punches before dropping into a low crouch on the wet asphalt as three heavy grey armored robots advance toward her. A rapid armor up sequence builds white black and bright orange mecha plating over her body and limbs, her hair transforms into long flowing silver white hair and a sleek white mecha helmet with glowing pink visor and sharp red fins locks onto her head now fully armored as a agile white and orange mech warrior she clashes fists with the heavy grey robots with glowing energy impacts and sparks fires a shoulder-mounted rotary gatling gun with flying brass casings, fires a multi-tube pod weapon launching a robot backward across the wet street, and draws a glowing red energy katana to slice through a robot. The camera pulls back to show her standing victorious on the wet road surrounded by defeated grey robots lying on the ground, then zooms in on her upper armor as her helmet retracts to reveal her smiling face and she flashes a peace sign with her armored hand. Photorealistic CGI high speed dynamic camera movement dramatic action lighting, crisp reflections on wet pavement, 24fps cinematic film look.
+```
+
+<a id="product-69"></a>
+### 248. 공항 이별 감성 한국 드라마 장면
+
+작성자 [@aniyaintel](https://x.com/aniyaintel) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-69#product-69)** · [원본 게시물](https://x.com/aniyaintel/status/2131685642929356895)
+
+밤 공항에서 말없이 떠나려는 남자친구를 마주친 여성의 애절한 이별을 사실적으로 담은 30초 드라마 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-69#product-69"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-69.webp" width="560" alt="공항 이별 감성 한국 드라마 장면 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a strictly ultra-photorealistic emotional live-action drama featuring a beautiful young Korean woman who unexpectedly discovers that her boyfriend is leaving the country without telling her. Focus on heartbreak, realistic human emotions, subtle facial expressions, natural crying, and cinematic storytelling. No exaggerated acting or artificial expressions.
+
+MAIN CHARACTER
+
+A naturally beautiful Korean woman in her early 20s, long straight black hair with soft bangs, expressive dark brown eyes, realistic skin texture, minimal makeup, wearing a fitted white sweater, light-blue jeans, and white sneakers.
+
+Maintain identical facial identity, hairstyle, clothing, body proportions, and accessories throughout the entire sequence.
+
+OTHER CHARACTERS
+
+Boyfriend: A handsome Korean man in his mid-20s, short black hair, wearing a dark navy jacket, white T-shirt, black trousers, and sneakers. Carrying a travel suitcase.
+
+Location: A modern international airport during the evening, with large glass windows, departure screens, travelers, luggage carts, bright terminal lighting, and aircraft visible outside.
+
+SCENE — THE LAST GOODBYE
+
+0–5 SECONDS
+
+The young woman walks quickly through the airport carrying a small handbag. She looks around anxiously, searching for someone.
+
+She suddenly notices her boyfriend standing near the departure gates with a suitcase.
+
+She smiles slightly and starts walking toward him.
+
+But then she notices his passport and boarding pass in his hand.
+
+Her smile slowly disappears.
+
+5–10 SECONDS
+
+The camera follows her as she approaches him.
+
+She notices that he is looking toward the departure gate rather than toward her.
+
+She quietly asks:
+
+"Where are you going?"
+
+He turns around and freezes.
+
+His expression immediately changes.
+
+He struggles to make eye contact.
+
+She looks at his suitcase, then back at his face.
+
+10–16 SECONDS
+
+A realistic close-up captures her eyes filling with tears.
+
+She takes a shaky breath.
+
+"You're leaving... without telling me?"
+
+He lowers his eyes and remains silent.
+
+She gives a small, disbelieving laugh as tears begin rolling down her cheeks.
+
+He quietly responds:
+
+"I'm sorry. I didn't know how to tell you."
+
+16–22 SECONDS
+
+She steps closer, her lips trembling.
+
+She looks directly into his eyes.
+
+"After everything... this is how you say goodbye?"
+
+He tries to hold her hand.
+
+She slowly pulls it away.
+
+Her voice breaks as she says:
+
+"I waited for you every single day."
+
+The airport announcements continue naturally in the background.
+
+22–27 SECONDS
+
+He looks devastated and tries to explain.
+
+She wipes her tears with the back of her hand.
+
+For a brief moment, they simply stare at each other.
+
+She whispers:
+
+"Just promise me you'll remember me."
+
+He struggles to speak, but no words come out.
+
+27–30 SECONDS
+
+The boarding announcement sounds.
+
+He slowly picks up his suitcase and walks toward the departure gate.
+
+She remains standing still, crying quietly.
+
+He turns around one final time.
+
+Their eyes meet across the terminal.
+
+She forces a tiny smile through her tears.
+
+The camera holds on her emotional face as he disappears into the boarding area.
+
+End with her standing alone in the busy airport.
+
+CAMERA & VISUAL STYLE
+
+- Ultra-realistic Hollywood-quality live-action cinematography.
+- Natural handheld camera movements.
+- Emotional close-ups capturing subtle facial expressions.
+- Realistic tears, trembling lips, eye movements, and breathing.
+- Soft cinematic airport lighting and realistic reflections.
+- Natural background crowd movement.
+- Shallow depth of field during emotional moments.
+- Authentic Korean dialogue with accurate lip synchronization.
+- Natural ambient airport sounds and boarding announcements.
+- No subtitles, no text overlays, no background music overpowering dialogue.
+- No cuts that disrupt emotional continuity.
+```
+
+<a id="product-71"></a>
+### 249. 노을빛 공원 로맨틱 웨딩 영상
+
+작성자 [@ZaraIrahh](https://x.com/ZaraIrahh) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-71#product-71)** · [원본 게시물](https://x.com/ZaraIrahh/status/2124736942377972169)
+
+두 인물의 얼굴을 유지하며 해 질 녘 공원에서 걷고 포옹하고 입맞춤하는 30초 로맨틱 웨딩 필름입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-71#product-71"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-71.webp" width="560" alt="노을빛 공원 로맨틱 웨딩 영상 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+SEEDANCE 2.5 — 30 seconds, 16:9.
+
+<<image1 = woman; <<image2 = man. Lock and preserve both characters' facial identities, hairstyles, ages, skin tones, and body proportions.
+
+A lush, tree-filled park near sunset, with green grass, large tree trunks, and golden sunlight filtering through the leaves. Long shadows, warm color tones, and a softly blurred background.
+
+The woman wears a white satin off-shoulder wedding gown, featuring a lace-up corset back, a voluminous skirt, and a long train. The man wears a black suit, white shirt, black bow tie, and black shoes.
+
+00–07 seconds:
+Full shot from behind the woman. The camera slowly follows her as she walks across the grass, then slightly turns her head to the side. The wedding dress train sweeps across the ground with realistic fabric weight and movement. The golden evening light illuminates her hair and the folds of the satin dress.
+
+07–15 seconds:
+Cut to a wide shot. The man is on the right, leaning against a tree with one knee bent. The woman approaches from the left, leaning slightly toward him, with her dress flowing behind her. They smile at each other, move closer, and share a brief kiss. The man then straightens up, no longer leaning against the tree.
+
+15–22 seconds:
+Cut to a wide shot filmed through softly blurred foreground leaves. They stand together on the grass near the tree. The man stands behind the woman, wrapping both arms around her waist. The woman places her hands over his and turns her head with a smile. The leaves move gently, naturally framing the couple.
+
+22–30 seconds:
+Cut to a medium close-up. The woman turns to face the man. The man supports her waist and back as she gently leans backward. The woman places her palm against the side of his head. They share a soft, romantic kiss with their eyes closed. Hold this pose until the end, keeping all movements natural and realistic.
+
+Audio: No music, dialogue, or narration. Only gentle wind, rustling leaves, distant birds, footsteps on grass, the subtle rustling of satin fabric, and soft breathing. Maintain continuous ambient sound across all shots.
+
+Maintain consistent character identities, hands, wedding dress details, and lighting throughout the entire video. No subtitles or watermarks.
+```
+
+<a id="product-72"></a>
+### 250. 럭셔리 남성복 스튜디오·야간 거리 광고
+
+작성자 [@Creator_arti11](https://x.com/Creator_arti11) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-72#product-72)** · [원본 게시물](https://x.com/Creator_arti11/status/2128748328028713215)
+
+올블랙 착장의 남성 모델이 어두운 스튜디오와 야간 도심 거리를 오가며 포즈를 취하는 4K 패션 광고입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-72#product-72"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-72.webp" width="320" alt="럭셔리 남성복 스튜디오·야간 거리 광고 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Short Video Prompt:
+
+A handsome young male fashion model wearing a premium black outfit, walking confidently in a cinematic dark studio, followed by stylish poses on a modern city street at night. Transition into warm indoor close-up shots showing his facial expressions and outfit details. Ultra-realistic face, natural movements, luxury fashion commercial, cinematic lighting, professional camera angles, 4K quality. Add text: “Discover Your Style. Wear Your Confidence.
+```
+
+<a id="product-73"></a>
+### 251. 심야 도쿄 레트로 MiniDV 거리 브이로그
+
+작성자 [@hey_am_cherry](https://x.com/hey_am_cherry) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-73#product-73)** · [원본 게시물](https://x.com/hey_am_cherry/status/2130151487766761898)
+
+빈티지 MiniDV 핸드헬드 감성으로 자정의 도쿄 편의점, 자판기, 라멘집을 탐방하는 30초 인플루언서 브이로그입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-73#product-73"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-73.webp" width="560" alt="심야 도쿄 레트로 MiniDV 거리 브이로그 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a highly realistic 30-second cinematic late-night Tokyo street vlog featuring a gorgeous adult European brunette lifestyle influencer in her mid-20s. She has long glossy dark-brown hair in a loose high ponytail, beautiful expressive eyes, glowing natural skin, soft-glam makeup and an athletic feminine figure. She wears a stylish oversized cream jacket, fitted white top, dark denim mini skirt, black ankle boots and carries a small shoulder bag.
+
+CAMERA & VISUAL STYLE: Handheld 16mm MiniDV camcorder aesthetic, natural camera shake, imperfect framing, occasional optical zooms, slight motion blur, autofocus delays, subtle vintage tape grain and authentic neon street lighting. Mix arm-length selfie footage, spontaneous environmental shots and fixed external angles with natural jump cuts. Never show the camera or its setup.
+
+SETTING: A quiet Tokyo neighborhood around midnight. Colorful Japanese convenience store, glowing vending machines, narrow neon-lit streets, small ramen shop, Japanese signboards and a pedestrian crossing. Realistic Japanese city atmosphere with very few pedestrians.
+
+SCENE SEQUENCE:
+
+0–3s: Walking selfie on a Tokyo sidewalk, smiling at the lens: "Okay, I seriously needed a little midnight adventure!"
+
+3–6s: Turns the camera toward the glowing convenience store entrance: "And obviously... I found my favorite place."
+
+6–9s: Inside the convenience store, browsing colorful drinks and snacks: "Why does everything here look so cute?"
+
+9–12s: Holds up a colorful Japanese drink, looks at the camera: "I have absolutely no idea what this tastes like."
+
+12–15s: Outside, takes her first sip and reacts with a surprised smile: "Wait... that's actually really good!"
+
+15–18s: Walking selfie past glowing vending machines: "Tokyo at night just hits differently."
+
+18–21s: Stops outside a small ramen shop, showing the steaming ramen bowl: "Okay, this smells incredible."
+
+21–24s: Tastes the ramen, closes her eyes briefly and smiles: "Oh my god, this is exactly what I needed."
+
+24–27s: Walking beneath neon signs, laughing naturally: "I said a quick walk... three hours ago!"
+
+27–30s: Turns toward the camera, waves goodbye while walking down the illuminated street: "Alright, see you on my next adventure. Bye!"
+
+CONTINUITY: Maintain identical facial features, hairstyle, outfit, body proportions and appearance across every scene. Preserve consistent Tokyo surroundings, believable interactions with objects, realistic walking movements, natural lip synchronization and authentic facial reactions.
+
+FINAL QUALITY: Photorealistic candid Instagram travel influencer vlog, spontaneous personality, authentic Japanese midnight atmosphere, natural dialogue delivery, realistic ambient city sounds, professional visual continuity and genuine vintage MiniDV texture. Avoid glossy commercial aesthetics, artificial poses, excessive cinematic effects and slideshow-like transitions.
+```
+
+<a id="product-74"></a>
+### 252. 푸른 발광 나비 오트쿠튀르 패션 필름
+
+작성자 [@TaliaAariz](https://x.com/TaliaAariz) · 15초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-74#product-74)** · [원본 게시물](https://x.com/TaliaAariz/status/2121619116687593667)
+
+미드나잇 블루 런웨이에서 신비로운 숲으로 이어지며 빛나는 푸른 나비 떼가 모델과 주얼리를 감싸는 럭셔리 패션 광고입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-74#product-74"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-74.webp" width="560" alt="푸른 발광 나비 오트쿠튀르 패션 필름 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a luxurious, cinematic fantasy fashion campaign inspired by an ethereal blue butterfly collection. A beautiful female model with long flowing hair walks gracefully through a futuristic midnight-blue runway, wearing an elegant translucent silver-blue couture gown decorated with delicate floral embroidery, sparkling crystals, and butterfly-inspired details.
+
+Cut to an extreme macro close-up of her neckline, revealing a delicate blue butterfly pendant resting against her skin. A breathtaking luminous blue butterfly lands on an intricately designed luxury silver handbag with quilted butterfly-wing textures and sparkling blue gemstones.
+
+The scene transitions into a magical enchanted forest at night. The model stands in the center of a circular field of glowing blue butterflies. Thousands of tiny luminous butterflies swirl around her, forming a giant spiraling vortex of sparkling blue light. The butterflies rise dramatically into the sky like a magical waterfall, surrounding her in an extraordinary fantasy spectacle.
+
+Show cinematic macro shots of glowing blue butterfly jewelry attached to an ancient tree, followed by an overhead shot of the model surrounded by hundreds of floating luminous butterflies. Capture elegant details of her flowing sheer gown, delicate footsteps, and a close-up of her hand holding the sculptural butterfly handbag.
+
+End with an aerial cinematic shot as glowing butterflies fill the enchanted forest and illuminate the night.
+
+Visual style: Ultra-realistic luxury fashion commercial, high-end editorial cinematography, magical realism, deep midnight-blue color palette, silver highlights, luminous cyan butterflies, sophisticated couture styling, ARRI Alexa 65, 85mm macro lens, smooth slow motion, dramatic lighting, volumetric light, shallow depth of field, intricate textures, photorealistic 4K, seamless cinematic transitions, premium luxury brand advertising aesthetic.
+```
+
+<a id="product-77"></a>
+### 253. 눈길 철도 건널목 트랙터 긴급 구조
+
+작성자 [@axnatuh](https://x.com/axnatuh) · 11초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-77#product-77)** · [원본 게시물](https://x.com/axnatuh/status/2132952589603860800)
+
+화물열차가 다가오기 직전 빨간 트랙터가 선로에 멈춘 트럭과 말 트레일러를 밀어내는 9:16 다큐멘터리 스타일 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-77#product-77"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-77.webp" width="320" alt="눈길 철도 건널목 트랙터 긴급 구조 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Vertical 9:16 high fixed camera above a snowy rural railroad crossing on an overcast winter day, 11 seconds. A beige pickup truck with steam pouring from the hood is stalled on the crossing towing a metal horse trailer, a brown horse looks out of the trailer window. Crossing lights flash red. A freight train with bright headlights approaches from far down the straight track. A red farm tractor with a front loader drives in from the left and pushes the trailer and truck off the rails to the right. Seconds later the red locomotive and a long line of cars thunder through the crossing toward the camera. Light snow falling, realistic physics, documentary feel
+```
+
+<a id="product-78"></a>
+### 254. 황금빛 가을 거리 패션 모델 화보
+
+작성자 [@Hassanlaurent](https://x.com/Hassanlaurent) · 6초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-78#product-78)** · [원본 게시물](https://x.com/Hassanlaurent/status/2124722927023378763)
+
+베이지 블레이저를 입은 여성 모델이 낙엽 지는 가을 거리에서 자연스럽게 걷고 포즈를 취하는 9:16 패션 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-78#product-78"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-78.webp" width="320" alt="황금빛 가을 거리 패션 모델 화보 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a realistic, high-quality cinematic fashion model video in vertical 9:16 format.
+A beautiful young Asian woman with long dark brown hair stands on an elegant city sidewalk surrounded by golden autumn trees. She wears a stylish beige blazer, light purple top, black tailored trousers, and elegant beige heels.
+She confidently poses like a professional fashion model, slowly walking toward the camera, smiling naturally, waving her hand, turning gracefully to show her outfit, and playfully moving her hair. Then the camera smoothly moves closer for beautiful fashion close-ups as she smiles and poses with her hands on her waist.
+Beautiful golden-hour sunlight, falling autumn leaves, luxury fashion commercial aesthetic, realistic skin texture, natural body movements, smooth cinematic camera motion, sharp details, professional photography, consistent face and outfit.
+```
+
+<a id="product-79"></a>
+### 255. 일본 교실 창가 공부와 야구공 해프닝
+
+작성자 [@AizaAi12](https://x.com/AizaAi12) · 29초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-79#product-79)** · [원본 게시물](https://x.com/AizaAi12/status/2130848341428998239)
+
+햇살 드는 일본 교실에서 조용히 공부하던 중 갑자기 날아온 야구공으로 유쾌한 소동이 벌어지는 실사 학원 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-79#product-79"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-79.webp" width="560" alt="일본 교실 창가 공부와 야구공 해프닝 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a realistic, cinematic school-life video set in a beautiful Japanese-style classroom during daylight.
+ A young female student with long dark hair sits at her desk near a large classroom window, quietly studying and writing in her notebook.
+
+ Show a close-up of her hand writing with a pencil while she concentrates deeply on her studies.
+
+A female teacher wearing a formal black outfit walks into the classroom and stands confidently near the blackboard.
+
+Show the exterior of a modern school building under a clear blue sky.
+
+Suddenly, a baseball flies rapidly toward a female student's face, creating a funny and unexpected surprised reaction.
+
+Show a playful classroom moment where students react with surprise and excitement while the teacher watches
+ End with a peaceful cinematic shot of the girl sitting at her desk, writing in her notebook near the window.
+
+Visual Style: Ultra-realistic cinematic photography, natural facial expressions, authentic school atmosphere, soft daylight, detailed classroom environment, smooth camera movements, realistic physics, shallow depth of field, 4K UHD, 16:9 aspect ratio.
+
+Important: Maintain consistent characters, realistic body movements, natural expressions, and smooth transitions between scenes.
+```
+
+<a id="product-81"></a>
+### 256. 공항 수하물 컨베이어 여행가방 돌발 상황
+
+작성자 [@TheMidCrown](https://x.com/TheMidCrown) · 25초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-81#product-81)** · [원본 게시물](https://x.com/TheMidCrown/status/2132605451040891241)
+
+공항 경찰이 수하물 가방을 열자 안에서 남성이 기어 나와 몸싸움을 벌이는 9:16 목격자 핸드헬드 스타일 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-81#product-81"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-81.webp" width="320" alt="공항 수하물 컨베이어 여행가방 돌발 상황 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Vertical 9:16 handheld phone footage, 24 seconds, busy airport baggage claim with a curved black conveyor belt, bright ceiling lights and departure screens overhead, travelers crowded along the belt with their phones up. A heavy black hard-shell suitcase slides down the belt, and two police officers in dark uniforms lift it off and carry it onto the floor. More officers gather around as they set it down, unzip it and open the lid. A man in muddy olive coveralls and boots is curled up inside, his boots pointing up and his hands over his face. The crowd forms a half circle, filming. The man slowly sits up, climbs out of the suitcase, stands up straight and tilts his head back, staring at the ceiling with his arms hanging, while four officers stand around him. Then he suddenly lunges at an officer and they grapple next to the open suitcase. The camera whips away in a fast blur across the hall and ends on a person in a dark blue jacket running across the polished floor. Natural camera shake, realistic physics, bystander documentary feel, loud airport ambience, crowd murmur and shouting
+```
+
+<a id="product-82"></a>
+### 257. 도심 옥상 미래형 플라잉카 이륙 목격 영상
+
+작성자 [@TheMidCrown](https://x.com/TheMidCrown) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-82#product-82)** · [원본 게시물](https://x.com/TheMidCrown/status/2132976754486837716)
+
+도심 옥상에서 촬영팀이 지켜보는 가운데 흰색 미래형 자동차가 추진기를 켜고 스카이라인으로 날아오르는 9:16 핸드헬드 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-82#product-82"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-82.webp" width="320" alt="도심 옥상 미래형 플라잉카 이륙 목격 영상 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Vertical 9:16 handheld phone footage, 30 seconds, sunny morning on a concrete rooftop with a huge hazy city skyline of skyscrapers behind it. In the foreground a film crew in dark clothes films the scene with phones held up and a cinema camera on a tripod with a small monitor. A sleek white futuristic car with a glowing red light bar across the rear sits on the roof, then slowly drives away from the camera toward the edge. Glowing thrusters light up under it, a cloud of dust blows across the roof, and the car lifts off and flies out over the neighboring buildings, getting smaller and smaller until it disappears into the haze, leaving a thin trail of smoke in the sky. The crew watches it go with their phones raised, then two crew members turn and high five. Realistic physics, natural camera shake, bystander documentary feel, wind and city ambience, a low engine hum fading into the distance
+```
+
+<a id="product-83"></a>
+### 258. 빗속 빨간 우산 한국 학원 드라마 신
+
+작성자 [@AizaAi12](https://x.com/AizaAi12) · 69초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-83#product-83)** · [원본 게시물](https://x.com/AizaAi12/status/2132659909326155878)
+
+학교 복도, 빨간 우산을 쓴 비 오는 거리, 지하철역을 오가며 다채로운 감정을 담아낸 4K 한국 드라마 스타일 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-83#product-83"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-83.webp" width="560" alt="빗속 빨간 우산 한국 학원 드라마 신 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a cinematic, ultra-realistic Korean school drama scene featuring a beautiful young Korean woman with long dark hair, wearing a stylish black off-shoulder top, grey knitted arm warmers, a black pleated mini skirt, and carrying a red handbag.
+
+The story unfolds through multiple cinematic scenes: the girl standing inside a school building, walking through rainy streets holding a bright red umbrella, interacting with school students, and experiencing unexpected funny and dramatic moments. Include emotional facial expressions, natural interactions, surprised reactions, and playful classroom moments.
+
+Show atmospheric rainy streets, modern Korean school interiors, subway stations, and cinematic close-up shots. Capture beautiful reflections on wet streets, realistic raindrops, natural body movements, and expressive eyes.
+
+Visual Style: Ultra-realistic Korean K-drama cinematography, professional film production, natural skin textures, cinematic lighting, smooth camera movements, shallow depth of field, detailed environments, and realistic character expressions.
+
+Quality: 4K UHD, 24 FPS, cinematic color grading, highly detailed, realistic motion, and consistent character appearance throughout.
+```
+
+<a id="product-84"></a>
+### 259. 붉은 후드 드레스와 부유하는 황금 구체
+
+작성자 [@CodesWithAli](https://x.com/CodesWithAli) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-84#product-84)** · [원본 게시물](https://x.com/CodesWithAli/status/2125852522367823926)
+
+유리 회랑을 걷는 붉은 후드 드레스 모델 주변으로 거대한 황금 구체들이 우아하게 떠다니는 15초 초현실 럭셔리 패션 필름입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-84#product-84"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-84.webp" width="320" alt="붉은 후드 드레스와 부유하는 황금 구체 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a 15-second ultra-realistic cinematic fashion film.
+
+A beautiful young woman wearing an elegant flowing deep-red hooded dress walks slowly through a luxurious modern architectural hallway with tall glass windows and dramatic natural lighting. Several enormous polished golden spheres float and move gracefully around her, creating a surreal luxury fashion atmosphere.
+
+Scene & Motion:
+
+- 0–5 seconds: The woman slowly walks forward, her red dress flowing naturally with every step.
+- 5–10 seconds: A giant reflective golden sphere moves smoothly across the foreground while the camera follows her.
+- 10–15 seconds: The camera gradually pulls back to reveal multiple floating golden spheres surrounding the woman in the magnificent hallway.
+
+Visual Style: High-end luxury fashion commercial, photorealistic 3D visuals, deep red fabric, reflective metallic gold, elegant architecture, cinematic shadows, warm sunlight, realistic reflections and premium editorial aesthetics.
+
+Camera: Smooth cinematic tracking shot, slow dolly movement, wide-angle composition, professional fashion-film cinematography.
+
+Important: Maintain consistent character appearance and outfit throughout. Realistic fabric physics, smooth sphere movement, no flickering, no distorted body parts, no text, no logos. Make it look like a professional luxury fashion advertisement.
 ```
 
 [← README로 돌아가기](../README_ko.md)

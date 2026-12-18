@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -40,7 +40,7 @@
 - [六次硬切俯瞰巨像巨眼沸水结沫奇观](#long-form-18)
 
 <a id="long-form-01"></a>
-### 236. 伦敦地下电音俱乐部 30 秒不切镜
+### 260. 伦敦地下电音俱乐部 30 秒不切镜
 
 作者 [@JMSvid](https://x.com/JMSvid) · 30 秒 · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-01#long-form-01)** · [原帖](https://x.com/JMSvid/status/2083210992343756893)
 
@@ -75,7 +75,7 @@ The overall image should feel raw, naturalistic and grounded, with visible film 
 ```
 
 <a id="long-form-02"></a>
-### 237. 史诗奇幻长镜头，一气呵成
+### 261. 史诗奇幻长镜头，一气呵成
 
 作者 [@VeraVCreates](https://x.com/VeraVCreates) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-02#long-form-02)** · [原帖](https://x.com/aicanvas_frames/status/2083383374840787223)
 
@@ -193,7 +193,7 @@ Keep the protagonist, broom, flying direction, city geography, and lighting tran
 ```
 
 <a id="long-form-03"></a>
-### 238. 固定机位不动的 30 秒
+### 262. 固定机位不动的 30 秒
 
 作者 [@sebatheepan](https://x.com/sebatheepan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-03#long-form-03)** · [原帖](https://x.com/sebatheepan/status/2083290634731864190)
 
@@ -208,7 +208,7 @@ A 30 second film from ONE completely locked, static camera position that never m
 ```
 
 <a id="long-form-04"></a>
-### 239. 自己拍完的纽约一天
+### 263. 自己拍完的纽约一天
 
 作者 [@noman23761](https://x.com/noman23761) · 29 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-04#long-form-04)** · [原帖](https://x.com/noman23761/status/2083235536530202710)
 
@@ -227,7 +227,7 @@ SCENE A day in New York shot entirely by the subject herself: waking in her hote
 ```
 
 <a id="long-form-05"></a>
-### 240. 只在指定时间码硬切
+### 264. 只在指定时间码硬切
 
 作者 [@digitalwindai](https://x.com/digitalwindai) · 59 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-05#long-form-05)** · [原帖](https://x.com/digitalwindai/status/2083219991856304394)
 
@@ -283,7 +283,7 @@ The video ends on the held profile of the rider stopped at the cliff edge, facin
 ```
 
 <a id="long-form-06"></a>
-### 241. 日本海边通勤，一镜到底第一人称
+### 265. 日本海边通勤，一镜到底第一人称
 
 作者 [@jaynwabueze](https://x.com/jaynwabueze) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-06#long-form-06)** · [原帖](https://x.com/jaynwabueze/status/2083475368955072983)
 
@@ -312,7 +312,7 @@ Technical spec: continuous POV, first-person, no cuts or transitions, natural ha
 ```
 
 <a id="long-form-07"></a>
-### 242. 带时间戳的脚本与分镜
+### 266. 带时间戳的脚本与分镜
 
 作者 [@mumaren_2](https://x.com/mumaren_2) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-07#long-form-07)** · [原帖](https://x.com/mumaren_2/status/2083194831569121554)
 
@@ -328,7 +328,7 @@ https://github.com/user-attachments/assets/419bcd52-c1f1-408d-bb7b-971c33dca46f
 ```
 
 <a id="long-form-08"></a>
-### 243. 剪映内嵌生成与剪辑工作流演示
+### 267. 剪映内嵌生成与剪辑工作流演示
 
 作者 [@KICHOCHEZI](https://x.com/KICHOCHEZI) · 12 秒 · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-08#long-form-08)** · [原帖](https://x.com/KICHOCHEZI/status/2084145973937524747)
 
@@ -345,7 +345,7 @@ Now creators can generate and edit videos without leaving the app. Key features:
 ```
 
 <a id="long-form-09"></a>
-### 244. 生成剪辑一体化与绿幕/视口渲染流程演示
+### 268. 生成剪辑一体化与绿幕/视口渲染流程演示
 
 作者 [@JibrilQanqadar](https://x.com/JibrilQanqadar) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-09#long-form-09)** · [原帖](https://x.com/JibrilQanqadar/status/2084150826222948384)
 
@@ -360,7 +360,7 @@ CapCut just unlocked Seedance 2.5, combining video generation and editing into a
 ```
 
 <a id="long-form-10"></a>
-### 245. 单平台 30 秒原生加两次续写至 90 秒流程
+### 269. 单平台 30 秒原生加两次续写至 90 秒流程
 
 作者 [@ColawMide](https://x.com/ColawMide) · 15 秒 · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-10#long-form-10)** · [原帖](https://x.com/ColawMide/status/2084145909919850753)
 
@@ -377,7 +377,7 @@ Generate and edit your videos in one place with more controllable video generati
 ```
 
 <a id="long-form-11"></a>
-### 246. 30 秒照片级真人质感实测演示
+### 270. 30 秒照片级真人质感实测演示
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-11#long-form-11)** · [原帖](https://x.com/Ciri_ai/status/2084090838318305697)
 
@@ -394,7 +394,7 @@ At this point, you really can't trust gorgeous photos you see online anymore. An
 ```
 
 <a id="long-form-12"></a>
-### 247. 30 秒直出夏日清凉竖屏短片
+### 271. 30 秒直出夏日清凉竖屏短片
 
 作者 [@picassong_art](https://x.com/picassong_art) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-12#long-form-12)** · [原帖](https://x.com/picassong_art/status/2084115359028891940)
 
@@ -413,7 +413,7 @@ This video was created in just 30 seconds using Seedance 2.5 @dreamina_ai
 ```
 
 <a id="long-form-13"></a>
-### 248. 30 秒生成加白模占位与绿幕抠像能力解析
+### 272. 30 秒生成加白模占位与绿幕抠像能力解析
 
 作者 [@nexusai_techs](https://x.com/nexusai_techs) · 42 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-13#long-form-13)** · [原帖](https://x.com/nexusai_techs/status/2084098073945620911)
 
@@ -432,7 +432,7 @@ Full NexusAI analysis:
 ```
 
 <a id="long-form-14"></a>
-### 249. 《夏天再见》日式夏日广告风 30 秒文生视频
+### 273. 《夏天再见》日式夏日广告风 30 秒文生视频
 
 作者 [@tonomisugi](https://x.com/tonomisugi) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-14#long-form-14)** · [原帖](https://x.com/tonomisugi/status/2084113609240801655)
 
@@ -458,7 +458,7 @@ Text-to-Videoで30秒まるごと一発生成しています。
 ```
 
 <a id="long-form-15"></a>
-### 250. 《夏日记忆》30 秒文生视频音画同出实测
+### 274. 《夏日记忆》30 秒文生视频音画同出实测
 
 作者 [@tonomisugi](https://x.com/tonomisugi) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-15#long-form-15)** · [原帖](https://x.com/tonomisugi/status/2084117561629892824)
 
@@ -482,7 +482,7 @@ Seedance 2.5のText-to-Videoで、
 ```
 
 <a id="long-form-16"></a>
-### 251. 30 秒超宽银幕写实长镜头序列
+### 275. 30 秒超宽银幕写实长镜头序列
 
 作者 [@martindacol](https://x.com/martindacol) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-16#long-form-16)** · [原帖](https://x.com/martindacol/status/2084145439176036502)
 
@@ -497,7 +497,7 @@ A 30-second cinematic, ultra-wide photorealistic sequence. The camera
 ```
 
 <a id="long-form-17"></a>
-### 252. 沙漠巨构摩托竞速：日语参数档（24fps 动作匹配剪辑）
+### 276. 沙漠巨构摩托竞速：日语参数档（24fps 动作匹配剪辑）
 
 作者 [@aidoga_lab](https://x.com/aidoga_lab) · 35 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-17#long-form-17)** · [原帖](https://x.com/aidoga_lab/status/2084082360816136483)
 
@@ -526,7 +526,7 @@ Editing: hard cuts and match-on-motion; no
 ```
 
 <a id="long-form-18"></a>
-### 253. 六次硬切俯瞰巨像巨眼沸水结沫奇观
+### 277. 六次硬切俯瞰巨像巨眼沸水结沫奇观
 
 作者 [@restofart](https://x.com/restofart) · 12 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-18#long-form-18)** · [原帖](https://x.com/restofart/status/2089489745021747306)
 

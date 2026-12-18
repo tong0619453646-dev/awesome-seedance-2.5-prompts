@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🖼️ 參考圖 · Awesome Seedance 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 44 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 54 則。提示詞保持原文，未翻譯。
 
 > 把上傳的圖片綁定到角色，並寫清楚每張圖只提供什麼。
 
@@ -64,9 +64,19 @@
 - [129BPM夜間城市街頭酷颯街舞編排](#reference-44)
 - [韓國現代影城放映廳活屍爆發驚悚短片](#reference-45)
 - [金色密林遊俠神箭與近戰擊退四匪救人](#reference-46)
+- [千禧年DV手持露台晨間瑜伽](#reference-48)
+- [雪山之巔摩羯神獸奇幻大片](#reference-49)
+- [日本十大地標電影感旅行Vlog](#reference-50)
+- [澀谷街頭武士刀激戰暗影巨獸](#reference-51)
+- [敞篷車載羊駝田園自駕韓語Vlog](#reference-52)
+- [奢華酒店大廳特務近身格鬥](#reference-53)
+- [雨夜水閣銀水金蝕三層劍戰](#reference-54)
+- [金門大橋崩塌摩托飛躍追逐戰](#reference-55)
+- [紐約十大地標電影感旅行紀錄片](#reference-58)
+- [雨夜摩天樓殘影瞬移救人動作片](#reference-60)
 
 <a id="reference-01"></a>
-### 254. 十四張圖加一段音訊合成的音樂影片
+### 278. 十四張圖加一段音訊合成的音樂影片
 
 作者 [@rahulnanda86](https://x.com/rahulnanda86) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-01#reference-01)** · [原帖](https://x.com/rahulnanda86/status/2083355736479052209)
 
@@ -89,7 +99,7 @@ Use the uploaded 30-second audio as the only soundtrack. Make it a powerful dubs
 ```
 
 <a id="reference-02"></a>
-### 255. R2V 模式：只取角色，其餘都不要
+### 279. R2V 模式：只取角色，其餘都不要
 
 作者 [@roco_kn_roco](https://x.com/roco_kn_roco) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-02#reference-02)** · [原帖](https://x.com/roco_kn_roco/status/2083326860579274866)
 
@@ -106,7 +116,7 @@ https://github.com/user-attachments/assets/0a8a92de-67e0-4b93-98da-8ec656c598f0
 ```
 
 <a id="reference-03"></a>
-### 256. 一張圖覆蓋先前所有演員參考
+### 280. 一張圖覆蓋先前所有演員參考
 
 作者 [@EHuanglu](https://x.com/EHuanglu) · 30 秒 · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-03#reference-03)** · [原帖](https://x.com/ehuanglu/status/2083246033761694117)
 
@@ -155,7 +165,7 @@ Finish on the full stadium bowl: tens of thousands of people across every tier p
 ```
 
 <a id="reference-04"></a>
-### 257. 人物鎖定在首幀
+### 281. 人物鎖定在首幀
 
 作者 [@adilinthewild](https://x.com/adilinthewild) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-04#reference-04)** · [原帖](https://x.com/adilinthewild/status/2083120787737972851)
 
@@ -173,7 +183,7 @@ image_1 — straight black hair, white short-sleeve collared shirt, navy pleated
 ```
 
 <a id="reference-05"></a>
-### 258. 兩張角色設定圖鎖定身分與服裝
+### 282. 兩張角色設定圖鎖定身分與服裝
 
 作者 [@VictorInFocus](https://x.com/VictorInFocus) · 78 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-05#reference-05)** · [原帖](https://x.com/victorinfocus/status/2084074611751186713)
 
@@ -190,7 +200,7 @@ Preserve the exact identity and wardrobe of the male target @target_character_sh
 ```
 
 <a id="reference-06"></a>
-### 259. 卡通鬥牛犬對陣真人拳手
+### 283. 卡通鬥牛犬對陣真人拳手
 
 作者 [@BaBELL81](https://x.com/BaBELL81) · 24 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-06#reference-06)** · [原帖](https://x.com/babell81/status/2083562978730029228)
 
@@ -259,7 +269,7 @@ Final slightly high-angle wide shot. The referee brings the bulldog to the cente
 ```
 
 <a id="reference-07"></a>
-### 260. 參考圖只提供身分，其餘不要
+### 284. 參考圖只提供身分，其餘不要
 
 作者 [@opener_ai](https://x.com/opener_ai) · 30 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-07#reference-07)** · [原帖](https://x.com/opener_ai/status/2083542433078624470)
 
@@ -278,7 +288,7 @@ IDENTITY: @Image1 supplies identity only — face, long black hair, low-brim cap
 ```
 
 <a id="reference-08"></a>
-### 261. 鎖定原畫，只讓該動的部分動
+### 285. 鎖定原畫，只讓該動的部分動
 
 作者 [@AiMeowing](https://x.com/AiMeowing) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-08#reference-08)** · [原帖](https://x.com/aimeowing/status/2083516822054175096)
 
@@ -319,7 +329,7 @@ Now completely full, the dragons happily fly back through sunset clouds carrying
 ```
 
 <a id="reference-09"></a>
-### 262. 十八張參考圖拼成賽博武俠預告片
+### 286. 十八張參考圖拼成賽博武俠預告片
 
 作者 [@TanLuAI](https://x.com/TanLuAI) · 24 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-09#reference-09)** · [原帖](https://x.com/tanluai/status/2083384465611800985)
 
@@ -361,7 +371,7 @@ https://github.com/user-attachments/assets/6dd7d6b4-75ff-4632-bdd4-44de9a7bbc8a
 ```
 
 <a id="reference-10"></a>
-### 263. 哥德蘿莉雙胞胎，三張參考各司其職
+### 287. 哥德蘿莉雙胞胎，三張參考各司其職
 
 作者 [@Vtuber7144](https://x.com/Vtuber7144) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-10#reference-10)** · [原帖](https://x.com/vtuber7144/status/2083356844941246879)
 
@@ -438,7 +448,7 @@ Image1の構図の複製。壁の十字架、磔刑像、宗教記号。流血�
 ```
 
 <a id="reference-11"></a>
-### 264. 插畫不變，三十秒的動態
+### 288. 插畫不變，三十秒的動態
 
 作者 [@AiMeowing](https://x.com/AiMeowing) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-11#reference-11)** · [原帖](https://x.com/aimeowing/status/2083332412558172377)
 
@@ -487,7 +497,7 @@ A majestic vertical drone shot rises high into the sky. The flood forms beautifu
 ```
 
 <a id="reference-12"></a>
-### 265. 黑暗法師 Celestia，身分取自圖一
+### 289. 黑暗法師 Celestia，身分取自圖一
 
 作者 [@kantakanta1233](https://x.com/kantakanta1233) · 30 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-12#reference-12)** · [原帖](https://x.com/kantakanta1233/status/2083291892163506584)
 
@@ -623,7 +633,7 @@ SFX：
 ```
 
 <a id="reference-13"></a>
-### 266. 一張圖鎖定戰士、鎧甲與劍
+### 290. 一張圖鎖定戰士、鎧甲與劍
 
 作者 [@CharaspowerAI](https://x.com/CharaspowerAI) · 20 秒 · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-13#reference-13)** · [原帖](https://x.com/charaspowerai/status/2083251609115468147)
 
@@ -661,7 +671,7 @@ Ultra-premium fantasy fashion editorial, sensual but powerful warrior energy, im
 ```
 
 <a id="reference-14"></a>
-### 267. 一張角色參考，重構為虛構人物
+### 291. 一張角色參考，重構為虛構人物
 
 作者 [@sailorv321](https://x.com/sailorv321) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-14#reference-14)** · [原帖](https://x.com/sailorv321/status/2083129374786949560)
 
@@ -784,7 +794,7 @@ VFXは衣装カラーに合わせて、光の線や粒子が控えめに反応�
 ```
 
 <a id="reference-15"></a>
-### 268. 千禧年 DV 質感：首爾老街夏夜散步家庭錄影
+### 292. 千禧年 DV 質感：首爾老街夏夜散步家庭錄影
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-15#reference-15)** · [原帖](https://x.com/AIwithkhan/status/2092971211169100048)
 
@@ -801,7 +811,7 @@ Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinar
 ```
 
 <a id="reference-16"></a>
-### 269. 戰後海岸 50 秒四鏡死鬥：長刀女主對戰熔岩骸骨靈
+### 293. 戰後海岸 50 秒四鏡死鬥：長刀女主對戰熔岩骸骨靈
 
 作者 [@Viniai_](https://x.com/Viniai_) · 50 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-16#reference-16)** · [原帖](https://x.com/Viniai_/status/2122916879824306422)
 
@@ -836,7 +846,7 @@ SOUND (premium, loud, crisp, full-range, never muffled): deep epic orchestral sc
 ```
 
 <a id="reference-18"></a>
-### 270. 桌面動態桌布互動：固定機位畫外換裝與逐字語音字幕
+### 294. 桌面動態桌布互動：固定機位畫外換裝與逐字語音字幕
 
 作者 [@cnyzgkc](https://x.com/cnyzgkc) · 29 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-18#reference-18)** · [原帖](https://x.com/cnyzgkc/status/2099029556434985065)
 
@@ -928,7 +938,7 @@ SINGLE CONTINUOUS SHOT（00:00-00:29）
 ```
 
 <a id="reference-19"></a>
-### 271. 三參考圖 TikTok 真實帶貨口播範本（含去 AI 味守則）
+### 295. 三參考圖 TikTok 真實帶貨口播範本（含去 AI 味守則）
 
 作者 [@maxxmalist](https://x.com/maxxmalist) · 20 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-19#reference-19)** · [原帖](https://x.com/maxxmalist/status/2118433993486205051)
 
@@ -1009,7 +1019,7 @@ MY VIDEO
 ```
 
 <a id="reference-20"></a>
-### 272. 深夜銀行 ATM 廳反制持槍搶匪：8 幕近身奪槍
+### 296. 深夜銀行 ATM 廳反制持槍搶匪：8 幕近身奪槍
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 29 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-20#reference-20)** · [原帖](https://x.com/Just_sharon7/status/2124793660151603212)
 
@@ -1182,7 +1192,7 @@ FINAL SOUND: ATM confirmation beep followed by a dramatic bass hit.
 ```
 
 <a id="reference-21"></a>
-### 273. 三段首尾幀接力：翠綠魔力修女變身鏈鋸天使
+### 297. 三段首尾幀接力：翠綠魔力修女變身鏈鋸天使
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 29 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-21#reference-21)** · [原帖](https://x.com/itsSaira_1/status/2108049177259462719)
 
@@ -1219,7 +1229,7 @@ Negative prompt: cartoon, anime, low quality, blurry, face change, different per
 ```
 
 <a id="reference-22"></a>
-### 274. 灰霧廢城十鏡激戰：騎馴鹿的步槍手對決變異人
+### 298. 灰霧廢城十鏡激戰：騎馴鹿的步槍手對決變異人
 
 作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-22#reference-22)** · [原帖](https://x.com/Xaroon_x/status/2120395099473322132)
 
@@ -1261,7 +1271,7 @@ Keep all characters, gear and locations consistent. Preserve @image1 identity ex
 ```
 
 <a id="reference-23"></a>
-### 275. 曼哈頓街區空間摺疊追逐：懸浮黃計程車與垂直摩天峽谷
+### 299. 曼哈頓街區空間摺疊追逐：懸浮黃計程車與垂直摩天峽谷
 
 作者 [@Xaroon_x](https://x.com/Xaroon_x) · 26 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-23#reference-23)** · [原帖](https://x.com/Xaroon_x/status/2124806317655138351)
 
@@ -1288,7 +1298,7 @@ VISUAL DIRECTION: Photorealistic live-action cinematography, 4K, 24fps, 16:9 wid
 ```
 
 <a id="reference-24"></a>
-### 276. 穿酒紅高跟鞋拎雜貨袋，攀上刺破雲海的孤峰小屋
+### 300. 穿酒紅高跟鞋拎雜貨袋，攀上刺破雲海的孤峰小屋
 
 作者 [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-24#reference-24)** · [原帖](https://x.com/sophiaparkerr_/status/2107096810783461509)
 
@@ -1361,7 +1371,7 @@ Important: Keep the woman's identity perfectly consistent across every shot. No 
 ```
 
 <a id="reference-25"></a>
-### 277. 千禧年 DV 拍下的首爾初雪：捏雪球與街燈下的白霧
+### 301. 千禧年 DV 拍下的首爾初雪：捏雪球與街燈下的白霧
 
 作者 [@nawalsehar](https://x.com/nawalsehar) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-25#reference-25)** · [原帖](https://x.com/nawalsehar/status/2106251329085874184)
 
@@ -1390,7 +1400,7 @@ Negative prompt: inconsistent face, changing clothes, morphing, distorted hands,
 ```
 
 <a id="reference-26"></a>
-### 278. 手持微光法杖走過參考圖市集並在露天小攤入座
+### 302. 手持微光法杖走過參考圖市集並在露天小攤入座
 
 作者 [@chrisfirst](https://x.com/chrisfirst) · 11 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-26#reference-26)** · [原帖](https://x.com/chrisfirst/status/2084818925213065219)
 
@@ -1407,7 +1417,7 @@ We see [Reference Image] walking through a market inspired by [Reference Image] 
 ```
 
 <a id="reference-27"></a>
-### 279. 海岸陰天強忍淚水微表情表演
+### 303. 海岸陰天強忍淚水微表情表演
 
 作者 [@PixelAigc](https://x.com/PixelAigc) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-27#reference-27)** · [原帖](https://x.com/PixelAigc/status/2087325691918549391)
 
@@ -1428,7 +1438,7 @@ We see [Reference Image] walking through a market inspired by [Reference Image] 
 ```
 
 <a id="reference-28"></a>
-### 280. 暴雨山間神社金龍拳對決暗影利爪
+### 304. 暴雨山間神社金龍拳對決暗影利爪
 
 作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-28#reference-28)** · [原帖](https://x.com/Xaroon_x/status/2126555812495806873)
 
@@ -1484,7 +1494,7 @@ FINAL PRIORITY: Exactly 30 seconds of continuous cinematic action. Two male figh
 ```
 
 <a id="reference-29"></a>
-### 281. 指尖拉開黑白漫畫次元傳送門
+### 305. 指尖拉開黑白漫畫次元傳送門
 
 作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-29#reference-29)** · [原帖](https://x.com/AIwithSynthia/status/2089188362490200313)
 
@@ -1499,7 +1509,7 @@ A vertical cinematic shot of a woman wearing a pink short skirt in an indoor roo
 ```
 
 <a id="reference-30"></a>
-### 282. 一鏡到底古代神殿闖關奪取現代香水
+### 306. 一鏡到底古代神殿闖關奪取現代香水
 
 作者 [@john87445528](https://x.com/john87445528) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-30#reference-30)** · [原帖](https://x.com/john87445528/status/2086993311395443011)
 
@@ -1521,7 +1531,7 @@ A vertical cinematic shot of a woman wearing a pink short skirt in an indoor roo
 ```
 
 <a id="reference-31"></a>
-### 283. 1980 年代日本闖關綜藝滾木落泥潭
+### 307. 1980 年代日本闖關綜藝滾木落泥潭
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-31#reference-31)** · [原帖](https://x.com/Naiknelofar788/status/2088690280979718295)
 
@@ -1558,7 +1568,7 @@ Visual requirements: High-fidelity realistic live action, accurate rotating-log 
 ```
 
 <a id="reference-32"></a>
-### 284. 參考圖鎖定全天職場生活轉場短片
+### 308. 參考圖鎖定全天職場生活轉場短片
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 30 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-32#reference-32)** · [原帖](https://x.com/mehvishs25/status/2087007129849012374)
 
@@ -1592,7 +1602,7 @@ Emotional tone: calm, productive, joyful, and satisfying, a complete day in the 
 ```
 
 <a id="reference-33"></a>
-### 285. 靜奢風方形金錶微距與真絲商業大片
+### 309. 靜奢風方形金錶微距與真絲商業大片
 
 作者 [@codewithhajra](https://x.com/codewithhajra) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-33#reference-33)** · [原帖](https://x.com/codewithhajra/status/2089547819103273211)
 
@@ -1633,7 +1643,7 @@ The watch must remain identical to the reference in every frame. Do not redesign
 ```
 
 <a id="reference-34"></a>
-### 286. 西元前 2500 年埃及抄寫員貓壓莎草紙趕工喜劇
+### 310. 西元前 2500 年埃及抄寫員貓壓莎草紙趕工喜劇
 
 作者 [@restofart](https://x.com/restofart) · 154 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-34#reference-34)** · [原帖](https://x.com/restofart/status/2088415143663218756)
 
@@ -1648,7 +1658,7 @@ REFERENCE-FIRST SHOT CONTRACT. A 6-second clip in multimodal reference mode. A s
 ```
 
 <a id="reference-35"></a>
-### 287. 1998 年校園 VHS 手持四場景一鏡串燒
+### 311. 1998 年校園 VHS 手持四場景一鏡串燒
 
 作者 [@viperstudios4](https://x.com/viperstudios4) · 20 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-35#reference-35)** · [原帖](https://x.com/viperstudios4/status/2089496531845980272)
 
@@ -1684,7 +1694,7 @@ REFERENCE-FIRST SHOT CONTRACT. A 6-second clip in multimodal reference mode. A s
 ```
 
 <a id="reference-36"></a>
-### 288. 千禧年首爾老社區手搖DV日常紀錄
+### 312. 千禧年首爾老社區手搖DV日常紀錄
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-36#reference-36)** · [原帖](https://x.com/AIwithkhan/status/2105860239375638663)
 
@@ -1715,7 +1725,7 @@ Natural neighborhood audio only: footsteps, birds, distant traffic, children pla
 ```
 
 <a id="reference-37"></a>
-### 289. 穿越機一鏡追拍白衣少年騎車下坡
+### 313. 穿越機一鏡追拍白衣少年騎車下坡
 
 作者 [@EianLu](https://x.com/EianLu) · 7 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-37#reference-37)** · [原帖](https://x.com/EianLu/status/2124843353774735472)
 
@@ -1736,7 +1746,7 @@ Natural neighborhood audio only: footsteps, birds, distant traffic, children pla
 ```
 
 <a id="reference-38"></a>
-### 290. 吃披薩捏腰玩笑招來平底鍋喜劇短片
+### 314. 吃披薩捏腰玩笑招來平底鍋喜劇短片
 
 作者 [@YourAlphaMom](https://x.com/YourAlphaMom) · 18 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-38#reference-38)** · [原帖](https://x.com/YourAlphaMom/status/2131142850716762126)
 
@@ -1797,7 +1807,7 @@ Quiet room tone, faint indistinct television ambience, chewing, the little tap o
 ```
 
 <a id="reference-39"></a>
-### 291. 首爾溫馨公寓午後原生態居家Vlog
+### 315. 首爾溫馨公寓午後原生態居家Vlog
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-39#reference-39)** · [原帖](https://x.com/doctorwasif/status/2107824210899055039)
 
@@ -1826,7 +1836,7 @@ Natural movements and ambient sounds only: spray bottle, distant TV, fabric, nai
 ```
 
 <a id="reference-40"></a>
-### 292. 2003年韓國女生初次聯誼DV
+### 316. 2003年韓國女生初次聯誼DV
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-40#reference-40)** · [原帖](https://x.com/doctorwasif/status/2112049724396310833)
 
@@ -1865,7 +1875,7 @@ Mood: Charming, intimate, slightly clumsy, and genuinely human—like a real mem
 ```
 
 <a id="reference-41"></a>
-### 293. 工業車庫改裝黑BMW汽車時尚快剪大片
+### 317. 工業車庫改裝黑BMW汽車時尚快剪大片
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-41#reference-41)** · [原帖](https://x.com/MissDelulu9/status/2122893591681085545)
 
@@ -1890,7 +1900,7 @@ Camera: Fast push-ins, tracking shots, low-angle orbits, overhead movements, whi
 ```
 
 <a id="reference-42"></a>
-### 294. 無邊白棚木椅與紅棒棒糖高訂時尚短片
+### 318. 無邊白棚木椅與紅棒棒糖高訂時尚短片
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 10 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-42#reference-42)** · [原帖](https://x.com/MissDelulu9/status/2127976693298352393)
 
@@ -1925,7 +1935,7 @@ CAMERA & STYLE: Fast whip pans, motion blur, match cuts, Dutch angles, dynamic t
 ```
 
 <a id="reference-44"></a>
-### 295. 129BPM夜間城市街頭酷颯街舞編排
+### 319. 129BPM夜間城市街頭酷颯街舞編排
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 19 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-44#reference-44)** · [原帖](https://x.com/MissDelulu9/status/2123258038459273373)
 
@@ -1964,7 +1974,7 @@ REALISM: Natural anatomy, realistic foot contact, balanced movements, natural br
 ```
 
 <a id="reference-45"></a>
-### 296. 韓國現代影城放映廳活屍爆發驚悚短片
+### 320. 韓國現代影城放映廳活屍爆發驚悚短片
 
 作者 [@john_my07](https://x.com/john_my07) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-45#reference-45)** · [原帖](https://x.com/john_my07/status/2125121857737388449)
 
@@ -2055,7 +2065,7 @@ Use immersive, realistic environmental audio only: muffled cinema screening ambi
 ```
 
 <a id="reference-46"></a>
-### 297. 金色密林遊俠神箭與近戰擊退四匪救人
+### 321. 金色密林遊俠神箭與近戰擊退四匪救人
 
 作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-46#reference-46)** · [原帖](https://x.com/Xaroon_x/status/2123291707462807715)
 
@@ -2131,6 +2141,617 @@ Original Hollywood orchestral action music, tense strings, powerful cinematic dr
 CONTINUITY AND NEGATIVE PROMPT
 
 Maintain exact character identities, costumes, weapons, bag and forest geography. Realistic anatomy, weight, momentum and stunt physics. Use slow motion selectively for arrow release, arrow flight, impact, jump and kick. No face changes, duplicated characters, distorted limbs, teleportation, floating bodies, cartoon effects, artificial CGI appearance, random costume changes, excessive motion blur, text, logos or watermarks.
+```
+
+<a id="reference-48"></a>
+### 322. 千禧年DV手持露台晨間瑜伽
+
+作者 [@doctorwasif](https://x.com/doctorwasif) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-48#reference-48)** · [原帖](https://x.com/doctorwasif/status/2122201520599122207)
+
+高度還原2000年代家用DV質感的手持跟拍，記錄女子在清晨露台練瑜伽、與鄰居小孩互動並喝茶的日常。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-48#reference-48"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-48.webp" width="560" alt="千禧年DV手持露台晨間瑜伽 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Preserve image’s exact identity, face, hairstyle, skin tone, body proportions, and reference outfit throughout. Authentic early-2000s Southeast Asian/Korean home-video atmosphere.
+
+Location: Simple residential house terrace with concrete steps, worn yoga mat, low boundary wall, potted plants, tangled overhead wires, soft morning light. No commercial activity.
+
+- 0–3s: Chaotic handheld camera swings, thumb briefly covers lens. Friend whispers, “Is it recording?”
+- 3–6s: She sits cross-legged on the mat, closes eyes, breathes calmly.
+- 6–9s: Raises arms and slowly folds forward into a stretch.
+- 9–12s: Notices camera, gives a shy finger wave and smile.
+- 12–16s: Moves into downward dog, naturally adjusting her heels.
+- 16–22s: Two curious kids peek over the wall, hide, then reappear giggling and waving. She laughs and waves back.
+- 22–26s: Rolls up mat and sits on the terrace steps.
+- 26–30s: Holds hot tea, blows on it, takes a sip, smiles directly at camera. Abrupt cut to black.
+
+Visual style: Extremely raw, shaky handheld early-2000s DV camcorder footage. Unplanned framing, accidental cropping, autofocus hunting, exposure pumping, motion blur, rolling shutter, digital noise, compression artifacts, faded desaturated colors, washed-out highlights. Imperfect amateur home-video realism.
+
+Audio: Natural ambience only—birds, breeze, distant motorcycles, camera handling, whispered conversation, laughter, children giggling, breathing, mat movement and tea glass clink. No music.
+
+Strictly avoid: Posing, commercial aesthetics, cinematic glamour, stabilization, perfect composition, modern color grading.
+```
+
+<a id="reference-49"></a>
+### 323. 雪山之巔摩羯神獸奇幻大片
+
+作者 [@codewithhajra](https://x.com/codewithhajra) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-49#reference-49)** · [原帖](https://x.com/codewithhajra/status/2129953905542881622)
+
+四鏡頭雪峰奇幻時尚短片，身披紅皮草的女子在雲海之巔召喚巨型金角黑山羊，最終端坐黑金王座。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-49#reference-49"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-49.webp" width="320" alt="雪山之巔摩羯神獸奇幻大片 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+A little Capricorn magic in the mountains ♑❄️
+
+Made with Seedance 2.5 on @ImagineArt_X 
+
+PROMPT
+
+Use as the exact facial reference. Preserve her identity and natural facial features in every shot. Stable face throughout. No beautification, no deformation, no de-aging, no stylization. WARDROBE (by description): A sleek, skin-tight black jumpsuit, elegant and fitted, with a refined silhouette. Over it, a luxurious floor-length deep red fur coat, rich and plush, with thick lustrous fur, worn open so the black jumpsuit remains clearly visible. Tall black high stiletto heels, polished. The red fur coat moves naturally in the mountain wind. Light snow settles on the shoulders and fur. Everything fitted and elegant. Wardrobe and footwear identical in every frame, never redesigned. LOCATION: A dramatic, majestic snowy mountain summit high above the clouds. A narrow rocky mountain ledge covered with fresh snow, surrounded by enormous snow-covered peaks. Deep valleys filled with rolling clouds below. Powerful mountain wind carries fine snow through the air. A breathtaking cinematic winter landscape with a luxurious, mysterious atmosphere. CAPRICORN DESIGN: A gigantic mythical black mountain goat with a powerful muscular body, four strong realistic goat legs, thick luxurious black fur and enormous majestic curved golden horns. The horns are massive, elegant and naturally curved, with a polished metallic gold appearance. Intense intelligent eyes, imposing noble presence. Realistic goat anatomy, natural proportions and believable physical weight. The animal is majestic and powerful, like an ancient guardian of the mountains. Its horns remain golden and identical in every shot. SHOT 1 — 0:00–0:03 The woman in the black fitted jumpsuit, luxurious floor-length red fur coat and tall black stiletto heels stands on the edge of a dramatic snowy mountain summit, facing away from the camera. Vast snow-covered mountain peaks and a sea of clouds stretch below her. The camera starts behind her in a wide cinematic shot, slowly pushes forward and slightly to the side. She slowly turns her head and upper body toward the camera, revealing her face. Her red fur coat and hair move dramatically in the powerful mountain wind. Fine snow blows across the rocky ledge. Majestic cinematic atmosphere. SHOT 2 — 0:03–0:06 The mountain suddenly trembles subtly. Behind the woman, a gigantic mythical black mountain goat with enormous curved golden horns leaps down from a high snowy rock formation and lands powerfully on the mountain ledge. Its four strong legs absorb the impact naturally. A spectacular burst of snow scatters outward from its hooves. Its thick black fur and massive golden horns move with realistic physical weight. The camera captures the dramatic landing in a wide shot with a subtle physical camera shake. The woman remains calm and confident in the foreground. SHOT 3 — 0:06–0:09 The woman slowly turns toward the gigantic black mountain goat. She confidently extends one hand toward it. The goat approaches her and gently lowers its enormous head. She reaches out and touches one of its massive golden horns with her hand. A warm golden glow travels naturally along the horn. At the same moment, the clouds behind them begin to part, revealing a breathtaking golden sunrise between the mountain peaks. She looks at the goat with a calm, confident smile. The camera makes a smooth cinematic push-in, capturing her face, hand and the golden horns. SHOT 4 — 0:09–0:12 The woman is now seated majestically on an enormous luxurious throne made of polished black stone and gold, positioned on the mountain summit above the clouds. She wears the same black jumpsuit, floor-length red fur coat and black stiletto heels. The gigantic black mountain goat with its enormous golden horns stands proudly beside her throne like a royal guardian. In front of her is an elegant black-and-gold birthday cake with a single burning candle. No symbols, no decorations, no writing on the cake.
+```
+
+<a id="reference-50"></a>
+### 324. 日本十大地標電影感旅行Vlog
+
+作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-50#reference-50)** · [原帖](https://x.com/Xaroon_x/status/2125167395849568292)
+
+30秒十鏡頭實拍感旅行短片，鎖定同一主角形象，流暢走訪澀谷十字路口、富士山、京都竹林與道頓堀。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-50#reference-50"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-50.webp" width="560" alt="日本十大地標電影感旅行Vlog – Seedance 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖或參考影片。
+
+**提示詞:**
+
+```text
+JAPAN CINEMATIC TRAVEL VLOG | 30 sec | 16:9
+
+Create a photorealistic live-action travel film with Japanese scenery, authentic locations, natural movement and light. Keep @image1 identical: exact face, hair, beard, skin tone and proportions; olive jacket, white T-shirt, black cargo pants, white sneakers, backpack and wristwatch. No identity or outfit changes.
+
+10 connected shots, 3 seconds each:
+
+1. 00:00–00:03 Tokyo Shibuya Crossing: he smiles among pedestrians and neon signs. 28mm backward tracking, blue hour.
+2. 00:03–00:06 Mount Fuji: he turns toward camera, amazed. 24mm wide push-in, lake reflections, sunrise.
+3. 00:06–00:09 Chureito Pagoda: he gestures toward pagoda with Fuji behind. 35mm lateral tracking, morning light.
+4. 00:09–00:12 Kyoto: he walks past wooden houses and lanterns. 35mm backward tracking, warm afternoon.
+5. 00:12–00:15 Arashiyama Bamboo Forest: he looks up among tall bamboo. 35mm Steadicam, sunbeams, natural greens.
+6. 00:15–00:18 Fushimi Inari: he speaks to camera beneath red Torii gates. 50mm backward tracking.
+7. 00:18–00:21 Osaka Dotonbori: he gestures toward neon signs and canal. 24mm lateral tracking, realistic night reflections.
+8. 00:21–00:24 Tokyo Tower: he points upward. 24mm low-angle tilt, blue-hour sky.
+9. 00:24–00:27 Tokyo skyline: he turns to camera. 35mm smooth orbit, sunset colors.
+10. 00:27–00:30 Japan finale: he smiles with mountains behind. 40mm slow dolly-out, fade to black at 30 sec.
+
+Keep landmarks accurate, movement smooth and reflections realistic. Audio: uplifting travel music with Japanese-inspired instruments; add traffic, footsteps, crowds, birds, wind and water. Lower music under dialogue; accurate lip-sync.
+
+NEGATIVE: anime, cartoon, CGI look, plastic skin, identity/outfit drift, duplicate people, distorted hands, extra fingers, unnatural movement, fake landmarks, warped buildings, impossible physics, flicker, camera shake, oversaturation, text, subtitles, watermark or logos.
+
+Exactly 30 seconds, 10 shots, 16:9.
+```
+
+<a id="reference-51"></a>
+### 325. 澀谷街頭武士刀激戰暗影巨獸
+
+作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-51#reference-51)** · [原帖](https://x.com/Xaroon_x/status/2125536475467120854)
+
+10秒高燃好萊塢動作特效片段，白晝澀谷十字路口突現暗影魔物，主角持刀高速連斬並凌空斬殺巨獸。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-51#reference-51"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-51.webp" width="560" alt="澀谷街頭武士刀激戰暗影巨獸 – Seedance 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖或參考影片。
+
+**提示詞:**
+
+```text
+SEEDANCE 2.5 PRO — EXACTLY 10 SECONDS — 16:9 — 24 FPS — 4K UHD
+
+STYLE: Ultra-photorealistic live-action Hollywood AAA blockbuster, dark fantasy, extreme realism, premium cinematography, world-class fight choreography, realistic physics and cinematic VFX. No video game appearance.
+
+CHARACTER — @image1: Use as the exact main character reference. Preserve facial identity, hairstyle, beard, body proportions, armor, clothing, cape, boots, accessories and katana. Absolute identity lock. No redesign, duplication or flickering.
+
+LOCATION — @image2: Use as the exact Shibuya Crossing environment reference. Preserve architecture, billboards, roads, vehicles, geography and bright daytime lighting. Maintain location continuity while realistic destruction increases.
+
+MONSTERS — @image3: Preserve exact shadow creature designs, proportions, black smoky textures, glowing purple eyes and distinctive features. All monsters must match this reference.
+
+ACTION — NONSTOP COMBAT:
+
+0–2s: Character sprints across Shibuya, draws katana while the camera tracks backward. Shadow creatures erupt from asphalt. A powerful horizontal slash destroys one in black smoke.
+
+2–4s: Three creatures attack simultaneously. Character dodges, counterattacks with katana, delivers an aerial kick, lands and finishes another with an upward slash. Every impact must visibly connect.
+
+4–6s: A gigantic shadow monster charges between vehicles. Character slides beneath its claws, leaps and delivers a devastating diagonal aerial slash. Monster explodes into black smoke, purple particles and asphalt debris.
+
+6–8s: Character charges into a horde, executing continuous spinning slashes, evasive footwork, aerial backflip and powerful finishing attack. Creatures are thrown backward and dissolve into smoke.
+
+8–10s: A gigantic purple monster charges. Character sprints up its arm, leaps toward its head and delivers a two-handed katana slash. Massive shockwave destroys the monster. Character lands in the foreground, sword extended, cape flying. End with a clear, recognizable face matching @image1.
+
+CAMERA: Aggressive FPV handheld, fast tracking, low angles, whip pans, dynamic circular movement, intense facial close-ups, realistic motion blur and purposeful camera shake. Synchronize every movement with combat.
+
+VFX: Realistic destruction, volumetric smoke, flying asphalt, purple energy, natural sunlight and physically accurate debris.
+
+AUDIO: No BGM. Synchronized footsteps, katana draw, sword whooshes, monster growls, impacts, cracking asphalt, debris, wind and final shockwave.
+
+CONTINUITY: Exactly 10 seconds, 16:9, 24 FPS, 4K UHD. Preserve character, monster and location references throughout. Realistic anatomy, stable proportions, continuous lighting and uninterrupted combat.
+
+NEGATIVE: Anime, cartoon, game graphics, plastic CGI, blurry faces, identity changes, costume changes, duplicate characters, extra limbs, deformed anatomy, disappearing weapons, unrealistic physics, weak impacts, excessive slow motion, static action, random cuts, flickering, glitches, text, subtitles, watermark.
+```
+
+<a id="reference-52"></a>
+### 326. 敞篷車載羊駝田園自駕韓語Vlog
+
+作者 [@doctorwasif](https://x.com/doctorwasif) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-52#reference-52)** · [原帖](https://x.com/doctorwasif/status/2125463931384909872)
+
+固定機位車內視角韓語日常短片，年輕女孩駕駛淺藍敞篷車帶毛絨小羊駝穿梭向日葵田園，嘴型自然同步。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-52#reference-52"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-52.webp" width="560" alt="敞篷車載羊駝田園自駕韓語Vlog – Seedance 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖或參考影片。
+
+**提示詞:**
+
+```text
+A young woman (Image 1 for exact face and hair) sits low in the driver's seat of a pastel-blue open-top convertible parked outside a rustic countryside farmhouse, cradling a fluffy cream-colored baby alpaca. She lifts it toward the camera, smiles affectionately and says: "우리 애기에요."
+
+**Six hard-cut scenes, always the exact same locked framing:**
+
+1. **Farmhouse:** She places the alpaca on the passenger seat over a soft blanket, fastens her seatbelt and starts the engine. The alpaca's ears swivel. She asks: "준비됐어?" The alpaca softly hums.
+
+2. **Driving:** The car cruises along a sunny country road surrounded by sunflowers and green fields. Wind blows her hair and ruffles the alpaca's fleece. She laughs and yells: "으아, 내 머리!"
+
+3. **Snack time:** She holds up a small alpaca treat. The alpaca eagerly stretches its neck and hums. She teases: "간식 줄까?!"
+
+4. **Countryside:** At a quiet crossroads, she rests her chin on her hand, looks at the sky and sighs: "오늘 날씨가 진짜.."
+
+5. **Arrival:** The car stops beside a sunflower meadow. Engine off, scenery still. She smiles at the camera, reaches toward the lens and says: "도착! 다녀올게요." Her hand covers the lens and the video ends.
+
+**Visual continuity:** Keep her face and hairstyle exactly as @Image 1, never its background. The same pastel-blue convertible, cream leather interior, white stitching, chrome trim and retro dashboard throughout. The same small cream baby alpaca in every scene. Roof completely open at all times — absolutely no roof or roof panels.
+
+**Camera:** One fixed, slightly wide-angle viewpoint positioned low on the center console, showing both occupants. Identical framing and focal length in every cut. No camera movement, zoom, reframing or visible filming equipment.
+
+**Style:** Photorealistic live-action, authentic self-filmed countryside vlog. Natural skin pores, individual alpaca wool fibers, subtle film grain, realistic daylight and motion. No beauty filters, CGI, 3D-rendered appearance or artificial gloss. Sharp details even during motion.
+
+**Audio:** Diegetic sound only. No background music whatsoever. Natural Korean dialogue with visible lips perfectly synchronized, engine startup, road and wind noise, birdsong and the alpaca's soft humming. No voiceover.
+
+No subtitles, text, logos, watermarks, reference sheets or duplicated subjects.
+```
+
+<a id="reference-53"></a>
+### 327. 奢華酒店大廳特務近身格鬥
+
+作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-53#reference-53)** · [原帖](https://x.com/Xaroon_x/status/2123060264694132917)
+
+30秒好萊塢動作大片風格，在金色大理石酒店大廳上演近身奪槍、眼神微距與慢動作迴旋踢格鬥戲。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-53#reference-53"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-53.webp" width="560" alt="奢華酒店大廳特務近身格鬥 – Seedance 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖或參考影片。
+
+**提示詞:**
+
+```text
+THE LAST ASSASSIN — CINEMATIC ACTION
+
+ENGINE DIRECTIVE:
+Create an exactly 30-second, 16:9 hyper-realistic Hollywood action sequence, 60 FPS target, inside a luxurious golden hotel lobby.
+
+REFERENCES:
+@image1 = Male protagonist identity and body.
+@image2 = Male antagonist.
+@image3 = Luxury hotel environment.
+
+IDENTITY LOCK: Preserve @image1's exact face, hairstyle, beard, skin texture and physique. Never alter identity.
+
+PROTAGONIST: Black tactical jacket, black inner shirt, black cargo trousers, combat boots and wristwatch. Compact black combat knife.
+
+ANTAGONIST: Muscular male, short dark hair, beard, facial scar, fitted black business suit, white shirt, loosened black tie and matte-black handgun. Two additional male security fighters in matching suits.
+
+ENVIRONMENT: Grand luxury hotel lobby, cream-and-gold marble walls, decorative columns, crystal chandeliers, dark wooden reception desk and reflective marble floor. Warm golden cinematic lighting. Preserve architecture and layout.
+
+CINEMATOGRAPHY: Hollywood martial arts, extreme macro close-ups of eyes, hands, weapons, shoes and facial expressions. Dynamic tracking, low angles, 180-degree camera orbits, shallow depth of field, realistic impacts, detailed fabric physics and dramatic slow motion.
+
+TIMELINE
+
+00–03: Protagonist stands in hotel lobby. Camera pushes into extreme eye macro. Security guards approach.
+
+03–06: First attacker charges. Protagonist dodges, counterstrikes and throws him onto marble.
+
+06–09: Macro shots of shoes, knife grip, eyes and facial expressions. Second attacker grabs from behind; protagonist escapes and counters.
+
+09–12: Dramatic slow-motion spinning kick. Attacker falls. Realistic blazer and hair movement.
+
+12–15: Antagonist raises handgun near reception. Macro weapon and eye shots. Gunshot hits marble column; protagonist takes cover.
+
+15–18: Protagonist emerges, performs a close-quarters disarming maneuver. Handgun slides across marble.
+
+18–21: Two security fighters attack from opposite directions. Camera orbits protagonist as he counters both.
+
+21–24: Extreme eye macro followed by dramatic slow-motion spinning kick. Final antagonist falls.
+
+24–27: Camera glides across fallen fighters and dropped weapon. Protagonist adjusts his jacket and tie.
+
+27–30: Golden cinematic close-up. Protagonist turns toward camera and gives a confident sideways glance. Dramatic ending.
+
+AUDIO
+
+Original Hollywood action soundtrack: deep bass, orchestral strings, aggressive percussion. Synchronized punches, kicks, footsteps, fabric movement, gunshots, metallic sounds and environmental ambience.
+
+CONTINUITY RULES
+
+Preserve @image1, @image2 and @image3 throughout. Consistent faces, outfits, weapons and architecture. Slow motion at 09–12 and 21–24. Realistic physics, natural movement, cinematic transitions. No distorted faces, duplicated limbs, teleportation, random changes, subtitles or watermarks.
+
+FINAL RESULT: One seamless 30-second photorealistic Hollywood assassin fight with spectacular macro cinematography, slow-motion combat and premium blockbuster visuals.
+```
+
+<a id="reference-54"></a>
+### 328. 雨夜水閣銀水金蝕三層劍戰
+
+作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-54#reference-54)** · [原帖](https://x.com/Xaroon_x/status/2121972843881881841)
+
+30秒雨夜東方武俠實拍風劍戰，雙主角從高閣一路激戰至石庭，銀色鏡水與金色月蝕粒子碰撞炸裂。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-54#reference-54"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-54.webp" width="560" alt="雨夜水閣銀水金蝕三層劍戰 – Seedance 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖或參考影片。
+
+**提示詞:**
+
+```text
+MIRROR WATER VS. LUNAR ECLIPSE
+
+SEEDANCE 2.5 | 30 SECONDS | 16:9
+
+Create a photorealistic live-action Hollywood sword battle with ARRI Alexa cinematography, realistic anatomy, natural skin, wet clothing, cinematic rain, atmospheric fog, and physical movements. No anime, cartoon, or video-game style.
+
+CHARACTERS
+
+@image1 — MALE PROTAGONIST
+
+Preserve exact face, hairstyle, body, original clothing, and identity. Weapon: slender straight sword. Agile, precise, fast, skilled in counterattacks. Uses cold silver mirror-water energy. MUST WIN.
+
+@image2 — MALE ANTAGONIST
+
+Preserve exact face, hairstyle, body, original clothing, and identity. Weapon: larger sword. Aggressive, powerful, relentless close-range fighter. Uses warm golden lunar eclipse energy. MUST LOSE.
+
+No identity, face, gender, or outfit changes.
+
+ENVIRONMENT — MISTY WATER PAVILION
+
+Three physically connected levels:
+
+1. UPPER: Damaged oriental wooden pavilion, curved roofs, bronze bells, wet pillars, heavy rain.
+2. MIDDLE: Eroded cliffs, Z-shaped wooden corridors, bridges, balconies, giant bamboo-paper lanterns.
+3. LOWER: Blue-green stone courtyard, reflective pools, ancient wooden halls, damaged walls.
+
+Both fighters must physically jump and fall between levels. No teleportation.
+
+VFX
+
+@image1: Dense silver particles, reflective droplets, mercury threads, refractive water, glowing sword edges.
+
+@image2: Dense golden particles, crescent fragments, metallic threads, pressure waves, glowing sword edges.
+
+Both auras remain attached to bodies and weapons throughout. Particles compress, redirect, and scatter during collisions. Silver and gold must never mix.
+
+IMPACT SYSTEM
+
+- Level 1: Fast sword contacts and particle sparks.
+- Level 2: Destruction of wood, lanterns, railings, and bridges.
+- Level 3: Two iconic collisions showing weapon contact, body reactions, momentum, and environmental destruction.
+
+Add one black-and-white frame lasting 1–2 frames immediately after each iconic impact.
+
+EXACT 30-SECOND TIMELINE
+
+01 | 00:00–01.6: Immediate sword clash on upper pavilion.
+
+02 | 01.6–03.5: Fast combat, broken pillars, vibrating bells.
+
+03 | 03.5–05.4: @image1 jumps outward; @image2 pursues.
+
+04 | 05.4–07.5: Both descend toward cliffside corridors while fighting midair.
+
+05 | 07.5–10.2: High-speed combat through giant lanterns.
+
+06 | 10.2–13.0: Giant lantern explodes; first iconic Level 3 collision.
+
+07 | 13.0–15.9: Fight descends through Z-shaped wooden corridors.
+
+08 | 15.9–18.5: Suspended bridge collapses; both fighters fall.
+
+09 | 18.5–21.0: Both land in lower courtyard and immediately resume fighting.
+
+10 | 21.0–23.5: @image1 raises reflective water into cutting planes; @image2 attacks.
+
+11 | 23.5–28.4 — FINAL CLASH: Both unleash their strongest attacks. @image1's silver mirror-water energy overpowers @image2's golden lunar eclipse defense. @image2's sword is redirected, his balance breaks, and he is thrown backward across the wet courtyard. Strongest Level 3 impact. Clearly establish @image1's victory.
+
+12 | 28.4–30.0 — FINAL SHOT: Medium shot of @image1 standing victorious with stable silver aura and sword. @image2 kneels defeated in the background with unstable golden aura.
+
+FINAL RULES
+
+Exactly 30 seconds, 16:9, two adult male fighters, consistent reference identities and outfits, fast readable choreography, continuous body-attached VFX, realistic destruction, and seamless three-level transitions.
+
+FINAL WINNER: @image1 — THE PROTAGONIST.
+```
+
+<a id="reference-55"></a>
+### 329. 金門大橋崩塌摩托飛躍追逐戰
+
+作者 [@Xaroon_x](https://x.com/Xaroon_x) · 28 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-55#reference-55)** · [原帖](https://x.com/Xaroon_x/status/2121182211361619988)
+
+30秒好萊塢災難動作大片，機車騎士在武裝直升機掃射下衝刺斷橋，凌空飛躍崩塌的金門大橋。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-55#reference-55"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-55.webp" width="560" alt="金門大橋崩塌摩托飛躍追逐戰 – Seedance 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖或參考影片。
+
+**提示詞:**
+
+```text
+THE LAST RIDE — GOLDEN GATE COLLAPSE
+
+SEEDANCE 2.5 | EXACTLY 30 SECONDS | 16:9 | PHOTOREALISTIC HOLLYWOOD ACTION
+
+Create one continuous, ultra-realistic Hollywood action sequence with cinematic ARRI Alexa 65 aesthetics, anamorphic lenses, realistic physics, dramatic golden-hour lighting and high-detail VFX.
+
+REFERENCE ASSIGNMENTS:
+
+- @image1 = Male protagonist's exact face, hairstyle, beard and body identity.
+- @image2 = Matte-black military attack helicopter.
+- @image3 = Golden Gate Bridge environment.
+
+PROTAGONIST & WARDROBE:
+Preserve @image1's exact masculine facial features, dark wavy hairstyle, beard, skin texture and body proportions. He wears a fitted sleeveless white tank top, loose white trousers and white sneakers. No identity changes.
+
+MOTORCYCLE:
+Glossy black muscular sportbike with angular LED headlights, metallic engine, black alloy wheels and realistic suspension. Maintain identical design throughout.
+
+ANTAGONIST:
+Use @image2's exact matte-black military attack helicopter with armored cockpit, spinning rotors, targeting sensors, autocannon and rocket pods. Maintain consistent appearance and low-altitude pursuit.
+
+ENVIRONMENT:
+Use @image3's Golden Gate Bridge with orange-red suspension towers, steel cables, asphalt roadway, abandoned cars and deep ocean below. Late-afternoon golden sunlight, coastal wind, realistic smoke and atmospheric haze.
+
+TIMELINE
+
+00:00–00:03 | THE CHASE
+Low frontal tracking shot. The man accelerates his black motorcycle across the bridge while the military helicopter approaches behind him.
+
+00:03–00:06 | FIRST ATTACK
+The helicopter opens fire. Bullets strike the asphalt, creating sparks and massive explosions on both sides. The rider performs evasive maneuvers.
+
+00:06–00:09 | COLLAPSE
+The roadway cracks and buckles. Concrete, asphalt and abandoned vehicles explode into the air. The rider accelerates through the destruction.
+
+00:09–00:12 | CLOSE-UP
+Dramatic close-up of his determined face, preserving @image1 identity. Fireballs and thick black smoke illuminate the background.
+
+00:12–00:15 | THE GAP
+Wide aerial reveal of a massive collapsed bridge section. Twisted steel hangs over the ocean. The rider approaches the broken edge.
+
+00:15–00:18 | MOTORCYCLE LAUNCH
+Side-angle tracking shot as the motorcycle uses the tilted concrete edge as a ramp and launches into open air.
+
+00:18–00:21 | EPIC MID-AIR JUMP
+Wide side and rear camera angles show the rider crossing the enormous ocean gap while massive sections of the Golden Gate Bridge collapse behind him. Steel cables snap, concrete falls and huge ocean splashes erupt below.
+
+00:21–00:24 | LANDING
+The motorcycle approaches the intact roadway and both tires land with realistic suspension compression.
+
+00:24–00:27 | RECOVERY
+Low side-tracking shot showing dust, gravel and suspension rebound as the rider regains control.
+
+00:27–00:30 | FINAL ESCAPE
+Dramatic frontal tracking shot as he accelerates away, leaving the collapsing bridge and distant helicopter behind.
+
+AUDIO: Original Hollywood orchestral action score, aggressive motorcycle engine, helicopter rotors, gunfire, explosions, cracking concrete, snapping steel, rushing wind and ocean waves, perfectly synchronized.
+
+NEGATIVE PROMPT: Face changes, identity distortion, body morphing, duplicate characters, incorrect motorcycle anatomy, unrealistic physics, floating wheels, inconsistent helicopter, cartoon effects, artificial CGI appearance, random scene changes, text and watermarks.
+
+FINAL DIRECTIVE: Maintain exact character identity, vehicle design, location continuity, realistic destruction and physically believable action throughout exactly 30 seconds.
+```
+
+<a id="reference-58"></a>
+### 330. 紐約十大地標電影感旅行紀錄片
+
+作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-58#reference-58)** · [原帖](https://x.com/Xaroon_x/status/2122266663987155105)
+
+30秒十鏡頭紐約實拍旅行Vlog，全程鎖定主角形象，串聯時代廣場、布魯克林大橋、中央公園與日落天際線。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-58#reference-58"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-58.webp" width="560" alt="紐約十大地標電影感旅行紀錄片 – Seedance 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖或參考影片。
+
+**提示詞:**
+
+```text
+EXACT 30 SECONDS
+
+Aspect Ratio: 16:9
+
+Create an ultra-photorealistic live-action cinematic travel vlog featuring the exact male identity from @image1 exploring New York City, USA. Preserve his exact facial identity, hairstyle, beard, skin tone and body proportions. Maintain the same olive-green travel jacket, white T-shirt, black cargo trousers, white sneakers, black backpack and wristwatch in every shot. Use the facial close-up panels of @image1 for identity consistency and the headless full-body panels for wardrobe and body proportions.
+
+Create a professional 30-second travel documentary with 10 visually distinct shots, realistic human performance, cinematic multi-angle cinematography and smooth narrative continuity.
+
+00:00–00:03 — Times Square: Medium-wide 28mm handheld backward tracking shot. The vlogger smiles and gestures toward enormous digital billboards while yellow taxis and pedestrians move naturally behind him.
+
+00:03–00:06 — Brooklyn Bridge: Wide 24mm stabilized backward tracking shot as he walks along the pedestrian walkway with historic stone towers, suspension cables and Manhattan skyline.
+
+00:06–00:09 — Statue of Liberty: 50mm cinematic push-in at a New York Harbor viewpoint. The vlogger points toward the monument while realistic ferries and water reflections appear in the background.
+
+00:09–00:12 — Manhattan Streets: Dynamic 35mm lateral tracking shot. A yellow taxi passes naturally as the vlogger walks and speaks to camera.
+
+00:12–00:15 — Central Park: Smooth 35mm Steadicam push-in as he explores tree-lined pathways with green landscapes and distant skyscrapers.
+
+00:15–00:18 — Vlogger Close-Up: Intimate 85mm close-up with sharp eye focus, realistic facial expressions, natural dialogue and soft green background.
+
+00:18–00:21 — Empire State Building: Dramatic 24mm low-angle upward tilt revealing the iconic skyscraper as the vlogger looks upward and gestures toward it.
+
+00:21–00:24 — Midtown Manhattan: 50mm smooth backward tracking shot as he walks through towering skyscrapers while speaking directly to the audience.
+
+00:24–00:27 — Brooklyn Waterfront: Spectacular 35mm semicircular 180-degree orbit revealing the Manhattan skyline across the East River during golden hour.
+
+00:27–00:30 — Final Closing: 40mm slow cinematic dolly-out as the vlogger walks beside the waterfront, turns toward the camera and smiles with the glowing Manhattan skyline behind him. Fade to black exactly at 30 seconds.
+
+Cinematography: Professional cinema-camera aesthetics, realistic lens characteristics, natural depth of field, smooth physically achievable camera movement, cinematic composition, authentic motion blur and subtle film grain.
+
+Lighting: Natural daylight transitioning subtly into golden-hour warmth. Realistic shadows, physically accurate reflections and consistent environmental lighting.
+
+Audio: Original upbeat cinematic travel music combining acoustic guitar, electronic percussion, bass and orchestral strings. Gradually build the score, soften it during dialogue, reach an emotional peak during the skyline reveal and finish with a warm orchestral chord. Include authentic New York traffic, yellow taxi engines, horns, pedestrians, footsteps, harbor breeze and river ambience. Natural synchronized dialogue with clear voice priority.
+
+Performance: Natural walking, realistic hand gestures, authentic facial expressions, subtle eye movement, confident travel-vlogger personality and believable interaction with the environment.
+
+Continuity: Same face, beard, hairstyle, clothing, backpack, accessories and body proportions in all 10 shots. Maintain realistic geography, consistent lighting and seamless visual progression. No random locations or unnecessary characters.
+```
+
+<a id="reference-60"></a>
+### 331. 雨夜摩天樓殘影瞬移救人動作片
+
+作者 [@ai_lifehack55](https://x.com/ai_lifehack55) · 48 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-60#reference-60)** · [原帖](https://x.com/ai_lifehack55/status/2122163489083208143)
+
+15鏡頭1:1方畫幅雨夜動作短片，白衣主角自高樓天台瞬移落地，伴隨和太鼓節拍拉出殘影連克三名持刀歹徒。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-60#reference-60"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-60.webp" width="560" alt="雨夜摩天樓殘影瞬移救人動作片 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+[DECLARATION]
+PHOTOREAL CINEMATIC ACTION。総尺15秒、アスペクト比1:1。夜の大都会。高層ビルの屋上のふちに立つ白い装束の主人公が、眼下の広場で、赤いコートの女性がナイフを持った男3人に囲まれているのを見つける。主人公は屋上から消え、広場に現れ、半透明の残影を引く速さで男たちの前へ詰め、一つの技に一つのカットで、3人を次々に倒していく。女性が振り向いたとき、主人公はもうそこにいない。速いテンポの和太鼓の拍に合わせて、短いカットをハードカットでつなぐ。15のカットでつなぐ。
+
+[REFERENCE]
+<image1> は主人公。顔・髪型・体型・衣装・草履・短刀は、この画像に描かれているとおり。
+
+[CONDITION]
+雨の夜の大都会。何十階もある高層ビルが立ち並び、窓の明かりと街の灯りが、遠くまで細かい光の粒になって広がっている。一つの高層ビルの平らな屋上は、コンクリートの床と低いふちの壁があるだけで、強い夜風が吹いている。そのビルのふもとには、まわりをビルに囲まれた、だだっ広い石畳の広場がある。広場には何もなく、濡れた石畳に街灯の明かりが長く映り、奥まで遠く見通せる。その広場の奥のほうで、赤いロングコートを着た長い黒髪の女性が、3人の男に囲まれている。一人は、頭をきれいに剃り上げ、濃い口ひげをはやした、肩幅の広い大男で、黒い革のジャケットを着ている。もう一人は、肩まで伸びた脂ぎった長髪の、背の高い痩せた男で、灰色のパーカーを着ている。最後の一人は、黒いニット帽を目深にかぶり、頬に古い傷あとがある、ずんぐりした男で、紺のダウンジャケットを着ている。3人とも手にナイフを持ち、ふつうの速さで女性ににじり寄っている。主人公は、この女性とも男たちとも違う、白い装束の主人公ただ一人で、右手に細い両刃の短刀を逆手に握り、刃を前腕に沿わせている。目はいつも冷たく落ち着いていて、表情を崩さない。止まっているときは彫像のように動かず、首の布の端と髪だけが夜風に揺れる。移るときは人の目に追えない速さで、出発した場所には石畳の水しぶきだけが残り、通り道には、同じ前傾の姿勢で同じ白い装束の、半透明の主人公の姿が3つ、等間隔に並んで残り、順に薄れていく。主人公の技は短く鋭く、男たちの動きはふつうの速さで、主人公の技はそのどれよりも先に決まる。音は、速いテンポの和太鼓と、雨音、遠くの街のざわめき。35mm フィルムで撮った実写の映画のようで、細かな粒子がある。
+
+[SHOT FLOW]
+[Shot 1｜0.00~1.00秒]
+[START]
+屋上のふち、主人公の右肩のすぐ後ろ。主人公はふちの壁の上に、街を見下ろして静かに立っている。その向こうに、夜の街の光の海。
+[MAIN EVENT]
+主人公は立ったまま動かない。カメラが主人公の右肩の脇を抜けて、前へ追い越していく。
+[END]
+画面の端を後ろへ流れていく主人公の肩と、正面に広がる夜の街。
+
+[Shot 2｜1.00~1.50秒]
+[START]
+正面、ふちの壁の上に立つ主人公の全身。背後に高層ビルの灯り。
+[MAIN EVENT]
+カメラが一気に突き進み、全身から主人公の目元の極端な寄りまで一瞬で迫る。目が下を見すえる。
+[END]
+下を見すえる冷たい両目。
+
+[Shot 3｜1.50~2.50秒]
+[START]
+カメラは固定。屋上のふちから真下を見下ろす、はるか高い位置からの画。ビルの谷間の底に、街灯に照らされた広い石畳の広場。
+[MAIN EVENT]
+広場の奥で、小さな赤いコートの女性を、小さな男3人がじりじりと取り囲んでいく。
+[END]
+はるか下の広場で、男3人に囲まれた赤いコートの女性。
+
+[Shot 4｜2.50~3.00秒]
+[START]
+屋上のふち、全身、正面。主人公はふちの壁の上に、まっすぐ立って動かない。足もとに浅い水たまり。
+[MAIN EVENT]
+主人公は一歩も動かないまま、一瞬でその場から姿がなくなる。立っていた場所の水たまりが爆ぜ、水しぶきだけが舞い上がる。
+[END]
+誰もいないふちの壁の上に舞う水しぶき。
+
+[Shot 5｜3.00~3.50秒]
+[START]
+同じ位置。誰もいない屋上のふち。水しぶきが舞っている。
+[MAIN EVENT]
+誰もいない屋上で、水しぶきだけが夜風に流れて落ちていく。
+[END]
+誰もいない屋上のふちと、夜の街の灯り。
+
+[Shot 6｜3.50~4.50秒]
+[START]
+カメラは固定。濡れた石畳すれすれの低い位置、足もとの寄り。誰もいない水たまり。
+[MAIN EVENT]
+上から主人公の草履の両足が水たまりに降り立ち、膝が深く沈む。水しぶきが輪になって大きく跳ね上がる。
+[END]
+水たまりの中で深く沈んだ草履の両足と、跳ね上がった水しぶき。
+
+[Shot 7｜4.50~5.50秒]
+[START]
+カメラは固定。広場の手前の高い位置から、広場を斜めに見下ろす広角。画面の左下、カメラのすぐ手前に、低くしゃがんだ主人公の全身が大きく映り、頭から足先まで画面に入っている。画面の右上の奥に、男3人と、その真ん中の赤いコートの女性が小さく見える。
+[MAIN EVENT]
+主人公が石畳を蹴った瞬間、左下の手前のその場所には水しぶきだけが残り、主人公の姿はそこから消える。0.2秒もたたないうちに、主人公は右上の奥の剃り上げた頭の大男の目の前に小さく現れる。そのあいだの、左下の手前から右上の奥へのびる斜めの通り道には、同じ前傾の姿勢・同じ白い装束の半透明の残影が3つ、手前ほど大きく、奥ほど小さく、間をあけて並ぶ。通り道を走る主人公本人の姿は見えない。斜めの通り道に見えるのは、半透明の残影3つと水しぶきの筋だけ。主人公が到着した瞬間から、残影は手前のものから順に薄れていき、約0.5秒ですべて消える。
+[END]
+右上の奥で剃り上げた頭の大男の目の前に立つ小さな主人公と、手前から斜めにのびる水しぶきの筋。
+
+[Shot 8｜5.50~6.00秒]
+[START]
+ローアングル、主人公と、剃り上げた頭の大男の腰から上。画面に映る男はこの一人だけ。男がナイフを振りかぶっている。
+[MAIN EVENT]
+主人公が逆手の短刀の柄で男の手首を打ち、ナイフが宙へ跳ね飛ぶ。
+[END]
+宙を回るナイフと、手首を押さえる男。
+
+[Shot 9｜6.00~6.50秒]
+[START]
+主人公の背中越し。長髪の痩せた男が、正面から拳を振りかぶって迫ってくる。画面に映る男はこの一人だけ。
+[MAIN EVENT]
+主人公が身を沈めて拳をかわし、そのまま肘で男のあごを打ち上げる。
+[END]
+あごを打ち上げられてのけぞる長髪の痩せた男。
+
+[Shot 10｜6.50~7.50秒]
+[START]
+石畳すれすれの低い位置、全身。のけぞった長髪の痩せた男と、低く構えた主人公。画面に映る男はこの一人だけ。
+[MAIN EVENT]
+主人公が低く回って男の足を払い、男は背中から濡れた石畳に倒れ、水しぶきが大きく上がる。
+[END]
+倒れた長髪の痩せた男と、水しぶきの中で低く構える主人公。
+
+[Shot 11｜7.50~8.00秒]
+[START]
+全身、正面。ニット帽の男が、ナイフを突き出して主人公へ突進してくる。画面に映る男はこの一人だけ。
+[MAIN EVENT]
+主人公が男の肩に片手をついて、その頭上を前転しながら跳び越える。
+[END]
+男の頭上を跳び越える主人公。
+
+[Shot 12｜8.00~9.00秒]
+[START]
+ニット帽の男の背後、全身。主人公が男の背後に着地したところ。画面に映る男はこの一人だけ。
+[MAIN EVENT]
+主人公が振り向きざまに、短刀の柄で男の首の後ろを打ち、男は前のめりに崩れ落ちる。8.7秒、主人公は短刀を下ろした姿勢でぴたりと止まる。
+[END]
+崩れ落ちたニット帽の男の後ろで、静止する主人公。
+
+[Shot 13｜9.00~10.00秒]
+[START]
+カメラは固定。広場を斜め上から見下ろす広角。倒れた男3人、立ちつくす赤いコートの女性、その少し先に、こちらに背を向けて立つ主人公。
+[MAIN EVENT]
+雨の中、誰も動かない。女性だけが、震えながら主人公の背中を見つめる。
+[END]
+倒れた男たちの中で、背を向けて立つ主人公と女性。
+
+[Shot 14｜10.00~11.00秒]
+[START]
+赤いコートの女性の胸から上、正面。女性はおびえた顔で、主人公のいたほうへ一歩踏み出す。
+[MAIN EVENT]
+女性が口を開きかけ、見つめた先には、もう誰もいない。濡れた石畳に街灯が映り、細い水しぶきの名残だけが舞って落ちる。
+[END]
+誰もいない広場を見つめる女性の顔。
+
+[Shot 15｜11.00~15.00秒]
+[START]
+広場の真ん中、女性の背中の高さ。倒れた男3人と、立ちつくす女性。
+[MAIN EVENT]
+カメラが後ろへ引きながらまっすぐ上へ昇り、広場全体と、まわりの高層ビルが見えてくる。まわりのビルの一つの屋上のふちに、小さな白い主人公の姿が立ち、広場を見下ろしている。14.0秒からは、カメラも止まる。
+[END]
+夜の街の灯りの中、ビルの屋上のふちに小さく立つ白い主人公と、はるか下の広場。
+
+[NEGATIVE]
+歌声・メロディのある音楽、文字・ロゴ・紋、別人の顔、口元を覆う布、血
 ```
 
 [← 回到 README](../README_zh-TW.md)

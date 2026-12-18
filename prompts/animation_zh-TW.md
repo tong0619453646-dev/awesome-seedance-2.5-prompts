@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🧸 動畫 · Awesome Seedance 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 59 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 67 則。提示詞保持原文，未翻譯。
 
 > 日系動畫、手繪與 3D 卡通，從扁平 2D 到家庭動畫風格。
 
@@ -79,9 +79,17 @@
 - [週一到週六Q萌毛絨小鳥3D可愛動畫](#animation-58)
 - [手繪小廚娘在廚房爆巨型爆米花](#animation-59)
 - [暴雨竹林薄荷色漢服女俠格擋刺客圍攻](#animation-60)
+- [荒島部落救助擱淺女巨人](#animation-61)
+- [水彩素描本小狐狸破紙而出](#animation-62)
+- [懷錶內的微縮文明演進與倒流](#animation-63)
+- [聖誕老人奇幻香水節日廣告](#animation-64)
+- [首爾街頭冰淇淋惡作劇反殺喜劇](#animation-65)
+- [水彩繪本小企鵝極光冒險一鏡到底](#animation-66)
+- [粉色幼龍田園戶外烘焙奇幻動畫](#animation-67)
+- [曠野三景自然紀錄片縮時攝影](#animation-68)
 
 <a id="animation-01"></a>
-### 89. 手繪動畫，轉場全程流動不硬切
+### 93. 手繪動畫，轉場全程流動不硬切
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 106 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-01#animation-01)** · [原帖](https://x.com/ciri_ai/status/2083956213113639013)
 
@@ -192,7 +200,7 @@ The glowing line disintegrates into hand-drawn dust particles that drift rhythmi
 ```
 
 <a id="animation-02"></a>
-### 90. 每個鏡頭換一支鏡頭的動畫電影質感
+### 94. 每個鏡頭換一支鏡頭的動畫電影質感
 
 作者 [@studio_oneroom](https://x.com/studio_oneroom) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [原帖](https://x.com/studio_oneroom/status/2083544722996686991)
 
@@ -434,7 +442,7 @@ capcutcpp & capcutseedance25
 ```
 
 <a id="animation-03"></a>
-### 91. 新復古扁平 2D 動畫，只有環境聲
+### 95. 新復古扁平 2D 動畫，只有環境聲
 
 作者 [@aiehon_aya](https://x.com/aiehon_aya) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-03#animation-03)** · [原帖](https://x.com/aiehon_aya/status/2083175095133237600)
 
@@ -603,7 +611,7 @@ capcutseedance25　capcutcpp　@capcutapp
 ```
 
 <a id="animation-04"></a>
-### 92. 大頭設定的家庭動畫風
+### 96. 大頭設定的家庭動畫風
 
 作者 [@jaynwabueze](https://x.com/jaynwabueze) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-04#animation-04)** · [原帖](https://x.com/jaynwabueze/status/2083166430522921048)
 
@@ -679,7 +687,7 @@ logos.
 ```
 
 <a id="animation-05"></a>
-### 93. 一鏡飛越式的動畫片頭
+### 97. 一鏡飛越式的動畫片頭
 
 作者 [@yachimat_manga](https://x.com/yachimat_manga) · 24 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-05#animation-05)** · [原帖](https://x.com/yachimat_manga/status/2083477858337591666)
 
@@ -694,7 +702,7 @@ type: anime_opening_continuous_camera_flythrough style: visual: dark fantasy ani
 ```
 
 <a id="animation-06"></a>
-### 94. 龍眼睜開，逐鏡頭計時
+### 98. 龍眼睜開，逐鏡頭計時
 
 作者 [@huyanimation](https://x.com/huyanimation) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-06#animation-06)** · [原帖](https://x.com/huyanimation/status/2083374858529120567)
 
@@ -721,7 +729,7 @@ Shot 12 (2.0s): A final tense close-up as @Boy presses his back against a frozen
 ```
 
 <a id="animation-07"></a>
-### 95. 大頭設定的家庭動畫風（另一場景）
+### 99. 大頭設定的家庭動畫風（另一場景）
 
 作者 [@jaynwabueze](https://x.com/jaynwabueze) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-07#animation-07)** · [原帖](https://x.com/jaynwabueze/status/2083137457000775828)
 
@@ -808,7 +816,7 @@ geometry.
 ```
 
 <a id="animation-08"></a>
-### 96. 作畫級動畫動作戲
+### 100. 作畫級動畫動作戲
 
 作者 [@Artedeingenio](https://x.com/Artedeingenio) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-08#animation-08)** · [原帖](https://x.com/artedeingenio/status/2083119776058970157)
 
@@ -905,7 +913,7 @@ Sound design: colossal cinematic orchestra blended with modern hybrid percussion
 ```
 
 <a id="animation-09"></a>
-### 97. 日本漁村海嘯逃生：30 秒十段式快艇救援
+### 101. 日本漁村海嘯逃生：30 秒十段式快艇救援
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 29 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-09#animation-09)** · [原帖](https://x.com/Aqsahere_/status/2118187360525414673)
 
@@ -974,7 +982,7 @@ The final video must feel like real disaster footage, full of tension, urgency a
 ```
 
 <a id="animation-10"></a>
-### 98. 中世紀農舍外，粉白巨龍幫忙噴火烤火雞
+### 102. 中世紀農舍外，粉白巨龍幫忙噴火烤火雞
 
 作者 [@Arzoo12sh](https://x.com/Arzoo12sh) · 27 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-10#animation-10)** · [原帖](https://x.com/Arzoo12sh/status/2113215535706198293)
 
@@ -1007,7 +1015,7 @@ Create a 27-second photorealistic cinematic fantasy film set in a medieval count
 ```
 
 <a id="animation-11"></a>
-### 99. 1:5 迷你女跑酷：翻越零食貨架與冰櫃的便利商店大冒險
+### 103. 1:5 迷你女跑酷：翻越零食貨架與冰櫃的便利商店大冒險
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-11#animation-11)** · [原帖](https://x.com/AIwithkhan/status/2106397932304191969)
 
@@ -1034,7 +1042,7 @@ NEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated characte
 ```
 
 <a id="animation-12"></a>
-### 100. 中世紀石屋爐火邊，悄悄餵食透明粉膚幼龍
+### 104. 中世紀石屋爐火邊，悄悄餵食透明粉膚幼龍
 
 作者 [@Adnan_Ai2](https://x.com/Adnan_Ai2) · 25 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-12#animation-12)** · [原帖](https://x.com/Adnan_Ai2/status/2113451899013996748)
 
@@ -1061,7 +1069,7 @@ A warm, intimate scene continuing a dark-fantasy medieval drama, shot inside a r
 ```
 
 <a id="animation-13"></a>
-### 101. 破敗哥德教堂裡的金色聖盾騎士戰惡魔
+### 105. 破敗哥德教堂裡的金色聖盾騎士戰惡魔
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 31 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-13#animation-13)** · [原帖](https://x.com/itsSaira_1/status/2111672000200724504)
 
@@ -1106,7 +1114,7 @@ NEGATIVE PROMPT: Different shot order, altered camera angles, random cuts, chang
 ```
 
 <a id="animation-14"></a>
-### 102. 首爾雨夜窄巷以一敵三：寫實韓國犯罪動作片
+### 106. 首爾雨夜窄巷以一敵三：寫實韓國犯罪動作片
 
 作者 [@Hope_Ai01](https://x.com/Hope_Ai01) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-14#animation-14)** · [原帖](https://x.com/Hope_Ai01/status/2122330543719366996)
 
@@ -1161,7 +1169,7 @@ Important Requirements:
 ```
 
 <a id="animation-15"></a>
-### 103. 肌肉大叔在哥德教堂當場變身魔法水手戰士
+### 107. 肌肉大叔在哥德教堂當場變身魔法水手戰士
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 17 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-15#animation-15)** · [原帖](https://x.com/itsSaira_1/status/2109129359441457193)
 
@@ -1191,7 +1199,7 @@ low quality, low resolution, blurry, distorted face, extra limbs, bad anatomy, d
 ```
 
 <a id="animation-16"></a>
-### 104. 胸掛第一人稱露營：河邊甩竿釣鱒魚到烤熟品嚐
+### 108. 胸掛第一人稱露營：河邊甩竿釣鱒魚到烤熟品嚐
 
 作者 [@abxxai](https://x.com/abxxai) · 28 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-16#animation-16)** · [原帖](https://x.com/abxxai/status/2087189194720657649)
 
@@ -1261,7 +1269,7 @@ Same hands, sleeve and wrist cord across all four segments. Same rod, knife, boa
 ```
 
 <a id="animation-17"></a>
-### 105. 日本校園走廊紫電覺醒，女高中生以一敵多打穿置物櫃
+### 109. 日本校園走廊紫電覺醒，女高中生以一敵多打穿置物櫃
 
 作者 [@ItsMaryamAi](https://x.com/ItsMaryamAi) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-17#animation-17)** · [原帖](https://x.com/ItsMaryamAi/status/2117077642344284286)
 
@@ -1300,7 +1308,7 @@ high detail, no text, no subtitles
 ```
 
 <a id="animation-18"></a>
-### 106. 第一人稱騎龍視角：懸崖俯衝貼海飛行再破浪衝天
+### 110. 第一人稱騎龍視角：懸崖俯衝貼海飛行再破浪衝天
 
 作者 [@frametheory058](https://x.com/frametheory058) · 30 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-18#animation-18)** · [原帖](https://x.com/frametheory058/status/2087007818721423855)
 
@@ -1323,7 +1331,7 @@ Make it indistinguishable from expensive real live-action cinema. No AI look, ca
 ```
 
 <a id="animation-19"></a>
-### 107. 暖爐微光裡的秘密羈絆：在木桌旁親手餵食幼龍
+### 111. 暖爐微光裡的秘密羈絆：在木桌旁親手餵食幼龍
 
 作者 [@SadiaMalik182](https://x.com/SadiaMalik182) · 25 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-19#animation-19)** · [原帖](https://x.com/SadiaMalik182/status/2113908264387981758)
 
@@ -1354,7 +1362,7 @@ Photorealistic creature textures, realistic anatomy, natural human expressions, 
 ```
 
 <a id="animation-20"></a>
-### 108. 50 秒直式 3D 幼兒動物認知秀：草原八動物依序亮相
+### 112. 50 秒直式 3D 幼兒動物認知秀：草原八動物依序亮相
 
 作者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 50 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-20#animation-20)** · [原帖](https://x.com/Zarnab_with_Ai/status/2107293811714191628)
 
@@ -1427,7 +1435,7 @@ Overall feeling: cheerful, wholesome, educational, playful, colorful preschool a
 ```
 
 <a id="animation-21"></a>
-### 109. 萬聖夜迷霧森林：復古小丑一記球棒轟爆南瓜燈
+### 113. 萬聖夜迷霧森林：復古小丑一記球棒轟爆南瓜燈
 
 作者 [@iam_mian7](https://x.com/iam_mian7) · 10 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-21#animation-21)** · [原帖](https://x.com/iam_mian7/status/2116450954296074371)
 
@@ -1476,7 +1484,7 @@ Important: No cartoon aesthetics, no animation look, no plastic skin, no charact
 ```
 
 <a id="animation-22"></a>
-### 110. 義大利主廚崩潰名場面：往義大利麵擠番茄醬被當場抓包
+### 114. 義大利主廚崩潰名場面：往義大利麵擠番茄醬被當場抓包
 
 作者 [@Elvorya](https://x.com/Elvorya) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-22#animation-22)** · [原帖](https://x.com/Elvorya/status/2106974836887318797)
 
@@ -1495,7 +1503,7 @@ Style: polished cinematic 3D animation, expressive facial animation, charming fa
 ```
 
 <a id="animation-23"></a>
-### 111. 緊跟泡泡糖後方 40 公分一鏡到底穿越紐約街頭
+### 115. 緊跟泡泡糖後方 40 公分一鏡到底穿越紐約街頭
 
 作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-23#animation-23)** · [原帖](https://x.com/AIwithSynthia/status/2125224171328479697)
 
@@ -1534,7 +1542,7 @@ NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing obj
 ```
 
 <a id="animation-24"></a>
-### 112. 復古 VHS 怪物追逐：一槍把怪獸變成 Q 彈南瓜果凍
+### 116. 復古 VHS 怪物追逐：一槍把怪獸變成 Q 彈南瓜果凍
 
 作者 [@BlairHayesAi](https://x.com/BlairHayesAi) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-24#animation-24)** · [原帖](https://x.com/BlairHayesAi/status/2117905062303604976)
 
@@ -1587,7 +1595,7 @@ The handheld camera slowly moves toward her face, capturing the contrast between
 ```
 
 <a id="animation-25"></a>
-### 113. 粉紅夜光網球場上的滑板高跟鞋網球秀
+### 117. 粉紅夜光網球場上的滑板高跟鞋網球秀
 
 作者 [@AIwithNatalia](https://x.com/AIwithNatalia) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-25#animation-25)** · [原帖](https://x.com/AIwithNatalia/status/2107056982163402833)
 
@@ -1613,7 +1621,7 @@ Negative prompt: distorted face, changing identity, extra fingers, extra limbs, 
 ```
 
 <a id="animation-26"></a>
-### 114. 摩天大樓廢墟綠黑戰甲超英對決
+### 118. 摩天大樓廢墟綠黑戰甲超英對決
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-26#animation-26)** · [原帖](https://x.com/itsSaira_1/status/2126543654114267208)
 
@@ -1630,7 +1638,7 @@ IMPORTANT: Maintain consistent character designs, armor colors, helmets, and bod
 ```
 
 <a id="animation-27"></a>
-### 115. 哥德大教堂聖光修女激戰熔岩惡魔
+### 119. 哥德大教堂聖光修女激戰熔岩惡魔
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 26 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-27#animation-27)** · [原帖](https://x.com/itsSaira_1/status/2128715157291368803)
 
@@ -1693,7 +1701,7 @@ Maintain perfect character consistency throughout the video. The nun's face and 
 ```
 
 <a id="animation-28"></a>
-### 116. 平安夜巨型玩具店 1:6 微縮送禮大冒險
+### 120. 平安夜巨型玩具店 1:6 微縮送禮大冒險
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-28#animation-28)** · [原帖](https://x.com/doctorwasif/status/2128727855286915331)
 
@@ -1742,7 +1750,7 @@ No 3D, CGI, photorealism, live-action, anime, character duplication, outfit chan
 ```
 
 <a id="animation-29"></a>
-### 117. 現實巨型廚房裡的 2D 迷你小廚師
+### 121. 現實巨型廚房裡的 2D 迷你小廚師
 
 作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-29#animation-29)** · [原帖](https://x.com/AIwithSynthia/status/2128714816617644071)
 
@@ -1767,7 +1775,7 @@ Ending: A hilarious unexpected twist. 😂
 ```
 
 <a id="animation-30"></a>
-### 118. 寫實荒漠郊狼與走鵑經典卡通彈射整蠱
+### 122. 寫實荒漠郊狼與走鵑經典卡通彈射整蠱
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-30#animation-30)** · [原帖](https://x.com/mehvishs25/status/2128342031504445454)
 
@@ -1802,7 +1810,7 @@ Maintain consistent character appearance, realistic animal movement, clear physi
 ```
 
 <a id="animation-31"></a>
-### 119. 陽光廚房酪梨水波蛋吐司治癒動畫
+### 123. 陽光廚房酪梨水波蛋吐司治癒動畫
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 5 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-31#animation-31)** · [原帖](https://x.com/Sairah_0/status/2088827610902168020)
 
@@ -1822,7 +1830,7 @@ Anime-style video depicting the preparation of avocado toast in a sunlit kitchen
 ```
 
 <a id="animation-32"></a>
-### 120. 把精確時間軸寫進提示詞的動態方法論
+### 124. 把精確時間軸寫進提示詞的動態方法論
 
 作者 [@heymireia](https://x.com/heymireia) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-32#animation-32)** · [原帖](https://x.com/heymireia/status/2092730185409777846)
 
@@ -1845,7 +1853,7 @@ the taste moves up a level. the labour disappears.
 ```
 
 <a id="animation-33"></a>
-### 121. 2.5D 暮色竹林紫霜刀光十鏡斬殺
+### 125. 2.5D 暮色竹林紫霜刀光十鏡斬殺
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-33#animation-33)** · [原帖](https://x.com/itsPixieVerse/status/2089556209036575039)
 
@@ -1877,7 +1885,7 @@ Weighty natural character animation, cloth and hair reacting to momentum, filmic
 ```
 
 <a id="animation-34"></a>
-### 122. 月夜芒草原 2.5D 水粉風武士對峙
+### 126. 月夜芒草原 2.5D 水粉風武士對峙
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-34#animation-34)** · [原帖](https://x.com/itsPixieVerse/status/2087332331392733190)
 
@@ -1902,7 +1910,7 @@ NOT flat 2D cartoon, no bold outlines, no cel shading, not glossy CGI, not Unrea
 ```
 
 <a id="animation-35"></a>
-### 123. 2.5D 破敗古剎白虎武僧對決赤刃匪首
+### 127. 2.5D 破敗古剎白虎武僧對決赤刃匪首
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-35#animation-35)** · [原帖](https://x.com/itsPixieVerse/status/2092439850184249474)
 
@@ -1945,7 +1953,7 @@ Weighty natural character animation, cloth and fur reacting to momentum, filmic 
 ```
 
 <a id="animation-36"></a>
-### 124. 液態水銀球體爆裂重塑概念電動超跑
+### 128. 液態水銀球體爆裂重塑概念電動超跑
 
 作者 [@IqrasaifiAI](https://x.com/IqrasaifiAI) · 16 秒 · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-36#animation-36)** · [原帖](https://x.com/IqrasaifiAI/status/2097837462512951458)
 
@@ -1984,7 +1992,7 @@ Action & Animation Sequence
 ```
 
 <a id="animation-37"></a>
-### 125. 4K 都市廢墟藍刃魂劍激戰巨錘武魂
+### 129. 4K 都市廢墟藍刃魂劍激戰巨錘武魂
 
 作者 [@louis_vuis](https://x.com/louis_vuis) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-37#animation-37)** · [原帖](https://x.com/louis_vuis/status/2089153438366232919)
 
@@ -2171,7 +2179,7 @@ No anime 2D rendering, no cartoon appearance, no game UI, no text, no subtitles,
 ```
 
 <a id="animation-38"></a>
-### 126. 21:9 變形寬銀幕沙漠星球科幻史詩預告
+### 130. 21:9 變形寬銀幕沙漠星球科幻史詩預告
 
 作者 [@restofart](https://x.com/restofart) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-38#animation-38)** · [原帖](https://x.com/restofart/status/2088043186677542968)
 
@@ -2186,7 +2194,7 @@ A 15-second cinematic sci-fi epic movie-trailer montage on a vast desert planet,
 ```
 
 <a id="animation-39"></a>
-### 127. 雪山日落哈士奇雪地邂逅兩隻小兔
+### 131. 雪山日落哈士奇雪地邂逅兩隻小兔
 
 作者 [@RizwanAly07](https://x.com/RizwanAly07) · 82 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-39#animation-39)** · [原帖](https://x.com/RizwanAly07/status/2110654938472952253)
 
@@ -2236,7 +2244,7 @@ Maintain consistent animal appearances throughout the entire video.
 ```
 
 <a id="animation-40"></a>
-### 128. 邁阿密泳池派對巨型人魚紅唇彈跳床
+### 132. 邁阿密泳池派對巨型人魚紅唇彈跳床
 
 作者 [@devgetsit](https://x.com/devgetsit) · 19 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-40#animation-40)** · [原帖](https://x.com/devgetsit/status/2127416878171562468)
 
@@ -2269,7 +2277,7 @@ Sound: party chatter, crowd gasps and screams, bare feet slapping on the wet dec
 ```
 
 <a id="animation-41"></a>
-### 129. 午夜廢棄遊樂園小丑與玩偶追逐驚魂
+### 133. 午夜廢棄遊樂園小丑與玩偶追逐驚魂
 
 作者 [@zachkry_](https://x.com/zachkry_) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-41#animation-41)** · [原帖](https://x.com/zachkry_/status/2120052525374308840)
 
@@ -2344,7 +2352,7 @@ CONTINUITY REQUIREMENT: Every character must maintain the same appearance throug
 ```
 
 <a id="animation-42"></a>
-### 130. 黃雨衣小人組團高壓清洗公園巨女臉龐
+### 134. 黃雨衣小人組團高壓清洗公園巨女臉龐
 
 作者 [@devgetsit](https://x.com/devgetsit) · 21 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-42#animation-42)** · [原帖](https://x.com/devgetsit/status/2131404233379353037)
 
@@ -2383,7 +2391,7 @@ Realistic physics: real water, real mud, real body weight, people slip and fall 
 ```
 
 <a id="animation-43"></a>
-### 131. 微縮女子浴室淋浴驚險求生記
+### 135. 微縮女子浴室淋浴驚險求生記
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-43#animation-43)** · [原帖](https://x.com/AIwithkhan/status/2110699529041310046)
 
@@ -2436,7 +2444,7 @@ Use synchronized, exaggerated but realistic sound effects: shower valve click, t
 ```
 
 <a id="animation-44"></a>
-### 132. 霧夜黑甲騎士古堡守護受驚女孩
+### 136. 霧夜黑甲騎士古堡守護受驚女孩
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-44#animation-44)** · [原帖](https://x.com/itsSaira_1/status/2125830511646081486)
 
@@ -2484,7 +2492,7 @@ Low quality, blurry visuals, distorted faces, extra fingers, extra limbs, incons
 ```
 
 <a id="animation-45"></a>
-### 133. 哥德廢墟修女覺醒天使聖翼斬除群魔
+### 137. 哥德廢墟修女覺醒天使聖翼斬除群魔
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 29 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-45#animation-45)** · [原帖](https://x.com/itsSaira_1/status/2108765927194198397)
 
@@ -2502,7 +2510,7 @@ blurry, low quality, distorted, deformed, bad anatomy, extra limbs, poorly drawn
 ```
 
 <a id="animation-46"></a>
-### 134. 三十秒好萊塢八角籠MMA激戰KO
+### 138. 三十秒好萊塢八角籠MMA激戰KO
 
 作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-46#animation-46)** · [原帖](https://x.com/Xaroon_x/status/2107412153577935128)
 
@@ -2543,7 +2551,7 @@ QUALITY: Realistic physics, anatomy, sweat, skin texture, cinematic motion blur 
 ```
 
 <a id="animation-47"></a>
-### 135. 韓式家庭院線電影風兄妹暖心日常
+### 139. 韓式家庭院線電影風兄妹暖心日常
 
 作者 [@Hope_Ai01](https://x.com/Hope_Ai01) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-47#animation-47)** · [原帖](https://x.com/Hope_Ai01/status/2120162089880940636)
 
@@ -2654,7 +2662,7 @@ Exactly THREE spoken dialogues in the entire film. All other scenes must tell th
 ```
 
 <a id="animation-49"></a>
-### 136. 迷途少女持發光寶石逃離狼群步入空堡
+### 140. 迷途少女持發光寶石逃離狼群步入空堡
 
 作者 [@martinleblanc](https://x.com/martinleblanc) · 45 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-49#animation-49)** · [原帖](https://x.com/martinleblanc/status/2129923000984015019)
 
@@ -2675,7 +2683,7 @@ animation. extreme close ups. alternative camera angles. Wide angle shots.
 ```
 
 <a id="animation-50"></a>
-### 137. 海濱公路女騎士停車輕觸黑豹前掌
+### 141. 海濱公路女騎士停車輕觸黑豹前掌
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 13 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-50#animation-50)** · [原帖](https://x.com/itsSaira_1/status/2121817354279510226)
 
@@ -2710,7 +2718,7 @@ Negative Prompt: Cartoon, animation, CGI look, unrealistic anatomy, deformed han
 ```
 
 <a id="animation-51"></a>
-### 138. 迷霧雨林黑衣女子絲滑變身綠眼黑豹
+### 142. 迷霧雨林黑衣女子絲滑變身綠眼黑豹
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-51#animation-51)** · [原帖](https://x.com/itsSaira_1/status/2106596983565898079)
 
@@ -2725,7 +2733,7 @@ Cinematic realistic jungle scene, misty rainforest, soft natural light. A tall w
 ```
 
 <a id="animation-52"></a>
-### 139. 韓國高中走廊轉學生武打救下受欺同學
+### 143. 韓國高中走廊轉學生武打救下受欺同學
 
 作者 [@aiwithleo1](https://x.com/aiwithleo1) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-52#animation-52)** · [原帖](https://x.com/aiwithleo1/status/2129946534368223536)
 
@@ -2772,7 +2780,7 @@ Duration: 30 Seconds.
 ```
 
 <a id="animation-53"></a>
-### 140. 金色高山草甸男孩結伴小狐狸奇幻動畫
+### 144. 金色高山草甸男孩結伴小狐狸奇幻動畫
 
 作者 [@Elvorya](https://x.com/Elvorya) · 30 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-53#animation-53)** · [原帖](https://x.com/Elvorya/status/2114235357961306286)
 
@@ -2787,7 +2795,7 @@ Create a 30-second cinematic, ultra-detailed 3D animated fantasy adventure set i
 ```
 
 <a id="animation-54"></a>
-### 141. 四隻貓咪與孟加拉虎未來LED室齊舞
+### 145. 四隻貓咪與孟加拉虎未來LED室齊舞
 
 作者 [@RizwanAly07](https://x.com/RizwanAly07) · 30 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-54#animation-54)** · [原帖](https://x.com/RizwanAly07/status/2113513297190511082)
 
@@ -2826,7 +2834,7 @@ STRICT RULES: Keep exactly five animals throughout the video. Do not change thei
 ```
 
 <a id="animation-55"></a>
-### 142. 2003年首爾清晨買麵包DV
+### 146. 2003年首爾清晨買麵包DV
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-55#animation-55)** · [原帖](https://x.com/AIwithkhan/status/2110223635667439793)
 
@@ -2859,7 +2867,7 @@ NEGATIVE: No cinematic commercial look, professional lighting, gimbal shots, mod
 ```
 
 <a id="animation-56"></a>
-### 143. 霓虹東京夜市一鏡追隨橘色足球神進球
+### 147. 霓虹東京夜市一鏡追隨橘色足球神進球
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-56#animation-56)** · [原帖](https://x.com/AIwithkhan/status/2124859693214662830)
 
@@ -2898,7 +2906,7 @@ NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing obj
 ```
 
 <a id="animation-57"></a>
-### 144. 袖珍女子巨型超市大冒險極限跑酷
+### 148. 袖珍女子巨型超市大冒險極限跑酷
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-57#animation-57)** · [原帖](https://x.com/AIwithkhan/status/2111657888733442529)
 
@@ -2921,7 +2929,7 @@ NEGATIVE: Cartoon, anime, toy-like appearance, plastic skin, duplicated characte
 ```
 
 <a id="animation-58"></a>
-### 145. 週一到週六Q萌毛絨小鳥3D可愛動畫
+### 149. 週一到週六Q萌毛絨小鳥3D可愛動畫
 
 作者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 10 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-58#animation-58)** · [原帖](https://x.com/Zarnab_with_Ai/status/2107426089652117759)
 
@@ -2936,7 +2944,7 @@ Create a cute 3D animated weekly video featuring adorable fluffy baby birds, one
 ```
 
 <a id="animation-59"></a>
-### 146. 手繪小廚娘在廚房爆巨型爆米花
+### 150. 手繪小廚娘在廚房爆巨型爆米花
 
 作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-59#animation-59)** · [原帖](https://x.com/AIwithSynthia/status/2105619247393321169)
 
@@ -2979,7 +2987,7 @@ Audio: Kernel rattles, spoon clinks, popcorn popping, tiny footsteps, bowl vibra
 ```
 
 <a id="animation-60"></a>
-### 147. 暴雨竹林薄荷色漢服女俠格擋刺客圍攻
+### 151. 暴雨竹林薄荷色漢服女俠格擋刺客圍攻
 
 作者 [@Zoyavelle](https://x.com/Zoyavelle) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-60#animation-60)** · [原帖](https://x.com/Zoyavelle/status/2110235870473461970)
 
@@ -3013,6 +3021,305 @@ Audio: Heavy rainfall, footsteps on wet mud, metallic sword clashes, sharp weapo
 Consistency: Maintain the same woman's face, hairstyle, pale mint-green Hanfu outfit, and body proportions throughout the video. Keep all warriors dressed in black traditional assassin clothing. Natural physics, coherent action, realistic weapon movements.
 
 Negative Prompt: Cartoon, anime, CGI appearance, plastic skin, blurry faces, distorted anatomy, extra fingers, extra limbs, duplicate characters, floating weapons, unrealistic fighting, inconsistent clothing, face morphing, flickering, low resolution, oversaturated colors, text, subtitles, watermark.
+```
+
+<a id="animation-61"></a>
+### 152. 荒島部落救助擱淺女巨人
+
+作者 [@devgetsit](https://x.com/devgetsit) · 27 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-61#animation-61)** · [原帖](https://x.com/devgetsit/status/2132132872106414101)
+
+35毫米底片質感八鏡頭奇幻冒險短片，描繪海島部落居民照料擱淺海灘的女巨人並救出掌中小狗。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-61#animation-61"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-61.webp" width="560" alt="荒島部落救助擱淺女巨人 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Horizontal 16:9 video, 26 seconds, eight shots with hard cuts, a scene from a live-action adventure feature film shot on location on a remote tropical island. Shot on 35mm film with real lenses by a professional cinematographer: subtle film grain, natural muted colors, rich contrast, soft natural highlights, slow careful handheld camera with the small movements of a real operator. Natural sunlight filtered through palm leaves, warm dappled light and real shadows on skin, a dark green dense jungle softly out of focus in the background. Photorealistic, everything looks physically built and filmed for real, not CGI, not a 3D render, not a video game, not cartoon, no tilt-shift miniature effect. No music, only real sound: waves, wind in the palms, insects, wet sand, water, breathing, quiet voices.
+
+The scene: after a shipwreck the sea has washed a giant woman ashore. She is a real living giantess, her head alone is as big as a house, a gorgeous adult woman, 27 years old, with full, plump natural rosy lips, long lashes, green eyes and long wet dark auburn hair. She wears a simple torn dark navy linen dress. She is peacefully asleep and unharmed on wet sand at the edge of the jungle. At the start she lies on her side, facing the sea and the camera, her head on the left, her body stretching to the right, the jungle behind her back. One arm is under her body and hidden from view, the other arm is on top. She never sits up and never stands up. Her mouth stays closed the entire video: her lips rest together with no gap, never puckered, her teeth are never visible.
+
+Her skin is real human skin in extreme close-up, not rubber, not plastic, not airbrushed: visible pores, fine vertical lip creases, soft peach fuzz on her cheeks, light freckles, slightly uneven natural skin tone, grains of wet sand and real water drops on it. It is the healthy skin of a beautiful young woman, without wrinkles or blemishes. The soft skin dents under hands and tools and springs back. Her skin tone stays the same natural fair tone in every shot.
+
+Her face is alive like a great film actress: she breathes, her eyelids, eyebrows, nostrils and cheeks move in small natural reactions.
+
+The people: three members of a fictional island tribe, played like real film characters, all adults over 35, normal human proportions, real people, not toy figurines, the same three in every shot. The elder: a thin man around 70 with a gray beard, a long woven bark cloak and a carved wooden staff. The hunter: a strong man around 40 with short dark hair, a sleeveless tunic of woven plant fiber. The healer: a woman around 45 with a long dark braid, a wrapped woven dress and a shell necklace. Their clothes are handmade, worn, sun-faded and dirty from real use. No feathers, no face paint, no weapons. They behave seriously and carefully, with dignity. In shot 5 about twenty more adult villagers in similar clothes join them.
+
+Shot 1 (0-4.5s), low camera just above the wet sand, right behind the three running people, thin sea foam sliding across the sand from the right: from the very first frame her giant sleeping face rises in front of them like a hill and fills most of the frame, the dark jungle behind it. The three run up to her cheek and stop dead. The elder slowly reaches out with his staff and gently touches her cheek, the skin dents. Her eye opens and looks down at them, and all three step back in fright.
+
+Shot 2 (4.5-7s), close-up of her cheek and eye, her cheek covered with wet sand: the healer, seen from behind at the edge of the frame, slowly pours water from half a coconut shell onto the cheek. The water runs down and carries the sand away, leaving clean wet skin. She flinches softly, and her eye slowly closes again.
+
+Shot 3 (7-10s), close shot along the sand: her long wet dark hair is spread over the sand like heavy fishing nets. The healer and two villagers slowly pull wooden rakes and an oar through a thick strand, and long green seaweed slides out of it. Right behind them her giant sleeping face fills the background, her eyes closed. Her eyebrows relax with pleasure.
+
+Shot 4 (10-13.5s), over the elder's shoulder, close-up of her forehead and eyebrows: the elder points his staff confidently at her forehead, and the hunter slowly draws a wide brush of coconut fiber across it, leaving a smooth layer of translucent golden balm. She frowns, and her skin gathers into soft folds under the brush.
+
+Shot 5 (13.5-17s), camera on the sea side, close to her face and shoulder: thick ropes are tied softly around the wrist of her upper arm and run over her shoulder to the jungle side behind her back. There, behind her, the twenty villagers lean back with their feet digging into the sand and pull the ropes toward the jungle, away from the camera, the elder raises his staff and gives the command. Her upper arm goes back, her shoulder slowly rises, and she rolls heavily away from the camera onto her back, her face turning from the camera up to the sky. Wet sand and shallow water ripple under her real weight.
+
+Shot 6 (17-20.5s), close-up on the sand: the hand that was hidden under her body is now visible, lying on the wet sand palm up, the giant fingers clenched tightly into a fist. The elder gently touches the fist with his staff. The hunter and the healer put their arms around one giant finger and slowly bend it open, and then the other fingers relax and open by themselves.
+
+Shot 7 (20.5-24s), close-up of the open giant palm, real skin lines and wet sand on it: in the middle of the palm sits a small soaking wet scruffy brown ship's dog, a real normal-sized dog, alive and well. It looks up at the people, blinks in the sun and shakes itself, water drops fly onto the elder. The elder slowly lowers his staff, his stern face softens.
+
+Shot 8 (24-26s), extreme close-up of her face lying on its back, seen from the side: the wet dog stands on her cheek next to her nose and licks the side of her nose, wagging its tail. Her nose wrinkles, her eyes slowly open and turn to the dog, they become wet with relief, and a warm closed-lip smile spreads across her face, lifting the cheek with the dog on it.
+
+Realistic physics: real weight, real water, real ropes, real fur, real fabric. Nobody gets hurt. Her mouth never opens, nobody touches her lips.
+```
+
+<a id="animation-62"></a>
+### 153. 水彩素描本小狐狸破紙而出
+
+作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-62#animation-62)** · [原帖](https://x.com/AIwithkhan/status/2129802151841177818)
+
+一鏡到底的奇幻水彩動畫，畫筆勾勒出的紅圍巾小狐狸穿越草地與浮空城堡，最終躍出紙面化為立體紙雕。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-62#animation-62"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-62.webp" width="560" alt="水彩素描本小狐狸破紙而出 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+One continuous magical shot, no cuts. A tiny adorable 2D ink-and-watercolor orange fox wearing a red scarf comes alive on a cream sketchbook page. A real hand with a watercolor brush paints everything, and every brushstroke instantly transforms into living animation. The fox explores a blooming meadow, plays with a giant butterfly, sails in a tiny hot-air balloon, discovers a magical floating castle, and chases glowing fireflies. Finally, he climbs out of the sketchbook onto a real wooden desk, transforms into a tiny 3D paper-crafted character, and curls up beside a real coffee cup.
+
+Beautiful watercolor textures, visible paper grain, magical transitions, expressive character animation, consistent fox appearance, cinematic camera movement.
+
+Sound: Gentle orchestral music, soft brush strokes, birds chirping, magical chimes. No dialogue, no text.
+```
+
+<a id="animation-63"></a>
+### 154. 懷錶內的微縮文明演進與倒流
+
+作者 [@itxabdullaa](https://x.com/itxabdullaa) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-63#animation-63)** · [原帖](https://x.com/itxabdullaa/status/2125206906918838398)
+
+微距移軸鏡頭呈現古董黃銅懷錶中的微縮文明從中世紀演進至未來都市，又在指尖輕觸下時光倒流。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-63#animation-63"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-63.webp" width="560" alt="懷錶內的微縮文明演進與倒流 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+{
+  "type": "video_prompt",
+  "title": "THE CLOCKMAKER OF TIME",
+  "duration": "10 seconds",
+  "aspect_ratio": "16:9",
+  "resolution": "4K",
+  "style": "Ultra-photorealistic cinematic miniature diorama, intricate mechanical craftsmanship",
+  "camera": {
+    "style": "Macro tilt-shift photography",
+    "depth_of_field": "Very shallow",
+    "focus": "Sharp miniature details, realistic bokeh",
+    "movement": "Smooth continuous motion"
+  },
+  "environment": {
+    "surface": "Dark walnut workbench with brass gears and precision tools",
+    "world": "Living miniature civilization inside an antique brass pocket watch",
+    "materials": "Aged brass, copper, glass and realistic miniature textures"
+  },
+  "main_subject": "A giant realistic human hand controlling time inside a miniature civilization",
+  "timeline": [
+    {
+      "time": "0-2s",
+      "scene": "An open pocket watch contains a frozen medieval city with castles and tiny villagers.",
+      "action": "A giant hand rotates a brass winding key. An electric-blue pulse activates the golden gears, bringing the city to life.",
+      "camera": "Extreme macro tracking shot."
+    },
+    {
+      "time": "2-4s",
+      "scene": "The medieval civilization accelerates through centuries.",
+      "action": "Castles unfold into Renaissance buildings. Wooden bridges become iron structures. Steam trains emerge along assembling tracks.",
+      "camera": "Smooth clockwise orbit."
+    },
+    {
+      "time": "4-6s",
+      "scene": "The civilization evolves into a futuristic metropolis.",
+      "action": "Buildings telescope into glass skyscrapers. Blue transportation tracks assemble. Magnetic trains glide between towers. A glowing crystalline tower rises.",
+      "camera": "Continuous macro push-in."
+    },
+    {
+      "time": "6-8s",
+      "scene": "The giant fingertip touches the brass rim, reversing time.",
+      "action": "Skyscrapers retract, tracks coil backward and buildings dissolve into golden sand, forming a glowing blue seed above the central gear.",
+      "camera": "Smooth cinematic pull-back."
+    },
+    {
+      "time": "8-10s",
+      "scene": "The hand closes the transparent watch cover.",
+      "action": "The camera pulls backward, revealing the entire workbench inside a much larger antique clock. An enormous second hand sweeps across the foreground.",
+      "camera": "Continuous macro-to-wide hero shot."
+    }
+  ],
+  "lighting": {
+    "style": "Cinematic volumetric lighting",
+    "effects": [
+      "Warm amber reflections",
+      "Electric-blue energy",
+      "Realistic glass refraction",
+      "Illuminated windows",
+      "Atmospheric dust"
+    ]
+  },
+  "hand_details": {
+    "appearance": "Photorealistic human hand",
+    "skin": "Natural pores and wrinkles",
+    "interaction": "Physically believable contact",
+    "continuity": "Identical hand throughout"
+  },
+  "motion": {
+    "style": "Satisfying mechanical transformations",
+    "physics": "Realistic gravity and gear rotation",
+    "feel": "Cinematic ASMR",
+    "transitions": "Seamless transformations without cuts"
+  },
+  "final_frame": {
+    "subject": "Colossal antique clock containing the miniature workbench and glowing pocket watch",
+    "composition": "Symmetrical nested-scale illusion",
+    "hold": "Brief cinematic hold"
+  },
+  "audio": {
+    "style": "Mechanical ASMR",
+    "sound_effects": "Winding clicks, ticking gears, electrical resonance and deep final clock tick",
+    "music": "Mysterious orchestral ambience",
+    "dialogue": "None"
+  },
+  "negative_prompt": [
+    "Cartoon visuals",
+    "Plastic textures",
+    "Extra fingers",
+    "Broken anatomy",
+    "Inconsistent watch design",
+    "Random cuts",
+    "Camera shaking",
+    "Blurry subjects",
+    "Text overlays",
+    "Watermarks"
+  ]
+}
+```
+
+<a id="animation-64"></a>
+### 155. 聖誕老人奇幻香水節日廣告
+
+作者 [@Xaroon_x](https://x.com/Xaroon_x) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-64#animation-64)** · [原帖](https://x.com/Xaroon_x/status/2130312395847238038)
+
+30秒好萊塢級聖誕香水商業片，從雪山工坊精靈起舞到馴鹿雪橇飛越燈火雪城，最終定格璀璨香水特寫。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-64#animation-64"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-64.webp" width="560" alt="聖誕老人奇幻香水節日廣告 – Seedance 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖或參考影片。
+
+**提示詞:**
+
+```text
+Create a spectacular 30-second Hollywood-quality Christmas commercial titled "SANTA'S MAGICAL CHRISTMAS SURPRISE" for AURORA ETERNAL CHRISTMAS luxury perfume.
+
+IMPORTANT: Follow the uploaded 3×4 storyboard exactly. Recreate all 12 panels in their original order, preserving their scenes, actions, compositions and transitions. Do not skip or rearrange any scene.
+
+SANTA: A charming elderly Santa with a long white beard, expressive face, luxurious red velvet suit with golden embroidery and white fur. Maintain identical appearance throughout.
+
+PRODUCT: A premium transparent crystal perfume bottle containing golden liquid, elegant gold cap and black-and-gold label reading AURORA ETERNAL CHRISTMAS. Keep its design identical in every shot.
+
+SCENE 1 (0–5s): Show Santa's magnificent snowy mountain workshop filled with Christmas lights, presents and busy elves. One elf drops presents while another hilariously slides across the floor. Santa watches with a surprised expression.
+
+SCENE 2 (5–10s): Santa discovers a mysterious golden gift box containing the AURORA perfume. Capture beautiful macro product shots as he opens it and sprays the fragrance.
+
+SCENE 3 (10–17s): Golden magical particles surround Santa. His white beard begins glowing with sparkling lights, making him hilariously surprised. The workshop transforms into a magical Christmas wonderland. Presents float, Christmas trees illuminate and gingerbread characters come alive and dance with the elves. Santa joins their funny dance.
+
+SCENE 4 (17–24s): Santa jumps onto his magnificent red-and-gold flying sleigh with eight reindeer. They race through a magical portal and fly above a spectacular snow-covered city. Golden particles spread everywhere, illuminating thousands of Christmas lights.
+
+SCENE 5 (24–30s): Santa lands beside an enormous illuminated Christmas tree and proudly presents the AURORA perfume to the camera with a playful smile and wink. Finish with a premium cinematic product close-up on a black marble pedestal.
+
+END CARD:
+AURORA ETERNAL CHRISTMAS
+ONE SPRAY. A THOUSAND CHRISTMAS DREAMS.
+
+VISUAL STYLE: Photorealistic Hollywood cinematography, ARRI Alexa 65 aesthetic, anamorphic lenses, dynamic camera movements, macro product photography, beautiful golden lighting, realistic snowfall, magical VFX, premium reflections and cinematic color grading.
+
+AUDIO: Playful Christmas orchestral music, funny workshop sounds, magical bells, fragrance spray effects and an epic Christmas finale.
+
+STRICT RULES: Follow all 12 storyboard panels faithfully. Maintain Santa's face, costume and beard, consistent perfume packaging, natural movements and seamless transitions. No cartoon visuals, distorted faces, flickering or random text.
+
+Create an entertaining, luxurious, magical and unforgettable Christmas TV commercial with premium Hollywood production quality.
+```
+
+<a id="animation-65"></a>
+### 156. 首爾街頭冰淇淋惡作劇反殺喜劇
+
+作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-65#animation-65)** · [原帖](https://x.com/AIwithSynthia/status/2129809291804819585)
+
+15秒寫實韓式街頭搞笑短片，女子被惡作劇潑水搶走冰淇淋後當場潑水反擊，引來路人爆笑。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-65#animation-65"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-65.webp" width="560" alt="首爾街頭冰淇淋惡作劇反殺喜劇 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+A photorealistic Korean revenge-comedy scene on a busy Seoul street. A stylish young Korean woman in a white crop top and denim shorts walks happily, eating a soft-serve ice cream. A mischievous young man approaches from behind and suddenly pours water from a bottle over her head and back. Laughing, he snatches her ice cream and takes a big bite. The woman turns around, gives him a furious look, then suddenly grabs a nearby cup of water and pours it over his head. He stands shocked, completely soaked, while pedestrians burst into laughter. She takes back her ice cream, smiles confidently and walks away. Cinematic handheld camera, hilarious facial expressions, realistic water physics, natural movements, authentic Korean street atmosphere, 4K live-action quality. Exactly 15 seconds, no animation, no subtitles, no watermark.
+```
+
+<a id="animation-66"></a>
+### 157. 水彩繪本小企鵝極光冒險一鏡到底
+
+作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 29 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-66#animation-66)** · [原帖](https://x.com/AIwithSynthia/status/2130190595054608751)
+
+一鏡到底水彩繪本動畫，畫筆繪出的紅圍巾小企鵝滑過冰坡與極光冰堡，最終走出畫紙化作熱可可旁的立體紙藝。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-66#animation-66"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-66.webp" width="560" alt="水彩繪本小企鵝極光冒險一鏡到底 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Create a magical watercolor storybook animation in one continuous shot, with no cuts. A tiny adorable baby penguin with fluffy black-and-white feathers, sparkling blue eyes, orange feet, and a red knitted scarf magically comes alive on a cream sketchbook page. A real artist's hand paints the snowy world, and every brushstroke transforms into living animation. The penguin slides down sparkling ice hills, plays with baby seals, glides across a frozen lake, discovers a glowing ice castle, and dances beneath colorful northern lights. Finally, the camera pulls back to reveal a real wooden desk, where the penguin steps out of the illustration and transforms into a tiny 3D paper-crafted figure beside a warm cup of cocoa.
+
+Beautiful hand-painted watercolor textures, delicate ink outlines, visible paper grain, dreamy pastel colors, expressive movements, magical transformations, consistent character design, and smooth cinematic camera movement.
+
+Sound: Gentle orchestral music, winter wind, tiny footsteps, playful animal sounds, and magical chimes. No dialogue, no text.
+```
+
+<a id="animation-67"></a>
+### 158. 粉色幼龍田園戶外烘焙奇幻動畫
+
+作者 [@AizaAi12](https://x.com/AizaAi12) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-67#animation-67)** · [原帖](https://x.com/AizaAi12/status/2131207404570509423)
+
+4K寫實3D奇幻動畫，年輕女子與萌態十足的粉色幼龍在鄉間木桌旁一同烘焙，粉色麵粉星塵綻放充滿童趣。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-67#animation-67"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-67.webp" width="560" alt="粉色幼龍田園戶外烘焙奇幻動畫 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Create a magical, ultra-realistic 3D animated fantasy video featuring a cute baby pink dragon and a beautiful young woman baking together outdoors in a peaceful countryside setting.
+
+A beautiful young woman wearing a white blouse sits at a rustic wooden table with a basket full of freshly baked treats. Beside her is an adorable baby pink dragon with soft detailed scales, big expressive golden eyes, tiny horns, and beautiful pink wings.
+
+The little dragon playfully helps the woman prepare food on the wooden table. Suddenly, a magical cloud of pink flour and sparkling dust bursts into the air, surprising the woman. She laughs joyfully while the baby dragon looks curious and playful.
+
+The dragon then rests its tiny head on the table before proudly standing up, spreading its beautiful wings and celebrating its little cooking adventure.
+
+Visual Style: Cinematic 3D animation, ultra-detailed textures, adorable fantasy characters, realistic facial expressions, smooth natural movements, soft daylight, magical pink particles, beautiful green countryside, shallow depth of field, and professional cinematic camera movements.
+
+Quality: 4K Ultra HD, highly detailed, realistic lighting, smooth animation, expressive characters, magical atmosphere, 24 FPS.
+```
+
+<a id="animation-68"></a>
+### 159. 曠野三景自然紀錄片縮時攝影
+
+作者 [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 8 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-68#animation-68)** · [原帖](https://x.com/Alyssa4aicreate/status/2130820388313571433)
+
+8秒寫實自然紀錄片級縮時三連切，依序呈現黎明花崗岩尖峰雲海、黑沙灘極光舞動與紅岩台地雲影掠過。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-68#animation-68"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/animation-68.webp" width="560" alt="曠野三景自然紀錄片縮時攝影 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+16:9, 8 seconds. Nature-documentary-grade, photoreal landscape timelapse: real camera, natural light, no CG game look, no oversaturated dreamy rendering, no subtitles, no readable text. Wild Western landscapes, fast-motion timelapse, three scenes in hard cuts.
+
+0–3 s | Granite spires at dawn: jagged granite towers rise over a glacial valley, low cloud streams between the peaks, and pink light turns to gold on the rock faces.
+3–6 s | Black-sand coast aurora: green and violet aurora curtains dance over a dark volcanic beach, waves rush in and out, and chunks of ice glitter in the wet sand.
+6–8 s | Red mesa cloud shadows: cumulus races across a high desert plain, cloud shadows sweep over red rock mesas, and the sky deepens from amber to indigo as the first stars appear.
+
+Audio: wind over rock, surf and ice crackle, open desert air; no voiceover, no music.
+Avoid: CG look, cartoon, people, buildings, readable text, subtitles, watermarks.
+
+Inspired by AI art gallery
 ```
 
 [← 回到 README](../README_zh-TW.md)

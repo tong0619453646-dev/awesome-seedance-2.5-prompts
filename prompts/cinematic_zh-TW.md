@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🎬 電影感 · Awesome Seedance 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 45 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 46 則。提示詞保持原文，未翻譯。
 
 > 一個點子撐起一部短片，靠鏡頭、光線與一個不可能的事件。
 
@@ -65,6 +65,7 @@
 - [車庫黑液態金屬聚合消光BMW](#cinematic-43)
 - [枯枝荊棘人與虹彩玻璃人廢屋夢幻相遇](#cinematic-44)
 - [裂土荒原巨型石沙漏女子時空髮色異變](#cinematic-45)
+- [雪中宮廷馬背倒立射箭](#cinematic-46)
 
 <a id="cinematic-01"></a>
 ### 1. 19 世紀室內的十秒真人幻象
@@ -1334,6 +1335,27 @@ A surreal dark-fantasy cinematic scene featuring a mysterious humanoid creature 
 
 ```text
 Cinematic wide shot of a cracked, dry wasteland under a flat grey overcast sky. Monumental weathered stone hourglasses, some as tall as buildings, stand across the plain; sand pours steadily inside their glass bulbs. A young woman in a muted blue-grey high-collar tunic with white embroidery, a two-tone grey and cream skirt, tall boots, and wide silver cuff bracelets walks toward the nearest hourglass. She stops, looks up at the falling sand, then checks a thick silver wrist device with growing alarm. Her appearance morphs mid-shot: long brown hair with bangs becomes windblown blonde, then a darker brown, while the outfit stays the same. Close-ups show wide eyes and hands pressed to her temples as small dark particles drift in the air. She turns away, then looks back over her shoulder with a faint, knowing smile. Desaturated earth tones, soft diffused light, shallow depth of field on close-ups, photorealistic, filmic, slow deliberate camera moves.
+```
+
+<a id="cinematic-46"></a>
+### 46. 雪中宮廷馬背倒立射箭
+
+作者 [@EugBass](https://x.com/EugBass) · 16 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-46#cinematic-46)** · [原帖](https://x.com/EugBass/status/2133177417275453805)
+
+一鏡到底呈現紅白古裝女子在飄雪宮廷的白馬背上倒立拉弓，精準射中空中氣球。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-46#cinematic-46"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-46.webp" width="320" alt="雪中宮廷馬背倒立射箭 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Young woman in red and white traditional Chinese outfit with white stockings is doing a handstand on a white horse in a snowy courtyard
+
+She is bent backwards in an extreme flexible pose, drawing a large bow and aiming at a pink balloon floating in the air
+
+She releases the arrow and hits the balloon
+
+Traditional Chinese palace architecture in the background, falling snow, cinematic lighting, realistic, continuous shot
 ```
 
 [← 回到 README](../README_zh-TW.md)

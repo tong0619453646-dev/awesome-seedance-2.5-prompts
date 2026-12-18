@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-297_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🥊 動作 · Awesome Seedance 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 25 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 28 則。提示詞保持原文，未翻譯。
 
 > 打鬥、對決與追逐，依節拍逐段設計。
 
@@ -45,9 +45,12 @@
 - [維多利亞溫室一鏡到底銀色飛鏢穿梭](#action-23)
 - [賣掉前任停放半年SUV的反轉喜劇廣告](#action-24)
 - [夕陽斷橋女戰士電漿步槍衝擊波清場活屍](#action-25)
+- [暴雨古剎庭院慢動作騰空側踢](#action-26)
+- [停電體育館超自然本能覺醒格鬥](#action-27)
+- [聖誕雪山度假村纜車與雪橇追逐](#action-29)
 
 <a id="action-01"></a>
-### 64. 積水地鐵檢修廳裡的 30 秒近身格鬥
+### 65. 積水地鐵檢修廳裡的 30 秒近身格鬥
 
 作者 [@lansenai](https://x.com/lansenai) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-01#action-01)** · [原帖](https://x.com/lansenai/status/2083521805176988016)
 
@@ -152,7 +155,7 @@ https://github.com/user-attachments/assets/b677d7cf-1794-4a2c-95d7-75843c8a8533
 ```
 
 <a id="action-02"></a>
-### 65. 古風客棧裡的武俠動作喜劇
+### 66. 古風客棧裡的武俠動作喜劇
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-02#action-02)** · [原帖](https://x.com/johnagi168/status/2083430135152209926)
 
@@ -200,7 +203,7 @@ A和B保持着帅气的接杀姿势僵在原地，剑和筷子还举着，齐刷
 ```
 
 <a id="action-03"></a>
-### 66. 虎牢關對決，人物取自參考圖
+### 67. 虎牢關對決，人物取自參考圖
 
 作者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-03#action-03)** · [原帖](https://x.com/tanabe_fragm/status/2083350000743203080)
 
@@ -223,7 +226,7 @@ Image 3
 ```
 
 <a id="action-04"></a>
-### 67. 競技場對決，依秒逐拍寫
+### 68. 競技場對決，依秒逐拍寫
 
 作者 [@WolfRiccardo](https://x.com/WolfRiccardo) · 15 秒 · 2:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-04#action-04)** · [原帖](https://x.com/wolfriccardo/status/2083340298944712973)
 
@@ -247,7 +250,7 @@ Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.
 ```
 
 <a id="action-05"></a>
-### 68. 日本綜藝風落水挑戰
+### 69. 日本綜藝風落水挑戰
 
 作者 [@NexlowX](https://x.com/NexlowX) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-05#action-05)** · [原帖](https://x.com/nexlowx/status/2083281796351881692)
 
@@ -284,7 +287,7 @@ Prompt 👇
 ```
 
 <a id="action-06"></a>
-### 69. 暴雨夜攀爬灌水植物塔
+### 70. 暴雨夜攀爬灌水植物塔
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-06#action-06)** · [原帖](https://x.com/bmx_ai13/status/2083276955634589734)
 
@@ -299,7 +302,7 @@ Scene and Mood: A lone figure climbs upward through a flooding vertical botanica
 ```
 
 <a id="action-07"></a>
-### 70. 雨中破廟三分鐘武俠劍戲
+### 71. 雨中破廟三分鐘武俠劍戲
 
 作者 [@baqiceloudezhu](https://x.com/baqiceloudezhu) · 180 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-07#action-07)** · [原帖](https://x.com/baqiceloudezhu/status/2083105322919731519)
 
@@ -346,7 +349,7 @@ https://github.com/user-attachments/assets/988d611b-8739-49bd-93ef-a6feab052e89
 ```
 
 <a id="action-08"></a>
-### 71. 三十秒不間斷的動作長鏡頭
+### 72. 三十秒不間斷的動作長鏡頭
 
 作者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-08#action-08)** · [原帖](https://x.com/tanabe_fragm/status/2083098671609241666)
 
@@ -479,7 +482,7 @@ Photorealistic live action, IMAX cinematic realism, ultra-detailed environments,
 ```
 
 <a id="action-09"></a>
-### 72. 電影規模的空中動作奇觀
+### 73. 電影規模的空中動作奇觀
 
 作者 [@Artedeingenio](https://x.com/Artedeingenio) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-09#action-09)** · [原帖](https://x.com/artedeingenio/status/2083573043322814869)
 
@@ -544,7 +547,7 @@ Sound design: soaring cinematic orchestra, thunderous percussion, deep brass, ro
 ```
 
 <a id="action-10"></a>
-### 73. 一戰空戰，逐鏡頭寫明攝影參數
+### 74. 一戰空戰，逐鏡頭寫明攝影參數
 
 作者 [@df_reno](https://x.com/df_reno) · 29 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-10#action-10)** · [原帖](https://x.com/df_reno/status/2083482898129449091)
 
@@ -593,7 +596,7 @@ https://github.com/user-attachments/assets/cca208f7-3424-442d-a870-bf1184ebf001
 ```
 
 <a id="action-11"></a>
-### 74. 低機位下兩名武者對撞
+### 75. 低機位下兩名武者對撞
 
 作者 [@renataro9](https://x.com/renataro9) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-11#action-11)** · [原帖](https://x.com/renataro9/status/2083455580690378792)
 
@@ -646,7 +649,7 @@ Maintain consistent faces, bodies and clothing throughout. Exactly two fighters,
 ```
 
 <a id="action-12"></a>
-### 75. 現代舞與幽靈刀戰的融合
+### 76. 現代舞與幽靈刀戰的融合
 
 作者 [@aimikoda](https://x.com/aimikoda) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-12#action-12)** · [原帖](https://x.com/aimikoda/status/2083371107755692388)
 
@@ -663,7 +666,7 @@ The performance begins mid-attack as a shadow wolf leaps through the smoke and t
 ```
 
 <a id="action-13"></a>
-### 76. 暗黑奇幻團戰：喚出熔岩巨樹迎戰角魔群
+### 77. 暗黑奇幻團戰：喚出熔岩巨樹迎戰角魔群
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-13#action-13)** · [原帖](https://x.com/itsSaira_1/status/2107685928647160275)
 
@@ -680,7 +683,7 @@ Cinematic dark fantasy battle, 16:9, photoreal, shallow depth of field, anamorph
 ```
 
 <a id="action-14"></a>
-### 77. 黃昏社區突發感染：30 秒鄰里防衛戰
+### 78. 黃昏社區突發感染：30 秒鄰里防衛戰
 
 作者 [@auqibhabib](https://x.com/auqibhabib) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-14#action-14)** · [原帖](https://x.com/auqibhabib/status/2107346452494381298)
 
@@ -751,7 +754,7 @@ Made with seedance 2.5 on @SocialSight
 ```
 
 <a id="action-15"></a>
-### 78. 餐廳後廚 10 秒近身打鬥：搖晃銅鍋與不鏽鋼台面交鋒
+### 79. 餐廳後廚 10 秒近身打鬥：搖晃銅鍋與不鏽鋼台面交鋒
 
 作者 [@Alina_with_Ai](https://x.com/Alina_with_Ai) · 10 秒 · 2:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-15#action-15)** · [原帖](https://x.com/Alina_with_Ai/status/2113816556140675163)
 
@@ -785,7 +788,7 @@ Sound: impact thuds, fabric whooshes, shoes squeaking on tile, clattering pots a
 ```
 
 <a id="action-16"></a>
-### 79. 巡警先期處置路邊灌木火警並疏散行人
+### 80. 巡警先期處置路邊灌木火警並疏散行人
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-16#action-16)** · [原帖](https://x.com/Strength04_X/status/2084820946595229811)
 
@@ -803,7 +806,7 @@ RESPONDING OFFICER: Male, late 30s. Standard patrol uniform. Chest-mounted
 ```
 
 <a id="action-17"></a>
-### 80. 地下停車場超廣角微距 FPV 追貓
+### 81. 地下停車場超廣角微距 FPV 追貓
 
 作者 [@yesand_ai](https://x.com/yesand_ai) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-17#action-17)** · [原帖](https://x.com/yesand_ai/status/2084129984202096937)
 
@@ -822,7 +825,7 @@ Ultra-wide-angle macro FPV body-hugging tracking shot chasing a cat. The subject
 ```
 
 <a id="action-18"></a>
-### 81. 雪山鎖鏈遺跡巨鷹空中激戰救援
+### 82. 雪山鎖鏈遺跡巨鷹空中激戰救援
 
 作者 [@laviniavelle](https://x.com/laviniavelle) · 28 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-18#action-18)** · [原帖](https://x.com/laviniavelle/status/2126537953014886782)
 
@@ -837,7 +840,7 @@ High budget 3D CGI fantasy action sequence in a vast snowy mountain valley surro
 ```
 
 <a id="action-19"></a>
-### 82. 暴風雨海灘充氣飛機懸崖絕境逃生
+### 83. 暴風雨海灘充氣飛機懸崖絕境逃生
 
 作者 [@YourAlphaMom](https://x.com/YourAlphaMom) · 31 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-19#action-19)** · [原帖](https://x.com/YourAlphaMom/status/2097754490652754080)
 
@@ -1006,7 +1009,7 @@ Do not lose visibility because of darkness
 ```
 
 <a id="action-20"></a>
-### 83. 1950 年代廣島長崎戰後遺跡 1:1 黑白紀實
+### 84. 1950 年代廣島長崎戰後遺跡 1:1 黑白紀實
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-20#action-20)** · [原帖](https://x.com/bmx_ai13/status/2088069845980151897)
 
@@ -1021,7 +1024,7 @@ Create a 30 second photorealistic documentary style video in 1:1 aspect ratio, f
 ```
 
 <a id="action-21"></a>
-### 84. 夜間露天演唱會活屍爆發吉他手護場
+### 85. 夜間露天演唱會活屍爆發吉他手護場
 
 作者 [@auqibhabib](https://x.com/auqibhabib) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-21#action-21)** · [原帖](https://x.com/auqibhabib/status/2108459477649543194)
 
@@ -1088,7 +1091,7 @@ Cinematic horror-action short film set at an outdoor music concert at night, ope
 ```
 
 <a id="action-22"></a>
-### 85. 六鏡硬切機能少女超巨型光效武器秀
+### 86. 六鏡硬切機能少女超巨型光效武器秀
 
 作者 [@iamzvai](https://x.com/iamzvai) · 25 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-22#action-22)** · [原帖](https://x.com/iamzvai/status/2126141464404971857)
 
@@ -1146,7 +1149,7 @@ Cinematic horror-action short film set at an outdoor music concert at night, ope
 ```
 
 <a id="action-23"></a>
-### 86. 維多利亞溫室一鏡到底銀色飛鏢穿梭
+### 87. 維多利亞溫室一鏡到底銀色飛鏢穿梭
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-23#action-23)** · [原帖](https://x.com/Aqsahere_/status/2127386601680687114)
 
@@ -1168,7 +1171,7 @@ Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24f
 ```
 
 <a id="action-24"></a>
-### 87. 賣掉前任停放半年SUV的反轉喜劇廣告
+### 88. 賣掉前任停放半年SUV的反轉喜劇廣告
 
 作者 [@aniyaintel](https://x.com/aniyaintel) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-24#action-24)** · [原帖](https://x.com/aniyaintel/status/2131037048337559717)
 
@@ -1185,7 +1188,7 @@ Hyper-realistic live-action comedy advertisement, expressive acting, natural dia
 ```
 
 <a id="action-25"></a>
-### 88. 夕陽斷橋女戰士電漿步槍衝擊波清場活屍
+### 89. 夕陽斷橋女戰士電漿步槍衝擊波清場活屍
 
 作者 [@laviniavelle](https://x.com/laviniavelle) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-25#action-25)** · [原帖](https://x.com/laviniavelle/status/2121460273374802326)
 
@@ -1197,6 +1200,93 @@ Hyper-realistic live-action comedy advertisement, expressive acting, natural dia
 
 ```text
 Cinematic action shot in 4K, photorealistic style a fierce East Asian female warrior with long dark hair wearing a tactical black leather jacket stands alone in the middle of a jammed abandoned multi lane bridge resembling the Brooklyn Bridge at sunset with a city skyline in the background Abandoned cars and debris are scattered everywhere with fallen zombies on the ground She faces a massive horde of approaching zombies, suddenly raises a futuristic high-tech sci-fi plasma rifle that glows with intense blue electrical energy rings, and fires a massive expanding shockwave blast that knocks back and clears the zombie horde. Smooth camera movement, dramatic lighting, highly detailed textures, cinematic blockbuster look.
+```
+
+<a id="action-26"></a>
+### 90. 暴雨古剎庭院慢動作騰空側踢
+
+作者 [@AyeshaEvie](https://x.com/AyeshaEvie) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-26#action-26)** · [原帖](https://x.com/AyeshaEvie/status/2125965504036982938)
+
+高速升格鏡頭定格暴雨中的東方古剎庭院，黑西裝青年凌空側踢落地出刃，激起漫天雨霧水花。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-26#action-26"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-26.webp" width="560" alt="暴雨古剎庭院慢動作騰空側踢 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Cinematic slow-motion martial arts action shot set in pouring rain outside a traditional East Asian temple courtyard with dark stone steps and curved tiled eaves. A muscular young man with styled brown hair, glasses, a gold necklace, and an unbuttoned black suit jacket with rolled sleeves (no shirt) and black pants leaps horizontally into a mid-air side kick, sending a burst of mist and water droplets flying. He lands hard in a wide, low combat stance, holding a sleek metal blade back in his right hand with his left arm extended forward as a massive explosion of water spray, mist, and small debris erupts beside him. Cool moody lighting, dramatic rain streaks, water dripping from his jacket and arm, high-speed action cinematography, shallow depth of field, fading to black at the end.
+```
+
+<a id="action-27"></a>
+### 91. 停電體育館超自然本能覺醒格鬥
+
+作者 [@doctorwasif](https://x.com/doctorwasif) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-27#action-27)** · [原帖](https://x.com/doctorwasif/status/2133803394443665787)
+
+30秒寫實超自然武術動作戲，停電的高中體育館內，受霸凌女生身體本能覺醒動能反擊，伴隨衝擊波擊倒五名惡霸。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-27#action-27"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-27.webp" width="560" alt="停電體育館超自然本能覺醒格鬥 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Create a cinematic AAA supernatural martial-arts action scene in a dark Korean high-school gymnasium during an emergency blackout.
+
+CHARACTER: SO-YEON ("image_1") — preserve her exact face, identity, body and appearance throughout. Small-framed Korean woman, messy black hair, oversized black hoodie, black sweatpants and black Converse. Exactly one So-Yeon.
+
+SCENE: Five delinquent male classmates surround and bully her. One grabs her hoodie and shoves her against metal bleachers. She looks frightened and apologizes. Another punches her stomach.
+
+AWAKENING: Her nervous system involuntarily absorbs and redirects physical momentum. Her body automatically counters every attack with terrifying precision. She remains confused and frightened, never consciously controlling her power.
+
+COMBAT: Fast, continuous karate, taekwondo and pencak silat choreography. Fluid parries, wrist redirects, punches, elbows, sweeps, side kicks and spinning back kicks. She defeats all five attackers through instinctive movements without staged poses or pauses.
+
+IMPACT BLOOM VFX: Every decisive contact produces a brief white-hot flash with pale-blue edges, followed by physically grounded kinetic shockwaves. Dust rings erupt across the wooden floor, basketballs bounce, chairs scatter, papers fly, windows tremble and gym equipment rattles. No magical beams, fire, plasma or glowing aura.
+
+30-SECOND PROGRESSION:
+
+- 0–6s: Bullying, humiliation and first unexpected kinetic counter.
+- 6–15s: Her body automatically parries and strikes multiple attackers.
+- 15–21s: Rapid martial-arts combinations defeat the remaining attackers.
+- 21–26s: The leader launches a final attack. She absorbs the impact and unleashes a powerful spinning back kick.
+- 26–30s: Massive final Impact Bloom shakes the gym. The last attacker slides backward. Dust settles as So-Yeon stares at her trembling hands, terrified of her own power, then quietly walks toward the exit.
+
+CAMERA: Aggressive handheld pursuit, tight facial shots, low-angle tracking, whip-pans and realistic impact shake. Readable choreography with brief micro slow-motion only on decisive impacts.
+
+AUDIO: No music, subtitles or narration. Only Korean dialogue, breathing, footsteps, punches, metal rattling, wooden floor vibrations and environmental destruction.
+
+STRICT RULES: Photorealistic human actors, consistent identities, exactly five opponents, unarmed combat, realistic biomechanics, physically motivated VFX. No character duplication, CGI transformations, teleportation or fantasy effects.
+
+FINAL FEEL: A frightened schoolgirl discovers that her body has become an involuntary kinetic weapon. She is as terrified of her awakening as her attackers are.
+```
+
+<a id="action-29"></a>
+### 92. 聖誕雪山度假村纜車與雪橇追逐
+
+作者 [@Hassanlaurent](https://x.com/Hassanlaurent) · 25 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-29#action-29)** · [原帖](https://x.com/Hassanlaurent/status/2131307618748526700)
+
+25秒節日動作喜劇短片，女子在燈火璀璨的聖誕滑雪場遭眾人追逐，先後上演懸吊纜車、滑下雪頂與紅雪橇飛馳逃生。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-29#action-29"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-29.webp" width="560" alt="聖誕雪山度假村纜車與雪橇追逐 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Create a hyper-realistic, cinematic Christmas adventure action short film set in a magical snowy mountain resort at night. The entire environment is decorated with glowing Christmas lights, giant Christmas trees, festive cabins, snow-covered rooftops, and beautiful winter scenery.
+
+**Scene 1 (0–4s):** A young woman wearing a cream winter jacket and black pants runs through a crowded Christmas ski resort. Behind her, a large group of people dressed in festive winter outfits chase her. She looks back with a surprised expression. Cinematic tracking camera, realistic running movements.
+
+**Scene 2 (4–8s):** She desperately grabs the metal frame of a moving ski lift chair and hangs underneath it while it travels above the snowy resort. Another man grabs on behind her. A dramatic aerial camera captures the dangerous and funny situation.
+
+**Scene 3 (8–12s):** The woman swings beneath the ski lift, passing above beautifully decorated wooden Christmas cabins. Snow-covered mountains and warm golden lights create a magical cinematic atmosphere.
+
+**Scene 4 (12–16s):** She loses her grip and slides down a snow-covered rooftop, landing on a festive wooden terrace. People rush after her as she struggles to escape.
+
+**Scene 5 (16–20s):** She spots a bright red snow sled near a giant Christmas tree, jumps onto it, and quickly pushes herself forward. A man tries to follow her.
+
+**Scene 6 (20–25s):** She races downhill on the red sled through a beautiful Christmas village. The camera follows closely from behind, capturing flying snow, glowing Christmas trees, decorated cabins, and a spectacular festive landscape.
+
+**Final Shot:** A wide cinematic aerial shot reveals the woman sledding toward a giant illuminated Christmas tree in the middle of a magical snowy resort.
+
+**Visual Style:** Ultra-realistic Hollywood action comedy, photorealistic characters, natural body movements, dynamic camera angles, smooth tracking shots, realistic snow physics, cinematic lighting, detailed winter clothing, warm Christmas lights contrasting with cool blue nighttime snow, 4K quality, seamless scene transitions, 16:9 widescreen cinematic composition.
 ```
 
 [← 回到 README](../README_zh-TW.md)
