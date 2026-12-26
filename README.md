@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-357_cases-111111)](README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**Seedance 2.5 prompts: 331 copyable video prompts with their result clips, from one-take camera moves to reference-image scenes. Run any of them on APIKO.**
+**Seedance 2.5 prompts: 357 copyable video prompts with their result clips, from one-take camera moves to reference-image scenes. Run any of them on APIKO.**
 
 Seedance 2.5 prompts with the clips they made: copy one, or send it to the model page with the text already filled in. Every result video plays right here on GitHub.
 
@@ -83,14 +83,14 @@ Patterns that repeat across the examples below, each with a template you can fil
 ## 📑 Menu
 
 - [⭐ Featured](#featured) (6)
-- [🎬 Cinematic](prompts/cinematic.md) (46) — Single-idea films where lens, light and one impossible event do the work.
+- [🎬 Cinematic](prompts/cinematic.md) (50) — Single-idea films where lens, light and one impossible event do the work.
 - [📹 Documentary and vlog](prompts/documentary.md) (18) — Handheld, phone and camcorder looks that pass for real footage.
-- [🥊 Action](prompts/action.md) (28) — Fights, duels and chases planned beat by beat.
-- [🧸 Animation](prompts/animation.md) (67) — Anime, hand-drawn and 3D cartoon looks, from flat 2D to family-film style.
-- [💬 Dialogue](prompts/dialogue.md) (23) — Scenes where people talk, with voices, accents or languages specified.
-- [👟 Product and fashion](prompts/product.md) (77) — Commercial spots, beauty films and outfit changes timed to a beat.
+- [🥊 Action](prompts/action.md) (32) — Fights, duels and chases planned beat by beat.
+- [🧸 Animation](prompts/animation.md) (73) — Anime, hand-drawn and 3D cartoon looks, from flat 2D to family-film style.
+- [💬 Dialogue](prompts/dialogue.md) (24) — Scenes where people talk, with voices, accents or languages specified.
+- [👟 Product and fashion](prompts/product.md) (81) — Commercial spots, beauty films and outfit changes timed to a beat.
 - [⏱️ Long form](prompts/long-form.md) (18) — Clips of 30 seconds and more, held together by timecodes or one continuous shot.
-- [🖼️ Reference images](prompts/reference.md) (54) — Prompts that bind uploaded pictures to characters and say what each picture may supply.
+- [🖼️ Reference images](prompts/reference.md) (61) — Prompts that bind uploaded pictures to characters and say what each picture may supply.
 - [❓ FAQ](#faq)
 - [🔗 Related](#related)
 
@@ -98,7 +98,7 @@ Patterns that repeat across the examples below, each with a template you can fil
 ## ⭐ Featured
 
 <a id="long-form-01"></a>
-### 260. Thirty seconds inside a London techno club, no cuts
+### 279. Thirty seconds inside a London techno club, no cuts
 
 by [@JMSvid](https://x.com/JMSvid) · 30s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-01#long-form-01)** · [Original post](https://x.com/JMSvid/status/2083210992343756893)
 
@@ -188,7 +188,7 @@ Maintain one continuous uninterrupted shot, seamless transitions, consistent cha
 ```
 
 <a id="animation-02"></a>
-### 94. Anime film look with a different lens on every cut
+### 102. Anime film look with a different lens on every cut
 
 by [@studio_oneroom](https://x.com/studio_oneroom) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [Original post](https://x.com/studio_oneroom/status/2083544722996686991)
 
@@ -430,7 +430,7 @@ capcutcpp & capcutseedance25
 ```
 
 <a id="documentary-01"></a>
-### 47. Handheld DV morning dog-walk vlog
+### 51. Handheld DV morning dog-walk vlog
 
 by [@maxxmalist](https://x.com/maxxmalist) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [Original post](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -484,14 +484,14 @@ She smiles into the lens.
 She gives a small wave and ends the recording.
 ```
 
-- **[🎬 All 46 Cinematic cases](prompts/cinematic.md)**
+- **[🎬 All 50 Cinematic cases](prompts/cinematic.md)**
 - **[📹 All 18 Documentary and vlog cases](prompts/documentary.md)**
-- **[🥊 All 28 Action cases](prompts/action.md)**
-- **[🧸 All 67 Animation cases](prompts/animation.md)**
-- **[💬 All 23 Dialogue cases](prompts/dialogue.md)**
-- **[👟 All 77 Product and fashion cases](prompts/product.md)**
+- **[🥊 All 32 Action cases](prompts/action.md)**
+- **[🧸 All 73 Animation cases](prompts/animation.md)**
+- **[💬 All 24 Dialogue cases](prompts/dialogue.md)**
+- **[👟 All 81 Product and fashion cases](prompts/product.md)**
 - **[⏱️ All 18 Long form cases](prompts/long-form.md)**
-- **[🖼️ All 54 Reference images cases](prompts/reference.md)**
+- **[🖼️ All 61 Reference images cases](prompts/reference.md)**
 
 <a id="faq"></a>
 ## ❓ FAQ
@@ -520,7 +520,7 @@ Prompts here keep the author's original language. Seedance 2.5 accepts Chinese a
 <details>
 <summary><b>How long can a Seedance 2.5 video be?</b></summary>
 
-4 to 30 seconds at 480p, 720p or 1080p. Some cards here list longer targets from their authors; split those into clips of up to 30 seconds.
+4 to 30 seconds at 480p, 720p, 1080p or 4K. Some cards here list longer targets from their authors; split those into clips of up to 30 seconds.
 
 </details>
 

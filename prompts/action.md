@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-357_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🥊 Action · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 28 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 32 cases on this page. The prompts are not translated.
 
 > Fights, duels and chases planned beat by beat.
 
@@ -48,9 +48,13 @@
 - [Rainy Temple Courtyard Slow-Motion Kick](#action-26)
 - [Blackout School Gym Kinetic Awakening Fight](#action-27)
 - [Christmas Ski Resort Lift and Sled Chase](#action-29)
+- [Classical Chinese Sleeve Dance One-Take](#action-30)
+- [Studio Fantasy Armor Transformation](#action-31)
+- [Enchanted Forest Couple vs. Giant Flame Wolf](#action-32)
+- [Desert Bio-Mech Rail-Sniper 5-Mile Shot](#action-34)
 
 <a id="action-01"></a>
-### 65. Thirty-second close combat in a flooded metro hall
+### 69. Thirty-second close combat in a flooded metro hall
 
 by [@lansenai](https://x.com/lansenai) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-01#action-01)** · [Original post](https://x.com/lansenai/status/2083521805176988016)
 
@@ -155,7 +159,7 @@ https://github.com/user-attachments/assets/b677d7cf-1794-4a2c-95d7-75843c8a8533
 ```
 
 <a id="action-02"></a>
-### 66. Wuxia action comedy in a period inn
+### 70. Wuxia action comedy in a period inn
 
 by [@johnAGI168](https://x.com/johnAGI168) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-02#action-02)** · [Original post](https://x.com/johnagi168/status/2083430135152209926)
 
@@ -203,7 +207,7 @@ A和B保持着帅气的接杀姿势僵在原地，剑和筷子还举着，齐刷
 ```
 
 <a id="action-03"></a>
-### 67. Duel at Hulao Pass, identities from reference images
+### 71. Duel at Hulao Pass, identities from reference images
 
 by [@tanabe_fragm](https://x.com/tanabe_fragm) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-03#action-03)** · [Original post](https://x.com/tanabe_fragm/status/2083350000743203080)
 
@@ -226,7 +230,7 @@ Image 3
 ```
 
 <a id="action-04"></a>
-### 68. Arena duel, written beat by timed beat
+### 72. Arena duel, written beat by timed beat
 
 by [@WolfRiccardo](https://x.com/WolfRiccardo) · 15s · 2:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-04#action-04)** · [Original post](https://x.com/wolfriccardo/status/2083340298944712973)
 
@@ -250,7 +254,7 @@ Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.
 ```
 
 <a id="action-05"></a>
-### 69. Japanese game-show wipeout
+### 73. Japanese game-show wipeout
 
 by [@NexlowX](https://x.com/NexlowX) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-05#action-05)** · [Original post](https://x.com/nexlowx/status/2083281796351881692)
 
@@ -287,7 +291,7 @@ Prompt 👇
 ```
 
 <a id="action-06"></a>
-### 70. Climbing a flooding botanical tower in a night storm
+### 74. Climbing a flooding botanical tower in a night storm
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-06#action-06)** · [Original post](https://x.com/bmx_ai13/status/2083276955634589734)
 
@@ -302,7 +306,7 @@ Scene and Mood: A lone figure climbs upward through a flooding vertical botanica
 ```
 
 <a id="action-07"></a>
-### 71. Three minutes of wuxia swordplay in a ruined temple
+### 75. Three minutes of wuxia swordplay in a ruined temple
 
 by [@baqiceloudezhu](https://x.com/baqiceloudezhu) · 180s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-07#action-07)** · [Original post](https://x.com/baqiceloudezhu/status/2083105322919731519)
 
@@ -349,7 +353,7 @@ https://github.com/user-attachments/assets/988d611b-8739-49bd-93ef-a6feab052e89
 ```
 
 <a id="action-08"></a>
-### 72. Thirty seconds of action in one unbroken take
+### 76. Thirty seconds of action in one unbroken take
 
 by [@tanabe_fragm](https://x.com/tanabe_fragm) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-08#action-08)** · [Original post](https://x.com/tanabe_fragm/status/2083098671609241666)
 
@@ -482,7 +486,7 @@ Photorealistic live action, IMAX cinematic realism, ultra-detailed environments,
 ```
 
 <a id="action-09"></a>
-### 73. Aerial action spectacle, feature-film scale
+### 77. Aerial action spectacle, feature-film scale
 
 by [@Artedeingenio](https://x.com/Artedeingenio) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-09#action-09)** · [Original post](https://x.com/artedeingenio/status/2083573043322814869)
 
@@ -547,7 +551,7 @@ Sound design: soaring cinematic orchestra, thunderous percussion, deep brass, ro
 ```
 
 <a id="action-10"></a>
-### 74. WWI dogfight, camera specified shot by shot
+### 78. WWI dogfight, camera specified shot by shot
 
 by [@df_reno](https://x.com/df_reno) · 29s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-10#action-10)** · [Original post](https://x.com/df_reno/status/2083482898129449091)
 
@@ -596,7 +600,7 @@ https://github.com/user-attachments/assets/cca208f7-3424-442d-a870-bf1184ebf001
 ```
 
 <a id="action-11"></a>
-### 75. Two martial artists clash, low-angle
+### 79. Two martial artists clash, low-angle
 
 by [@renataro9](https://x.com/renataro9) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-11#action-11)** · [Original post](https://x.com/renataro9/status/2083455580690378792)
 
@@ -649,7 +653,7 @@ Maintain consistent faces, bodies and clothing throughout. Exactly two fighters,
 ```
 
 <a id="action-12"></a>
-### 76. Contemporary dance meets spectral blade combat
+### 80. Contemporary dance meets spectral blade combat
 
 by [@aimikoda](https://x.com/aimikoda) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-12#action-12)** · [Original post](https://x.com/aimikoda/status/2083371107755692388)
 
@@ -666,7 +670,7 @@ The performance begins mid-attack as a shadow wolf leaps through the smoke and t
 ```
 
 <a id="action-13"></a>
-### 77. Tree guardian summoned against a dark-fantasy demon horde
+### 81. Tree guardian summoned against a dark-fantasy demon horde
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-13#action-13)** · [Original post](https://x.com/itsSaira_1/status/2107685928647160275)
 
@@ -683,7 +687,7 @@ Cinematic dark fantasy battle, 16:9, photoreal, shallow depth of field, anamorph
 ```
 
 <a id="action-14"></a>
-### 78. Thirty-second suburban outbreak and neighborhood fightback
+### 82. Thirty-second suburban outbreak and neighborhood fightback
 
 by [@auqibhabib](https://x.com/auqibhabib) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-14#action-14)** · [Original post](https://x.com/auqibhabib/status/2107346452494381298)
 
@@ -754,7 +758,7 @@ Made with seedance 2.5 on @SocialSight
 ```
 
 <a id="action-15"></a>
-### 79. Ten-second restaurant kitchen brawl amid swinging copper pots
+### 83. Ten-second restaurant kitchen brawl amid swinging copper pots
 
 by [@Alina_with_Ai](https://x.com/Alina_with_Ai) · 10s · 2:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-15#action-15)** · [Original post](https://x.com/Alina_with_Ai/status/2113816556140675163)
 
@@ -788,7 +792,7 @@ Sound: impact thuds, fabric whooshes, shoes squeaking on tile, clattering pots a
 ```
 
 <a id="action-16"></a>
-### 80. Patrol officer's first-responder roadside brush fire evacuation
+### 84. Patrol officer's first-responder roadside brush fire evacuation
 
 by [@Strength04_X](https://x.com/Strength04_X) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-16#action-16)** · [Original post](https://x.com/Strength04_X/status/2084820946595229811)
 
@@ -806,7 +810,7 @@ RESPONDING OFFICER: Male, late 30s. Standard patrol uniform. Chest-mounted
 ```
 
 <a id="action-17"></a>
-### 81. Ultra-wide macro FPV cat chase in an underground garage
+### 85. Ultra-wide macro FPV cat chase in an underground garage
 
 by [@yesand_ai](https://x.com/yesand_ai) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-17#action-17)** · [Original post](https://x.com/yesand_ai/status/2084129984202096937)
 
@@ -825,7 +829,7 @@ Ultra-wide-angle macro FPV body-hugging tracking shot chasing a cat. The subject
 ```
 
 <a id="action-18"></a>
-### 82. Giant white eagle rescue in snowy ruins
+### 86. Giant white eagle rescue in snowy ruins
 
 by [@laviniavelle](https://x.com/laviniavelle) · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-18#action-18)** · [Original post](https://x.com/laviniavelle/status/2126537953014886782)
 
@@ -840,7 +844,7 @@ High budget 3D CGI fantasy action sequence in a vast snowy mountain valley surro
 ```
 
 <a id="action-19"></a>
-### 83. Stormy beach inflatable-plane zombie escape
+### 87. Stormy beach inflatable-plane zombie escape
 
 by [@YourAlphaMom](https://x.com/YourAlphaMom) · 31s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-19#action-19)** · [Original post](https://x.com/YourAlphaMom/status/2097754490652754080)
 
@@ -1009,7 +1013,7 @@ Do not lose visibility because of darkness
 ```
 
 <a id="action-20"></a>
-### 84. 1950s postwar Hiroshima & Nagasaki 1:1 documentary
+### 88. 1950s postwar Hiroshima & Nagasaki 1:1 documentary
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-20#action-20)** · [Original post](https://x.com/bmx_ai13/status/2088069845980151897)
 
@@ -1024,7 +1028,7 @@ Create a 30 second photorealistic documentary style video in 1:1 aspect ratio, f
 ```
 
 <a id="action-21"></a>
-### 85. Rock Concert Outbreak Guitarist Stage Defense
+### 89. Rock Concert Outbreak Guitarist Stage Defense
 
 by [@auqibhabib](https://x.com/auqibhabib) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-21#action-21)** · [Original post](https://x.com/auqibhabib/status/2108459477649543194)
 
@@ -1091,7 +1095,7 @@ Cinematic horror-action short film set at an outdoor music concert at night, ope
 ```
 
 <a id="action-22"></a>
-### 86. Six-Shot Sci-Fi Maidens and Luminous Relics
+### 90. Six-Shot Sci-Fi Maidens and Luminous Relics
 
 by [@iamzvai](https://x.com/iamzvai) · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-22#action-22)** · [Original post](https://x.com/iamzvai/status/2126141464404971857)
 
@@ -1149,7 +1153,7 @@ Six hard-cut C4D and UE5 combat shots showcase six reference heroines unleashing
 ```
 
 <a id="action-23"></a>
-### 87. One-Take Dart Flight Through Victorian Greenhouse
+### 91. One-Take Dart Flight Through Victorian Greenhouse
 
 by [@Aqsahere_](https://x.com/Aqsahere_) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-23#action-23)** · [Original post](https://x.com/Aqsahere_/status/2127386601680687114)
 
@@ -1171,7 +1175,7 @@ Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24f
 ```
 
 <a id="action-24"></a>
-### 88. Selling Ex-Boyfriend's Abandoned SUV Comedy Ad
+### 92. Selling Ex-Boyfriend's Abandoned SUV Comedy Ad
 
 by [@aniyaintel](https://x.com/aniyaintel) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-24#action-24)** · [Original post](https://x.com/aniyaintel/status/2131037048337559717)
 
@@ -1188,7 +1192,7 @@ Hyper-realistic live-action comedy advertisement, expressive acting, natural dia
 ```
 
 <a id="action-25"></a>
-### 89. Bridge Warrior Blasts Zombie Horde With Plasma
+### 93. Bridge Warrior Blasts Zombie Horde With Plasma
 
 by [@laviniavelle](https://x.com/laviniavelle) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-25#action-25)** · [Original post](https://x.com/laviniavelle/status/2121460273374802326)
 
@@ -1203,7 +1207,7 @@ Cinematic action shot in 4K, photorealistic style a fierce East Asian female war
 ```
 
 <a id="action-26"></a>
-### 90. Rainy Temple Courtyard Slow-Motion Kick
+### 94. Rainy Temple Courtyard Slow-Motion Kick
 
 by [@AyeshaEvie](https://x.com/AyeshaEvie) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-26#action-26)** · [Original post](https://x.com/AyeshaEvie/status/2125965504036982938)
 
@@ -1218,7 +1222,7 @@ Cinematic slow-motion martial arts action shot set in pouring rain outside a tra
 ```
 
 <a id="action-27"></a>
-### 91. Blackout School Gym Kinetic Awakening Fight
+### 95. Blackout School Gym Kinetic Awakening Fight
 
 by [@doctorwasif](https://x.com/doctorwasif) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-27#action-27)** · [Original post](https://x.com/doctorwasif/status/2133803394443665787)
 
@@ -1259,7 +1263,7 @@ FINAL FEEL: A frightened schoolgirl discovers that her body has become an involu
 ```
 
 <a id="action-29"></a>
-### 92. Christmas Ski Resort Lift and Sled Chase
+### 96. Christmas Ski Resort Lift and Sled Chase
 
 by [@Hassanlaurent](https://x.com/Hassanlaurent) · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-29#action-29)** · [Original post](https://x.com/Hassanlaurent/status/2131307618748526700)
 
@@ -1287,6 +1291,187 @@ Create a hyper-realistic, cinematic Christmas adventure action short film set in
 **Final Shot:** A wide cinematic aerial shot reveals the woman sledding toward a giant illuminated Christmas tree in the middle of a magical snowy resort.
 
 **Visual Style:** Ultra-realistic Hollywood action comedy, photorealistic characters, natural body movements, dynamic camera angles, smooth tracking shots, realistic snow physics, cinematic lighting, detailed winter clothing, warm Christmas lights contrasting with cool blue nighttime snow, 4K quality, seamless scene transitions, 16:9 widescreen cinematic composition.
+```
+
+<a id="action-30"></a>
+### 97. Classical Chinese Sleeve Dance One-Take
+
+by [@PixelAigc](https://x.com/PixelAigc) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-30#action-30)** · [Original post](https://x.com/PixelAigc/status/2123411797315359165)
+
+Start-to-end choreography prompt for a young woman performing classical Chinese water-sleeve dance moves with sweeping turns, leaps, and flowing wind.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-30#action-30"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-30.webp" width="320" alt="Classical Chinese Sleeve Dance One-Take – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+首尾帧
+
+开场：少女身体90度前倾，右腿在身后笔直抬高，双手做优雅兰花指手势，右手置于左脸旁，左手向右上方伸出，姿态典雅。
+
+随后右腿向右侧划弧扫腿后放下，带动身体180度转身，变成90度后仰姿势；右手挥至身体右下侧，左手从下往上划圆弧伸至额前，抬头合眼，大幅度摆肩两次，发饰轻微晃动。
+
+接着左腿向前抬高屈膝，脚尖勾起；双手在胸前短暂交叉后缓缓划弧举高至头顶上方，手腕自然旋转，手指舒展。
+
+随后左腿向右侧划弧扫腿，带动身体顺着扫腿方向平稳转一圈；顺势直起身体，抬左腿跨一大步，再缓缓转一圈，左手在头顶上方划弧运掌，右手在胸前划弧运掌。
+
+接着抬右腿跨一大步，同时缓缓转一圈，身体逐渐俯身前倾，双手向头顶后方伸出并合掌。
+
+停下后，双手保持优雅指法置于左肩上方，右手略高于左手，手腕自然旋转一周；随后右手甩向身体右下方，左手向左上方屈伸两次。
+
+身体猛然转向左侧，大幅度甩头一圈；随后俯身弯腰，右手从头顶向下划圆弧，经过脚踝后向身体右侧展开广袖，带动身体转向右侧。
+
+接着右手向右侧顶肘一次，左手在身体左侧大幅度摆臂两周，广袖带风。
+
+身体90度后仰，右腿向上屈膝，双手轮流用手背从下往上轻拂脸颊，同时缓缓转一圈；随后轻跳一下，双手旋转手腕从腰后绕至胸前，右手手肘向上顶，手指轻绕脖子一周，落地后直起身体。
+
+碎步慢走，脸转向右侧，右手握拳从左往右拂过脸前并张开五指；随后脸转向左侧，左手伸出食指与中指，从右脸颊轻掠过左眉再到左肩，抬头。
+
+大风吹过，长发飞扬，蓦然转身，合眼微笑。
+
+镜头保持中景跟拍，轻微环绕，动作之间过渡流畅，脚步贴地真实，裙摆和长发自然飘动，避免穿模，避免脸部变形，避免肢体扭曲。 。
+```
+
+<a id="action-31"></a>
+### 98. Studio Fantasy Armor Transformation
+
+by [@itsSaira_1](https://x.com/itsSaira_1) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-31#action-31)** · [Original post](https://x.com/itsSaira_1/status/2135596000865828993)
+
+A woman in a minimal grey studio undergoes a particle-lit magical transformation into ornate medieval warrior armor and performs sword combat moves.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-31#action-31"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-31.webp" width="560" alt="Studio Fantasy Armor Transformation – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Create an ultra-realistic cinematic transformation sequence featuring a beautiful young woman standing in a clean minimal light-grey studio environment.
+
+SCENE 1 — ORIGINAL APPEARANCE
+
+Start with a full-body shot of a young woman wearing a simple white outfit. She stands naturally with realistic facial details, natural body proportions and confident posture.
+
+SCENE 2 — MAGICAL TRANSFORMATION
+
+She slowly spreads her arms as powerful magical energy surrounds her body. Glowing particles, sparks and cinematic light effects appear. Ancient warrior armor begins forming naturally around her body, starting from her boots and legs, then waist, chest, shoulders and arms.
+
+SCENE 3 — WARRIOR ARMOR
+
+Her complete outfit transforms into an incredibly detailed ancient fantasy warrior costume featuring:
+
+- Dark metallic chest armor
+- Deep red and black layered fabric
+- Heavy detailed leather belts
+- Armored boots and shoulder protection
+- Flowing red and dark blue fabric
+- Beautifully detailed medieval warrior accessories
+
+Make the transformation smooth, realistic and visually spectacular. Preserve the same woman's face, identity and hairstyle throughout.
+
+SCENE 4 — WARRIOR ACTION
+
+The fully transformed female warrior confidently grabs her sword. Show cinematic close-up shots of her armor, boots, waist and sword. She performs powerful martial arts movements, sword swings, spins and dynamic combat poses.
+
+SCENE 5 — FINAL HERO SHOT
+
+End with an epic cinematic shot of the warrior performing a powerful sword strike followed by a dramatic landing pose. Magical sparks, floating dust, smoke and glowing particles surround her.
+
+VISUAL REQUIREMENTS
+
+- Photorealistic human character
+- Extremely detailed armor textures
+- Smooth and believable clothing transformation
+- Realistic fabric and hair physics
+- Dynamic cinematic camera movements
+- Dramatic lighting and realistic shadows
+- Professional Hollywood fantasy movie aesthetic
+- Consistent character identity
+- Smooth transitions between every scene
+```
+
+<a id="action-32"></a>
+### 99. Enchanted Forest Couple vs. Giant Flame Wolf
+
+by [@Aiwithmaha](https://x.com/Aiwithmaha) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-32#action-32)** · [Original post](https://x.com/Aiwithmaha/status/2119718595009884337)
+
+A 30-second golden-hour fantasy battle where a couple wields a blue energy sword, shield, and magic blast to defeat a red-eyed flame-breathing wolf.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-32#action-32"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-32.webp" width="320" alt="Enchanted Forest Couple vs. Giant Flame Wolf – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Create an exactly 30-second ultra-realistic cinematic fantasy adventure video set in a beautiful enchanted forest during golden hour, featuring a handsome young man wearing a dark red shirt and a beautiful young woman with long dark hair wearing an elegant white dress. They are walking together peacefully when a giant terrifying black wolf with glowing red eyes suddenly appears from the dark forest. The wolf approaches them aggressively, and the man steps forward bravely, holding a glowing blue energy sword to protect the woman. Suddenly, the giant wolf attacks and breathes powerful flames toward them, but the man blocks the fire with a magical blue energy shield. The beautiful woman joins the battle and releases a powerful blue magical energy blast toward the monster. Show spectacular fire explosions, glowing sparks, dramatic slow-motion action and cinematic camera movements. The couple fights together and finally defeats the giant wolf, which falls to the ground. End with the man and woman standing together peacefully beside the defeated wolf under beautiful golden sunlight, maintaining consistent character faces, realistic movements and stunning cinematic visual effects throughout the entire video.
+```
+
+<a id="action-34"></a>
+### 100. Desert Bio-Mech Rail-Sniper 5-Mile Shot
+
+by [@yourPlugAI](https://x.com/yourPlugAI) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-34#action-34)** · [Original post](https://x.com/yourPlugAI/status/2119085273304776971)
+
+A 30-second hyper-realistic Pacific-Rim-scale sci-fi sequence tracking a Mach-7 railgun shot from a desert titan across five miles to shatter an enemy mech.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=action-34#action-34"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/action-34.webp" width="560" alt="Desert Bio-Mech Rail-Sniper 5-Mile Shot – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+[ENGINE DIRECTIVE]
+Generate a continuous 30-second hyper-realistic, high-scale sci-fi mech action sequence at 60fps in 16:9 widescreen format. Style: Hollywood blockbuster sci-fi cinema (Pacific Rim scale meets extreme ballistics), rapid 2-to-3 second beats, extreme camera tracking velocity, 120fps macro impact pauses, violent kinetic physics, zero idle downtime. Maintain 100% strict visual consistency with provided asset sheets: "Vanguard" (40-foot dark tungsten bio-mechanical titan with single blue optic and 15-meter rail cannon) and "Apex" (40-foot dark bronze/black rival titan behind stone cover). Setting strictly follows "Sun-Scorched Desert Badlands".
+
+[AUDIO DIRECTIVE - PURE SFX / ZERO MUSIC]
+• SOUND DESIGN: Mechanical optic focus clicks, booming kinetic cannon roar, steam vent hiss, heavy brass shell impact clang, supersonic air shear, exploding granite shatter, screeching metal deformation, sub-bass impact drop, 500m sonic boom, and cooling metal ticks. NO BACKGROUND MUSIC.
+
+[TIMELINE BREAKDOWN]
+
+00:00 - 00:02 | STOP-SCROLLING HOOK: BINOCULAR TARGET LOCK
+• VISUAL: Extreme close-up inside a multi-lens binocular optic array.
+• ACTION: FRAME 0 HOOK. Reticles adjust instantly. Five miles across the sun-scorched desert, target locking graphics acquire Apex crouching behind a 10-foot granite fortress peak.
+• SOUND: Mechanical optic focus clicks, high-frequency radar sweep hum, deep desert wind.
+
+00:02 - 00:05 | HYDRAULIC RECOIL & FIRING IMPACT
+• VISUAL: Low-angle crash-zoom on Vanguard pulling the colossal rail trigger.
+• ACTION: The 15-meter Rail-Sniper Cannon fires—a violent concussive shockwave blasts surrounding sand dunes 100 feet outward in a circular wave. Hydraulic dampeners vent steam as Vanguard's massive arm absorbs the recoil.
+• SOUND: Booming kinetic cannon roar, sharp mechanical steam vent, heavy sub-bass crater THUD.
+
+00:05 - 00:08 | ARTILLERY CASING EJECT & HYPERSONIC TRAIL
+• VISUAL: Extreme macro angle tracking the ejecting casing and muzzle ignition.
+• ACTION: A glowing, red-hot bullet casing—the size of an artillery shell—ejects with a heavy clatter onto desert rock. A hypersonic plasma trail ignites from the muzzle, cutting through heat haze.
+• SOUND: Heavy brass-on-rock impact clang, sizzling heat hiss, low-frequency sonic hum.
+
+00:08 - 00:11 | HYPERSONIC TRAJECTORY & SPIRE SLICING
+• VISUAL: Tracking camera riding beside the massive sabot round at Mach 7.
+• ACTION: The round cuts through the air, shearing through a towering sandstone spire mid-flight, splitting the rock effortlessly in half while pushing a cone of compressed air and desert dust behind it.
+• SOUND: Whipping supersonic air-shear, crumbling rock detonation, rushing wind tunnel roar.
+
+00:11 - 00:14 | FIVE-MILE WHIP-ZOOM CLOSING GAP
+• VISUAL: Hyper-fast whip-zoom camera flight following projectile trajectory.
+• ACTION: The camera closes the 5-mile gap in seconds over sand dunes, canyon cracks, and ruined pillars directly toward the target zone.
+• SOUND: Rising pitch sonic whistle, rapid camera wind WHOOSH.
+
+00:14 - 00:17 | 120FPS GRANITE COVER PENETRATION
+• VISUAL: 120 FPS slow-motion macro shot on the stone fortress cover.
+• ACTION: The sniper round strikes the 10-foot granite cover behind which Apex hides. The stone wall instantly shatters into thousands of flying rock fragments as the heavy tungsten core punches clean through.
+• SOUND: Explosive stone shatter, high-velocity projectile impact RING.
+
+00:17 - 00:20 | FULL-CONTACT ARMOR DEFORMATION
+• VISUAL: Extreme macro close-up on Apex's bio-mechanical chest plating.
+• ACTION: The sabot round slams into Apex's outer chest armor. Heavy tungsten plates buckle under sheer kinetic force, showering sparks and pressurized hydraulic fluid outward as the projectile breaches the main chassis.
+• SOUND: Screeching metal deformation, explosive armor breach CRUNCH, deep sub-bass drop.
+
+00:20 - 00:23 | FULL OBLITERATION & RUBBLE BLAST
+• VISUAL: Close-up action shot capturing the destruction of the fortress pillar.
+• ACTION: The kinetic transfer of the round completely disintegrates Apex and the top half of the stone pillar, blowing heavy debris, gear, and metallic chassis components outward into desert air.
+• SOUND: Thunderous explosive blast, crushing metal tearing, falling rubble RATTLE.
+
+00:23 - 00:27 | 500-METER AERIAL SHOCKWAVE EXPANSION
+• VISUAL: High-altitude bird's-eye aerial view looking down at the desert floor.
+• ACTION: A massive, perfectly circular 360-degree kinetic shockwave expands 500 meters across the desert, blowing sand dunes and dust clouds outward from the impact site.
+• SOUND: Echoing atmospheric sonic boom, sweeping dust storm rumble.
+
+00:27 - 00:30 | HERO STANCE & DISTANT MUSHROOM DUST
+• VISUAL: Cinematic wide shot back on Vanguard five miles away under the desert sun.
+• ACTION: Vanguard lowers his smoking 15-meter rail cannon; heat haze shimmers around the barrel as a faint mushroom cloud of dust rises on the distant horizon. CUT TO BLACK at 00:30.
+• SOUND: Fading desert wind, cooling metal ticking, heavy mechanical breath exhale, total silence.
 ```
 
 [← Back to the README](../README.md)

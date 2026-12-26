@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-357_cases-111111)](README_zh-CN.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 简介
 
-**Seedance 2.5 提示词：331 条可复制的视频提示词，附成片示例，涵盖一镜到底、运镜、参考图等写法，可直接在 APIKO 运行。**
+**Seedance 2.5 提示词：357 条可复制的视频提示词，附成片示例，涵盖一镜到底、运镜、参考图等写法，可直接在 APIKO 运行。**
 
 复制一条 Seedance 2.5 提示词，看它生成的片子，再一键带着文字送到模型页运行。 所有成片都能在 GitHub 页面上直接播放。
 
@@ -83,14 +83,14 @@ done
 ## 📑 目录
 
 - [⭐ 精选](#featured) (6)
-- [🎬 电影感](prompts/cinematic_zh-CN.md) (46) — 一个创意撑起一部短片，靠镜头、光线和一个不可能的事件。
+- [🎬 电影感](prompts/cinematic_zh-CN.md) (50) — 一个创意撑起一部短片，靠镜头、光线和一个不可能的事件。
 - [📹 纪实与 vlog](prompts/documentary_zh-CN.md) (18) — 手持、手机和摄像机质感，看起来像真实拍摄的素材。
-- [🥊 动作](prompts/action_zh-CN.md) (28) — 打斗、对决和追逐，按节拍逐段设计。
-- [🧸 动画](prompts/animation_zh-CN.md) (67) — 日系动画、手绘和 3D 卡通，从扁平 2D 到家庭动画风格。
-- [💬 对白](prompts/dialogue_zh-CN.md) (23) — 人物开口说话的场景，指定了声音、口音或语言。
-- [👟 产品与时尚](prompts/product_zh-CN.md) (77) — 商业宣传片、美妆短片，以及踩着节拍的换装。
+- [🥊 动作](prompts/action_zh-CN.md) (32) — 打斗、对决和追逐，按节拍逐段设计。
+- [🧸 动画](prompts/animation_zh-CN.md) (73) — 日系动画、手绘和 3D 卡通，从扁平 2D 到家庭动画风格。
+- [💬 对白](prompts/dialogue_zh-CN.md) (24) — 人物开口说话的场景，指定了声音、口音或语言。
+- [👟 产品与时尚](prompts/product_zh-CN.md) (81) — 商业宣传片、美妆短片，以及踩着节拍的换装。
 - [⏱️ 长视频](prompts/long-form_zh-CN.md) (18) — 30 秒以上的片段，靠时间码或一个连续镜头保持连贯。
-- [🖼️ 参考图](prompts/reference_zh-CN.md) (54) — 把上传的图片绑定到角色，并写清每张图只提供什么。
+- [🖼️ 参考图](prompts/reference_zh-CN.md) (61) — 把上传的图片绑定到角色，并写清每张图只提供什么。
 - [❓ 常见问题](#faq)
 - [🔗 相关链接](#related)
 
@@ -98,7 +98,7 @@ done
 ## ⭐ 精选
 
 <a id="long-form-01"></a>
-### 260. 伦敦地下电音俱乐部 30 秒不切镜
+### 279. 伦敦地下电音俱乐部 30 秒不切镜
 
 作者 [@JMSvid](https://x.com/JMSvid) · 30 秒 · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=long-form-01#long-form-01)** · [原帖](https://x.com/JMSvid/status/2083210992343756893)
 
@@ -188,7 +188,7 @@ Maintain one continuous uninterrupted shot, seamless transitions, consistent cha
 ```
 
 <a id="animation-02"></a>
-### 94. 每个镜头换一支镜头的动画电影质感
+### 102. 每个镜头换一支镜头的动画电影质感
 
 作者 [@studio_oneroom](https://x.com/studio_oneroom) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=animation-02#animation-02)** · [原帖](https://x.com/studio_oneroom/status/2083544722996686991)
 
@@ -430,7 +430,7 @@ capcutcpp & capcutseedance25
 ```
 
 <a id="documentary-01"></a>
-### 47. 手持 DV 清晨遛狗 vlog
+### 51. 手持 DV 清晨遛狗 vlog
 
 作者 [@maxxmalist](https://x.com/maxxmalist) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=documentary-01#documentary-01)** · [原帖](https://x.com/maxxmalist/status/2085422370362110168)
 
@@ -484,14 +484,14 @@ She smiles into the lens.
 She gives a small wave and ends the recording.
 ```
 
-- **[🎬 查看「电影感」全部 46 条](prompts/cinematic_zh-CN.md)**
+- **[🎬 查看「电影感」全部 50 条](prompts/cinematic_zh-CN.md)**
 - **[📹 查看「纪实与 vlog」全部 18 条](prompts/documentary_zh-CN.md)**
-- **[🥊 查看「动作」全部 28 条](prompts/action_zh-CN.md)**
-- **[🧸 查看「动画」全部 67 条](prompts/animation_zh-CN.md)**
-- **[💬 查看「对白」全部 23 条](prompts/dialogue_zh-CN.md)**
-- **[👟 查看「产品与时尚」全部 77 条](prompts/product_zh-CN.md)**
+- **[🥊 查看「动作」全部 32 条](prompts/action_zh-CN.md)**
+- **[🧸 查看「动画」全部 73 条](prompts/animation_zh-CN.md)**
+- **[💬 查看「对白」全部 24 条](prompts/dialogue_zh-CN.md)**
+- **[👟 查看「产品与时尚」全部 81 条](prompts/product_zh-CN.md)**
 - **[⏱️ 查看「长视频」全部 18 条](prompts/long-form_zh-CN.md)**
-- **[🖼️ 查看「参考图」全部 54 条](prompts/reference_zh-CN.md)**
+- **[🖼️ 查看「参考图」全部 61 条](prompts/reference_zh-CN.md)**
 
 <a id="faq"></a>
 ## ❓ 常见问题
@@ -520,7 +520,7 @@ She gives a small wave and ends the recording.
 <details>
 <summary><b>Seedance 2.5 能生成多长的视频？</b></summary>
 
-4 到 30 秒，分辨率 480p、720p 或 1080p。部分卡片作者标注了更长的目标时长，请拆成不超过 30 秒的片段。
+4 到 30 秒，分辨率 480p、720p、1080p 或 4K。部分卡片作者标注了更长的目标时长，请拆成不超过 30 秒的片段。
 
 </details>
 

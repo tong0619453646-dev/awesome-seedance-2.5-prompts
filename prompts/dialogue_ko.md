@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-357_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 💬 대사 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 23개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 24개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 인물이 말하는 장면으로, 목소리·억양·언어를 지정한 예시.
 
@@ -43,9 +43,10 @@
 - [21:9 3D CGI 오픈소스 AI 단독 인터뷰](#dialogue-22)
 - [4K 에디토리얼 모션 리얼리즘 쇼케이스](#dialogue-23)
 - [차 안 자연광 틱톡 셀피 토킹 UGC](#dialogue-24)
+- [서울 가족 식사 자리의 미스터리 K-드라마 반전](#dialogue-29)
 
 <a id="dialogue-01"></a>
-### 160. 침실 7샷 일상: 고양이·전화·초인종
+### 174. 침실 7샷 일상: 고양이·전화·초인종
 
 작성자 [@oggii_0](https://x.com/oggii_0) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-01#dialogue-01)** · [원본 게시물](https://x.com/oggii_0/status/2085640281941307648)
 
@@ -79,7 +80,7 @@ No music. Only raw production sound: bedding rustling, quiet breathing, finger t
 ```
 
 <a id="dialogue-02"></a>
-### 161. 두 친구의 수다, 일본풍 일상
+### 175. 두 친구의 수다, 일본풍 일상
 
 작성자 [@tanabe_fragm](https://x.com/tanabe_fragm) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-02#dialogue-02)** · [원본 게시물](https://x.com/tanabe_fragm/status/2083085216449741212)
 
@@ -94,7 +95,7 @@ A cinematic Japanese slice-of-life scene.Two young Japanese women (age 20 and 22
 ```
 
 <a id="dialogue-03"></a>
-### 162. 음성 참조로 만든 팟캐스트 인터뷰
+### 176. 음성 참조로 만든 팟캐스트 인터뷰
 
 작성자 [@Nabilidosoo](https://x.com/Nabilidosoo) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-03#dialogue-03)** · [원본 게시물](https://x.com/nabilidosoo/status/2083148007843774669)
 
@@ -111,7 +112,7 @@ El entrevistador esta en su podcast  entrevistando a @8993a3ce-444a-414b-9800-67
 ```
 
 <a id="dialogue-04"></a>
-### 163. 동기 대사와 오리지널 스코어가 있는 단편
+### 177. 동기 대사와 오리지널 스코어가 있는 단편
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-04#dialogue-04)** · [원본 게시물](https://x.com/bmx_ai13/status/2083124798461489228)
 
@@ -146,7 +147,7 @@ Sound design must include rain on glass, distant tires on wet road, washer motor
 ```
 
 <a id="dialogue-05"></a>
-### 164. 터키어로 명령하는 외계 사령관
+### 178. 터키어로 명령하는 외계 사령관
 
 작성자 [@ozansihay](https://x.com/ozansihay) · 92초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-05#dialogue-05)** · [원본 게시물](https://x.com/ozansihay/status/2083603655383527793)
 
@@ -163,7 +164,7 @@ Image1 komutan ve lider olan bir uzaylıdır. Image2 ise asker uzaylıdır. komu
 ```
 
 <a id="dialogue-06"></a>
-### 165. 서울 지하철역 아이스커피 응징과 쓰레기통 투척 코미디
+### 179. 서울 지하철역 아이스커피 응징과 쓰레기통 투척 코미디
 
 작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-06#dialogue-06)** · [원본 게시물](https://x.com/AIwithkhan/status/2113841913065615450)
 
@@ -196,7 +197,7 @@ VISUAL REQUIREMENTS: Maintain consistent faces, hairstyles, outfits, and locatio
 ```
 
 <a id="dialogue-07"></a>
-### 166. 10컷 미니 DV 모닝 에스프레소 ASMR 브이로그
+### 180. 10컷 미니 DV 모닝 에스프레소 ASMR 브이로그
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-07#dialogue-07)** · [원본 게시물](https://x.com/Strength04_X/status/2083094742682787939)
 
@@ -227,7 +228,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine focused smiles
 ```
 
 <a id="dialogue-09"></a>
-### 167. 테니스공 매치컷으로 이어지는 폐허와 햇살 코트의 대비
+### 181. 테니스공 매치컷으로 이어지는 폐허와 햇살 코트의 대비
 
 작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-09#dialogue-09)** · [원본 게시물](https://x.com/AIwithkhan/status/2095351192054595892)
 
@@ -242,7 +243,7 @@ Multi-shot sequence with hard cuts between shots. Keep the same characters and v
 ```
 
 <a id="dialogue-10"></a>
-### 168. 2011년 구형 스마트폰 전면 카메라 감성의 서울 거리 브이로그
+### 182. 2011년 구형 스마트폰 전면 카메라 감성의 서울 거리 브이로그
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 17초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-10#dialogue-10)** · [원본 게시물](https://x.com/Just_sharon7/status/2109218767620444331)
 
@@ -337,7 +338,7 @@ Preserve the authentic, imperfect, nostalgic feeling of an amateur 2011 street v
 ```
 
 <a id="dialogue-11"></a>
-### 169. 방과 후 도서관 뱀파이어 각성 액션
+### 183. 방과 후 도서관 뱀파이어 각성 액션
 
 작성자 [@QAiStudio](https://x.com/QAiStudio) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-11#dialogue-11)** · [원본 게시물](https://x.com/QAiStudio/status/2117947303965384993)
 
@@ -392,7 +393,7 @@ Final sequence: leader flees; So-Yeon overtakes him with a maximum-speed dash an
 ```
 
 <a id="dialogue-12"></a>
-### 170. 등 뒤 거대 폭발에도 아랑곳 않는 한밤 도로 원테이크 워킹
+### 184. 등 뒤 거대 폭발에도 아랑곳 않는 한밤 도로 원테이크 워킹
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-12#dialogue-12)** · [원본 게시물](https://x.com/Just_sharon7/status/2110990656105807984)
 
@@ -471,7 +472,7 @@ One uninterrupted tracking shot. No cuts, no camera angle changes, no slow motio
 ```
 
 <a id="dialogue-13"></a>
-### 171. 폭풍 결계와 흑백 공간 붕괴로 치닫는 다크 판타지 전사
+### 185. 폭풍 결계와 흑백 공간 붕괴로 치닫는 다크 판타지 전사
 
 작성자 [@itxabdullaa](https://x.com/itxabdullaa) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-13#dialogue-13)** · [원본 게시물](https://x.com/itxabdullaa/status/2106702315239686628)
 
@@ -504,7 +505,7 @@ STYLE: Extremely fast, agile, physically grounded combat. Dense semi-transparent
 ```
 
 <a id="dialogue-14"></a>
-### 172. 2000년대 캠코더 감성의 한낮 야외 수영장 15초 브이로그
+### 186. 2000년대 캠코더 감성의 한낮 야외 수영장 15초 브이로그
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-14#dialogue-14)** · [원본 게시물](https://x.com/Strength04_X/status/2091737661061095648)
 
@@ -531,7 +532,7 @@ Goal: A playful, refreshing pool afternoon cheerful, light, authentic.
 ```
 
 <a id="dialogue-15"></a>
-### 173. 비 내리는 고찰, 여닌자와 거대 가면 사무라이의 혈투
+### 187. 비 내리는 고찰, 여닌자와 거대 가면 사무라이의 혈투
 
 작성자 [@aniyaintel](https://x.com/aniyaintel) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-15#dialogue-15)** · [원본 게시물](https://x.com/aniyaintel/status/2125432882412061128)
 
@@ -564,7 +565,7 @@ AUDIO: No background music, narration, subtitles, or unnecessary dialogue. Only 
 ```
 
 <a id="dialogue-16"></a>
-### 174. 눈 내리는 뉴욕 어퍼웨스트사이드 손그림풍 연속 산책 5컷
+### 188. 눈 내리는 뉴욕 어퍼웨스트사이드 손그림풍 연속 산책 5컷
 
 작성자 [@ZaraIrahh](https://x.com/ZaraIrahh) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-16#dialogue-16)** · [원본 게시물](https://x.com/ZaraIrahh/status/2119293619282567471)
 
@@ -626,7 +627,7 @@ AVOID: music, dialogue, text overlays, still poses, freeze frames, camera looks,
 ```
 
 <a id="dialogue-17"></a>
-### 175. 이른 아침 동네 카페 모닝 커피 브이로그
+### 189. 이른 아침 동네 카페 모닝 커피 브이로그
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-17#dialogue-17)** · [원본 게시물](https://x.com/Strength04_X/status/2088694686232031652)
 
@@ -644,7 +645,7 @@ laughing.
 ```
 
 <a id="dialogue-18"></a>
-### 176. 2000년대 한국 MiniDV 4:3 홈비디오 질감
+### 190. 2000년대 한국 MiniDV 4:3 홈비디오 질감
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 30초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-18#dialogue-18)** · [원본 게시물](https://x.com/mehvishs25/status/2092444442250924417)
 
@@ -659,7 +660,7 @@ Create a highly realistic 30-second Seedance 2.5 video that feels like genuine e
 ```
 
 <a id="dialogue-19"></a>
-### 177. 작은 고양이 영혼 찾으러 온 사신의 수난기
+### 191. 작은 고양이 영혼 찾으러 온 사신의 수난기
 
 작성자 [@warraich_Ai2](https://x.com/warraich_Ai2) · 25초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-19#dialogue-19)** · [원본 게시물](https://x.com/warraich_Ai2/status/2130498080030286304)
 
@@ -680,7 +681,7 @@ Prompt in the comments ⤵️💬
 ```
 
 <a id="dialogue-20"></a>
-### 178. 바나나를 심어 열매 맺는 나무까지 25초 타임랩스
+### 192. 바나나를 심어 열매 맺는 나무까지 25초 타임랩스
 
 작성자 [@6AW0RON0k](https://x.com/6AW0RON0k) · 25초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-20#dialogue-20)** · [원본 게시물](https://x.com/6AW0RON0k/status/2098182015736516876)
 
@@ -695,7 +696,7 @@ a person plants a banana in soil and it grows into a full banana tree with fruit
 ```
 
 <a id="dialogue-21"></a>
-### 179. 공기의 무게(The Weight of Air) 조명 쇼케이스
+### 193. 공기의 무게(The Weight of Air) 조명 쇼케이스
 
 작성자 [@NOBYZONEai](https://x.com/NOBYZONEai) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-21#dialogue-21)** · [원본 게시물](https://x.com/NOBYZONEai/status/2086979713105318024)
 
@@ -718,7 +719,7 @@ Remix it and get the prompt from the link in the Comments.
 ```
 
 <a id="dialogue-22"></a>
-### 180. 21:9 3D CGI 오픈소스 AI 단독 인터뷰
+### 194. 21:9 3D CGI 오픈소스 AI 단독 인터뷰
 
 작성자 [@BrentLynch](https://x.com/BrentLynch) · 16초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-22#dialogue-22)** · [원본 게시물](https://x.com/BrentLynch/status/2087711427331338395)
 
@@ -733,7 +734,7 @@ But seriously, I’m just an open-source model trying to do my best.
 ```
 
 <a id="dialogue-23"></a>
-### 181. 4K 에디토리얼 모션 리얼리즘 쇼케이스
+### 195. 4K 에디토리얼 모션 리얼리즘 쇼케이스
 
 작성자 [@nativeadsai](https://x.com/nativeadsai) · 12초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-23#dialogue-23)** · [원본 게시물](https://x.com/nativeadsai/status/2087367702851752159)
 
@@ -752,7 +753,7 @@ Try it now with
 ```
 
 <a id="dialogue-24"></a>
-### 182. 차 안 자연광 틱톡 셀피 토킹 UGC
+### 196. 차 안 자연광 틱톡 셀피 토킹 UGC
 
 작성자 [@YelimLee0526](https://x.com/YelimLee0526) · 19초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-24#dialogue-24)** · [원본 게시물](https://x.com/YelimLee0526/status/2087365015221522850)
 
@@ -766,6 +767,53 @@ Try it now with
 
 ```text
 I am manifesting. Only a specific amount of people are gonna see this video.
+```
+
+<a id="dialogue-29"></a>
+### 197. 서울 가족 식사 자리의 미스터리 K-드라마 반전
+
+작성자 [@doctorwasif](https://x.com/doctorwasif) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-29#dialogue-29)** · [원본 게시물](https://x.com/doctorwasif/status/2118934466953712026)
+
+한 식탁에 마주 앉은 연인과 가족 사이에서 기억 상실과 숨겨진 결혼사진의 비밀이 드러나는 12컷 구성의 긴장감 넘치는 한국 로맨스 미스터리 신입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-29#dialogue-29"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-29.webp" width="560" alt="서울 가족 식사 자리의 미스터리 K-드라마 반전 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a premium, ultra-realistic Korean romantic mystery K-drama scene set during a family dinner in a modern Seoul apartment.
+
+CHARACTER CONTINUITY:
+
+- Han Seo-yeon (26): Long wavy dark-brown hair, cream blouse, black midi skirt, delicate earrings.
+- Kang Min-jun (28): Neat black hair, charcoal shirt, black trousers.
+- Mother: Late 50s, short dark hair, burgundy blouse.
+- Father: Early 60s, greying hair, navy sweater.
+- Sister: 24, long black hair, beige cardigan.
+
+Maintain identical faces, clothing, hairstyles, and appearances throughout.
+
+12-SHOT STORY:
+
+1. Wide shot: Family dinner around a table filled with traditional Korean dishes. Seo-yeon sits nervously beside Min-jun.
+2. Mother asks: "두 사람은 언제 헤어졌니?" (When did you two break up?)
+3. Min-jun calmly introduces her: "제 전 여자친구예요." (She's my ex-girlfriend.) Seo-yeon freezes.
+4. Sister looks uncomfortable; father keeps eating; mother nods knowingly.
+5. Seo-yeon whispers: "지금 뭐라고 했어?" Min-jun replies: "제발 그냥 맞춰 줘. 나중에 설명할게." (Please, just play along. I'll explain later.)
+6. Seo-yeon forces a smile and greets his mother: "오랜만에 뵙겠습니다."
+7. Sister asks: "언니, 이번에도 오빠랑 다시 만나는 거예요?" (Are you getting back together again?)
+8. Mother places an old framed photograph on the table showing Min-jun and Seo-yeon together.
+9. Seo-yeon examines it and asks: "이 사진… 언제 찍은 거예요?" Min-jun looks down silently.
+10. Mother asks: "이번에는 기억 못 하는 척하는 거니?" (Are you pretending not to remember this time?)
+11. Terrified, Seo-yeon asks Min-jun: "우리 전에 만난 적 있어?" (Have we met before?) He says nothing.
+12. Extreme close-up of the photograph's back, revealing handwritten Korean: "우리 결혼식 날." (Our wedding day.) Cut to black.
+
+CINEMATOGRAPHY & AUDIO:
+Premium K-drama cinematography, natural Korean dialogue and accurate lip-sync, realistic facial expressions, cinematic close-ups, subtle push-ins, warm apartment lighting, authentic dinner ambience, and soft piano gradually turning into suspenseful ambient music.
+
+Maintain consistent character appearances, dining-table positions, photograph continuity, and natural performances.
+
+ENDING: Leave the audience questioning whether Seo-yeon has lost her memory or whether Min-jun and his family are hiding a disturbing secret.
 ```
 
 [← README로 돌아가기](../README_ko.md)

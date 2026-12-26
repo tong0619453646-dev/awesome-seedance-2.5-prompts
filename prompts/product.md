@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-357_cases-111111)](../README.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 👟 Product and fashion · Awesome Seedance 2.5 Prompts
 
-[← Back to the README](../README.md) · 77 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 81 cases on this page. The prompts are not translated.
 
 > Commercial spots, beauty films and outfit changes timed to a beat.
 
@@ -97,9 +97,13 @@
 - [Rooftop Futuristic Flying Car Liftoff POV](#product-82)
 - [Rainy Street Red Umbrella Korean School Drama](#product-83)
 - [Red Hooded Dress and Floating Gold Spheres](#product-84)
+- [Classroom Supernatural Martial Arts Reveal](#product-85)
+- [Rainy Night Kitten Rescue Short Film](#product-87)
+- [Futuristic Electric Truck Vertical Rocket Takeoff](#product-88)
+- [Mediterranean Convertible Coastal Sunset Escape](#product-89)
 
 <a id="product-01"></a>
-### 183. Chiropractic clinic social spot
+### 198. Chiropractic clinic social spot
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-01#product-01)** · [Original post](https://x.com/bmx_ai13/status/2083501494150574415)
 
@@ -130,7 +134,7 @@ Audio should feel captured on location with soft room ambience, distant clinic m
 ```
 
 <a id="product-02"></a>
-### 184. Photoreal fashion transformation
+### 199. Photoreal fashion transformation
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-02#product-02)** · [Original post](https://x.com/bmx_ai13/status/2083372393649832355)
 
@@ -157,7 +161,7 @@ Music should be an upbeat polished fashion pop instrumental at about 112 beats p
 ```
 
 <a id="product-03"></a>
-### 185. Eight-second beat-synced outfit change
+### 200. Eight-second beat-synced outfit change
 
 by [@blocktom](https://x.com/blocktom) · 8s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-03#product-03)** · [Original post](https://x.com/blocktom/status/2083361106027061344)
 
@@ -221,7 +225,7 @@ https://github.com/user-attachments/assets/3963dc69-6548-432f-a69e-4591eb1405c9
 ```
 
 <a id="product-04"></a>
-### 186. Beauty film, silver fringe and glitter
+### 201. Beauty film, silver fringe and glitter
 
 by [@maxescu](https://x.com/maxescu) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-04#product-04)** · [Original post](https://x.com/maxescu/status/2083252910540857429)
 
@@ -315,7 +319,7 @@ Diegetic SFX: silence drops completely; only faint room resonance remains
 ```
 
 <a id="product-05"></a>
-### 187. Subway train-door shatter and dustbin payback
+### 202. Subway train-door shatter and dustbin payback
 
 by [@AIwithSynthia](https://x.com/AIwithSynthia) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-05#product-05)** · [Original post](https://x.com/AIwithSynthia/status/2108760866422415701)
 
@@ -338,7 +342,7 @@ Maintain identical faces, hairstyles, outfits, and location throughout. Include 
 ```
 
 <a id="product-06"></a>
-### 188. 1950s diner coffee spill frozen and rewound by a milkshake drinker
+### 203. 1950s diner coffee spill frozen and rewound by a milkshake drinker
 
 by [@techhalla](https://x.com/techhalla) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-06#product-06)** · [Original post](https://x.com/techhalla/status/2083389002552664385)
 
@@ -365,7 +369,7 @@ Photorealistic, ultra-detailed fluid physics, perfect motion blur only on moving
 ```
 
 <a id="product-07"></a>
-### 189. Guilty dragon learning to bake heart-shaped bread
+### 204. Guilty dragon learning to bake heart-shaped bread
 
 by [@ElsaSofia__AI](https://x.com/ElsaSofia__AI) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-07#product-07)** · [Original post](https://x.com/ElsaSofia__AI/status/2113089111699673461)
 
@@ -386,7 +390,7 @@ Cinematic lighting, detailed scales, realistic flames, expressive acting. No sub
 ```
 
 <a id="product-08"></a>
-### 190. Toddler copying dad's shave with a soap-foam Santa beard
+### 205. Toddler copying dad's shave with a soap-foam Santa beard
 
 by [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 21s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-08#product-08)** · [Original post](https://x.com/Zarnab_with_Ai/status/2106560621932384657)
 
@@ -418,7 +422,7 @@ Keep the characters consistent throughout the entire video. Preserve the toddler
 ```
 
 <a id="product-09"></a>
-### 191. Low-res 480p draft to 1080p upscale credit-saving workflow
+### 206. Low-res 480p draft to 1080p upscale credit-saving workflow
 
 by [@antibokeh_](https://x.com/antibokeh_) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-09#product-09)** · [Original post](https://x.com/antibokeh_/status/2122009890436636795)
 
@@ -441,7 +445,7 @@ the prompt i use below:
 ```
 
 <a id="product-10"></a>
-### 192. Baby dragon scorching a cottage heroine's hair into a golden afro
+### 207. Baby dragon scorching a cottage heroine's hair into a golden afro
 
 by [@mehwishkiran07](https://x.com/mehwishkiran07) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-10#product-10)** · [Original post](https://x.com/mehwishkiran07/status/2113088659658612746)
 
@@ -472,7 +476,7 @@ Audio: gentle fireplace crackling, soft dragon chirps, a magical sparkling sound
 ```
 
 <a id="product-11"></a>
-### 193. Roller-coaster wig fly-off fixed with chewing gum in frozen time
+### 208. Roller-coaster wig fly-off fixed with chewing gum in frozen time
 
 by [@techhalla](https://x.com/techhalla) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-11#product-11)** · [Original post](https://x.com/techhalla/status/2083585132917579834)
 
@@ -501,7 +505,7 @@ Photorealistic, ultra-detailed wind and hair physics, perfect motion blur only o
 ```
 
 <a id="product-12"></a>
-### 194. TV bladesmith show: chopping three ceramic garden gnomes
+### 209. TV bladesmith show: chopping three ceramic garden gnomes
 
 by [@techhalla](https://x.com/techhalla) · 26s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-12#product-12)** · [Original post](https://x.com/techhalla/status/2084112771533189499)
 
@@ -532,7 +536,7 @@ Realistic TV broadcast quality, detailed ceramic shatter physics, sharp edge det
 ```
 
 <a id="product-13"></a>
-### 195. Golden-hour convertible road-trip montage with character sheets
+### 210. Golden-hour convertible road-trip montage with character sheets
 
 by [@AIwithNatalia](https://x.com/AIwithNatalia) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-13#product-13)** · [Original post](https://x.com/AIwithNatalia/status/2119757627689431448)
 
@@ -668,7 +672,7 @@ FINAL FEELING: A fun, effortlessly romantic road-trip memory. Two people in love
 ```
 
 <a id="product-14"></a>
-### 196. Old Dhaka watchmaker's pocket watch flashback to the 1970s
+### 211. Old Dhaka watchmaker's pocket watch flashback to the 1970s
 
 by [@0xDripz](https://x.com/0xDripz) · 29s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-14#product-14)** · [Original post](https://x.com/0xDripz/status/2124847642455036396)
 
@@ -693,7 +697,7 @@ The prompt behind the flashback:
 ```
 
 <a id="product-15"></a>
-### 197. Top-down ceiling-fan shot for seamless outfit transitions
+### 212. Top-down ceiling-fan shot for seamless outfit transitions
 
 by [@Zoyavelle](https://x.com/Zoyavelle) · 17s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-15#product-15)** · [Original post](https://x.com/Zoyavelle/status/2108060187840180394)
 
@@ -712,7 +716,7 @@ Style: photorealistic cinematic fashion video, warm cozy atmosphere, seamless tr
 ```
 
 <a id="product-16"></a>
-### 198. Fifteen-second rapid-fire sports commercial montage
+### 213. Fifteen-second rapid-fire sports commercial montage
 
 by [@iam_mian7](https://x.com/iam_mian7) · 13s · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-16#product-16)** · [Original post](https://x.com/iam_mian7/status/2125519396420432258)
 
@@ -758,7 +762,7 @@ premium sports commercial, Nike-style ad, athletic performance, cinematic realis
 ```
 
 <a id="product-17"></a>
-### 199. Cyberpunk rooftop duel: silver liquid-metal guns vs violet crystal blades
+### 214. Cyberpunk rooftop duel: silver liquid-metal guns vs violet crystal blades
 
 by [@whizz_xD](https://x.com/whizz_xD) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-17#product-17)** · [Original post](https://x.com/whizz_xD/status/2124775736351367301)
 
@@ -786,7 +790,7 @@ Their effects never mix: silver/white-gold for A, blue-violet for B.
 ```
 
 <a id="product-18"></a>
-### 200. Elevator doppelgänger phone-screen Korean horror sequel
+### 215. Elevator doppelgänger phone-screen Korean horror sequel
 
 by [@navi_Ai2](https://x.com/navi_Ai2) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-18#product-18)** · [Original post](https://x.com/navi_Ai2/status/2115811148796678209)
 
@@ -815,7 +819,7 @@ No existing movie references, no copyrighted characters, no logos, no watermarks
 ```
 
 <a id="product-19"></a>
-### 201. 1990s Hong Kong-Korean style underground mahjong-parlor brawl
+### 216. 1990s Hong Kong-Korean style underground mahjong-parlor brawl
 
 by [@ElsaSofia__AI](https://x.com/ElsaSofia__AI) · 21s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-19#product-19)** · [Original post](https://x.com/ElsaSofia__AI/status/2114538463605498112)
 
@@ -851,7 +855,7 @@ Audio: heavy thuds, bone-crunching punches, glass shattering, wood splintering, 
 ```
 
 <a id="product-20"></a>
-### 202. K-drama multi-scene text-to-video setup walkthrough
+### 217. K-drama multi-scene text-to-video setup walkthrough
 
 by [@Hope_Ai01](https://x.com/Hope_Ai01) · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-20#product-20)** · [Original post](https://x.com/Hope_Ai01/status/2125572326796488764)
 
@@ -875,7 +879,7 @@ and open Video AI (Text to Video)
 ```
 
 <a id="product-21"></a>
-### 203. Snowy wooden cabin porch winter jacket commercial
+### 218. Snowy wooden cabin porch winter jacket commercial
 
 by [@ClaraOnAI](https://x.com/ClaraOnAI) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-21#product-21)** · [Original post](https://x.com/ClaraOnAI/status/2125225700336517601)
 
@@ -904,7 +908,7 @@ Photorealistic cinematic commercial, consistent character and outfit in every sh
 ```
 
 <a id="product-22"></a>
-### 204. 60s continuous front-camera gym day vlog
+### 219. 60s continuous front-camera gym day vlog
 
 by [@ZaraIrahh](https://x.com/ZaraIrahh) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-22#product-22)** · [Original post](https://x.com/ZaraIrahh/status/2089569072526823464)
 
@@ -1007,7 +1011,7 @@ All dialogue must be naturally spoken with visible lip movement. Use only dieget
 ```
 
 <a id="product-23"></a>
-### 205. Rocket dune buggy desert pipeline firefight
+### 220. Rocket dune buggy desert pipeline firefight
 
 by [@Zyrellix](https://x.com/Zyrellix) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-23#product-23)** · [Original post](https://x.com/Zyrellix/status/2092438692820295703)
 
@@ -1022,7 +1026,7 @@ Cinematic 3D render, post-apocalyptic action sequence. A heavily modified dune b
 ```
 
 <a id="product-24"></a>
-### 206. Early-2000s Korean alley watermelon camcorder clip
+### 221. Early-2000s Korean alley watermelon camcorder clip
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-24#product-24)** · [Original post](https://x.com/AIwithkhan/status/2092087220207493341)
 
@@ -1055,7 +1059,7 @@ Goal: Feel like an ordinary summer afternoon accidentally captured by a friend o
 ```
 
 <a id="product-25"></a>
-### 207. 85mm f/1.8 luxury Dubai travel vlog montage
+### 222. 85mm f/1.8 luxury Dubai travel vlog montage
 
 by [@Ziha_ai](https://x.com/Ziha_ai) · 31s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-25#product-25)** · [Original post](https://x.com/Ziha_ai/status/2088113339851546923)
 
@@ -1146,7 +1150,7 @@ Lip Sync: "I have absolutely nothing left. Worth it though. Tomorrow again.
 ```
 
 <a id="product-26"></a>
-### 208. Blue-dusk Downtown Dubai one-take dart chase
+### 223. Blue-dusk Downtown Dubai one-take dart chase
 
 by [@MissDelulu9](https://x.com/MissDelulu9) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-26#product-26)** · [Original post](https://x.com/MissDelulu9/status/2126559245584003409)
 
@@ -1183,7 +1187,7 @@ CAMERA & AUDIO: One continuous take, no cuts, no transitions. Camera follows the
 ```
 
 <a id="product-27"></a>
-### 209. Minimalist studio luxury perfume commercial
+### 224. Minimalist studio luxury perfume commercial
 
 by [@TaliaAariz](https://x.com/TaliaAariz) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-27#product-27)** · [Original post](https://x.com/TaliaAariz/status/2097791048147677313)
 
@@ -1198,7 +1202,7 @@ A cinematic luxury perfume commercial featuring an elegant woman in a minimalist
 ```
 
 <a id="product-28"></a>
-### 210. iPhone GRWM to crowded football stadium reel
+### 225. iPhone GRWM to crowded football stadium reel
 
 by [@ZunairaSaeedAi](https://x.com/ZunairaSaeedAi) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-28#product-28)** · [Original post](https://x.com/ZunairaSaeedAi/status/2097870562349744351)
 
@@ -1231,7 +1235,7 @@ Audio: Ice clinking, lip gloss application, fabric rustle, apartment ambience ev
 ```
 
 <a id="product-29"></a>
-### 211. Golden-hour Japanese lane blue popsicle moment
+### 226. Golden-hour Japanese lane blue popsicle moment
 
 by [@RizwanAly07](https://x.com/RizwanAly07) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-29#product-29)** · [Original post](https://x.com/RizwanAly07/status/2092808426024022269)
 
@@ -1264,7 +1268,7 @@ Important: Keep character appearance, clothing, environment and lighting consist
 ```
 
 <a id="product-30"></a>
-### 212. South Asian college morning GRWM vlog
+### 227. South Asian college morning GRWM vlog
 
 by [@HaniaAi12](https://x.com/HaniaAi12) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-30#product-30)** · [Original post](https://x.com/HaniaAi12/status/2098216888908341418)
 
@@ -1303,7 +1307,7 @@ Overall mood: Decent, confident, youthful, elegant, productive college morning. 
 ```
 
 <a id="product-31"></a>
-### 213. Gravity-reversing cyber motorcycle chase
+### 228. Gravity-reversing cyber motorcycle chase
 
 by [@NoOneIsHere2603](https://x.com/NoOneIsHere2603) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-31#product-31)** · [Original post](https://x.com/NoOneIsHere2603/status/2092093059454681420)
 
@@ -1358,7 +1362,7 @@ The gravity field collapses for one final moment. The entire city appears suspen
 ```
 
 <a id="product-32"></a>
-### 214. 4D cinema screen dragon fire bursting into crowd
+### 229. 4D cinema screen dragon fire bursting into crowd
 
 by [@Ziha_ai](https://x.com/Ziha_ai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-32#product-32)** · [Original post](https://x.com/Ziha_ai/status/2089169790237814791)
 
@@ -1390,7 +1394,7 @@ A deep fantasy dragon roar building through the scene, the leathery beat of gian
 ```
 
 <a id="product-33"></a>
-### 215. Arctic drone dive & polar bear cub discovery
+### 230. Arctic drone dive & polar bear cub discovery
 
 by [@jzaib4269](https://x.com/jzaib4269) · 12s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-33#product-33)** · [Original post](https://x.com/jzaib4269/status/2092079387072250075)
 
@@ -1465,7 +1469,7 @@ Ultra-realistic cinematic travel documentary • photorealistic 4K HDR • physi
 ```
 
 <a id="product-34"></a>
-### 216. Moonlit forest creature transformation & duel
+### 231. Moonlit forest creature transformation & duel
 
 by [@auqibhabib](https://x.com/auqibhabib) · 26s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-34#product-34)** · [Original post](https://x.com/auqibhabib/status/2098103270086725812)
 
@@ -1508,7 +1512,7 @@ Cinematic Hollywood-style creature-transformation short film, dramatic and emoti
 ```
 
 <a id="product-35"></a>
-### 217. K-pop dance studio behind-the-scenes selfie vlog
+### 232. K-pop dance studio behind-the-scenes selfie vlog
 
 by [@mehvishs25](https://x.com/mehvishs25) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-35#product-35)** · [Original post](https://x.com/mehvishs25/status/2087373534985412906)
 
@@ -1543,7 +1547,7 @@ Maintain one consistent identity and outfit throughout. Make hands, faces, hair,
 ```
 
 <a id="product-36"></a>
-### 218. Music streaming vertical ad with crowd motion blur
+### 233. Music streaming vertical ad with crowd motion blur
 
 by [@AliceAICreator](https://x.com/AliceAICreator) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-36#product-36)** · [Original post](https://x.com/AliceAICreator/status/2089173407971811749)
 
@@ -1558,7 +1562,7 @@ Create a product video ad from [image1],[image2], script "9:16, 24fps, 15 second
 ```
 
 <a id="product-37"></a>
-### 219. Late-night wide-angle kitchen ramen vlog
+### 234. Late-night wide-angle kitchen ramen vlog
 
 by [@Ziha_ai](https://x.com/Ziha_ai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-37#product-37)** · [Original post](https://x.com/Ziha_ai/status/2088447546230546444)
 
@@ -1615,7 +1619,7 @@ Lip Sync: "Yeah, worth staying up for. Night.
 ```
 
 <a id="product-38"></a>
-### 220. Park pond floating-plank obstacle challenge
+### 235. Park pond floating-plank obstacle challenge
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-38#product-38)** · [Original post](https://x.com/bmx_ai13/status/2088114138258223248)
 
@@ -1630,7 +1634,7 @@ Create a 15 second natural live action video in a 16:9 landscape frame, based on
 ```
 
 <a id="product-39"></a>
-### 221. Silent orbiting-light emotional kitchen monologue
+### 236. Silent orbiting-light emotional kitchen monologue
 
 by [@clarkrhuz](https://x.com/clarkrhuz) · 16s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-39#product-39)** · [Original post](https://x.com/clarkrhuz/status/2087723707443843262)
 
@@ -1645,7 +1649,7 @@ Close-up of an emotional monologue. The woman in @(image1) its at a wooden dinin
 ```
 
 <a id="product-40"></a>
-### 222. Goggled pillion dog rocket & minigun chase
+### 237. Goggled pillion dog rocket & minigun chase
 
 by [@justcamilleing](https://x.com/justcamilleing) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-40#product-40)** · [Original post](https://x.com/justcamilleing/status/2089899904252747793)
 
@@ -1664,7 +1668,7 @@ The camera stays locked to the speeding motorcycle for the whole fifteen seconds
 ```
 
 <a id="product-41"></a>
-### 223. Chest-cam first-person dragon-riding dive POV
+### 238. Chest-cam first-person dragon-riding dive POV
 
 by [@aiagencykz](https://x.com/aiagencykz) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-41#product-41)** · [Original post](https://x.com/aiagencykz/status/2087671010703409279)
 
@@ -1693,7 +1697,7 @@ Camera: handheld POV, natural micro-shake, motion blur on fast movement, lens fl
 ```
 
 <a id="product-42"></a>
-### 224. Handheld 16mm Gym Jump-Rope Vlog
+### 239. Handheld 16mm Gym Jump-Rope Vlog
 
 by [@YourAlphaMom](https://x.com/YourAlphaMom) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-42#product-42)** · [Original post](https://x.com/YourAlphaMom/status/2121715884666360217)
 
@@ -1760,7 +1764,7 @@ Keep MILA's face, proportions, outfit, hairstyle, lighting and surroundings cons
 ```
 
 <a id="product-43"></a>
-### 225. Late-Night Empty Gym Influencer Vlog
+### 240. Late-Night Empty Gym Influencer Vlog
 
 by [@MissDelulu9](https://x.com/MissDelulu9) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-43#product-43)** · [Original post](https://x.com/MissDelulu9/status/2129550089215672533)
 
@@ -1794,7 +1798,7 @@ FINAL QUALITY: Photorealistic, candid Instagram fitness influencer vlog, confide
 ```
 
 <a id="product-44"></a>
-### 226. 2am Poolside Mermaids Feasting on Caviar
+### 241. 2am Poolside Mermaids Feasting on Caviar
 
 by [@devgetsit](https://x.com/devgetsit) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-44#product-44)** · [Original post](https://x.com/devgetsit/status/2118405187211608328)
 
@@ -1826,7 +1830,7 @@ Sound: pool filter hum, water splashes, wet chewing, muffled slurred voices, ice
 ```
 
 <a id="product-45"></a>
-### 227. Cyberpunk Meets Historic Turkey FPV Tour
+### 242. Cyberpunk Meets Historic Turkey FPV Tour
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-45#product-45)** · [Original post](https://x.com/Naiknelofar788/status/2106439652278411435)
 
@@ -1864,7 +1868,7 @@ AUDIO: cinematic electronic pulse building with the speed of the visuals, Istanb
 ```
 
 <a id="product-46"></a>
-### 228. Tight Close-Up Mechanical Bull Ride Reveal
+### 243. Tight Close-Up Mechanical Bull Ride Reveal
 
 by [@YourAlphaMom](https://x.com/YourAlphaMom) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-46#product-46)** · [Original post](https://x.com/YourAlphaMom/status/2128229134140575984)
 
@@ -1927,7 +1931,7 @@ Use each spoken line exactly once, from its assigned speaker. Keep the little si
 ```
 
 <a id="product-47"></a>
-### 229. Seoul K-Fashion Street Day-Out Editorial
+### 244. Seoul K-Fashion Street Day-Out Editorial
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-47#product-47)** · [Original post](https://x.com/AIwithkhan/status/2113244959990329635)
 
@@ -1972,7 +1976,7 @@ SHOT 15 ECU to WS, 85mm pull-out / Final beauty close-up of her eyes, glossy lip
 ```
 
 <a id="product-48"></a>
-### 230. 16mm DV Night-to-Morning Skincare UGC Vlog
+### 245. 16mm DV Night-to-Morning Skincare UGC Vlog
 
 by [@QAiStudio](https://x.com/QAiStudio) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-48#product-48)** · [Original post](https://x.com/QAiStudio/status/2118337407657644323)
 
@@ -1995,7 +1999,7 @@ Keep the narration relaxed and conversational, like chatting with a friend. Incl
 ```
 
 <a id="product-49"></a>
-### 231. Triggered Multi-Character Video Replacement Template
+### 246. Triggered Multi-Character Video Replacement Template
 
 by [@imtheboboo](https://x.com/imtheboboo) · 50s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-49#product-49)** · [Original post](https://x.com/imtheboboo/status/2108131744008519943)
 
@@ -2026,7 +2030,7 @@ Technical Alignment: Maintain the original video's camera movement, focal length
 ```
 
 <a id="product-51"></a>
-### 232. Grim Reaper Helps Grandma Make Homemade Pasta
+### 247. Grim Reaper Helps Grandma Make Homemade Pasta
 
 by [@SadiaMalik182](https://x.com/SadiaMalik182) · 45s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-51#product-51)** · [Original post](https://x.com/SadiaMalik182/status/2130956583073165475)
 
@@ -2091,7 +2095,7 @@ Photorealistic details, realistic skeletal hands, natural human movements, detai
 ```
 
 <a id="product-52"></a>
-### 233. Antarctica Expedition Film From Ice to Sunset
+### 248. Antarctica Expedition Film From Ice to Sunset
 
 by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 23s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-52#product-52)** · [Original post](https://x.com/ChillaiKalan__/status/2128022699192803586)
 
@@ -2196,7 +2200,7 @@ Profile medium close-up. Woman stands at the snowy railing, red scarf, looking u
 ```
 
 <a id="product-53"></a>
-### 234. Daylight City Crosswalk Katana vs Horned Beast
+### 249. Daylight City Crosswalk Katana vs Horned Beast
 
 by [@laviniavelle](https://x.com/laviniavelle) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-53#product-53)** · [Original post](https://x.com/laviniavelle/status/2125096392628560268)
 
@@ -2211,7 +2215,7 @@ High budget live-action urban fantasy action sequence set on a wide city interse
 ```
 
 <a id="product-54"></a>
-### 235. Rainy Seoul Umbrella Walk Lifestyle Vlog
+### 250. Rainy Seoul Umbrella Walk Lifestyle Vlog
 
 by [@Lianaalane](https://x.com/Lianaalane) · 27s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-54#product-54)** · [Original post](https://x.com/Lianaalane/status/2106951270380802264)
 
@@ -2226,7 +2230,7 @@ A beautiful Korean girl in a realistic cinematic lifestyle vlog, starting inside
 ```
 
 <a id="product-55"></a>
-### 236. AURA Wireless Headphones Lifestyle Commercial
+### 251. AURA Wireless Headphones Lifestyle Commercial
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-55#product-55)** · [Original post](https://x.com/AIwithkhan/status/2107081013583089797)
 
@@ -2253,7 +2257,7 @@ Negative: No headphone morphing, identity drift, outfit changes, distorted anato
 ```
 
 <a id="product-56"></a>
-### 237. Playful Busan Coastal Street Date POV
+### 252. Playful Busan Coastal Street Date POV
 
 by [@MissDelulu9](https://x.com/MissDelulu9) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-56#product-56)** · [Original post](https://x.com/MissDelulu9/status/2113151262103621812)
 
@@ -2276,7 +2280,7 @@ Scene 4 (7.5–10s): She playfully reaches for the camera, laughs, and ends with
 ```
 
 <a id="product-58"></a>
-### 238. Seamless Looping Parisian Penthouse Fashion Reel
+### 253. Seamless Looping Parisian Penthouse Fashion Reel
 
 by [@codewithhajra](https://x.com/codewithhajra) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-58#product-58)** · [Original post](https://x.com/codewithhajra/status/2117859525734674842)
 
@@ -2376,7 +2380,7 @@ MOST IMPORTANT: Design the reel as a continuous circular camera journey. The fin
 ```
 
 <a id="product-59"></a>
-### 239. Seoul Mall Iced Coffee Slapstick Revenge
+### 254. Seoul Mall Iced Coffee Slapstick Revenge
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-59#product-59)** · [Original post](https://x.com/AIwithkhan/status/2111296614904336739)
 
@@ -2403,7 +2407,7 @@ Maintain identical faces, hairstyles, outfits, and location throughout. Include 
 ```
 
 <a id="product-60"></a>
-### 240. Douyin Palm-Swipe Glam Makeup Transformation
+### 255. Douyin Palm-Swipe Glam Makeup Transformation
 
 by [@MissDelulu9](https://x.com/MissDelulu9) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-60#product-60)** · [Original post](https://x.com/MissDelulu9/status/2108101531426083045)
 
@@ -2426,7 +2430,7 @@ Creare 10-second ultra-realistic Douyin-style makeup transformation of the same 
 ```
 
 <a id="product-61"></a>
-### 241. Sunlit Old-Neighborhood Summer Memory Home Video
+### 256. Sunlit Old-Neighborhood Summer Memory Home Video
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-61#product-61)** · [Original post](https://x.com/ayzalnooor24521/status/2130202225259733403)
 
@@ -2441,7 +2445,7 @@ Create a 30-second, 1080p ultra-realistic summer lifestyle home video featuring 
 ```
 
 <a id="product-62"></a>
-### 242. Seamless Beach Runner to Animal Morph
+### 257. Seamless Beach Runner to Animal Morph
 
 by [@itsSaira_1](https://x.com/itsSaira_1) · 27s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-62#product-62)** · [Original post](https://x.com/itsSaira_1/status/2109857577920344375)
 
@@ -2460,7 +2464,7 @@ low quality, blurry, distorted anatomy, jittery motion, abrupt cuts, poor lighti
 ```
 
 <a id="product-63"></a>
-### 243. Pastel Hoodie Korean Street-Fashion Lookbook
+### 258. Pastel Hoodie Korean Street-Fashion Lookbook
 
 by [@ZaidVex](https://x.com/ZaidVex) · 31s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-63#product-63)** · [Original post](https://x.com/ZaidVex/status/2122541444124885193)
 
@@ -2526,7 +2530,7 @@ MOOD: Dreamy Korean street-fashion aesthetic, youthful lifestyle photography, so
 ```
 
 <a id="product-64"></a>
-### 244. Sunset Harbor Helicopter Rope Action Escape
+### 259. Sunset Harbor Helicopter Rope Action Escape
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 35s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-64#product-64)** · [Original post](https://x.com/Just_sharon7/status/2119088751699763477)
 
@@ -2643,7 +2647,7 @@ SOUND DESIGN: Thunderous helicopter rotor blades, aggressive cinematic percussio
 ```
 
 <a id="product-65"></a>
-### 245. Coastal City Coffee Walk and Cruise Ship Horizon
+### 260. Coastal City Coffee Walk and Cruise Ship Horizon
 
 by [@aiwithaayat](https://x.com/aiwithaayat) · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-65#product-65)** · [Original post](https://x.com/aiwithaayat/status/2110600258871013510)
 
@@ -2658,7 +2662,7 @@ Created a 25 second video, beautiful Korean girls, cinematic lifestyle film set 
 ```
 
 <a id="product-66"></a>
-### 246. First-Person Dragon Flight Over Alpine Lake
+### 261. First-Person Dragon Flight Over Alpine Lake
 
 by [@xnouraya](https://x.com/xnouraya) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-66#product-66)** · [Original post](https://x.com/xnouraya/status/2126173280969331071)
 
@@ -2679,7 +2683,7 @@ Bright natural daylight, volumetric clouds, realistic shadows, photorealistic wa
 ```
 
 <a id="product-67"></a>
-### 247. Post-Apocalyptic Rainy Street Mech Suit-Up
+### 262. Post-Apocalyptic Rainy Street Mech Suit-Up
 
 by [@laviniavelle](https://x.com/laviniavelle) · 33s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-67#product-67)** · [Original post](https://x.com/laviniavelle/status/2127273617645789496)
 
@@ -2694,7 +2698,7 @@ Cinematic sci-fi action sequence set in a post apocalyptic rain-slicked city str
 ```
 
 <a id="product-69"></a>
-### 248. Emotional Airport Farewell K-Drama Scene
+### 263. Emotional Airport Farewell K-Drama Scene
 
 by [@aniyaintel](https://x.com/aniyaintel) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-69#product-69)** · [Original post](https://x.com/aniyaintel/status/2131685642929356895)
 
@@ -2833,7 +2837,7 @@ CAMERA & VISUAL STYLE
 ```
 
 <a id="product-71"></a>
-### 249. Golden Hour Park Wedding Portrait Film
+### 264. Golden Hour Park Wedding Portrait Film
 
 by [@ZaraIrahh](https://x.com/ZaraIrahh) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-71#product-71)** · [Original post](https://x.com/ZaraIrahh/status/2124736942377972169)
 
@@ -2870,7 +2874,7 @@ Maintain consistent character identities, hands, wedding dress details, and ligh
 ```
 
 <a id="product-72"></a>
-### 250. Luxury Menswear Studio and Night Street Ad
+### 265. Luxury Menswear Studio and Night Street Ad
 
 by [@Creator_arti11](https://x.com/Creator_arti11) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-72#product-72)** · [Original post](https://x.com/Creator_arti11/status/2128748328028713215)
 
@@ -2887,7 +2891,7 @@ A handsome young male fashion model wearing a premium black outfit, walking conf
 ```
 
 <a id="product-73"></a>
-### 251. Midnight Tokyo MiniDV Street Influencer Vlog
+### 266. Midnight Tokyo MiniDV Street Influencer Vlog
 
 by [@hey_am_cherry](https://x.com/hey_am_cherry) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-73#product-73)** · [Original post](https://x.com/hey_am_cherry/status/2130151487766761898)
 
@@ -2932,7 +2936,7 @@ FINAL QUALITY: Photorealistic candid Instagram travel influencer vlog, spontaneo
 ```
 
 <a id="product-74"></a>
-### 252. Luminous Blue Butterfly Couture Campaign
+### 267. Luminous Blue Butterfly Couture Campaign
 
 by [@TaliaAariz](https://x.com/TaliaAariz) · 15s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-74#product-74)** · [Original post](https://x.com/TaliaAariz/status/2121619116687593667)
 
@@ -2957,7 +2961,7 @@ Visual style: Ultra-realistic luxury fashion commercial, high-end editorial cine
 ```
 
 <a id="product-77"></a>
-### 253. Snowy Railroad Crossing Tractor Rescue
+### 268. Snowy Railroad Crossing Tractor Rescue
 
 by [@axnatuh](https://x.com/axnatuh) · 11s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-77#product-77)** · [Original post](https://x.com/axnatuh/status/2132952589603860800)
 
@@ -2972,7 +2976,7 @@ Vertical 9:16 high fixed camera above a snowy rural railroad crossing on an over
 ```
 
 <a id="product-78"></a>
-### 254. Golden Autumn Street Fashion Model Showcase
+### 269. Golden Autumn Street Fashion Model Showcase
 
 by [@Hassanlaurent](https://x.com/Hassanlaurent) · 6s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-78#product-78)** · [Original post](https://x.com/Hassanlaurent/status/2124722927023378763)
 
@@ -2990,7 +2994,7 @@ Beautiful golden-hour sunlight, falling autumn leaves, luxury fashion commercial
 ```
 
 <a id="product-79"></a>
-### 255. Japanese Classroom Surprise Baseball Comedy
+### 270. Japanese Classroom Surprise Baseball Comedy
 
 by [@AizaAi12](https://x.com/AizaAi12) · 29s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-79#product-79)** · [Original post](https://x.com/AizaAi12/status/2130848341428998239)
 
@@ -3021,7 +3025,7 @@ Important: Maintain consistent characters, realistic body movements, natural exp
 ```
 
 <a id="product-81"></a>
-### 256. Airport Baggage Claim Suitcase Stowaway Footage
+### 271. Airport Baggage Claim Suitcase Stowaway Footage
 
 by [@TheMidCrown](https://x.com/TheMidCrown) · 25s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-81#product-81)** · [Original post](https://x.com/TheMidCrown/status/2132605451040891241)
 
@@ -3036,7 +3040,7 @@ Vertical 9:16 handheld phone footage, 24 seconds, busy airport baggage claim wit
 ```
 
 <a id="product-82"></a>
-### 257. Rooftop Futuristic Flying Car Liftoff POV
+### 272. Rooftop Futuristic Flying Car Liftoff POV
 
 by [@TheMidCrown](https://x.com/TheMidCrown) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-82#product-82)** · [Original post](https://x.com/TheMidCrown/status/2132976754486837716)
 
@@ -3051,7 +3055,7 @@ Vertical 9:16 handheld phone footage, 30 seconds, sunny morning on a concrete ro
 ```
 
 <a id="product-83"></a>
-### 258. Rainy Street Red Umbrella Korean School Drama
+### 273. Rainy Street Red Umbrella Korean School Drama
 
 by [@AizaAi12](https://x.com/AizaAi12) · 69s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-83#product-83)** · [Original post](https://x.com/AizaAi12/status/2132659909326155878)
 
@@ -3074,7 +3078,7 @@ Quality: 4K UHD, 24 FPS, cinematic color grading, highly detailed, realistic mot
 ```
 
 <a id="product-84"></a>
-### 259. Red Hooded Dress and Floating Gold Spheres
+### 274. Red Hooded Dress and Floating Gold Spheres
 
 by [@CodesWithAli](https://x.com/CodesWithAli) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-84#product-84)** · [Original post](https://x.com/CodesWithAli/status/2125852522367823926)
 
@@ -3100,6 +3104,202 @@ Visual Style: High-end luxury fashion commercial, photorealistic 3D visuals, dee
 Camera: Smooth cinematic tracking shot, slow dolly movement, wide-angle composition, professional fashion-film cinematography.
 
 Important: Maintain consistent character appearance and outfit throughout. Realistic fabric physics, smooth sphere movement, no flickering, no distorted body parts, no text, no logos. Make it look like a professional luxury fashion advertisement.
+```
+
+<a id="product-85"></a>
+### 275. Classroom Supernatural Martial Arts Reveal
+
+by [@MalikAi883](https://x.com/MalikAi883) · 32s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-85#product-85)** · [Original post](https://x.com/MalikAi883/status/2135316075965567134)
+
+A quiet Korean high school girl fends off window-crashing intruders with supernatural speed and martial arts before a glowing red-eyed rooftop reveal.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-85#product-85"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-85.webp" width="560" alt="Classroom Supernatural Martial Arts Reveal – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Duration: 32 seconds
+Aspect Ratio: 16:9 
+
+Scene Description:
+
+A bright Korean high school classroom with large windows, wooden desks, a green chalkboard and students wearing navy and white sailor-style school uniforms. A quiet schoolgirl with dark hair tied back sits at her desk, holding a pencil. She appears innocent, but secretly possesses extraordinary powers.
+
+Scene-by-Scene Sequence:
+
+Scene 1 (0–5 seconds): The Schoolgirls
+
+Show three Korean schoolgirls in navy school uniforms standing together inside a bright classroom. One girl smiles confidently while the others watch. Cut to the main girl sitting at her desk, calmly writing with a pencil.
+
+Scene 2 (5–10 seconds): Unexpected Intruders
+
+Two men dressed in black suddenly crash through the classroom windows. Glass shatters dramatically as they enter. Students react with shock while the girl remains surprisingly calm.
+
+Scene 3 (10–15 seconds): The Hidden Fighter
+
+Show the schoolgirl holding her pencil and looking toward the intruders. She calmly raises her hand and prepares to defend herself. Her expression changes from innocent to focused.
+
+Scene 4 (15–21 seconds): Supernatural Fight
+
+The two attackers launch themselves toward her. She uses extraordinary speed and martial arts skills to dodge their attacks. Show the attackers being thrown through the air in dramatic slow motion, with realistic movement and cinematic camera tracking.
+
+Scene 5 (21–26 seconds): The Mysterious Power
+
+Show the girl standing calmly in the classroom with her pencil. Cut to an empty classroom and then a close-up of a mysterious supernatural effect appearing on the wall and lockers.
+
+Scene 6 (26–32 seconds): The Final Reveal
+
+Transition to a beautiful school rooftop under a bright blue sky. A mysterious girl wearing a flowing white outfit stands facing the school building. Finish with an extreme close-up of a young woman's face, revealing a glowing red eye and a subtle mysterious smile.
+
+Visual Quality:
+
+Photorealistic Korean characters, consistent faces and outfits, realistic classroom details, dramatic glass-breaking effects, fluid martial arts choreography, supernatural visual effects, cinematic slow motion, natural lighting, smooth transitions and professional film color grading.
+```
+
+<a id="product-87"></a>
+### 276. Rainy Night Kitten Rescue Short Film
+
+by [@Aiwithmaha](https://x.com/Aiwithmaha) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-87#product-87)** · [Original post](https://x.com/Aiwithmaha/status/2118903281280020855)
+
+A heartwarming 9:16 vertical short about a woman who pauses cooking spaghetti to rescue a soaked kitten from the rain, dry it, and feed it indoors.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-87#product-87"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-87.webp" width="320" alt="Rainy Night Kitten Rescue Short Film – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a 30-second ultra-realistic cinematic emotional short film in vertical 9:16 format. A young woman wearing a black outfit is cooking delicious spaghetti in her modern kitchen, gently stirring the pasta in a pan over a blue flame. Suddenly, she notices heavy rain falling outside her window and sees a tiny orange-and-white kitten sitting alone in the cold rain. She immediately leaves her cooking, grabs an umbrella, and rushes outside to rescue the helpless kitten. She carefully picks up the frightened, wet kitten and brings it safely inside her warm home. She gently wraps the little kitten in a soft pink towel and lovingly dries its wet fur. Next, she prepares a small pink food bowl filled with delicious cat food and places it in front of the hungry kitten. The kitten happily eats while the woman watches with a warm, emotional smile. Finally, she sits in her cozy kitchen enjoying her spaghetti while the adorable kitten rests peacefully beside her. Use realistic facial expressions, natural movements, beautiful cinematic lighting, emotional storytelling, detailed environments, and heartwarming background music throughout the entire 30-second video.
+```
+
+<a id="product-88"></a>
+### 277. Futuristic Electric Truck Vertical Rocket Takeoff
+
+by [@noorlewisx](https://x.com/noorlewisx) · 13s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-88#product-88)** · [Original post](https://x.com/noorlewisx/status/2118217361899782368)
+
+A sleek angular white electric truck stuck in European city traffic suddenly blasts vertically like a rocket, loops in the sky, and leaves its driver laughing.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-88#product-88"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-88.webp" width="320" alt="Futuristic Electric Truck Vertical Rocket Takeoff – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+A cinematic short video, realistic AI-generated style, 13 seconds.
+Scene 1 (0-2s): Rear view of a sleek white angular futuristic electric car (Cybertruck-inspired, sharp geometric design, black roof, thin taillights) stuck in heavy city traffic on a tree-lined European street. Blue city bus on the left, ornate old buildings, green trees, overcast sky. License plate clearly reads “GI-777-GI”. Traffic is slow, cars packed.
+Scene 2 (2-5s): Interior shot of the same car. A very muscular Black man with long wavy black hair, wearing a black tank top, black cargo shorts, black baseball cap, over-ear headphones, silver chain and bracelets. He is sitting in the white leather driver’s seat, looking at his phone with a calm expression. A paper coffee cup is in the cup holder. Steering wheel is white. Daylight coming from outside, city buildings visible through the window.
+Scene 3 (5-8s): Cut back to exterior. The same white futuristic car suddenly accelerates hard, then lifts off the road vertically like a rocket. Massive thick white smoke trails shoot downward from the rear. The car shoots high into the sky, does a smooth loop in the air while leaving a big circular smoke ring, then continues flying. Background shows the city street below with other cars and the blue bus.
+Scene 4 (8-13s): Back to interior while the car is flying. The muscular man is now laughing and enjoying the ride. He raises one hand to adjust his cap, other hand on the steering wheel. He is holding a roasted chicken leg in one hand. He looks happy and relaxed, body slightly bouncing from the flight. Bright sky visible through the windows.
+Style: Hyper-realistic, cinematic lighting, smooth camera cuts, high detail, slight motion blur on fast movements, natural city atmosphere, no text overlays.
+```
+
+<a id="product-89"></a>
+### 278. Mediterranean Convertible Coastal Sunset Escape
+
+by [@codewithhajra](https://x.com/codewithhajra) · 26s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-89#product-89)** · [Original post](https://x.com/codewithhajra/status/2119668766841672041)
+
+A 30-second romantic road-trip film following a couple cruising a seaside highway in a black convertible, walking along cliffs, and taking sunset photos.
+
+<a href="https://apiko.app/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-89#product-89"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-89.webp" width="560" alt="Mediterranean Convertible Coastal Sunset Escape – Seedance 2.5"></a>
+
+**Prompt:**
+
+```text
+Begin with a cinematic aerial establishing shot of a luxurious black Mercedes convertible cruising along a winding Mediterranean coastal road.
+
+The turquoise sea sparkles under the afternoon sunlight. Palm trees and beautiful coastal cliffs pass in the background.
+
+Cut to an interior passenger-side shot. The woman sits comfortably in the passenger seat, enjoying the breeze. Her skirt moves gently with the wind.
+
+The handsome man drives with one hand on the steering wheel. He glances at her and smiles.
+
+She notices him looking and gives him a playful smile.
+
+Camera: Smooth aerial tracking, followed by intimate 50mm interior shots, natural sunlight and beautiful depth of field.
+
+THE LITTLE STOP (5–10 SECONDS)
+
+The man notices a beautiful seaside viewpoint and gently slows down.
+
+Cut to an elegant side shot as the black Mercedes pulls into a scenic coastal parking area overlooking the ocean.
+
+He parks the car safely and switches off the engine.
+
+The woman looks outside excitedly, smiles and reaches for the door handle.
+
+The man steps out first, walks around the front of the car and opens the passenger door for her.
+
+She laughs softly and steps out, adjusting her skirt as the coastal breeze catches her hair.
+
+They exchange a sweet smile.
+
+Camera: Low-angle automotive shot, smooth movement around the car and cinematic couple entrance.
+
+WALKING BY THE SEA (10–16 SECONDS)
+
+Transition to a beautiful wide tracking shot of the couple walking together along a charming seaside pedestrian path.
+
+The ocean is on one side, with a stone railing, coastal flowers and warm sunset light surrounding them.
+
+The woman walks beside the man, holding his arm. He gently takes her hand.
+
+She points toward the beautiful sunset over the water.
+
+He looks where she points, then turns back toward her with a genuine smile.
+
+They continue walking slowly, laughing and enjoying the moment.
+
+Her flowing polka-dot skirt moves naturally in the sea breeze.
+
+Camera: Side-tracking shot, cinematic 35mm lens, foreground flowers softly framing the couple and beautiful ocean bokeh.
+
+THE SUNSET MOMENT (16–22 SECONDS)
+
+Cut to an intimate cinematic shot at a beautiful seaside overlook.
+
+The couple stops beside a stone railing, facing the ocean.
+
+The sky is painted with beautiful shades of peach, pink, golden orange and lavender.
+
+The woman rests her hands on the railing, admiring the sunset.
+
+The man steps beside her, gently places his arm around her shoulders and looks at the horizon.
+
+She turns toward him and smiles.
+
+He gently brushes a loose strand of hair away from her face.
+
+They share a quiet, affectionate moment while the sunlight softly illuminates their faces.
+
+Camera: Over-the-shoulder composition, close-up facial details, beautiful sunset backlighting and subtle lens flare.
+
+A MEMORY TO KEEP (22–26 SECONDS)
+
+The woman takes a small vintage digital camera from her shoulder bag.
+
+She turns toward the man and asks him to take a picture with her.
+
+He takes the camera, holds it up and captures a photograph of them standing together against the glowing sunset.
+
+After taking the picture, he shows her the screen.
+
+She laughs happily and leans her head gently against his shoulder.
+
+They admire the beautiful photograph together.
+
+Camera: Close-up of the camera, their genuine expressions and a soft over-the-shoulder composition.
+
+THE BEAUTIFUL GOODBYE (26–30 SECONDS)
+
+End with a breathtaking cinematic wide shot.
+
+The man opens the passenger door for her again.
+
+Before getting inside, she turns around, looks at the sunset one last time and smiles.
+
+He stands beside her, holding her hand.
+
+The camera slowly cranes upward and pulls away, revealing the beautiful black convertible, the winding coastal road, the endless ocean and the glowing sunset.
+
+ENDING MOOD: A beautiful little escape, a sunset, and a memory they will never forget.
 ```
 
 [← Back to the README](../README.md)

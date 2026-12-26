@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-357_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🎬 电影感 · Awesome Seedance 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 46 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 50 条。提示词保持原文，未翻译。
 
 > 一个创意撑起一部短片，靠镜头、光线和一个不可能的事件。
 
@@ -66,6 +66,10 @@
 - [枯枝荆棘人与虹彩玻璃人废屋梦幻相遇](#cinematic-44)
 - [裂土荒原巨型石沙漏女子时空发色异变](#cinematic-45)
 - [雪中宫廷马背倒立射箭](#cinematic-46)
+- [现代国际机场高端旅行Vlog](#cinematic-47)
+- [时尚杂志大片风黑天鹅绒女郎与西装队列](#cinematic-48)
+- [月夜雪林提灯归屋与白犬相伴](#cinematic-49)
+- [澄澈热带海底潜水员与海龟蝠鲼漫游](#cinematic-50)
 
 <a id="cinematic-01"></a>
 ### 1. 19 世纪室内的十秒真人幻象
@@ -1356,6 +1360,70 @@ She is bent backwards in an extreme flexible pose, drawing a large bow and aimin
 She releases the arrow and hits the balloon
 
 Traditional Chinese palace architecture in the background, falling snow, cinematic lighting, realistic, continuous shot
+```
+
+<a id="cinematic-47"></a>
+### 47. 现代国际机场高端旅行Vlog
+
+作者 [@haroontechx](https://x.com/haroontechx) · 26 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-47#cinematic-47)** · [原帖](https://x.com/haroontechx/status/2135375586201838043)
+
+身着米色西装的女性在挑高玻璃国际机场内边走边对着镜头自然口播分享旅程，穿插航站楼建筑、奢侈品店与机坪广角镜头。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-47#cinematic-47"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-47.webp" width="560" alt="现代国际机场高端旅行Vlog – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 30-second ultra-realistic cinematic luxury airport travel vlog featuring a beautiful 28-year-old woman with long, well-styled brunette hair, expressive eyes, and an elegant beige blazer paired with a sophisticated outfit. She is standing inside a stunning modern international airport, holding the camera and speaking naturally with a warm, confident smile. 
+She shares her travel experience while walking slowly through the spacious airport terminal, occasionally turning the camera to showcase the impressive architecture, massive glass windows, luxury shops, flight information screens, arriving passengers, and airplanes visible outside. Include beautiful wide-angle airport shots, smooth camera movements, realistic facial expressions, natural hand gestures, and perfectly synchronized lip movements.
+Maintain consistent character appearance, realistic human movements, natural airport ambience, soft cinematic lighting, and premium travel-vlog aesthetics. The overall video should feel like a professionally filmed luxury travel influencer vlog with stunning visuals and immersive storytelling.
+```
+
+<a id="cinematic-48"></a>
+### 48. 时尚杂志大片风黑天鹅绒女郎与西装队列
+
+作者 [@noorlewisx](https://x.com/noorlewisx) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-48#cinematic-48)** · [原帖](https://x.com/noorlewisx/status/2117850726021914955)
+
+红砖拱门建筑前，佩戴黑贝雷帽与多层珍珠项链的冷艳女性居中而立，身后数十名穿黑西装、戴浅蓝头套的男子整齐列阵，极具张力。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-48#cinematic-48"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-48.webp" width="560" alt="时尚杂志大片风黑天鹅绒女郎与西装队列 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+A cinematic fashion editorial still of a striking woman standing confidently in the center of a large group of young men. She has fair skin, sharp features, dark hair in a low bun, wearing a black beret, an elegant black off-shoulder velvet top, layered pearl necklaces, and pearl earrings. She holds a cigarette near her lips with a calm, intense gaze.
+Surrounding her are dozens of men in identical black suits, white shirts, and striped ties, all wearing light blue distressed balaclavas with eye and mouth cutouts. Some have small emblems on their jackets. They stand in rigid formation, creating a powerful, almost cult-like atmosphere.
+Wide shot composition, the woman perfectly centered, men filling the frame in front of a brick building with a large arched doorway. Dramatic natural lighting, high fashion mood, photorealistic, ultra detailed, 8k, cinematic color grading
+```
+
+<a id="cinematic-49"></a>
+### 49. 月夜雪林提灯归屋与白犬相伴
+
+作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-49#cinematic-49)** · [原帖](https://x.com/Aiwithmaha/status/2118181673095557429)
+
+穿红衣的女孩手提暖光灯笼穿过冷蓝月色下的雪林木屋，进屋后在壁炉暖光中端着热茶抚摸相依偎的可爱白狗，冷暖对比强烈。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-49#cinematic-49"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-49.webp" width="560" alt="月夜雪林提灯归屋与白犬相伴 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 30-second cinematic video of a young woman wearing a red jacket, walking through a snowy forest at night, holding a glowing lantern in her hand. She approaches a small wooden cabin surrounded by tall snow-covered trees under the soft blue moonlight. She opens the cabin door and steps inside, where a cute white dog is waiting for her. The warm golden glow of the lantern creates a cozy atmosphere, contrasting beautifully with the cold blue light outside. The woman sits beside the dog, gently petting it while holding a warm cup of tea. The dog cuddles up beside her on the sofa, creating a peaceful and heartwarming moment. She lovingly hugs the dog and relaxes in the cozy cabin. The camera slowly moves outside, revealing the beautiful snowy forest surrounding the cabin. Use realistic character movements, natural lighting, smooth camera transitions, detailed snow textures, and a peaceful cinematic atmosphere throughout the video.
+```
+
+<a id="cinematic-50"></a>
+### 50. 澄澈热带海底潜水员与海龟蝠鲼漫游
+
+作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-50#cinematic-50)** · [原帖](https://x.com/Aiwithmaha/status/2117940947548090676)
+
+30秒慢节奏水下奇遇：女潜水员在丁达尔阳光穿透的清澈珊瑚礁间优雅潜行，轻触海龟背甲并与海豚、巨型蝠鲼同游，光影气泡细腻自然。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-50#cinematic-50"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-50.webp" width="560" alt="澄澈热带海底潜水员与海龟蝠鲼漫游 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a beautiful and realistic 30-second cinematic underwater adventure featuring a female scuba diver exploring a magical tropical ocean. The video should move at a slow, smooth and natural pace, allowing every scene to be clearly visible. She slowly swims through crystal-clear blue water, surrounded by colorful tropical fish, beautiful coral reefs, and glowing underwater plants. A giant sea turtle gently swims beside her while a friendly dolphin gracefully circles around her. She slowly reaches out her hand and touches the turtle's shell as sunlight shines through the ocean surface, creating magical light rays underwater. Suddenly, a beautiful manta ray glides peacefully above her, followed by a large group of colorful fish moving together. Show detailed underwater environments, realistic swimming movements, floating bubbles, and natural ocean lighting. Use slow cinematic camera movements, smooth scene transitions, ultra-realistic 4K visuals, and consistent character appearance throughout the entire 30-second video.
 ```
 
 [← 返回 README](../README_zh-CN.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-357_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 💬 對白 · Awesome Seedance 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 23 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 24 則。提示詞保持原文，未翻譯。
 
 > 人物開口說話的場景，指定了聲音、口音或語言。
 
@@ -43,9 +43,10 @@
 - [21:9 電影級 3D 專訪「開源模型努力營業」](#dialogue-22)
 - [4K 編輯部級質感與自然動態實測](#dialogue-23)
 - [車內自然光 TikTok 真人口播自拍 UGC](#dialogue-24)
+- [首爾家庭晚餐韓劇懸疑記憶反轉](#dialogue-29)
 
 <a id="dialogue-01"></a>
-### 160. 七鏡頭臥室紀實：貓、電話與門鈴
+### 174. 七鏡頭臥室紀實：貓、電話與門鈴
 
 作者 [@oggii_0](https://x.com/oggii_0) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-01#dialogue-01)** · [原帖](https://x.com/oggii_0/status/2085640281941307648)
 
@@ -79,7 +80,7 @@ No music. Only raw production sound: bedding rustling, quiet breathing, finger t
 ```
 
 <a id="dialogue-02"></a>
-### 161. 兩位好友閒聊的日系日常
+### 175. 兩位好友閒聊的日系日常
 
 作者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-02#dialogue-02)** · [原帖](https://x.com/tanabe_fragm/status/2083085216449741212)
 
@@ -94,7 +95,7 @@ A cinematic Japanese slice-of-life scene.Two young Japanese women (age 20 and 22
 ```
 
 <a id="dialogue-03"></a>
-### 162. 用聲音參考驅動的 Podcast 訪談
+### 176. 用聲音參考驅動的 Podcast 訪談
 
 作者 [@Nabilidosoo](https://x.com/Nabilidosoo) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-03#dialogue-03)** · [原帖](https://x.com/nabilidosoo/status/2083148007843774669)
 
@@ -111,7 +112,7 @@ El entrevistador esta en su podcast  entrevistando a @8993a3ce-444a-414b-9800-67
 ```
 
 <a id="dialogue-04"></a>
-### 163. 有同步對白與原創配樂的短片
+### 177. 有同步對白與原創配樂的短片
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-04#dialogue-04)** · [原帖](https://x.com/bmx_ai13/status/2083124798461489228)
 
@@ -146,7 +147,7 @@ Sound design must include rain on glass, distant tires on wet road, washer motor
 ```
 
 <a id="dialogue-05"></a>
-### 164. 外星指揮官下令，全程土耳其語
+### 178. 外星指揮官下令，全程土耳其語
 
 作者 [@ozansihay](https://x.com/ozansihay) · 92 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-05#dialogue-05)** · [原帖](https://x.com/ozansihay/status/2083603655383527793)
 
@@ -163,7 +164,7 @@ Image1 komutan ve lider olan bir uzaylıdır. Image2 ise asker uzaylıdır. komu
 ```
 
 <a id="dialogue-06"></a>
-### 165. 首爾地鐵站爽感反擊：潑冰咖啡把挑釁男摔進垃圾桶
+### 179. 首爾地鐵站爽感反擊：潑冰咖啡把挑釁男摔進垃圾桶
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-06#dialogue-06)** · [原帖](https://x.com/AIwithkhan/status/2113841913065615450)
 
@@ -196,7 +197,7 @@ VISUAL REQUIREMENTS: Maintain consistent faces, hairstyles, outfits, and locatio
 ```
 
 <a id="dialogue-07"></a>
-### 166. 十段式 Mini DV 早晨義式咖啡 ASMR vlog
+### 180. 十段式 Mini DV 早晨義式咖啡 ASMR vlog
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-07#dialogue-07)** · [原帖](https://x.com/Strength04_X/status/2083094742682787939)
 
@@ -227,7 +228,7 @@ REALISM NOTES: Authentic body language, natural blinking, genuine focused smiles
 ```
 
 <a id="dialogue-09"></a>
-### 167. 網球滾地硬切反轉：從廢墟舉槍落淚切回陽光球場
+### 181. 網球滾地硬切反轉：從廢墟舉槍落淚切回陽光球場
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-09#dialogue-09)** · [原帖](https://x.com/AIwithkhan/status/2095351192054595892)
 
@@ -242,7 +243,7 @@ Multi-shot sequence with hard cuts between shots. Keep the same characters and v
 ```
 
 <a id="dialogue-10"></a>
-### 168. 2011 年老手機前鏡頭自拍：首爾街頭 480p 復古 vlog
+### 182. 2011 年老手機前鏡頭自拍：首爾街頭 480p 復古 vlog
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 17 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-10#dialogue-10)** · [原帖](https://x.com/Just_sharon7/status/2109218767620444331)
 
@@ -337,7 +338,7 @@ Preserve the authentic, imperfect, nostalgic feeling of an amateur 2011 street v
 ```
 
 <a id="dialogue-11"></a>
-### 169. 放學後圖書館吸血鬼覺醒：韓語對白加衝擊波實打
+### 183. 放學後圖書館吸血鬼覺醒：韓語對白加衝擊波實打
 
 作者 [@QAiStudio](https://x.com/QAiStudio) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-11#dialogue-11)** · [原帖](https://x.com/QAiStudio/status/2117947303965384993)
 
@@ -392,7 +393,7 @@ Final sequence: leader flees; So-Yeon overtakes him with a maximum-speed dash an
 ```
 
 <a id="dialogue-12"></a>
-### 170. 午夜空曠公路一鏡到底：背後蕈狀火球炸開她赤腳向前
+### 184. 午夜空曠公路一鏡到底：背後蕈狀火球炸開她赤腳向前
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 10 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-12#dialogue-12)** · [原帖](https://x.com/Just_sharon7/status/2110990656105807984)
 
@@ -471,7 +472,7 @@ One uninterrupted tracking shot. No cuts, no camera angle changes, no slow motio
 ```
 
 <a id="dialogue-13"></a>
-### 171. 黑衣雷電戰神六段升級：從一點電火花撕裂空間
+### 185. 黑衣雷電戰神六段升級：從一點電火花撕裂空間
 
 作者 [@itxabdullaa](https://x.com/itxabdullaa) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-13#dialogue-13)** · [原帖](https://x.com/itxabdullaa/status/2106702315239686628)
 
@@ -504,7 +505,7 @@ STYLE: Extremely fast, agile, physically grounded combat. Dense semi-transparent
 ```
 
 <a id="dialogue-14"></a>
-### 172. 烈日戶外泳池 15 秒韓語對白 DV 隨拍
+### 186. 烈日戶外泳池 15 秒韓語對白 DV 隨拍
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-14#dialogue-14)** · [原帖](https://x.com/Strength04_X/status/2091737661061095648)
 
@@ -531,7 +532,7 @@ Goal: A playful, refreshing pool afternoon cheerful, light, authentic.
 ```
 
 <a id="dialogue-15"></a>
-### 173. 雨夜古寺忍刀對決：女忍者分身連擊放倒巨型鬼面武士
+### 187. 雨夜古寺忍刀對決：女忍者分身連擊放倒巨型鬼面武士
 
 作者 [@aniyaintel](https://x.com/aniyaintel) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-15#dialogue-15)** · [原帖](https://x.com/aniyaintel/status/2125432882412061128)
 
@@ -564,7 +565,7 @@ AUDIO: No background music, narration, subtitles, or unnecessary dialogue. Only 
 ```
 
 <a id="dialogue-16"></a>
-### 174. 紐約雪夜手繪插畫漫步：全程不停步的五鏡連續華爾滋
+### 188. 紐約雪夜手繪插畫漫步：全程不停步的五鏡連續華爾滋
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-16#dialogue-16)** · [原帖](https://x.com/ZaraIrahh/status/2119293619282567471)
 
@@ -626,7 +627,7 @@ AVOID: music, dialogue, text overlays, still poses, freeze frames, camera looks,
 ```
 
 <a id="dialogue-17"></a>
-### 175. 清晨街角咖啡店捧杯哈氣口播日記
+### 189. 清晨街角咖啡店捧杯哈氣口播日記
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-17#dialogue-17)** · [原帖](https://x.com/Strength04_X/status/2088694686232031652)
 
@@ -644,7 +645,7 @@ laughing.
 ```
 
 <a id="dialogue-18"></a>
-### 176. 千禧年韓國 4:3 MiniDV 家用磁帶錄影
+### 190. 千禧年韓國 4:3 MiniDV 家用磁帶錄影
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 30 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-18#dialogue-18)** · [原帖](https://x.com/mehvishs25/status/2092444442250924417)
 
@@ -659,7 +660,7 @@ Create a highly realistic 30-second Seedance 2.5 video that feels like genuine e
 ```
 
 <a id="dialogue-19"></a>
-### 177. 死神上門收貓魂反被拿捏喜劇短片
+### 191. 死神上門收貓魂反被拿捏喜劇短片
 
 作者 [@warraich_Ai2](https://x.com/warraich_Ai2) · 25 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-19#dialogue-19)** · [原帖](https://x.com/warraich_Ai2/status/2130498080030286304)
 
@@ -680,7 +681,7 @@ Prompt in the comments ⤵️💬
 ```
 
 <a id="dialogue-20"></a>
-### 178. 25 秒埋下香蕉長成掛果香蕉樹縮時攝影
+### 192. 25 秒埋下香蕉長成掛果香蕉樹縮時攝影
 
 作者 [@6AW0RON0k](https://x.com/6AW0RON0k) · 25 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-20#dialogue-20)** · [原帖](https://x.com/6AW0RON0k/status/2098182015736516876)
 
@@ -695,7 +696,7 @@ a person plants a banana in soil and it grows into a full banana tree with fruit
 ```
 
 <a id="dialogue-21"></a>
-### 179. 《空氣的重量》直式光影氛圍短片
+### 193. 《空氣的重量》直式光影氛圍短片
 
 作者 [@NOBYZONEai](https://x.com/NOBYZONEai) · 10 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-21#dialogue-21)** · [原帖](https://x.com/NOBYZONEai/status/2086979713105318024)
 
@@ -718,7 +719,7 @@ Remix it and get the prompt from the link in the Comments.
 ```
 
 <a id="dialogue-22"></a>
-### 180. 21:9 電影級 3D 專訪「開源模型努力營業」
+### 194. 21:9 電影級 3D 專訪「開源模型努力營業」
 
 作者 [@BrentLynch](https://x.com/BrentLynch) · 16 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-22#dialogue-22)** · [原帖](https://x.com/BrentLynch/status/2087711427331338395)
 
@@ -733,7 +734,7 @@ But seriously, I’m just an open-source model trying to do my best.
 ```
 
 <a id="dialogue-23"></a>
-### 181. 4K 編輯部級質感與自然動態實測
+### 195. 4K 編輯部級質感與自然動態實測
 
 作者 [@nativeadsai](https://x.com/nativeadsai) · 12 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-23#dialogue-23)** · [原帖](https://x.com/nativeadsai/status/2087367702851752159)
 
@@ -752,7 +753,7 @@ Try it now with
 ```
 
 <a id="dialogue-24"></a>
-### 182. 車內自然光 TikTok 真人口播自拍 UGC
+### 196. 車內自然光 TikTok 真人口播自拍 UGC
 
 作者 [@YelimLee0526](https://x.com/YelimLee0526) · 19 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-24#dialogue-24)** · [原帖](https://x.com/YelimLee0526/status/2087365015221522850)
 
@@ -766,6 +767,53 @@ Try it now with
 
 ```text
 I am manifesting. Only a specific amount of people are gonna see this video.
+```
+
+<a id="dialogue-29"></a>
+### 197. 首爾家庭晚餐韓劇懸疑記憶反轉
+
+作者 [@doctorwasif](https://x.com/doctorwasif) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-29#dialogue-29)** · [原帖](https://x.com/doctorwasif/status/2118934466953712026)
+
+首爾現代公寓餐桌上的12鏡頭韓劇懸疑橋段：男方當眾稱女主是前女友，家人卻拿出合照反問她是否在裝失憶，片尾照片背面揭曉結婚照懸念。
+
+<a href="https://apiko.app/zh-tw/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=dialogue-29#dialogue-29"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/dialogue-29.webp" width="560" alt="首爾家庭晚餐韓劇懸疑記憶反轉 – Seedance 2.5"></a>
+
+**提示詞:**
+
+```text
+Create a premium, ultra-realistic Korean romantic mystery K-drama scene set during a family dinner in a modern Seoul apartment.
+
+CHARACTER CONTINUITY:
+
+- Han Seo-yeon (26): Long wavy dark-brown hair, cream blouse, black midi skirt, delicate earrings.
+- Kang Min-jun (28): Neat black hair, charcoal shirt, black trousers.
+- Mother: Late 50s, short dark hair, burgundy blouse.
+- Father: Early 60s, greying hair, navy sweater.
+- Sister: 24, long black hair, beige cardigan.
+
+Maintain identical faces, clothing, hairstyles, and appearances throughout.
+
+12-SHOT STORY:
+
+1. Wide shot: Family dinner around a table filled with traditional Korean dishes. Seo-yeon sits nervously beside Min-jun.
+2. Mother asks: "두 사람은 언제 헤어졌니?" (When did you two break up?)
+3. Min-jun calmly introduces her: "제 전 여자친구예요." (She's my ex-girlfriend.) Seo-yeon freezes.
+4. Sister looks uncomfortable; father keeps eating; mother nods knowingly.
+5. Seo-yeon whispers: "지금 뭐라고 했어?" Min-jun replies: "제발 그냥 맞춰 줘. 나중에 설명할게." (Please, just play along. I'll explain later.)
+6. Seo-yeon forces a smile and greets his mother: "오랜만에 뵙겠습니다."
+7. Sister asks: "언니, 이번에도 오빠랑 다시 만나는 거예요?" (Are you getting back together again?)
+8. Mother places an old framed photograph on the table showing Min-jun and Seo-yeon together.
+9. Seo-yeon examines it and asks: "이 사진… 언제 찍은 거예요?" Min-jun looks down silently.
+10. Mother asks: "이번에는 기억 못 하는 척하는 거니?" (Are you pretending not to remember this time?)
+11. Terrified, Seo-yeon asks Min-jun: "우리 전에 만난 적 있어?" (Have we met before?) He says nothing.
+12. Extreme close-up of the photograph's back, revealing handwritten Korean: "우리 결혼식 날." (Our wedding day.) Cut to black.
+
+CINEMATOGRAPHY & AUDIO:
+Premium K-drama cinematography, natural Korean dialogue and accurate lip-sync, realistic facial expressions, cinematic close-ups, subtle push-ins, warm apartment lighting, authentic dinner ambience, and soft piano gradually turning into suspenseful ambient music.
+
+Maintain consistent character appearances, dining-table positions, photograph continuity, and natural performances.
+
+ENDING: Leave the audience questioning whether Seo-yeon has lost her memory or whether Min-jun and his family are hiding a disturbing secret.
 ```
 
 [← 回到 README](../README_zh-TW.md)

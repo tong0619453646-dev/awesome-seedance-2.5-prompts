@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-357_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 👟 产品与时尚 · Awesome Seedance 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 77 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 81 条。提示词保持原文，未翻译。
 
 > 商业宣传片、美妆短片，以及踩着节拍的换装。
 
@@ -97,9 +97,13 @@
 - [摩天楼顶未来飞行汽车起飞纪实](#product-82)
 - [雨街红伞韩剧校园多场景短片](#product-83)
 - [红袍礼服与悬浮金球超现实大片](#product-84)
+- [校园教室超能力武打与天台反转](#product-85)
+- [雨夜厨房救援湿漉小猫温情短片](#product-87)
+- [欧洲拥堵街头未来电卡垂直火箭升空](#product-88)
+- [地中海黑敞篷跑车海岸日落浪漫旅拍](#product-89)
 
 <a id="product-01"></a>
-### 183. 整脊诊所的社媒宣传片
+### 198. 整脊诊所的社媒宣传片
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-01#product-01)** · [原帖](https://x.com/bmx_ai13/status/2083501494150574415)
 
@@ -130,7 +134,7 @@ Audio should feel captured on location with soft room ambience, distant clinic m
 ```
 
 <a id="product-02"></a>
-### 184. 写实风时装变装
+### 199. 写实风时装变装
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-02#product-02)** · [原帖](https://x.com/bmx_ai13/status/2083372393649832355)
 
@@ -157,7 +161,7 @@ Music should be an upbeat polished fashion pop instrumental at about 112 beats p
 ```
 
 <a id="product-03"></a>
-### 185. 8 秒踩点换装
+### 200. 8 秒踩点换装
 
 作者 [@blocktom](https://x.com/blocktom) · 8 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-03#product-03)** · [原帖](https://x.com/blocktom/status/2083361106027061344)
 
@@ -221,7 +225,7 @@ https://github.com/user-attachments/assets/3963dc69-6548-432f-a69e-4591eb1405c9
 ```
 
 <a id="product-04"></a>
-### 186. 银色刘海与亮粉的美妆短片
+### 201. 银色刘海与亮粉的美妆短片
 
 作者 [@maxescu](https://x.com/maxescu) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-04#product-04)** · [原帖](https://x.com/maxescu/status/2083252910540857429)
 
@@ -315,7 +319,7 @@ Diegetic SFX: silence drops completely; only faint room resonance remains
 ```
 
 <a id="product-05"></a>
-### 187. 地铁车门破窗反击：街头复仇喜剧连贯动作
+### 202. 地铁车门破窗反击：街头复仇喜剧连贯动作
 
 作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-05#product-05)** · [原帖](https://x.com/AIwithSynthia/status/2108760866422415701)
 
@@ -338,7 +342,7 @@ Maintain identical faces, hairstyles, outfits, and location throughout. Include 
 ```
 
 <a id="product-06"></a>
-### 188. 50 年代美式餐厅时间倒流：奶昔女孩阻止打翻事故
+### 203. 50 年代美式餐厅时间倒流：奶昔女孩阻止打翻事故
 
 作者 [@techhalla](https://x.com/techhalla) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-06#product-06)** · [原帖](https://x.com/techhalla/status/2083389002552664385)
 
@@ -365,7 +369,7 @@ Photorealistic, ultra-detailed fluid physics, perfect motion blur only on moving
 ```
 
 <a id="product-07"></a>
-### 189. 巨龙学烤爱心面包：先喷焦再小心控火的奇幻喜剧
+### 204. 巨龙学烤爱心面包：先喷焦再小心控火的奇幻喜剧
 
 作者 [@ElsaSofia__AI](https://x.com/ElsaSofia__AI) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-07#product-07)** · [原帖](https://x.com/ElsaSofia__AI/status/2113089111699673461)
 
@@ -386,7 +390,7 @@ Cinematic lighting, detailed scales, realistic flames, expressive acting. No sub
 ```
 
 <a id="product-08"></a>
-### 190. 萌娃学爸爸刮胡子，挤满泡沫变圣诞老人
+### 205. 萌娃学爸爸刮胡子，挤满泡沫变圣诞老人
 
 作者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 21 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-08#product-08)** · [原帖](https://x.com/Zarnab_with_Ai/status/2106560621932384657)
 
@@ -418,7 +422,7 @@ Keep the characters consistent throughout the entire video. Preserve the toddler
 ```
 
 <a id="product-09"></a>
-### 191. 先跑 480p 抽卡再转 1080p 重绘的省积分工作流
+### 206. 先跑 480p 抽卡再转 1080p 重绘的省积分工作流
 
 作者 [@antibokeh_](https://x.com/antibokeh_) · 20 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-09#product-09)** · [原帖](https://x.com/antibokeh_/status/2122009890436636795)
 
@@ -441,7 +445,7 @@ the prompt i use below:
 ```
 
 <a id="product-10"></a>
-### 192. 壁炉旁的小龙喷火恶作剧，把女生头发烤成金色爆炸头
+### 207. 壁炉旁的小龙喷火恶作剧，把女生头发烤成金色爆炸头
 
 作者 [@mehwishkiran07](https://x.com/mehwishkiran07) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-10#product-10)** · [原帖](https://x.com/mehwishkiran07/status/2113088659658612746)
 
@@ -472,7 +476,7 @@ Audio: gentle fireplace crackling, soft dragon chirps, a magical sparkling sound
 ```
 
 <a id="product-11"></a>
-### 193. 过山车假发飞掉时间倒流：嚼口香糖帮大叔粘回头发
+### 208. 过山车假发飞掉时间倒流：嚼口香糖帮大叔粘回头发
 
 作者 [@techhalla](https://x.com/techhalla) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-11#product-11)** · [原帖](https://x.com/techhalla/status/2083585132917579834)
 
@@ -501,7 +505,7 @@ Photorealistic, ultra-detailed wind and hair physics, perfect motion blur only o
 ```
 
 <a id="product-12"></a>
-### 194. 锻刀大赛真人秀名场面：挥砍三个陶瓷花园矮人
+### 209. 锻刀大赛真人秀名场面：挥砍三个陶瓷花园矮人
 
 作者 [@techhalla](https://x.com/techhalla) · 26 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-12#product-12)** · [原帖](https://x.com/techhalla/status/2084112771533189499)
 
@@ -532,7 +536,7 @@ Realistic TV broadcast quality, detailed ceramic shatter physics, sharp edge det
 ```
 
 <a id="product-13"></a>
-### 195. 双人与敞篷跑车锁定：日落公路自驾浪漫混剪
+### 210. 双人与敞篷跑车锁定：日落公路自驾浪漫混剪
 
 作者 [@AIwithNatalia](https://x.com/AIwithNatalia) · 20 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-13#product-13)** · [原帖](https://x.com/AIwithNatalia/status/2119757627689431448)
 
@@ -668,7 +672,7 @@ FINAL FEELING: A fun, effortlessly romantic road-trip memory. Two people in love
 ```
 
 <a id="product-14"></a>
-### 196. 达卡老城修表铺：怀表滴答一响闪回五十年前父亲的案台
+### 211. 达卡老城修表铺：怀表滴答一响闪回五十年前父亲的案台
 
 作者 [@0xDripz](https://x.com/0xDripz) · 29 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-14#product-14)** · [原帖](https://x.com/0xDripz/status/2124847642455036396)
 
@@ -693,7 +697,7 @@ The prompt behind the flashback:
 ```
 
 <a id="product-15"></a>
-### 197. 吊扇俯拍一镜换装：波斯地毯上的四套穿搭无缝切换
+### 212. 吊扇俯拍一镜换装：波斯地毯上的四套穿搭无缝切换
 
 作者 [@Zoyavelle](https://x.com/Zoyavelle) · 17 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-15#product-15)** · [原帖](https://x.com/Zoyavelle/status/2108060187840180394)
 
@@ -712,7 +716,7 @@ Style: photorealistic cinematic fashion video, warm cozy atmosphere, seamless tr
 ```
 
 <a id="product-16"></a>
-### 198. 15 秒极限燃向运动品牌广告：14 个运动项目一秒一切
+### 213. 15 秒极限燃向运动品牌广告：14 个运动项目一秒一切
 
 作者 [@iam_mian7](https://x.com/iam_mian7) · 13 秒 · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-16#product-16)** · [原帖](https://x.com/iam_mian7/status/2125519396420432258)
 
@@ -758,7 +762,7 @@ premium sports commercial, Nike-style ad, athletic performance, cinematic realis
 ```
 
 <a id="product-17"></a>
-### 199. 赛博雨夜天台双女强死斗：银白液态金属枪对紫晶机械刃
+### 214. 赛博雨夜天台双女强死斗：银白液态金属枪对紫晶机械刃
 
 作者 [@whizz_xD](https://x.com/whizz_xD) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-17#product-17)** · [原帖](https://x.com/whizz_xD/status/2124775736351367301)
 
@@ -786,7 +790,7 @@ Their effects never mix: silver/white-gold for A, blue-violet for B.
 ```
 
 <a id="product-18"></a>
-### 200. 韩国惊悚续集：电梯里手机屏幕倒影自己冲着他笑
+### 215. 韩国惊悚续集：电梯里手机屏幕倒影自己冲着他笑
 
 作者 [@navi_Ai2](https://x.com/navi_Ai2) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-18#product-18)** · [原帖](https://x.com/navi_Ai2/status/2115811148796678209)
 
@@ -815,7 +819,7 @@ No existing movie references, no copyrighted characters, no logos, no watermarks
 ```
 
 <a id="product-19"></a>
-### 201. 90 年代港韩犯罪片风：烟雾麻将馆 12 镜近身肉搏
+### 216. 90 年代港韩犯罪片风：烟雾麻将馆 12 镜近身肉搏
 
 作者 [@ElsaSofia__AI](https://x.com/ElsaSofia__AI) · 21 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-19#product-19)** · [原帖](https://x.com/ElsaSofia__AI/status/2114538463605498112)
 
@@ -851,7 +855,7 @@ Audio: heavy thuds, bone-crunching punches, glass shattering, wood splintering, 
 ```
 
 <a id="product-20"></a>
-### 202. 五步搞定多场次韩剧风短片生成配置
+### 217. 五步搞定多场次韩剧风短片生成配置
 
 作者 [@Hope_Ai01](https://x.com/Hope_Ai01) · 25 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-20#product-20)** · [原帖](https://x.com/Hope_Ai01/status/2125572326796488764)
 
@@ -875,7 +879,7 @@ and open Video AI (Text to Video)
 ```
 
 <a id="product-21"></a>
-### 203. 雪林木屋门廊羽绒服广告：六段 5 秒替换主角复刻
+### 218. 雪林木屋门廊羽绒服广告：六段 5 秒替换主角复刻
 
 作者 [@ClaraOnAI](https://x.com/ClaraOnAI) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-21#product-21)** · [原帖](https://x.com/ClaraOnAI/status/2125225700336517601)
 
@@ -904,7 +908,7 @@ Photorealistic cinematic commercial, consistent character and outfit in every sh
 ```
 
 <a id="product-22"></a>
-### 204. 60 秒一镜到底手机前置健身日记
+### 219. 60 秒一镜到底手机前置健身日记
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 60 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-22#product-22)** · [原帖](https://x.com/ZaraIrahh/status/2089569072526823464)
 
@@ -1007,7 +1011,7 @@ All dialogue must be naturally spoken with visible lip movement. Use only dieget
 ```
 
 <a id="product-23"></a>
-### 205. 末世火箭越野车沙漠管道飙车爆破
+### 220. 末世火箭越野车沙漠管道飙车爆破
 
 作者 [@Zyrellix](https://x.com/Zyrellix) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-23#product-23)** · [原帖](https://x.com/Zyrellix/status/2092438692820295703)
 
@@ -1022,7 +1026,7 @@ Cinematic 3D render, post-apocalyptic action sequence. A heavily modified dune b
 ```
 
 <a id="product-24"></a>
-### 206. 千禧年韩国老巷吃西瓜家用 DV 录像
+### 221. 千禧年韩国老巷吃西瓜家用 DV 录像
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 28 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-24#product-24)** · [原帖](https://x.com/AIwithkhan/status/2092087220207493341)
 
@@ -1055,7 +1059,7 @@ Goal: Feel like an ordinary summer afternoon accidentally captured by a friend o
 ```
 
 <a id="product-25"></a>
-### 207. 85mm 大光圈迪拜奢华旅拍 Vlog 混剪
+### 222. 85mm 大光圈迪拜奢华旅拍 Vlog 混剪
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 31 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-25#product-25)** · [原帖](https://x.com/Ziha_ai/status/2088113339851546923)
 
@@ -1146,7 +1150,7 @@ Lip Sync: "I have absolutely nothing left. Worth it though. Tomorrow again.
 ```
 
 <a id="product-26"></a>
-### 208. 迪拜蓝调黄昏飞镖一镜到底穿梭追拍
+### 223. 迪拜蓝调黄昏飞镖一镜到底穿梭追拍
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-26#product-26)** · [原帖](https://x.com/MissDelulu9/status/2126559245584003409)
 
@@ -1183,7 +1187,7 @@ CAMERA & AUDIO: One continuous take, no cuts, no transitions. Camera follows the
 ```
 
 <a id="product-27"></a>
-### 209. 极简棚拍黑瓶奢华香水商业广告
+### 224. 极简棚拍黑瓶奢华香水商业广告
 
 作者 [@TaliaAariz](https://x.com/TaliaAariz) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-27#product-27)** · [原帖](https://x.com/TaliaAariz/status/2097791048147677313)
 
@@ -1198,7 +1202,7 @@ A cinematic luxury perfume commercial featuring an elegant woman in a minimalist
 ```
 
 <a id="product-28"></a>
-### 210. 手机实拍主场看球穿搭到球场入场混剪
+### 225. 手机实拍主场看球穿搭到球场入场混剪
 
 作者 [@ZunairaSaeedAi](https://x.com/ZunairaSaeedAi) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-28#product-28)** · [原帖](https://x.com/ZunairaSaeedAi/status/2097870562349744351)
 
@@ -1231,7 +1235,7 @@ Audio: Ice clinking, lip gloss application, fabric rustle, apartment ambience ev
 ```
 
 <a id="product-29"></a>
-### 211. 日本夏日傍晚矮墙吃冰棒怀旧日常
+### 226. 日本夏日傍晚矮墙吃冰棒怀旧日常
 
 作者 [@RizwanAly07](https://x.com/RizwanAly07) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-29#product-29)** · [原帖](https://x.com/RizwanAly07/status/2092808426024022269)
 
@@ -1264,7 +1268,7 @@ Important: Keep character appearance, clothing, environment and lighting consist
 ```
 
 <a id="product-30"></a>
-### 212. 南亚女大学生清晨上学准备竖屏 Vlog
+### 227. 南亚女大学生清晨上学准备竖屏 Vlog
 
 作者 [@HaniaAi12](https://x.com/HaniaAi12) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-30#product-30)** · [原帖](https://x.com/HaniaAi12/status/2098216888908341418)
 
@@ -1303,7 +1307,7 @@ Overall mood: Decent, confident, youthful, elegant, productive college morning. 
 ```
 
 <a id="product-31"></a>
-### 213. 重力每隔 3 秒反转的赛博夜城摩托狂飙
+### 228. 重力每隔 3 秒反转的赛博夜城摩托狂飙
 
 作者 [@NoOneIsHere2603](https://x.com/NoOneIsHere2603) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-31#product-31)** · [原帖](https://x.com/NoOneIsHere2603/status/2092093059454681420)
 
@@ -1358,7 +1362,7 @@ The gravity field collapses for one final moment. The entire city appears suspen
 ```
 
 <a id="product-32"></a>
-### 214. 4D 影院银幕巨龙喷火冲出观众席手机实拍
+### 229. 4D 影院银幕巨龙喷火冲出观众席手机实拍
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-32#product-32)** · [原帖](https://x.com/Ziha_ai/status/2089169790237814791)
 
@@ -1390,7 +1394,7 @@ A deep fantasy dragon roar building through the scene, the leathery beat of gian
 ```
 
 <a id="product-33"></a>
-### 215. 极地雪原航拍俯冲偶遇小北极熊与企鹅
+### 230. 极地雪原航拍俯冲偶遇小北极熊与企鹅
 
 作者 [@jzaib4269](https://x.com/jzaib4269) · 12 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-33#product-33)** · [原帖](https://x.com/jzaib4269/status/2092079387072250075)
 
@@ -1465,7 +1469,7 @@ Ultra-realistic cinematic travel documentary • photorealistic 4K HDR • physi
 ```
 
 <a id="product-34"></a>
-### 216. 月夜森林实用特效生物变身与林间搏杀
+### 231. 月夜森林实用特效生物变身与林间搏杀
 
 作者 [@auqibhabib](https://x.com/auqibhabib) · 26 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-34#product-34)** · [原帖](https://x.com/auqibhabib/status/2098103270086725812)
 
@@ -1508,7 +1512,7 @@ Cinematic Hollywood-style creature-transformation short film, dramatic and emoti
 ```
 
 <a id="product-35"></a>
-### 217. K-pop 练习室幕后手机自拍排练 Vlog
+### 232. K-pop 练习室幕后手机自拍排练 Vlog
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-35#product-35)** · [原帖](https://x.com/mehvishs25/status/2087373534985412906)
 
@@ -1543,7 +1547,7 @@ Maintain one consistent identity and outfit throughout. Make hands, faces, hair,
 ```
 
 <a id="product-36"></a>
-### 218. 穿行人群动感模糊的竖屏音乐流媒体广告
+### 233. 穿行人群动感模糊的竖屏音乐流媒体广告
 
 作者 [@AliceAICreator](https://x.com/AliceAICreator) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-36#product-36)** · [原帖](https://x.com/AliceAICreator/status/2089173407971811749)
 
@@ -1558,7 +1562,7 @@ Create a product video ad from [image1],[image2], script "9:16, 24fps, 15 second
 ```
 
 <a id="product-37"></a>
-### 219. 深夜厨房广角煮拉面与溏心蛋试吃 Vlog
+### 234. 深夜厨房广角煮拉面与溏心蛋试吃 Vlog
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-37#product-37)** · [原帖](https://x.com/Ziha_ai/status/2088447546230546444)
 
@@ -1615,7 +1619,7 @@ Lip Sync: "Yeah, worth staying up for. Night.
 ```
 
 <a id="product-38"></a>
-### 220. 公园水上漂浮木板物理踩踏闯关实拍
+### 235. 公园水上漂浮木板物理踩踏闯关实拍
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-38#product-38)** · [原帖](https://x.com/bmx_ai13/status/2088114138258223248)
 
@@ -1630,7 +1634,7 @@ Create a 15 second natural live action video in a 16:9 landscape frame, based on
 ```
 
 <a id="product-39"></a>
-### 221. 无台词环绕光影餐桌情绪爆发长镜头
+### 236. 无台词环绕光影餐桌情绪爆发长镜头
 
 作者 [@clarkrhuz](https://x.com/clarkrhuz) · 16 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-39#product-39)** · [原帖](https://x.com/clarkrhuz/status/2087723707443843262)
 
@@ -1645,7 +1649,7 @@ Close-up of an emotional monologue. The woman in @(image1) its at a wooden dinin
 ```
 
 <a id="product-40"></a>
-### 222. 护目镜狂犬摩托后座火箭筒扫射一镜到底
+### 237. 护目镜狂犬摩托后座火箭筒扫射一镜到底
 
 作者 [@justcamilleing](https://x.com/justcamilleing) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-40#product-40)** · [原帖](https://x.com/justcamilleing/status/2089899904252747793)
 
@@ -1664,7 +1668,7 @@ The camera stays locked to the speeding motorcycle for the whole fifteen seconds
 ```
 
 <a id="product-41"></a>
-### 223. 胸挂运动相机第一视角驭红龙俯冲喷火
+### 238. 胸挂运动相机第一视角驭红龙俯冲喷火
 
 作者 [@aiagencykz](https://x.com/aiagencykz) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-41#product-41)** · [原帖](https://x.com/aiagencykz/status/2087671010703409279)
 
@@ -1693,7 +1697,7 @@ Camera: handheld POV, natural micro-shake, motion blur on fast movement, lens fl
 ```
 
 <a id="product-42"></a>
-### 224. 16mm复古DV健身房跳绳Vlog
+### 239. 16mm复古DV健身房跳绳Vlog
 
 作者 [@YourAlphaMom](https://x.com/YourAlphaMom) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-42#product-42)** · [原帖](https://x.com/YourAlphaMom/status/2121715884666360217)
 
@@ -1760,7 +1764,7 @@ Keep MILA's face, proportions, outfit, hairstyle, lighting and surroundings cons
 ```
 
 <a id="product-43"></a>
-### 225. 深夜无人健身房16mmDV训练
+### 240. 深夜无人健身房16mmDV训练
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-43#product-43)** · [原帖](https://x.com/MissDelulu9/status/2129550089215672533)
 
@@ -1794,7 +1798,7 @@ FINAL QUALITY: Photorealistic, candid Instagram fitness influencer vlog, confide
 ```
 
 <a id="product-44"></a>
-### 226. 凌晨两点泳池边三条人鱼争食鱼子酱
+### 241. 凌晨两点泳池边三条人鱼争食鱼子酱
 
 作者 [@devgetsit](https://x.com/devgetsit) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-44#product-44)** · [原帖](https://x.com/devgetsit/status/2118405187211608328)
 
@@ -1826,7 +1830,7 @@ Sound: pool filter hum, water splashes, wet chewing, muffled slurred voices, ice
 ```
 
 <a id="product-45"></a>
-### 227. 穿越机极速飞跃未来赛博与历史土耳其
+### 242. 穿越机极速飞跃未来赛博与历史土耳其
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-45#product-45)** · [原帖](https://x.com/Naiknelofar788/status/2106439652278411435)
 
@@ -1864,7 +1868,7 @@ AUDIO: cinematic electronic pulse building with the speed of the visuals, Istanb
 ```
 
 <a id="product-46"></a>
-### 228. 近景悬念揭晓乡村酒吧骑机械牛摔落
+### 243. 近景悬念揭晓乡村酒吧骑机械牛摔落
 
 作者 [@YourAlphaMom](https://x.com/YourAlphaMom) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-46#product-46)** · [原帖](https://x.com/YourAlphaMom/status/2128229134140575984)
 
@@ -1927,7 +1931,7 @@ Use each spoken line exactly once, from its assigned speaker. Keep the little si
 ```
 
 <a id="product-47"></a>
-### 229. 首尔街头酷飒韩系时尚大片一日动感剪辑
+### 244. 首尔街头酷飒韩系时尚大片一日动感剪辑
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-47#product-47)** · [原帖](https://x.com/AIwithkhan/status/2113244959990329635)
 
@@ -1972,7 +1976,7 @@ SHOT 15 ECU to WS, 85mm pull-out / Final beauty close-up of her eyes, glossy lip
 ```
 
 <a id="product-48"></a>
-### 230. 16mmDV夜至晨护肤UGC种草
+### 245. 16mmDV夜至晨护肤UGC种草
 
 作者 [@QAiStudio](https://x.com/QAiStudio) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-48#product-48)** · [原帖](https://x.com/QAiStudio/status/2118337407657644323)
 
@@ -1995,7 +1999,7 @@ Keep the narration relaxed and conversational, like chatting with a friend. Incl
 ```
 
 <a id="product-49"></a>
-### 231. 按触发点无缝替换视频主角通用模板
+### 246. 按触发点无缝替换视频主角通用模板
 
 作者 [@imtheboboo](https://x.com/imtheboboo) · 50 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-49#product-49)** · [原帖](https://x.com/imtheboboo/status/2108131744008519943)
 
@@ -2026,7 +2030,7 @@ Technical Alignment: Maintain the original video's camera movement, focal length
 ```
 
 <a id="product-51"></a>
-### 232. 死神帮欧洲老奶奶用镰刀晾手工意面
+### 247. 死神帮欧洲老奶奶用镰刀晾手工意面
 
 作者 [@SadiaMalik182](https://x.com/SadiaMalik182) · 45 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-51#product-51)** · [原帖](https://x.com/SadiaMalik182/status/2130956583073165475)
 
@@ -2091,7 +2095,7 @@ Photorealistic details, realistic skeletal hands, natural human movements, detai
 ```
 
 <a id="product-52"></a>
-### 233. 南极探险二十秒电影级人文风光短片
+### 248. 南极探险二十秒电影级人文风光短片
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 23 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-52#product-52)** · [原帖](https://x.com/ChillaiKalan__/status/2128022699192803586)
 
@@ -2196,7 +2200,7 @@ Profile medium close-up. Woman stands at the snowy railing, red scarf, looking u
 ```
 
 <a id="product-53"></a>
-### 234. 现代十字路口武术少女青刃斩角魔
+### 249. 现代十字路口武术少女青刃斩角魔
 
 作者 [@laviniavelle](https://x.com/laviniavelle) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-53#product-53)** · [原帖](https://x.com/laviniavelle/status/2125096392628560268)
 
@@ -2211,7 +2215,7 @@ High budget live-action urban fantasy action sequence set on a wide city interse
 ```
 
 <a id="product-54"></a>
-### 235. 首尔雨天撑黑伞街巷漫步治愈Vlog
+### 250. 首尔雨天撑黑伞街巷漫步治愈Vlog
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 27 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-54#product-54)** · [原帖](https://x.com/Lianaalane/status/2106951270380802264)
 
@@ -2226,7 +2230,7 @@ A beautiful Korean girl in a realistic cinematic lifestyle vlog, starting inside
 ```
 
 <a id="product-55"></a>
-### 236. AURA无线降噪耳机都市格调商业广告
+### 251. AURA无线降噪耳机都市格调商业广告
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-55#product-55)** · [原帖](https://x.com/AIwithkhan/status/2107081013583089797)
 
@@ -2253,7 +2257,7 @@ Negative: No headphone morphing, identity drift, outfit changes, distorted anato
 ```
 
 <a id="product-56"></a>
-### 237. 釜山海滨坡道男友视角60帧甜美约会
+### 252. 釜山海滨坡道男友视角60帧甜美约会
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-56#product-56)** · [原帖](https://x.com/MissDelulu9/status/2113151262103621812)
 
@@ -2276,7 +2280,7 @@ Scene 4 (7.5–10s): She playfully reaches for the camera, laughs, and ends with
 ```
 
 <a id="product-58"></a>
-### 238. 巴黎顶层公寓五套穿搭无缝循环时尚大片
+### 253. 巴黎顶层公寓五套穿搭无缝循环时尚大片
 
 作者 [@codewithhajra](https://x.com/codewithhajra) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-58#product-58)** · [原帖](https://x.com/codewithhajra/status/2117859525734674842)
 
@@ -2376,7 +2380,7 @@ MOST IMPORTANT: Design the reel as a continuous circular camera journey. The fin
 ```
 
 <a id="product-59"></a>
-### 239. 首尔商场撞翻冰咖啡女侠反杀搞笑喜剧
+### 254. 首尔商场撞翻冰咖啡女侠反杀搞笑喜剧
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-59#product-59)** · [原帖](https://x.com/AIwithkhan/status/2111296614904336739)
 
@@ -2403,7 +2407,7 @@ Maintain identical faces, hairstyles, outfits, and location throughout. Include 
 ```
 
 <a id="product-60"></a>
-### 240. 手掌拂镜一秒硬切抖音风高级妆造变装
+### 255. 手掌拂镜一秒硬切抖音风高级妆造变装
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-60#product-60)** · [原帖](https://x.com/MissDelulu9/status/2108101531426083045)
 
@@ -2426,7 +2430,7 @@ Creare 10-second ultra-realistic Douyin-style makeup transformation of the same 
 ```
 
 <a id="product-61"></a>
-### 241. 夏日老街咖啡微风手机记忆Vlog
+### 256. 夏日老街咖啡微风手机记忆Vlog
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-61#product-61)** · [原帖](https://x.com/ayzalnooor24521/status/2130202225259733403)
 
@@ -2441,7 +2445,7 @@ Create a 30-second, 1080p ultra-realistic summer lifestyle home video featuring 
 ```
 
 <a id="product-62"></a>
-### 242. 海滩奔跑者连环幻化黑豹凤凰巨鲸棕熊
+### 257. 海滩奔跑者连环幻化黑豹凤凰巨鲸棕熊
 
 作者 [@itsSaira_1](https://x.com/itsSaira_1) · 27 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-62#product-62)** · [原帖](https://x.com/itsSaira_1/status/2109857577920344375)
 
@@ -2460,7 +2464,7 @@ low quality, blurry, distorted anatomy, jittery motion, abrupt cuts, poor lighti
 ```
 
 <a id="product-63"></a>
-### 243. 粉嫩连帽卫衣韩系街头穿搭9:16画册
+### 258. 粉嫩连帽卫衣韩系街头穿搭9:16画册
 
 作者 [@ZaidVex](https://x.com/ZaidVex) · 31 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-63#product-63)** · [原帖](https://x.com/ZaidVex/status/2122541444124885193)
 
@@ -2526,7 +2530,7 @@ MOOD: Dreamy Korean street-fashion aesthetic, youthful lifestyle photography, so
 ```
 
 <a id="product-64"></a>
-### 244. 落日港口飞跃直升机悬绳爆破逃生
+### 259. 落日港口飞跃直升机悬绳爆破逃生
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 35 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-64#product-64)** · [原帖](https://x.com/Just_sharon7/status/2119088751699763477)
 
@@ -2643,7 +2647,7 @@ SOUND DESIGN: Thunderous helicopter rotor blades, aggressive cinematic percussio
 ```
 
 <a id="product-65"></a>
-### 245. 海滨都市咖啡漫步与金色草坡邮轮远景
+### 260. 海滨都市咖啡漫步与金色草坡邮轮远景
 
 作者 [@aiwithaayat](https://x.com/aiwithaayat) · 25 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-65#product-65)** · [原帖](https://x.com/aiwithaayat/status/2110600258871013510)
 
@@ -2658,7 +2662,7 @@ Created a 25 second video, beautiful Korean girls, cinematic lifestyle film set 
 ```
 
 <a id="product-66"></a>
-### 246. 第一视角骑乘远古金铜巨龙飞跃雪山湖泊
+### 261. 第一视角骑乘远古金铜巨龙飞跃雪山湖泊
 
 作者 [@xnouraya](https://x.com/xnouraya) · 10 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-66#product-66)** · [原帖](https://x.com/xnouraya/status/2126173280969331071)
 
@@ -2679,7 +2683,7 @@ Bright natural daylight, volumetric clouds, realistic shadows, photorealistic wa
 ```
 
 <a id="product-67"></a>
-### 247. 末日雨街少女召唤机甲激战机器人
+### 262. 末日雨街少女召唤机甲激战机器人
 
 作者 [@laviniavelle](https://x.com/laviniavelle) · 33 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-67#product-67)** · [原帖](https://x.com/laviniavelle/status/2127273617645789496)
 
@@ -2694,7 +2698,7 @@ Cinematic sci-fi action sequence set in a post apocalyptic rain-slicked city str
 ```
 
 <a id="product-69"></a>
-### 248. 机场含泪告别韩剧剧情片段
+### 263. 机场含泪告别韩剧剧情片段
 
 作者 [@aniyaintel](https://x.com/aniyaintel) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-69#product-69)** · [原帖](https://x.com/aniyaintel/status/2131685642929356895)
 
@@ -2833,7 +2837,7 @@ CAMERA & VISUAL STYLE
 ```
 
 <a id="product-71"></a>
-### 249. 日落公园双人浪漫婚纱短片
+### 264. 日落公园双人浪漫婚纱短片
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-71#product-71)** · [原帖](https://x.com/ZaraIrahh/status/2124736942377972169)
 
@@ -2870,7 +2874,7 @@ Maintain consistent character identities, hands, wedding dress details, and ligh
 ```
 
 <a id="product-72"></a>
-### 250. 高端男装暗调影棚与夜街大片
+### 265. 高端男装暗调影棚与夜街大片
 
 作者 [@Creator_arti11](https://x.com/Creator_arti11) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-72#product-72)** · [原帖](https://x.com/Creator_arti11/status/2128748328028713215)
 
@@ -2887,7 +2891,7 @@ A handsome young male fashion model wearing a premium black outfit, walking conf
 ```
 
 <a id="product-73"></a>
-### 251. 深夜东京复古DV街头探店Vlog
+### 266. 深夜东京复古DV街头探店Vlog
 
 作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-73#product-73)** · [原帖](https://x.com/hey_am_cherry/status/2130151487766761898)
 
@@ -2932,7 +2936,7 @@ FINAL QUALITY: Photorealistic candid Instagram travel influencer vlog, spontaneo
 ```
 
 <a id="product-74"></a>
-### 252. 幽蓝荧光蝴蝶高定奇幻时尚广告
+### 267. 幽蓝荧光蝴蝶高定奇幻时尚广告
 
 作者 [@TaliaAariz](https://x.com/TaliaAariz) · 15 秒 · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-74#product-74)** · [原帖](https://x.com/TaliaAariz/status/2121619116687593667)
 
@@ -2957,7 +2961,7 @@ Visual style: Ultra-realistic luxury fashion commercial, high-end editorial cine
 ```
 
 <a id="product-77"></a>
-### 253. 雪地铁路道口拖拉机惊险救援
+### 268. 雪地铁路道口拖拉机惊险救援
 
 作者 [@axnatuh](https://x.com/axnatuh) · 11 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-77#product-77)** · [原帖](https://x.com/axnatuh/status/2132952589603860800)
 
@@ -2972,7 +2976,7 @@ Vertical 9:16 high fixed camera above a snowy rural railroad crossing on an over
 ```
 
 <a id="product-78"></a>
-### 254. 金色秋日街头时尚女模展示片
+### 269. 金色秋日街头时尚女模展示片
 
 作者 [@Hassanlaurent](https://x.com/Hassanlaurent) · 6 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-78#product-78)** · [原帖](https://x.com/Hassanlaurent/status/2124722927023378763)
 
@@ -2990,7 +2994,7 @@ Beautiful golden-hour sunlight, falling autumn leaves, luxury fashion commercial
 ```
 
 <a id="product-79"></a>
-### 255. 日式教室窗边学习与棒球惊喜
+### 270. 日式教室窗边学习与棒球惊喜
 
 作者 [@AizaAi12](https://x.com/AizaAi12) · 29 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-79#product-79)** · [原帖](https://x.com/AizaAi12/status/2130848341428998239)
 
@@ -3021,7 +3025,7 @@ Important: Maintain consistent characters, realistic body movements, natural exp
 ```
 
 <a id="product-81"></a>
-### 256. 机场行李转盘藏人突发事件手持纪实
+### 271. 机场行李转盘藏人突发事件手持纪实
 
 作者 [@TheMidCrown](https://x.com/TheMidCrown) · 25 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-81#product-81)** · [原帖](https://x.com/TheMidCrown/status/2132605451040891241)
 
@@ -3036,7 +3040,7 @@ Vertical 9:16 handheld phone footage, 24 seconds, busy airport baggage claim wit
 ```
 
 <a id="product-82"></a>
-### 257. 摩天楼顶未来飞行汽车起飞纪实
+### 272. 摩天楼顶未来飞行汽车起飞纪实
 
 作者 [@TheMidCrown](https://x.com/TheMidCrown) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-82#product-82)** · [原帖](https://x.com/TheMidCrown/status/2132976754486837716)
 
@@ -3051,7 +3055,7 @@ Vertical 9:16 handheld phone footage, 30 seconds, sunny morning on a concrete ro
 ```
 
 <a id="product-83"></a>
-### 258. 雨街红伞韩剧校园多场景短片
+### 273. 雨街红伞韩剧校园多场景短片
 
 作者 [@AizaAi12](https://x.com/AizaAi12) · 69 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-83#product-83)** · [原帖](https://x.com/AizaAi12/status/2132659909326155878)
 
@@ -3074,7 +3078,7 @@ Quality: 4K UHD, 24 FPS, cinematic color grading, highly detailed, realistic mot
 ```
 
 <a id="product-84"></a>
-### 259. 红袍礼服与悬浮金球超现实大片
+### 274. 红袍礼服与悬浮金球超现实大片
 
 作者 [@CodesWithAli](https://x.com/CodesWithAli) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-84#product-84)** · [原帖](https://x.com/CodesWithAli/status/2125852522367823926)
 
@@ -3100,6 +3104,202 @@ Visual Style: High-end luxury fashion commercial, photorealistic 3D visuals, dee
 Camera: Smooth cinematic tracking shot, slow dolly movement, wide-angle composition, professional fashion-film cinematography.
 
 Important: Maintain consistent character appearance and outfit throughout. Realistic fabric physics, smooth sphere movement, no flickering, no distorted body parts, no text, no logos. Make it look like a professional luxury fashion advertisement.
+```
+
+<a id="product-85"></a>
+### 275. 校园教室超能力武打与天台反转
+
+作者 [@MalikAi883](https://x.com/MalikAi883) · 32 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-85#product-85)** · [原帖](https://x.com/MalikAi883/status/2135316075965567134)
+
+韩国高中教室突发黑衣人破窗袭击，文静女生以超自然速度与武术击退敌人，并在天台展现红眼超能力反转。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-85#product-85"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-85.webp" width="560" alt="校园教室超能力武打与天台反转 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Duration: 32 seconds
+Aspect Ratio: 16:9 
+
+Scene Description:
+
+A bright Korean high school classroom with large windows, wooden desks, a green chalkboard and students wearing navy and white sailor-style school uniforms. A quiet schoolgirl with dark hair tied back sits at her desk, holding a pencil. She appears innocent, but secretly possesses extraordinary powers.
+
+Scene-by-Scene Sequence:
+
+Scene 1 (0–5 seconds): The Schoolgirls
+
+Show three Korean schoolgirls in navy school uniforms standing together inside a bright classroom. One girl smiles confidently while the others watch. Cut to the main girl sitting at her desk, calmly writing with a pencil.
+
+Scene 2 (5–10 seconds): Unexpected Intruders
+
+Two men dressed in black suddenly crash through the classroom windows. Glass shatters dramatically as they enter. Students react with shock while the girl remains surprisingly calm.
+
+Scene 3 (10–15 seconds): The Hidden Fighter
+
+Show the schoolgirl holding her pencil and looking toward the intruders. She calmly raises her hand and prepares to defend herself. Her expression changes from innocent to focused.
+
+Scene 4 (15–21 seconds): Supernatural Fight
+
+The two attackers launch themselves toward her. She uses extraordinary speed and martial arts skills to dodge their attacks. Show the attackers being thrown through the air in dramatic slow motion, with realistic movement and cinematic camera tracking.
+
+Scene 5 (21–26 seconds): The Mysterious Power
+
+Show the girl standing calmly in the classroom with her pencil. Cut to an empty classroom and then a close-up of a mysterious supernatural effect appearing on the wall and lockers.
+
+Scene 6 (26–32 seconds): The Final Reveal
+
+Transition to a beautiful school rooftop under a bright blue sky. A mysterious girl wearing a flowing white outfit stands facing the school building. Finish with an extreme close-up of a young woman's face, revealing a glowing red eye and a subtle mysterious smile.
+
+Visual Quality:
+
+Photorealistic Korean characters, consistent faces and outfits, realistic classroom details, dramatic glass-breaking effects, fluid martial arts choreography, supernatural visual effects, cinematic slow motion, natural lighting, smooth transitions and professional film color grading.
+```
+
+<a id="product-87"></a>
+### 276. 雨夜厨房救援湿漉小猫温情短片
+
+作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-87#product-87)** · [原帖](https://x.com/Aiwithmaha/status/2118903281280020855)
+
+9:16竖屏叙事短片：正在下厨的女孩发现窗外暴雨中的流浪小橘猫，撑伞救回擦干喂食，最终一人一猫在暖光厨房共度温馨时刻。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-87#product-87"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-87.webp" width="320" alt="雨夜厨房救援湿漉小猫温情短片 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 30-second ultra-realistic cinematic emotional short film in vertical 9:16 format. A young woman wearing a black outfit is cooking delicious spaghetti in her modern kitchen, gently stirring the pasta in a pan over a blue flame. Suddenly, she notices heavy rain falling outside her window and sees a tiny orange-and-white kitten sitting alone in the cold rain. She immediately leaves her cooking, grabs an umbrella, and rushes outside to rescue the helpless kitten. She carefully picks up the frightened, wet kitten and brings it safely inside her warm home. She gently wraps the little kitten in a soft pink towel and lovingly dries its wet fur. Next, she prepares a small pink food bowl filled with delicious cat food and places it in front of the hungry kitten. The kitten happily eats while the woman watches with a warm, emotional smile. Finally, she sits in her cozy kitchen enjoying her spaghetti while the adorable kitten rests peacefully beside her. Use realistic facial expressions, natural movements, beautiful cinematic lighting, emotional storytelling, detailed environments, and heartwarming background music throughout the entire 30-second video.
+```
+
+<a id="product-88"></a>
+### 277. 欧洲拥堵街头未来电卡垂直火箭升空
+
+作者 [@noorlewisx](https://x.com/noorlewisx) · 13 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-88#product-88)** · [原帖](https://x.com/noorlewisx/status/2118217361899782368)
+
+被堵在欧洲树荫街道的白色几何未来感电卡突然垂直喷烟升空，在空中画圈飞行，车内墨镜男士单手握鸡腿开怀大笑，反差喜剧感十足。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-88#product-88"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-88.webp" width="320" alt="欧洲拥堵街头未来电卡垂直火箭升空 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+A cinematic short video, realistic AI-generated style, 13 seconds.
+Scene 1 (0-2s): Rear view of a sleek white angular futuristic electric car (Cybertruck-inspired, sharp geometric design, black roof, thin taillights) stuck in heavy city traffic on a tree-lined European street. Blue city bus on the left, ornate old buildings, green trees, overcast sky. License plate clearly reads “GI-777-GI”. Traffic is slow, cars packed.
+Scene 2 (2-5s): Interior shot of the same car. A very muscular Black man with long wavy black hair, wearing a black tank top, black cargo shorts, black baseball cap, over-ear headphones, silver chain and bracelets. He is sitting in the white leather driver’s seat, looking at his phone with a calm expression. A paper coffee cup is in the cup holder. Steering wheel is white. Daylight coming from outside, city buildings visible through the window.
+Scene 3 (5-8s): Cut back to exterior. The same white futuristic car suddenly accelerates hard, then lifts off the road vertically like a rocket. Massive thick white smoke trails shoot downward from the rear. The car shoots high into the sky, does a smooth loop in the air while leaving a big circular smoke ring, then continues flying. Background shows the city street below with other cars and the blue bus.
+Scene 4 (8-13s): Back to interior while the car is flying. The muscular man is now laughing and enjoying the ride. He raises one hand to adjust his cap, other hand on the steering wheel. He is holding a roasted chicken leg in one hand. He looks happy and relaxed, body slightly bouncing from the flight. Bright sky visible through the windows.
+Style: Hyper-realistic, cinematic lighting, smooth camera cuts, high detail, slight motion blur on fast movements, natural city atmosphere, no text overlays.
+```
+
+<a id="product-89"></a>
+### 278. 地中海黑敞篷跑车海岸日落浪漫旅拍
+
+作者 [@codewithhajra](https://x.com/codewithhajra) · 26 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-89#product-89)** · [原帖](https://x.com/codewithhajra/status/2119668766841672041)
+
+黑色敞篷跑车沿碧海悬崖公路驰骋，情侣下车沿花径漫步看海、用复古数码相机在桃橙粉紫晚霞前合影，呈现法式松弛浪漫氛围。
+
+<a href="https://apiko.app/zh/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=product-89#product-89"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/product-89.webp" width="560" alt="地中海黑敞篷跑车海岸日落浪漫旅拍 – Seedance 2.5"></a>
+
+**提示词:**
+
+```text
+Begin with a cinematic aerial establishing shot of a luxurious black Mercedes convertible cruising along a winding Mediterranean coastal road.
+
+The turquoise sea sparkles under the afternoon sunlight. Palm trees and beautiful coastal cliffs pass in the background.
+
+Cut to an interior passenger-side shot. The woman sits comfortably in the passenger seat, enjoying the breeze. Her skirt moves gently with the wind.
+
+The handsome man drives with one hand on the steering wheel. He glances at her and smiles.
+
+She notices him looking and gives him a playful smile.
+
+Camera: Smooth aerial tracking, followed by intimate 50mm interior shots, natural sunlight and beautiful depth of field.
+
+THE LITTLE STOP (5–10 SECONDS)
+
+The man notices a beautiful seaside viewpoint and gently slows down.
+
+Cut to an elegant side shot as the black Mercedes pulls into a scenic coastal parking area overlooking the ocean.
+
+He parks the car safely and switches off the engine.
+
+The woman looks outside excitedly, smiles and reaches for the door handle.
+
+The man steps out first, walks around the front of the car and opens the passenger door for her.
+
+She laughs softly and steps out, adjusting her skirt as the coastal breeze catches her hair.
+
+They exchange a sweet smile.
+
+Camera: Low-angle automotive shot, smooth movement around the car and cinematic couple entrance.
+
+WALKING BY THE SEA (10–16 SECONDS)
+
+Transition to a beautiful wide tracking shot of the couple walking together along a charming seaside pedestrian path.
+
+The ocean is on one side, with a stone railing, coastal flowers and warm sunset light surrounding them.
+
+The woman walks beside the man, holding his arm. He gently takes her hand.
+
+She points toward the beautiful sunset over the water.
+
+He looks where she points, then turns back toward her with a genuine smile.
+
+They continue walking slowly, laughing and enjoying the moment.
+
+Her flowing polka-dot skirt moves naturally in the sea breeze.
+
+Camera: Side-tracking shot, cinematic 35mm lens, foreground flowers softly framing the couple and beautiful ocean bokeh.
+
+THE SUNSET MOMENT (16–22 SECONDS)
+
+Cut to an intimate cinematic shot at a beautiful seaside overlook.
+
+The couple stops beside a stone railing, facing the ocean.
+
+The sky is painted with beautiful shades of peach, pink, golden orange and lavender.
+
+The woman rests her hands on the railing, admiring the sunset.
+
+The man steps beside her, gently places his arm around her shoulders and looks at the horizon.
+
+She turns toward him and smiles.
+
+He gently brushes a loose strand of hair away from her face.
+
+They share a quiet, affectionate moment while the sunlight softly illuminates their faces.
+
+Camera: Over-the-shoulder composition, close-up facial details, beautiful sunset backlighting and subtle lens flare.
+
+A MEMORY TO KEEP (22–26 SECONDS)
+
+The woman takes a small vintage digital camera from her shoulder bag.
+
+She turns toward the man and asks him to take a picture with her.
+
+He takes the camera, holds it up and captures a photograph of them standing together against the glowing sunset.
+
+After taking the picture, he shows her the screen.
+
+She laughs happily and leans her head gently against his shoulder.
+
+They admire the beautiful photograph together.
+
+Camera: Close-up of the camera, their genuine expressions and a soft over-the-shoulder composition.
+
+THE BEAUTIFUL GOODBYE (26–30 SECONDS)
+
+End with a breathtaking cinematic wide shot.
+
+The man opens the passenger door for her again.
+
+Before getting inside, she turns around, looks at the sunset one last time and smiles.
+
+He stands beside her, holding her hand.
+
+The camera slowly cranes upward and pulls away, revealing the beautiful black convertible, the winding coastal road, the endless ocean and the glowing sunset.
+
+ENDING MOOD: A beautiful little escape, a sunset, and a memory they will never forget.
 ```
 
 [← 返回 README](../README_zh-CN.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-357_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🎬 시네마틱 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 46개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 50개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 렌즈와 빛, 불가능한 사건 하나로 완성하는 단일 아이디어 영상.
 
@@ -66,6 +66,10 @@
 - [가시나무 인간과 무지개 유리 존재의 조우](#cinematic-44)
 - [황무지 거대 돌 모래시계와 시간 변이 여인](#cinematic-45)
 - [설원 궁궐 말 위 물구나무 활쏘기](#cinematic-46)
+- [럭셔리 국제공항 여행 브이로그](#cinematic-47)
+- [하이패션 에디토리얼 베레모 여성과 발라클라바 군단](#cinematic-48)
+- [눈 덮인 밤 숲 랜턴과 따뜻한 오두막 강아지](#cinematic-49)
+- [열대 바다 스쿠버 다이버와 바다거북·만타가오리](#cinematic-50)
 
 <a id="cinematic-01"></a>
 ### 1. 19세기 실내의 10초 실사 환영
@@ -1356,6 +1360,70 @@ She is bent backwards in an extreme flexible pose, drawing a large bow and aimin
 She releases the arrow and hits the balloon
 
 Traditional Chinese palace architecture in the background, falling snow, cinematic lighting, realistic, continuous shot
+```
+
+<a id="cinematic-47"></a>
+### 47. 럭셔리 국제공항 여행 브이로그
+
+작성자 [@haroontechx](https://x.com/haroontechx) · 26초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-47#cinematic-47)** · [원본 게시물](https://x.com/haroontechx/status/2135375586201838043)
+
+베이지 블레이저 차림의 여성이 현대적인 공항 터미널을 걸으며 자연스러운 표정과 립싱크로 여행 이야기를 전하는 30초 브이로그 프롬프트입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-47#cinematic-47"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-47.webp" width="560" alt="럭셔리 국제공항 여행 브이로그 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a 30-second ultra-realistic cinematic luxury airport travel vlog featuring a beautiful 28-year-old woman with long, well-styled brunette hair, expressive eyes, and an elegant beige blazer paired with a sophisticated outfit. She is standing inside a stunning modern international airport, holding the camera and speaking naturally with a warm, confident smile. 
+She shares her travel experience while walking slowly through the spacious airport terminal, occasionally turning the camera to showcase the impressive architecture, massive glass windows, luxury shops, flight information screens, arriving passengers, and airplanes visible outside. Include beautiful wide-angle airport shots, smooth camera movements, realistic facial expressions, natural hand gestures, and perfectly synchronized lip movements.
+Maintain consistent character appearance, realistic human movements, natural airport ambience, soft cinematic lighting, and premium travel-vlog aesthetics. The overall video should feel like a professionally filmed luxury travel influencer vlog with stunning visuals and immersive storytelling.
+```
+
+<a id="cinematic-48"></a>
+### 48. 하이패션 에디토리얼 베레모 여성과 발라클라바 군단
+
+작성자 [@noorlewisx](https://x.com/noorlewisx) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-48#cinematic-48)** · [원본 게시물](https://x.com/noorlewisx/status/2117850726021914955)
+
+벽돌 아치 건물 앞 중앙에 선 진주 목걸이 차림의 여성과 그 뒤를 도열해 에워싼 파란 발라클라바 정장 남성들의 강렬한 패션 화보 연출입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-48#cinematic-48"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-48.webp" width="560" alt="하이패션 에디토리얼 베레모 여성과 발라클라바 군단 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+A cinematic fashion editorial still of a striking woman standing confidently in the center of a large group of young men. She has fair skin, sharp features, dark hair in a low bun, wearing a black beret, an elegant black off-shoulder velvet top, layered pearl necklaces, and pearl earrings. She holds a cigarette near her lips with a calm, intense gaze.
+Surrounding her are dozens of men in identical black suits, white shirts, and striped ties, all wearing light blue distressed balaclavas with eye and mouth cutouts. Some have small emblems on their jackets. They stand in rigid formation, creating a powerful, almost cult-like atmosphere.
+Wide shot composition, the woman perfectly centered, men filling the frame in front of a brick building with a large arched doorway. Dramatic natural lighting, high fashion mood, photorealistic, ultra detailed, 8k, cinematic color grading
+```
+
+<a id="cinematic-49"></a>
+### 49. 눈 덮인 밤 숲 랜턴과 따뜻한 오두막 강아지
+
+작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-49#cinematic-49)** · [원본 게시물](https://x.com/Aiwithmaha/status/2118181673095557429)
+
+붉은 재킷을 입은 여성이 랜턴을 들고 달빛 아래 눈 내린 숲을 지나 따뜻한 오두막 안 흰 강아지와 차를 마시며 쉬는 차가움과 따뜻함의 대비 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-49#cinematic-49"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-49.webp" width="560" alt="눈 덮인 밤 숲 랜턴과 따뜻한 오두막 강아지 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a 30-second cinematic video of a young woman wearing a red jacket, walking through a snowy forest at night, holding a glowing lantern in her hand. She approaches a small wooden cabin surrounded by tall snow-covered trees under the soft blue moonlight. She opens the cabin door and steps inside, where a cute white dog is waiting for her. The warm golden glow of the lantern creates a cozy atmosphere, contrasting beautifully with the cold blue light outside. The woman sits beside the dog, gently petting it while holding a warm cup of tea. The dog cuddles up beside her on the sofa, creating a peaceful and heartwarming moment. She lovingly hugs the dog and relaxes in the cozy cabin. The camera slowly moves outside, revealing the beautiful snowy forest surrounding the cabin. Use realistic character movements, natural lighting, smooth camera transitions, detailed snow textures, and a peaceful cinematic atmosphere throughout the video.
+```
+
+<a id="cinematic-50"></a>
+### 50. 열대 바다 스쿠버 다이버와 바다거북·만타가오리
+
+작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-50#cinematic-50)** · [원본 게시물](https://x.com/Aiwithmaha/status/2117940947548090676)
+
+햇살이 스며드는 투명한 산호초 바닷속에서 여성 다이버가 바다거북을 조심스럽게 만지고 돌고래, 만타가오리와 함께 유영하는 30초 수중 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=cinematic-50#cinematic-50"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/cinematic-50.webp" width="560" alt="열대 바다 스쿠버 다이버와 바다거북·만타가오리 – Seedance 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a beautiful and realistic 30-second cinematic underwater adventure featuring a female scuba diver exploring a magical tropical ocean. The video should move at a slow, smooth and natural pace, allowing every scene to be clearly visible. She slowly swims through crystal-clear blue water, surrounded by colorful tropical fish, beautiful coral reefs, and glowing underwater plants. A giant sea turtle gently swims beside her while a friendly dolphin gracefully circles around her. She slowly reaches out her hand and touches the turtle's shell as sunlight shines through the ocean surface, creating magical light rays underwater. Suddenly, a beautiful manta ray glides peacefully above her, followed by a large group of colorful fish moving together. Show detailed underwater environments, realistic swimming movements, floating bubbles, and natural ocean lighting. Use slow cinematic camera movements, smooth scene transitions, ultra-realistic 4K visuals, and consistent character appearance throughout the entire 30-second video.
 ```
 
 [← README로 돌아가기](../README_ko.md)

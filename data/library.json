@@ -153,7 +153,7 @@
      },
      {
       "question": "How long can a Seedance 2.5 video be?",
-      "answer": "4 to 30 seconds at 480p, 720p or 1080p. Some cards here list longer targets from their authors; split those into clips of up to 30 seconds."
+      "answer": "4 to 30 seconds at 480p, 720p, 1080p or 4K. Some cards here list longer targets from their authors; split those into clips of up to 30 seconds."
      },
      {
       "question": "How do I use reference images, videos and audio?",
@@ -336,7 +336,7 @@
      },
      {
       "question": "Seedance 2.5 能生成多长的视频？",
-      "answer": "4 到 30 秒，分辨率 480p、720p 或 1080p。部分卡片作者标注了更长的目标时长，请拆成不超过 30 秒的片段。"
+      "answer": "4 到 30 秒，分辨率 480p、720p、1080p 或 4K。部分卡片作者标注了更长的目标时长，请拆成不超过 30 秒的片段。"
      },
      {
       "question": "怎么使用参考图、参考视频和参考音频？",
@@ -519,7 +519,7 @@
      },
      {
       "question": "Seedance 2.5 能產生多長的影片？",
-      "answer": "4 到 30 秒，解析度 480p、720p 或 1080p。部分卡片作者標示了更長的目標時長，請拆成不超過 30 秒的片段。"
+      "answer": "4 到 30 秒，解析度 480p、720p、1080p 或 4K。部分卡片作者標示了更長的目標時長，請拆成不超過 30 秒的片段。"
      },
      {
       "question": "參考圖、參考影片與參考音訊怎麼用？",
@@ -702,7 +702,7 @@
      },
      {
       "question": "Seedance 2.5 영상은 얼마나 길게 만들 수 있나요?",
-      "answer": "480p, 720p, 1080p로 4초에서 30초입니다. 일부 카드는 작성자가 더 긴 길이를 적었으니 30초 이하 클립으로 나눠 쓰세요."
+      "answer": "480p, 720p, 1080p, 4K로 4초에서 30초입니다. 일부 카드는 작성자가 더 긴 길이를 적었으니 30초 이하 클립으로 나눠 쓰세요."
      },
      {
       "question": "참조 이미지·영상·오디오는 어떻게 쓰나요?",
@@ -885,7 +885,7 @@
      },
      {
       "question": "Seedance 2.5 の動画はどのくらいの長さにできますか？",
-      "answer": "480p、720p、1080p で4〜30秒です。制作者がより長い尺を指定しているカードもあります。その場合は30秒以内のクリップに分けてください。"
+      "answer": "480p、720p、1080p、4K で4〜30秒です。制作者がより長い尺を指定しているカードもあります。その場合は30秒以内のクリップに分けてください。"
      },
      {
       "question": "参照画像・参照動画・参照音声はどう使いますか？",
@@ -21498,6 +21498,1748 @@
       "오로라",
       "다큐멘터리",
       "3장면 컷"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-85",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-85.mp4"
+    ],
+    "poster": "product-85.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 32,
+   "ratio": "16:9",
+   "author": {
+    "name": "MalikAi883",
+    "url": "https://x.com/MalikAi883"
+   },
+   "sourceUrl": "https://x.com/MalikAi883/status/2135316075965567134",
+   "needsReference": false,
+   "preview": "Duration: 32 seconds Aspect Ratio: 16:9 Scene Description: A bright Korean high school classroom with large windows, wooden desks, a green chalkboard and students wearing navy and white sailor-style school uniforms. A quiet schoolgirl with dark hair tied back sits at her desk",
+   "complete": false,
+   "prompt": "Duration: 32 seconds\nAspect Ratio: 16:9 \n\nScene Description:\n\nA bright Korean high school classroom with large windows, wooden desks, a green chalkboard and students wearing navy and white sailor-style school uniforms. A quiet schoolgirl with dark hair tied back sits at her desk, holding a pencil. She appears innocent, but secretly possesses extraordinary powers.\n\nScene-by-Scene Sequence:\n\nScene 1 (0–5 seconds): The Schoolgirls\n\nShow three Korean schoolgirls in navy school uniforms standing together inside a bright classroom. One girl smiles confidently while the others watch. Cut to the main girl sitting at her desk, calmly writing with a pencil.\n\nScene 2 (5–10 seconds): Unexpected Intruders\n\nTwo men dressed in black suddenly crash through the classroom windows. Glass shatters dramatically as they enter. Students react with shock while the girl remains surprisingly calm.\n\nScene 3 (10–15 seconds): The Hidden Fighter\n\nShow the schoolgirl holding her pencil and looking toward the intruders. She calmly raises her hand and prepares to defend herself. Her expression changes from innocent to focused.\n\nScene 4 (15–21 seconds): Supernatural Fight\n\nThe two attackers launch themselves toward her. She uses extraordinary speed and martial arts skills to dodge their attacks. Show the attackers being thrown through the air in dramatic slow motion, with realistic movement and cinematic camera tracking.\n\nScene 5 (21–26 seconds): The Mysterious Power\n\nShow the girl standing calmly in the classroom with her pencil. Cut to an empty classroom and then a close-up of a mysterious supernatural effect appearing on the wall and lockers.\n\nScene 6 (26–32 seconds): The Final Reveal\n\nTransition to a beautiful school rooftop under a bright blue sky. A mysterious girl wearing a flowing white outfit stands facing the school building. Finish with an extreme close-up of a young woman's face, revealing a glowing red eye and a subtle mysterious smile.\n\nVisual Quality:\n\nPhotorealistic Korean characters, consistent faces and outfits, realistic classroom details, dramatic glass-breaking effects, fluid martial arts choreography, supernatural visual effects, cinematic slow motion, natural lighting, smooth transitions and professional film color grading.",
+   "text": {
+    "en": {
+     "title": "Classroom Supernatural Martial Arts Reveal",
+     "summary": "A quiet Korean high school girl fends off window-crashing intruders with supernatural speed and martial arts before a glowing red-eyed rooftop reveal.",
+     "tags": [
+      "Korean school",
+      "supernatural action",
+      "martial arts",
+      "16:9"
+     ]
+    },
+    "zh": {
+     "title": "校园教室超能力武打与天台反转",
+     "summary": "韩国高中教室突发黑衣人破窗袭击，文静女生以超自然速度与武术击退敌人，并在天台展现红眼超能力反转。",
+     "tags": [
+      "韩系校园",
+      "超能力动作",
+      "武打分镜",
+      "电影感"
+     ]
+    },
+    "zh-TW": {
+     "title": "校園教室超能力武打與天台反轉",
+     "summary": "韓國高中教室突發黑衣人破窗襲擊，文靜女生以超自然速度與武術擊退敵人，並在天台展現紅眼超能力反轉。",
+     "tags": [
+      "韓系校園",
+      "超能力動作",
+      "武打分鏡",
+      "電影感"
+     ]
+    },
+    "ko": {
+     "title": "교실 초능력 무술 액션과 옥상 반전",
+     "summary": "조용한 한국 여고생이 창문을 깨고 침입한 괴한들을 초능력과 무술로 제압한 뒤, 옥상에서 붉은 눈으로 반전을 드러내는 32초 시퀀스입니다.",
+     "tags": [
+      "한국 교실",
+      "초능력 액션",
+      "무술 안무",
+      "시네마틱"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-30",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-30.mp4"
+    ],
+    "poster": "action-30.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 10,
+   "ratio": "9:16",
+   "author": {
+    "name": "PixelAigc",
+    "url": "https://x.com/PixelAigc"
+   },
+   "sourceUrl": "https://x.com/PixelAigc/status/2123411797315359165",
+   "needsReference": false,
+   "preview": "首尾帧 开场：少女身体90度前倾，右腿在身后笔直抬高，双手做优雅兰花指手势，右手置于左脸旁，左手向右上方伸出，姿态典雅。 随后右腿向右侧划弧扫腿后放下，带动身体180度转身，变成90度后仰姿势；右手挥至身体右下侧，左手从下往上划圆弧伸至额前，抬头合眼，大幅度摆肩两次，发饰轻微晃动。 接着左腿向前抬高屈膝，脚尖勾起；双手在胸前短暂交叉后缓缓划弧举高至头顶上方，手腕自然旋转，手指舒展。 随后左腿向右侧划弧扫腿，带动身体顺着扫腿方向平稳转一圈；顺势直起身体，抬左腿跨一大步，再缓缓转一圈，左手在头顶上方划弧运掌，右手在胸前划弧运掌。 接着抬右腿跨一大步",
+   "complete": false,
+   "prompt": "首尾帧\n\n开场：少女身体90度前倾，右腿在身后笔直抬高，双手做优雅兰花指手势，右手置于左脸旁，左手向右上方伸出，姿态典雅。\n\n随后右腿向右侧划弧扫腿后放下，带动身体180度转身，变成90度后仰姿势；右手挥至身体右下侧，左手从下往上划圆弧伸至额前，抬头合眼，大幅度摆肩两次，发饰轻微晃动。\n\n接着左腿向前抬高屈膝，脚尖勾起；双手在胸前短暂交叉后缓缓划弧举高至头顶上方，手腕自然旋转，手指舒展。\n\n随后左腿向右侧划弧扫腿，带动身体顺着扫腿方向平稳转一圈；顺势直起身体，抬左腿跨一大步，再缓缓转一圈，左手在头顶上方划弧运掌，右手在胸前划弧运掌。\n\n接着抬右腿跨一大步，同时缓缓转一圈，身体逐渐俯身前倾，双手向头顶后方伸出并合掌。\n\n停下后，双手保持优雅指法置于左肩上方，右手略高于左手，手腕自然旋转一周；随后右手甩向身体右下方，左手向左上方屈伸两次。\n\n身体猛然转向左侧，大幅度甩头一圈；随后俯身弯腰，右手从头顶向下划圆弧，经过脚踝后向身体右侧展开广袖，带动身体转向右侧。\n\n接着右手向右侧顶肘一次，左手在身体左侧大幅度摆臂两周，广袖带风。\n\n身体90度后仰，右腿向上屈膝，双手轮流用手背从下往上轻拂脸颊，同时缓缓转一圈；随后轻跳一下，双手旋转手腕从腰后绕至胸前，右手手肘向上顶，手指轻绕脖子一周，落地后直起身体。\n\n碎步慢走，脸转向右侧，右手握拳从左往右拂过脸前并张开五指；随后脸转向左侧，左手伸出食指与中指，从右脸颊轻掠过左眉再到左肩，抬头。\n\n大风吹过，长发飞扬，蓦然转身，合眼微笑。\n\n镜头保持中景跟拍，轻微环绕，动作之间过渡流畅，脚步贴地真实，裙摆和长发自然飘动，避免穿模，避免脸部变形，避免肢体扭曲。 。",
+   "text": {
+    "en": {
+     "title": "Classical Chinese Sleeve Dance One-Take",
+     "summary": "Start-to-end choreography prompt for a young woman performing classical Chinese water-sleeve dance moves with sweeping turns, leaps, and flowing wind.",
+     "tags": [
+      "classical dance",
+      "choreography",
+      "start-end frame",
+      "one-take"
+     ]
+    },
+    "zh": {
+     "title": "古风广袖古典舞首尾帧长镜头",
+     "summary": "细腻拆解少女90度前倾、扫腿转身、广袖挥舞与碎步回眸等古典舞连贯动作，强调中景环绕跟拍与衣袂飘动真实感。",
+     "tags": [
+      "古典舞",
+      "首尾帧",
+      "广袖动作",
+      "中景跟拍"
+     ]
+    },
+    "zh-TW": {
+     "title": "古風廣袖古典舞首尾幀長鏡頭",
+     "summary": "細膩拆解少女90度前傾、掃腿轉身、廣袖揮舞與碎步回眸等古典舞連貫動作，強調中景環繞跟拍與衣袂飄動真實感。",
+     "tags": [
+      "古典舞",
+      "首尾幀",
+      "廣袖動作",
+      "中景跟拍"
+     ]
+    },
+    "ko": {
+     "title": "고풍 소매 무용 원테이크 안무",
+     "summary": "고전 무용수의 섬세한 손동작, 회전, 소매 흩날림과 마지막 바람 속 미소까지 부드러운 중경 트래킹으로 담아낸 시작-끝 프레임 안무 프롬프트입니다.",
+     "tags": [
+      "고전 무용",
+      "시작끝 프레임",
+      "유연한 안무",
+      "트래킹 샷"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-31",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-31.mp4"
+    ],
+    "poster": "action-31.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "itsSaira_1",
+    "url": "https://x.com/itsSaira_1"
+   },
+   "sourceUrl": "https://x.com/itsSaira_1/status/2135596000865828993",
+   "needsReference": false,
+   "preview": "Create an ultra-realistic cinematic transformation sequence featuring a beautiful young woman standing in a clean minimal light-grey studio environment. SCENE 1 — ORIGINAL APPEARANCE Start with a full-body shot of a young woman wearing a simple white outfit. She stands naturally",
+   "complete": false,
+   "prompt": "Create an ultra-realistic cinematic transformation sequence featuring a beautiful young woman standing in a clean minimal light-grey studio environment.\n\nSCENE 1 — ORIGINAL APPEARANCE\n\nStart with a full-body shot of a young woman wearing a simple white outfit. She stands naturally with realistic facial details, natural body proportions and confident posture.\n\nSCENE 2 — MAGICAL TRANSFORMATION\n\nShe slowly spreads her arms as powerful magical energy surrounds her body. Glowing particles, sparks and cinematic light effects appear. Ancient warrior armor begins forming naturally around her body, starting from her boots and legs, then waist, chest, shoulders and arms.\n\nSCENE 3 — WARRIOR ARMOR\n\nHer complete outfit transforms into an incredibly detailed ancient fantasy warrior costume featuring:\n\n- Dark metallic chest armor\n- Deep red and black layered fabric\n- Heavy detailed leather belts\n- Armored boots and shoulder protection\n- Flowing red and dark blue fabric\n- Beautifully detailed medieval warrior accessories\n\nMake the transformation smooth, realistic and visually spectacular. Preserve the same woman's face, identity and hairstyle throughout.\n\nSCENE 4 — WARRIOR ACTION\n\nThe fully transformed female warrior confidently grabs her sword. Show cinematic close-up shots of her armor, boots, waist and sword. She performs powerful martial arts movements, sword swings, spins and dynamic combat poses.\n\nSCENE 5 — FINAL HERO SHOT\n\nEnd with an epic cinematic shot of the warrior performing a powerful sword strike followed by a dramatic landing pose. Magical sparks, floating dust, smoke and glowing particles surround her.\n\nVISUAL REQUIREMENTS\n\n- Photorealistic human character\n- Extremely detailed armor textures\n- Smooth and believable clothing transformation\n- Realistic fabric and hair physics\n- Dynamic cinematic camera movements\n- Dramatic lighting and realistic shadows\n- Professional Hollywood fantasy movie aesthetic\n- Consistent character identity\n- Smooth transitions between every scene",
+   "text": {
+    "en": {
+     "title": "Studio Fantasy Armor Transformation",
+     "summary": "A woman in a minimal grey studio undergoes a particle-lit magical transformation into ornate medieval warrior armor and performs sword combat moves.",
+     "tags": [
+      "magical transformation",
+      "warrior armor",
+      "sword combat",
+      "studio"
+     ]
+    },
+    "zh": {
+     "title": "极简影棚奇幻战甲变身与剑舞",
+     "summary": "浅灰摄影棚内的女性在魔法粒子与火花环绕下逐层幻化出深红黑金属战甲，并手持长剑施展凌厉劈砍与旋转招式。",
+     "tags": [
+      "魔法变身",
+      "奇幻战甲",
+      "影棚动作",
+      "冷兵器剑术"
+     ]
+    },
+    "zh-TW": {
+     "title": "極簡影棚奇幻戰甲變身與劍舞",
+     "summary": "淺灰攝影棚內的女性在魔法粒子與火花環繞下逐層幻化出深紅黑金屬戰甲，並手持長劍施展凌厲劈砍與旋轉招式。",
+     "tags": [
+      "魔法變身",
+      "奇幻戰甲",
+      "影棚動作",
+      "冷兵器劍術"
+     ]
+    },
+    "ko": {
+     "title": "스튜디오 판타지 갑옷 변신과 검술 액션",
+     "summary": "미니멀한 그레이 스튜디오에서 마법 입자와 함께 중세 전사 갑옷으로 변신한 여성이 검을 휘두르며 역동적인 검술 동작을 펼치는 영상입니다.",
+     "tags": [
+      "마법 변신",
+      "판타지 갑옷",
+      "검술 액션",
+      "스튜디오"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-47",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-47.mp4"
+    ],
+    "poster": "cinematic-47.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 26,
+   "ratio": "16:9",
+   "author": {
+    "name": "haroontechx",
+    "url": "https://x.com/haroontechx"
+   },
+   "sourceUrl": "https://x.com/haroontechx/status/2135375586201838043",
+   "needsReference": false,
+   "preview": "Create a 30-second ultra-realistic cinematic luxury airport travel vlog featuring a beautiful 28-year-old woman with long, well-styled brunette hair, expressive eyes, and an elegant beige blazer paired with a sophisticated outfit. She is standing inside a stunning modern",
+   "complete": false,
+   "prompt": "Create a 30-second ultra-realistic cinematic luxury airport travel vlog featuring a beautiful 28-year-old woman with long, well-styled brunette hair, expressive eyes, and an elegant beige blazer paired with a sophisticated outfit. She is standing inside a stunning modern international airport, holding the camera and speaking naturally with a warm, confident smile. \nShe shares her travel experience while walking slowly through the spacious airport terminal, occasionally turning the camera to showcase the impressive architecture, massive glass windows, luxury shops, flight information screens, arriving passengers, and airplanes visible outside. Include beautiful wide-angle airport shots, smooth camera movements, realistic facial expressions, natural hand gestures, and perfectly synchronized lip movements.\nMaintain consistent character appearance, realistic human movements, natural airport ambience, soft cinematic lighting, and premium travel-vlog aesthetics. The overall video should feel like a professionally filmed luxury travel influencer vlog with stunning visuals and immersive storytelling.",
+   "text": {
+    "en": {
+     "title": "Luxury International Airport Travel Vlog",
+     "summary": "A 30-second realistic travel-influencer vlog featuring a woman in a beige blazer walking through a sunlit modern airport with synchronized lip movement.",
+     "tags": [
+      "travel vlog",
+      "airport",
+      "luxury lifestyle",
+      "lip-sync"
+     ]
+    },
+    "zh": {
+     "title": "现代国际机场高端旅行Vlog",
+     "summary": "身着米色西装的女性在挑高玻璃国际机场内边走边对着镜头自然口播分享旅程，穿插航站楼建筑、奢侈品店与机坪广角镜头。",
+     "tags": [
+      "旅行Vlog",
+      "机场实拍",
+      "口播人像",
+      "高端质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "現代國際機場高端旅行Vlog",
+     "summary": "身著米色西裝的女性在挑高玻璃國際機場內邊走邊對著鏡頭自然口播分享旅程，穿插航站建築、精品店與機坪廣角鏡頭。",
+     "tags": [
+      "旅行Vlog",
+      "機場實拍",
+      "口播人像",
+      "高端質感"
+     ]
+    },
+    "ko": {
+     "title": "럭셔리 국제공항 여행 브이로그",
+     "summary": "베이지 블레이저 차림의 여성이 현대적인 공항 터미널을 걸으며 자연스러운 표정과 립싱크로 여행 이야기를 전하는 30초 브이로그 프롬프트입니다.",
+     "tags": [
+      "여행 브이로그",
+      "공항 배경",
+      "립싱크",
+      "럭셔리 라이프"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-69",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-69.mp4"
+    ],
+    "poster": "animation-69.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "noorlewisx",
+    "url": "https://x.com/noorlewisx"
+   },
+   "sourceUrl": "https://x.com/noorlewisx/status/2135614024930771341",
+   "needsReference": false,
+   "preview": "Cinematic painterly anime-style martial arts fight, 45 seconds continuous action. An elderly Chinese master with a long flowing white braided beard and hair, dark green hat, and traditional dark green robes with white cuffs battles a young woman with long black hair wearing a",
+   "complete": false,
+   "prompt": "Cinematic painterly anime-style martial arts fight, 45 seconds continuous action.\n\nAn elderly Chinese master with a long flowing white braided beard and hair, dark green hat, and traditional dark green robes with white cuffs battles a young woman with long black hair wearing a bright orange martial arts tunic and dark pants. They fight intensely in a dark, misty arena with a wet reflective stone floor and green fog.\n\n0–15 sec: Fast opening exchanges — rapid punches, palm strikes, blocks, and close-range counters. Sparks and orange energy flashes on every impact. Dynamic close-ups of faces and colliding hands, mixed with medium shots.\n\n15–30 sec: Mid-fight escalation — spinning kicks, grabs, throws, and counters. The master’s white braid whips dramatically. Bright energy trails, sparks, and swirling mist. Camera follows the action with wider angles and impact shots.\n\n30–45 sec: Climax — powerful final strikes and energy explosions, then both fighters separate and stand in ready stances facing each other across the misty arena. Intense close-ups of determined expressions, then a wide shot of the standoff. High-contrast cinematic lighting, fluid high-motion painterly animation, dark teal-green atmosphere, no text.",
+   "text": {
+    "en": {
+     "title": "Painterly Anime Master vs. Warrior Duel",
+     "summary": "A 45-second painterly anime martial arts battle in a misty stone arena between an elderly white-bearded master and a black-haired female fighter.",
+     "tags": [
+      "painterly anime",
+      "martial arts",
+      "duel",
+      "45s action"
+     ]
+    },
+    "zh": {
+     "title": "厚涂动漫风武道宗师与女武者对决",
+     "summary": "青灰迷雾与湿滑石地竞技场中，白须老宗师与黑发橙衣女武者展开45秒连续高速拳脚交锋与能量爆发对峙。",
+     "tags": [
+      "厚涂动漫",
+      "武术对决",
+      "45秒打戏",
+      "青绿氛围"
+     ]
+    },
+    "zh-TW": {
+     "title": "厚塗動漫風武道宗師與女武者對決",
+     "summary": "青灰迷霧與濕滑石地競技場中，白鬚老宗師與黑髮橙衣女武者展開45秒連續高速拳腳交鋒與能量爆發對峙。",
+     "tags": [
+      "厚塗動漫",
+      "武術對決",
+      "45秒打戲",
+      "青綠氛圍"
+     ]
+    },
+    "ko": {
+     "title": "회화풍 애니 무술 대가 vs 여전사 결투",
+     "summary": "안개 낀 젖은 돌바닥 경기장에서 백발 노사부와 검은 머리 여전사가 45초간 쉴 틈 없이 격돌하는 회화풍 애니메이션 격투 시퀀스입니다.",
+     "tags": [
+      "회화풍 애니",
+      "무술 대결",
+      "45초 액션",
+      "다크 판타지"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-70",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-70.mp4"
+    ],
+    "poster": "animation-70.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "AIwithZeeshi",
+    "url": "https://x.com/AIwithZeeshi"
+   },
+   "sourceUrl": "https://x.com/AIwithZeeshi/status/2117835941050224975",
+   "needsReference": false,
+   "preview": "Create a 15-second ultra-realistic cinematic fantasy film featuring a colossal dark-scaled dragon flying above a medieval European city. 0–5s: A bustling medieval street suddenly falls into chaos as birds flee and people look up at the sky. A massive dragon emerges from behind",
+   "complete": false,
+   "prompt": "Create a 15-second ultra-realistic cinematic fantasy film featuring a colossal dark-scaled dragon flying above a medieval European city.\n\n0–5s: A bustling medieval street suddenly falls into chaos as birds flee and people look up at the sky. A massive dragon emerges from behind ancient castle towers.\n\n5–10s: The dragon spreads its enormous wings and flies over the city, creating powerful gusts of wind that scatter leaves, shake market stalls, and frighten horses and people.\n\n10–15s: The camera captures a breathtaking wide shot as the dragon circles the castle, its enormous shadow sweeping across the rooftops while terrified citizens watch below.\n\nRealism requirements: Physically accurate dragon flight, realistic wing-generated turbulence, natural gravity, believable human reactions, consistent lighting, and smooth cinematic camera movement.\n\nNegative prompt: No cartoon appearance, artificial CGI, distorted anatomy, extra limbs, floating objects, unnatural flight, inconsistent shadows, or abrupt transitions.\n\nFinal output: A photorealistic cinematic fantasy film with realistic physics and breathtaking visual storytelling.",
+   "text": {
+    "en": {
+     "title": "Colossal Dark Dragon Over Medieval City",
+     "summary": "A 15-second photorealistic fantasy sequence as a massive dark-scaled dragon emerges behind castle spires and sweeps across a panicked medieval town.",
+     "tags": [
+      "dragon",
+      "medieval city",
+      "photorealistic VFX",
+      "fantasy"
+     ]
+    },
+    "zh": {
+     "title": "中世纪古城上空盘旋的巨型黑龙",
+     "summary": "巨型黑鳞飞龙从古堡尖塔后腾空掠过喧闹中世纪街道，强风卷起落叶并惊散人群与马匹，展现写实物理与宏大俯瞰视角。",
+     "tags": [
+      "巨龙特效",
+      "中世纪古城",
+      "写实奇幻",
+      "航拍广角"
+     ]
+    },
+    "zh-TW": {
+     "title": "中世紀古城上空盤旋的巨型黑龍",
+     "summary": "巨型黑鱗飛龍從古堡尖塔後騰空掠過喧鬧中世紀街道，強風捲起落葉並驚散人群與馬匹，展現寫實物理與宏大俯瞰視角。",
+     "tags": [
+      "巨龍特效",
+      "中世紀古城",
+      "寫實奇幻",
+      "航拍廣角"
+     ]
+    },
+    "ko": {
+     "title": "중세 성곽 도시 상공을 날아오르는 흑룡",
+     "summary": "중세 유럽 도시 성탑 뒤로 거대한 흑룡이 나타나 강한 날갯짓으로 시장과 시민들을 뒤흔들며 선회하는 15초 실사 판타지 영상입니다.",
+     "tags": [
+      "판타지 드래곤",
+      "중세 도시",
+      "실사 VFX",
+      "와이드 샷"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-72",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-72.mp4"
+    ],
+    "poster": "animation-72.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 25,
+   "ratio": "16:9",
+   "author": {
+    "name": "Anaya2581",
+    "url": "https://x.com/Anaya2581"
+   },
+   "sourceUrl": "https://x.com/Anaya2581/status/2135384098806071413",
+   "needsReference": false,
+   "preview": "Create a highly realistic, cinematic Korean high-school classroom scene with a fun, unexpected supernatural twist. The video opens with a beautiful, bright classroom during a normal school day. Students wearing elegant Korean school uniforms are quietly studying, writing in",
+   "complete": false,
+   "prompt": "Create a highly realistic, cinematic Korean high-school classroom scene with a fun, unexpected supernatural twist.\n\nThe video opens with a beautiful, bright classroom during a normal school day. Students wearing elegant Korean school uniforms are quietly studying, writing in notebooks, chatting softly, and sitting at their desks. A young schoolgirl with long, flowing dark brown hair is sitting near the window, concentrating on her notebook. Natural sunlight streams through the large classroom windows, creating a soft cinematic atmosphere.\n\nSuddenly, a school backpack begins vibrating mysteriously on the classroom floor. The students notice something strange and turn their heads toward it. Within seconds, the backpack suddenly bursts with a dramatic magical flash of orange light, glowing sparks, swirling smoke, and a powerful cinematic energy wave. The unexpected shock sends the schoolgirl dramatically flying backward above her desk in a stylized, gravity-defying action moment, while her hair and school uniform move naturally through the air. Nearby students react with exaggerated expressions of surprise, their notebooks and school supplies scattering across the classroom.\n\nCut to a dynamic slow-motion shot of the flying backpack surrounded by glowing orange energy and cinematic smoke. The camera follows the unexpected chaos with smooth tracking movements, realistic motion blur, and dramatic lighting.\n\nThe scene then transitions to a quiet school hallway. A teenage schoolboy wearing the same Korean school uniform suddenly slides into the frame and lands sitting on the polished hallway floor, looking completely confused and surprised. His scattered pencils, notebooks, and school supplies lie around him. He looks around as if wondering what just happened.\n\nEnd with a memorable cinematic close-up of his shocked facial expression, followed by a brief humorous pause.\n\nVisual Style: Ultra-photorealistic Korean school drama aesthetic, cinematic action-comedy, realistic human expressions, natural skin texture, detailed school uniforms, beautiful classroom lighting, realistic hair physics, smooth camera transitions, dynamic slow motion, atmospheric smoke, glowing magical effects, professional cinematography, 4K quality, 24 FPS.\n\nConsistency: Maintain the same student appearances, hairstyles, uniforms, classroom environment, and visual identity throughout the entire video.\n\nNegative Prompt: Cartoon style, anime, plastic skin, CGI-looking characters, distorted faces, extra fingers, unnatural body movements, flickering, duplicate students, inconsistent uniforms, blurry frames, poor physics, random scene changes, low-resolution visuals.",
+   "text": {
+    "en": {
+     "title": "Exploding Magical Backpack Classroom Comedy",
+     "summary": "A quiet Korean classroom erupts into slow-motion comedy when a vibrating backpack blasts orange magic energy and launches a student into the hallway.",
+     "tags": [
+      "school comedy",
+      "magic explosion",
+      "slow motion",
+      "Korean drama"
+     ]
+    },
+    "zh": {
+     "title": "教室书包魔法暴走爆笑奇幻短片",
+     "summary": "阳光明媚的韩国教室内书包突然震动并爆出橙色魔法冲击波，将女生凌空震飞后又把男同学滑出走廊，主打写实校园动作喜剧。",
+     "tags": [
+      "校园喜剧",
+      "魔法冲击波",
+      "慢动作",
+      "韩系青春"
+     ]
+    },
+    "zh-TW": {
+     "title": "教室書包魔法暴走爆笑奇幻短片",
+     "summary": "陽光普照的韓國教室內書包突然震動並爆出橘色魔法衝擊波，將女生凌空震飛後又讓男同學滑出走廊，主打寫實校園動作喜劇。",
+     "tags": [
+      "校園喜劇",
+      "魔法衝擊波",
+      "慢動作",
+      "韓系青春"
+     ]
+    },
+    "ko": {
+     "title": "교실 가방 마법 폭발 코미디",
+     "summary": "평화로운 한국 교실 바닥의 책가방이 주황빛 마법 에너지를 폭발시키며 학생을 공중으로 날려 보내고 복도로 미끄러뜨리는 액션 코미디입니다.",
+     "tags": [
+      "학원 코미디",
+      "마법 폭발",
+      "슬로우 모션",
+      "한국 교실"
+     ]
+    }
+   }
+  },
+  {
+   "id": "reference-62",
+   "category": "reference",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "reference-62.mp4"
+    ],
+    "poster": "reference-62.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 28,
+   "ratio": "16:9",
+   "author": {
+    "name": "Xaroon_x",
+    "url": "https://x.com/Xaroon_x"
+   },
+   "sourceUrl": "https://x.com/Xaroon_x/status/2126263424292413621",
+   "needsReference": true,
+   "preview": "Create a 30-second, 16:9, 4K photorealistic Hollywood action sequence at 60 FPS, featuring the exact protagonist from @image1 in the established post-apocalyptic environment of @image3. CHARACTER LOCK: Preserve the protagonist's exact face, hairstyle, beard, skin tone, and body",
+   "complete": false,
+   "prompt": "Create a 30-second, 16:9, 4K photorealistic Hollywood action sequence at 60 FPS, featuring the exact protagonist from @image1 in the established post-apocalyptic environment of @image3.\n\nCHARACTER LOCK: Preserve the protagonist's exact face, hairstyle, beard, skin tone, and body proportions from @image1. He wears the same black hoodie, backwards cap, tan cargo shorts, and sneakers, carrying a katana. No identity changes.\n\nENVIRONMENT: A devastated city highway with ruined skyscrapers, cracked asphalt, burning cars, a massive concrete overpass, drifting smoke, and golden dust haze.\n\nENEMIES: Only tattered zombies. No female antagonist, no human warriors, and no additional characters.\n\nTIMELINE:\n\n00:00–00:06 — The protagonist draws his katana as zombies emerge from the smoke. He kicks the first zombie backward and cuts down the next one.\n\n00:06–00:12 — He performs a one-handed cartwheel, lands, and eliminates two approaching zombies with precise sword strikes. Each defeated zombie disintegrates into dark ash.\n\n00:12–00:18 — Near a massive concrete pillar, he ducks beneath a zombie's grasp, strikes it with his sword hilt, and kicks another into the pillar. He ignites his katana with roaring orange flames.\n\n00:18–00:24 — The protagonist charges through the remaining horde, defeating zombies one by one with controlled sword strikes. He leaps, lands on one knee, and unleashes a fiery X-shaped double slash that eliminates the final group.\n\n00:24–00:30 — He calmly walks through the drifting ash, cuts down the last surviving zombies individually, and finishes alone in the center of the ruined highway, holding his flaming katana.\n\nCAMERA & AUDIO: Cinematic wide shots, readable medium combat shots, controlled tracking, and dramatic close-ups. Maintain consistent screen direction and character identity. Heavy bass music synchronized with sword impacts, zombie growls, fire, and debris.\n\nFINAL CONTROL: Exactly 30 seconds. Preserve the same protagonist throughout. Every zombie must be visibly defeated individually. No female antagonist, no additional enemies, no character transformations, and no unrelated events.",
+   "text": {
+    "en": {
+     "title": "Flaming Katana Post-Apocalyptic Zombie Fight",
+     "summary": "A 30-second reference-locked Hollywood action sequence where a katana-wielding hero battles zombies on a ruined highway with fiery slashes.",
+     "tags": [
+      "reference-locked",
+      "zombie action",
+      "flaming katana",
+      "post-apocalyptic"
+     ]
+    },
+    "zh": {
+     "title": "末日高架桥火焰武士刀斩僵尸长镜头",
+     "summary": "锁定参考图主角与末日废墟高速环境，呈现60帧写实动作场面：主角单手翻滚、踢击并用燃起烈焰的武士刀逐一击溃尸潮。",
+     "tags": [
+      "参考图锁脸",
+      "末日打斗",
+      "火焰武士刀",
+      "好莱坞动作"
+     ]
+    },
+    "zh-TW": {
+     "title": "末日高架橋火焰武士刀斬殭屍長鏡頭",
+     "summary": "鎖定參考圖主角與末日廢墟高速環境，呈現60格寫實動作場面：主角單手翻滾、踢擊並用燃起烈焰的武士刀逐一擊潰屍潮。",
+     "tags": [
+      "參考圖鎖臉",
+      "末日打鬥",
+      "火焰武士刀",
+      "好萊塢動作"
+     ]
+    },
+    "ko": {
+     "title": "포스트 아포칼립스 불타는 카타나 좀비 액션",
+     "summary": "참조 이미지의 캐릭터와 폐허 고속도로를 고정한 채, 주인공이 불붙은 카타나와 화려한 체술로 좀비 떼를 차례로 제압하는 30초 60fps 액션입니다.",
+     "tags": [
+      "레퍼런스 고정",
+      "좀비 액션",
+      "불꽃 카타나",
+      "아포칼립스"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-48",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-48.mp4"
+    ],
+    "poster": "cinematic-48.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "noorlewisx",
+    "url": "https://x.com/noorlewisx"
+   },
+   "sourceUrl": "https://x.com/noorlewisx/status/2117850726021914955",
+   "needsReference": false,
+   "preview": "A cinematic fashion editorial still of a striking woman standing confidently in the center of a large group of young men. She has fair skin, sharp features, dark hair in a low bun, wearing a black beret, an elegant black off-shoulder velvet top, layered pearl necklaces, and",
+   "complete": false,
+   "prompt": "A cinematic fashion editorial still of a striking woman standing confidently in the center of a large group of young men. She has fair skin, sharp features, dark hair in a low bun, wearing a black beret, an elegant black off-shoulder velvet top, layered pearl necklaces, and pearl earrings. She holds a cigarette near her lips with a calm, intense gaze.\nSurrounding her are dozens of men in identical black suits, white shirts, and striped ties, all wearing light blue distressed balaclavas with eye and mouth cutouts. Some have small emblems on their jackets. They stand in rigid formation, creating a powerful, almost cult-like atmosphere.\nWide shot composition, the woman perfectly centered, men filling the frame in front of a brick building with a large arched doorway. Dramatic natural lighting, high fashion mood, photorealistic, ultra detailed, 8k, cinematic color grading",
+   "text": {
+    "en": {
+     "title": "High-Fashion Beret Woman & Balaclava Crowd",
+     "summary": "Editorial wide-angle visual of a poised woman in a black velvet top and pearls centered before dozens of suited men wearing light-blue balaclavas.",
+     "tags": [
+      "fashion editorial",
+      "wide composition",
+      "high contrast",
+      "8k photorealistic"
+     ]
+    },
+    "zh": {
+     "title": "时尚杂志大片风黑天鹅绒女郎与西装队列",
+     "summary": "红砖拱门建筑前，佩戴黑贝雷帽与多层珍珠项链的冷艳女性居中而立，身后数十名穿黑西装、戴浅蓝头套的男子整齐列阵，极具张力。",
+     "tags": [
+      "时尚大片",
+      "对称构图",
+      "高定氛围",
+      "写实摄影"
+     ]
+    },
+    "zh-TW": {
+     "title": "時尚雜誌大片風黑天鵝絨女郎與西裝隊列",
+     "summary": "紅磚拱門建築前，佩戴黑貝雷帽與多層珍珠項鍊的冷豔女性居中而立，身後數十名穿黑西裝、戴淺藍頭套的男子整齊列陣，極具張力。",
+     "tags": [
+      "時尚大片",
+      "對稱構圖",
+      "高訂氛圍",
+      "寫實攝影"
+     ]
+    },
+    "ko": {
+     "title": "하이패션 에디토리얼 베레모 여성과 발라클라바 군단",
+     "summary": "벽돌 아치 건물 앞 중앙에 선 진주 목걸이 차림의 여성과 그 뒤를 도열해 에워싼 파란 발라클라바 정장 남성들의 강렬한 패션 화보 연출입니다.",
+     "tags": [
+      "패션 에디토리얼",
+      "대칭 구도",
+      "하이패션",
+      "8K 실사"
+     ]
+    }
+   }
+  },
+  {
+   "id": "reference-63",
+   "category": "reference",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "reference-63.mp4"
+    ],
+    "poster": "reference-63.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "ZaraIrahh",
+    "url": "https://x.com/ZaraIrahh"
+   },
+   "sourceUrl": "https://x.com/ZaraIrahh/status/2119659069829189987",
+   "needsReference": true,
+   "preview": "JASON VS ZARA — THE NEW YORK STREET SHOWDOWN DURATION: EXACTLY 30 SECONDS ASPECT RATIO: 16:9 WIDESCREEN STYLE: Ultra-photorealistic live-action Hollywood action blockbuster, brutal realistic martial arts, cinematic nighttime street fight. CHARACTER IDENTITY LOCK JASON — @image1",
+   "complete": false,
+   "prompt": "JASON VS ZARA — THE NEW YORK STREET SHOWDOWN\nDURATION: EXACTLY 30 SECONDS\nASPECT RATIO: 16:9 WIDESCREEN\nSTYLE: Ultra-photorealistic live-action Hollywood action blockbuster, brutal realistic martial arts, cinematic nighttime street fight.\n\nCHARACTER IDENTITY LOCK\n\nJASON —  @image1 \nPreserve his exact facial identity, hairstyle, physique, skin tone, and tattoos.\n\nNEW OUTFIT:\n\n- Charcoal-black tailored three-piece suit.\n- Fitted black dress shirt.\n- Dark crimson tie.\n- Black polished leather shoes.\n- Luxury metallic wristwatch.\n- Tattooed arms visible.\n\nA tall, intimidating, muscular, mature mafia boss.\n\nZARA —  @image2 \nPreserve her exact facial identity, hairstyle, physique, and skin tone.\n\nNEW OUTFIT:\n\n- Fitted black leather biker jacket.\n- Deep red crop top.\n- Black tactical cargo pants.\n- Black combat boots.\n- Long dark-brown hair.\n\nA beautiful, athletic, confident, fearless young woman.\n\nNever exchange identities or change their appearances and outfits throughout the video.\n\nENVIRONMENT — NEW YORK CITY\n\nA crowded Manhattan street at nighttime.\n\nAuthentic New York atmosphere featuring:\n\n- Towering illuminated skyscrapers.\n- Times Square-style giant LED billboards.\n- Yellow New York taxis.\n- American street signs and traffic lights.\n- Subway entrance and street-level storefronts.\n- Wet asphalt reflecting colorful neon lights.\n- Pedestrians walking along crowded sidewalks.\n- Street vendors and realistic urban architecture.\n\nA large crowd surrounds Jason and Zara. People record the fight on smartphones, shout, gasp, and move backward in shock.\n\nAuthentic New York traffic, distant sirens, footsteps, conversations, and city ambience.\n\nACTION SEQUENCE — EXACTLY 30 SECONDS\n\n00:00–00:04 | THE CONFRONTATION\n\nWide cinematic establishing shot of a crowded Manhattan street.\n\nJason adjusts his charcoal-black suit sleeve and confronts Zara.\n\nCamera pushes between pedestrians into an intense low-angle two-shot.\n\nJASON, deep intimidating English male voice:\n\n\"Give up, sweetheart. You don't stand a chance.\"\n\nZARA, confident English female voice:\n\n\"An old man like you? Never!\"\n\n00:04–00:09 | FIRST IMPACT\n\nJason launches a powerful right-hand punch.\n\nZara narrowly dodges, counters with a fast body punch, and delivers a spinning kick.\n\nJason blocks with his forearm but gets pushed backward.\n\nDynamic 90-degree overhead shot reveals their footwork and the crowd forming a circle.\n\n00:09–00:14 | SAVAGE CLOSE COMBAT\n\nJason grabs Zara's arm.\n\nZara escapes his grip, ducks beneath his next punch, and delivers two body strikes followed by a powerful kick to his abdomen.\n\nJason stumbles backward into a metal street barrier.\n\nDescending 360-degree camera orbit, extreme facial close-ups, and brief realistic smartphone POV.\n\n00:14–00:19 | JASON'S RAGE\n\nJason regains his balance, wipes his mouth, and charges furiously.\n\nJASON, explosive English male voice:\n\n\"Damn you! TAKE THIS!\"\n\nHe unleashes heavy punches. Zara blocks, parries, and dodges.\n\nGround-level high-speed tracking, vertical 3D orbit, and a brief 360-degree slow-motion near-miss punch.\n\n00:19–00:25 | THE FINAL COMBINATION\n\nZara steps inside Jason's attack range.\n\nShe delivers:\n\n1. A precise elbow strike to his torso.\n2. A rapid pivot.\n3. A low sweeping kick.\n4. A powerful spinning kick to his upper body.\n\nJason loses his balance and crashes onto the wet Manhattan pavement.\n\nDramatic diagonal camera dive follows the finishing kick.\n\nThe crowd gasps and records the moment.\n\n00:25–00:30 | ZARA'S VICTORY\n\nJason lies defeated on the pavement.\n\nZara stands over him, breathing heavily.\n\nCamera slowly cranes upward and pushes into her face.\n\nZARA, sarcastic and confident English female voice:\n\n\"Is that all you've got, old geezer?\"\n\nZara gives him a dismissive look, turns away, and walks confidently through the shocked crowd.\n\nJason remains defeated in the background.\n\nEnd exactly at 00:30 with a decisive cinematic cut to black.\n\nCAMERA AND EDITING\n\nUse sophisticated Hollywood action cinematography:\n\n- 90-degree overhead shots.\n- Descending 360-degree helix orbit.\n- Compressed telephoto skyscraper shots.\n- Bystander smartphone POV.\n- Brief CCTV surveillance perspective.\n- Storefront reflection shots.\n- Ground-level footwork tracking.\n- Vertical 3D orbit.\n- Opposing aerial spiral.\n- Diagonal dive following the finishing kick.\n- Dramatic crane ascent.\n\nSpeed ramping:\n\n- 40% slow motion during near-miss punches.\n- 200% acceleration during rapid combinations.\n- Natural speed for heavy impacts.\n- Immediate return to real-time motion.\n\nMaintain realistic fighting physics, screen direction, and spatial continuity.\n\nAUDIO\n\nAll dialogue must be in natural English.\n\nJason: deep, mature, slightly raspy male voice with controlled intimidation that turns into explosive anger.\n\nZara: confident, sharp, natural young adult female voice with sarcastic delivery.\n\nPerfect English lip synchronization.\n\nInclude realistic punches, kicks, clothing friction, breathing, shoes scraping against wet asphalt, crowd reactions, New York traffic, and distant sirens.\n\nNo Japanese speech or Japanese voiceover.\n\nVISUAL QUALITY\n\nUltra-photorealistic live-action cinematography, authentic human anatomy, realistic martial arts, natural skin texture, visible pores, realistic hair physics, accurate fabric simulation, wet pavement reflections, cinematic nighttime lighting, and natural motion blur.\n\nSTRICT NEGATIVE PROMPT\n\nNo animation, cartoons, video game appearance, fantasy powers, supernatural effects, wire-fu, floating bodies, impossible acrobatics, distorted anatomy, extra fingers, duplicated characters, face morphing, identity drift, wardrobe changes, original outfits, incorrect tattoos, character swapping, teleportation, disappearing pedestrians, frozen crowd, unnatural expressions, flickering, jitter, ghosting, visual glitches, Japanese dialogue, Japanese voiceover, subtitles, watermarks, or audio distortion.\n\nFINAL REQUIREMENT\n\nOne coherent, spectacular, exactly 30-second, 16:9 photorealistic Hollywood action sequence.\n\nJASON ( @image1 ) must fight ZARA ( @image2 ) on a realistic nighttime New York City street.\n\nBoth characters must maintain their exact reference identities and new outfits.\n\nAll dialogue must be in English.\n\nJason must visibly lose. Zara must clearly win.\n\nEnd precisely at 00:30 with a cinematic cut to black.",
+   "text": {
+    "en": {
+     "title": "New York Night Street Showdown (Jason vs. Zara)",
+     "summary": "A 30-second multi-character reference fight on a neon-lit Manhattan street with crowd reactions, English dialogue, speed ramping, and orbital shots.",
+     "tags": [
+      "dual character lock",
+      "street fight",
+      "New York night",
+      "speed ramping"
+     ]
+    },
+    "zh": {
+     "title": "纽约霓虹街头双角色格斗对决",
+     "summary": "双参考图锁定西装黑帮头目与皮衣女战士身份，在霓虹倒影的曼哈顿夜景与围观人群中展开含英文台词与变速运镜的30秒实拍格斗。",
+     "tags": [
+      "双人锁脸",
+      "街头格斗",
+      "纽约夜景",
+      "变速运镜"
+     ]
+    },
+    "zh-TW": {
+     "title": "紐約霓虹街頭雙角色格鬥對決",
+     "summary": "雙參考圖鎖定西裝黑幫頭目與皮衣女戰士身分，在霓虹倒影的曼哈頓夜景與圍觀人群中展開含英文台詞與變速運鏡的30秒實拍格鬥。",
+     "tags": [
+      "雙人鎖臉",
+      "街頭格鬥",
+      "紐約夜景",
+      "變速運鏡"
+     ]
+    },
+    "ko": {
+     "title": "뉴욕 맨해튼 야간 스트리트 대결",
+     "summary": "두 참조 인물의 외형과 의상을 유지한 채 네온 불빛이 비치는 맨해튼 거리에서 영어 대사, 군중 반응, 스피드 램핑이 어우러지는 30초 격투 시퀀스입니다.",
+     "tags": [
+      "다중 캐릭터 고정",
+      "스트리트 파이트",
+      "뉴욕 야경",
+      "스피드 램핑"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-73",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-73.mp4"
+    ],
+    "poster": "animation-73.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 28,
+   "ratio": "16:9",
+   "author": {
+    "name": "doctorwasif",
+    "url": "https://x.com/doctorwasif"
+   },
+   "sourceUrl": "https://x.com/doctorwasif/status/2118221865273659429",
+   "needsReference": false,
+   "preview": "Ultra-realistic live-action Korean revenge-comedy along Seoul’s Han River at golden hour. Handheld cinematic camera, warm sunset, authentic park ambience, realistic physics, fast-paced slapstick action, expressive reactions. **Characters:** Lee Ji-won Korean woman in her 20s",
+   "complete": false,
+   "prompt": "Ultra-realistic live-action Korean revenge-comedy along Seoul’s Han River at golden hour. Handheld cinematic camera, warm sunset, authentic park ambience, realistic physics, fast-paced slapstick action, expressive reactions.\n\n**Characters:** Lee Ji-won Korean woman in her 20s, high ponytail, mint-green windbreaker, black cycling shorts, sneakers, riding a city bicycle. Shin Tae-oh — Korean man in his 20s, black cap, grey hoodie, riding an electric scooter. Korean grandmother wearing a purple visor.\n\n**30-SECOND ACTION:**\n0–3s: Grandmother sits on a bench with her brown handbag. Tae-oh snatches it and speeds away on his scooter.\n3–6s: She cries out. Ji-won hears her, shouts “저기요!”, and starts chasing on her bicycle.\n6–12s: Tae-oh weaves through joggers, laughing. Ji-won catches up, follows him across grass, and launches off a small ramp, landing with a hard bounce.\n12–18s: Tae-oh scatters a family's picnic snacks. Ji-won hops over the blanket, shouting “거기 서!”, then grabs the handbag strap beside his scooter. A brief, chaotic tug-of-war makes the scooter wobble.\n18–25s: Ji-won yanks the bag free. Tae-oh loses control, spins off the path, flies over the handlebars, and crashes into a large circular fountain with a huge splash. Pigeons scatter.\n25–30s: Ji-won returns the bag to the grandmother and asks, “다 괜찮으세요, 할머니?” The grandmother smiles and pats her hand. Behind them, the drenched Tae-oh sits in the fountain beside his floating cap as amused joggers and families clap and film.\n\n**Audio:** Natural Korean-only dialogue, perfectly lip-synced, wind, bicycle chains, scooter motor, footsteps, startled gasps, water splash, pigeons, traffic, and applause.\n\n**Requirements:** Consistent character identities, faces, outfits, and location throughout. Clearly show the theft, ramp jump, picnic leap, tug-of-war, scooter spin-out, and fountain crash. Believable momentum and water physics. Photorealistic skin, natural movement, non-gory slapstick. No logos, brands, subtitles, text overlays, cartoon effects, or watermark.",
+   "text": {
+    "en": {
+     "title": "Han River Golden Hour Bag-Snatch Chase",
+     "summary": "A 30-second Korean slapstick revenge comedy along Seoul's Han River as a cyclist chases a scooter thief through joggers and picnics into a fountain.",
+     "tags": [
+      "slapstick comedy",
+      "Han River",
+      "bike chase",
+      "Korean dialogue"
+     ]
+    },
+    "zh": {
+     "title": "首尔汉江落日单车追击抢包喜剧",
+     "summary": "夕阳下的首尔汉江公园上演韩式动作喜剧：骑单车的女生一路飞跃草坪追截滑板车抢包贼，最终将其逼入喷泉落汤。",
+     "tags": [
+      "汉江公园",
+      "动作喜剧",
+      "追逐戏",
+      "韩语对白"
+     ]
+    },
+    "zh-TW": {
+     "title": "首爾漢江落日單車追擊搶包喜劇",
+     "summary": "夕陽下的首爾漢江公園上演韓式動作喜劇：騎單車的女生一路飛躍草坪追截電動滑板車搶包賊，最終將其逼入噴泉落湯。",
+     "tags": [
+      "漢江公園",
+      "動作喜劇",
+      "追逐戲",
+      "韓語對白"
+     ]
+    },
+    "ko": {
+     "title": "서울 한강 노을 자전거 추격 복수 코미디",
+     "summary": "노을 진 한강 공원에서 할머니의 가방을 훔쳐 달아난 킥보드 도둑을 자전거 탄 여성이 추격해 분수대에 빠뜨리는 유쾌한 한국식 슬랩스틱 코미디입니다.",
+     "tags": [
+      "한강 공원",
+      "슬랩스틱 코미디",
+      "추격전",
+      "한국어 대사"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-87",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-87.mp4"
+    ],
+    "poster": "product-87.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 30,
+   "ratio": "9:16",
+   "author": {
+    "name": "Aiwithmaha",
+    "url": "https://x.com/Aiwithmaha"
+   },
+   "sourceUrl": "https://x.com/Aiwithmaha/status/2118903281280020855",
+   "needsReference": false,
+   "preview": "Create a 30-second ultra-realistic cinematic emotional short film in vertical 9:16 format. A young woman wearing a black outfit is cooking delicious spaghetti in her modern kitchen, gently stirring the pasta in a pan over a blue flame. Suddenly, she notices heavy rain falling",
+   "complete": false,
+   "prompt": "Create a 30-second ultra-realistic cinematic emotional short film in vertical 9:16 format. A young woman wearing a black outfit is cooking delicious spaghetti in her modern kitchen, gently stirring the pasta in a pan over a blue flame. Suddenly, she notices heavy rain falling outside her window and sees a tiny orange-and-white kitten sitting alone in the cold rain. She immediately leaves her cooking, grabs an umbrella, and rushes outside to rescue the helpless kitten. She carefully picks up the frightened, wet kitten and brings it safely inside her warm home. She gently wraps the little kitten in a soft pink towel and lovingly dries its wet fur. Next, she prepares a small pink food bowl filled with delicious cat food and places it in front of the hungry kitten. The kitten happily eats while the woman watches with a warm, emotional smile. Finally, she sits in her cozy kitchen enjoying her spaghetti while the adorable kitten rests peacefully beside her. Use realistic facial expressions, natural movements, beautiful cinematic lighting, emotional storytelling, detailed environments, and heartwarming background music throughout the entire 30-second video.",
+   "text": {
+    "en": {
+     "title": "Rainy Night Kitten Rescue Short Film",
+     "summary": "A heartwarming 9:16 vertical short about a woman who pauses cooking spaghetti to rescue a soaked kitten from the rain, dry it, and feed it indoors.",
+     "tags": [
+      "vertical 9:16",
+      "kitten rescue",
+      "heartwarming",
+      "storytelling"
+     ]
+    },
+    "zh": {
+     "title": "雨夜厨房救援湿漉小猫温情短片",
+     "summary": "9:16竖屏叙事短片：正在下厨的女孩发现窗外暴雨中的流浪小橘猫，撑伞救回擦干喂食，最终一人一猫在暖光厨房共度温馨时刻。",
+     "tags": [
+      "竖屏9:16",
+      "宠物救援",
+      "治愈短片",
+      "温情叙事"
+     ]
+    },
+    "zh-TW": {
+     "title": "雨夜廚房救援濕漉小貓溫情短片",
+     "summary": "9:16直式敘事短片：正在下廚的女孩發現窗外暴雨中的流浪小橘貓，撐傘救回擦乾餵食，最終一人一貓在暖光廚房共度溫馨時刻。",
+     "tags": [
+      "直式9:16",
+      "寵物救援",
+      "治癒短片",
+      "溫情敘事"
+     ]
+    },
+    "ko": {
+     "title": "비 오는 밤 아기 고양이 구조 감동 단편",
+     "summary": "스파게티를 요리하던 여성이 빗속의 작은 고양이를 우산으로 구해 닦아주고 밥을 챙겨주며 따뜻한 시간을 보내는 9:16 세로형 감동 영상입니다.",
+     "tags": [
+      "세로 9:16",
+      "고양이 구조",
+      "감동 스토리",
+      "따뜻한 조명"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-49",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-49.mp4"
+    ],
+    "poster": "cinematic-49.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "Aiwithmaha",
+    "url": "https://x.com/Aiwithmaha"
+   },
+   "sourceUrl": "https://x.com/Aiwithmaha/status/2118181673095557429",
+   "needsReference": false,
+   "preview": "Create a 30-second cinematic video of a young woman wearing a red jacket, walking through a snowy forest at night, holding a glowing lantern in her hand. She approaches a small wooden cabin surrounded by tall snow-covered trees under the soft blue moonlight. She opens the cabin",
+   "complete": false,
+   "prompt": "Create a 30-second cinematic video of a young woman wearing a red jacket, walking through a snowy forest at night, holding a glowing lantern in her hand. She approaches a small wooden cabin surrounded by tall snow-covered trees under the soft blue moonlight. She opens the cabin door and steps inside, where a cute white dog is waiting for her. The warm golden glow of the lantern creates a cozy atmosphere, contrasting beautifully with the cold blue light outside. The woman sits beside the dog, gently petting it while holding a warm cup of tea. The dog cuddles up beside her on the sofa, creating a peaceful and heartwarming moment. She lovingly hugs the dog and relaxes in the cozy cabin. The camera slowly moves outside, revealing the beautiful snowy forest surrounding the cabin. Use realistic character movements, natural lighting, smooth camera transitions, detailed snow textures, and a peaceful cinematic atmosphere throughout the video.",
+   "text": {
+    "en": {
+     "title": "Snowy Forest Lantern & Cozy Cabin Dog",
+     "summary": "A woman in a red jacket carries a glowing lantern through a moonlit snowy forest into a warm wooden cabin to cuddle beside a white dog with tea.",
+     "tags": [
+      "snowy forest",
+      "warm vs cold",
+      "cozy cabin",
+      "cinematic"
+     ]
+    },
+    "zh": {
+     "title": "月夜雪林提灯归屋与白犬相伴",
+     "summary": "穿红衣的女孩手提暖光灯笼穿过冷蓝月色下的雪林木屋，进屋后在壁炉暖光中端着热茶抚摸相依偎的可爱白狗，冷暖对比强烈。",
+     "tags": [
+      "雪夜森林",
+      "冷暖光影",
+      "治愈木屋",
+      "电影氛围"
+     ]
+    },
+    "zh-TW": {
+     "title": "月夜雪林提燈歸屋與白犬相伴",
+     "summary": "穿紅衣的女孩手提暖光燈籠穿過冷藍月色下的雪林木屋，進屋後在溫暖光影中捧著熱茶輕撫依偎的可愛白狗，冷暖對比鮮明。",
+     "tags": [
+      "雪夜森林",
+      "冷暖光影",
+      "治癒木屋",
+      "電影氛圍"
+     ]
+    },
+    "ko": {
+     "title": "눈 덮인 밤 숲 랜턴과 따뜻한 오두막 강아지",
+     "summary": "붉은 재킷을 입은 여성이 랜턴을 들고 달빛 아래 눈 내린 숲을 지나 따뜻한 오두막 안 흰 강아지와 차를 마시며 쉬는 차가움과 따뜻함의 대비 영상입니다.",
+     "tags": [
+      "설원 숲",
+      "색온도 대비",
+      "오두막 감성",
+      "시네마틱"
+     ]
+    }
+   }
+  },
+  {
+   "id": "reference-64",
+   "category": "reference",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "reference-64.mp4"
+    ],
+    "poster": "reference-64.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 41,
+   "ratio": "16:9",
+   "author": {
+    "name": "Xaroon_x",
+    "url": "https://x.com/Xaroon_x"
+   },
+   "sourceUrl": "https://x.com/Xaroon_x/status/2119667461016703214",
+   "needsReference": true,
+   "preview": "THE END OF EVERYTHING — A BEAUTIFUL NIGHT ENGINE: Create one continuous 45-second, 16:9 photorealistic Hollywood video for Seedance 2.5. @image1 = bride identity; preserve exact face, hair and body. @image2 = alien. @image3 = environment. CHARACTERS: Bride wears a white lace",
+   "complete": false,
+   "prompt": "THE END OF EVERYTHING — A BEAUTIFUL NIGHT\n\nENGINE: Create one continuous 45-second, 16:9 photorealistic Hollywood video for Seedance 2.5. @image1 = bride identity; preserve exact face, hair and body. @image2 = alien. @image3 = environment.\n\nCHARACTERS: Bride wears a white lace wedding gown, long veil and pearl earrings; dress becomes dusty and torn. Groom wears a dusty black wedding suit, white shirt and loosened tie. Alien: huge four-legged charcoal predator with armored skull, black eyes, sharp teeth, hooked claws and segmented tail.\n\nENVIRONMENT: Ruined commercial streets, broken shops, abandoned cars, smoke, debris, shattered-glass building, lobby, staircase, corridor and wooden double doors. Final wedding hall has a crystal chandelier, white roses, marble floor and golden sunlight.\n\nAUDIO: Dreamy upbeat original indie-pop contrasts with creature roars, footsteps, explosions, glass breaking, impacts and door sounds.\n\n45-SECOND TIMELINE:\n\n00–03: Wide ruined-city reveal; alien appears; bride runs.\n03–06: Bride sprints through alley, creature chasing.\n06–09: Creature leaps over debris; bride narrowly escapes.\n09–12: Groom runs through another street, chased by alien.\n12–15: He grabs white roses from an abandoned flower shop.\n15–18: He races onward, dodging a wrecked car.\n18–21: At intersection, bride and groom spot each other.\n21–24: Groom gives her flowers and takes her hand.\n24–27: They run together as creatures pursue.\n27–30: They burst through shattered glass doors into lobby.\n30–33: They race upstairs; creature lunges behind them.\n33–36: Couple rushes toward heavy wooden double doors.\n36–39: Alien claw enters the gap; they slam doors and lock brass latch.\n39–42: They collapse against doors; groom embraces bride.\n42–45: Camera pulls back, revealing the beautiful golden wedding hall, chandelier, white floral aisle and sunlight. Couple smile with relief.\n\nCONTINUITY: Preserve @image1 identity, consistent groom, alien, wardrobe, bouquet and location. Realistic physics, movement and impacts. Cold gray apocalypse contrasts with warm golden sanctuary. No dialogue, subtitles or watermark.",
+   "text": {
+    "en": {
+     "title": "Apocalyptic Bride & Groom Alien Escape",
+     "summary": "A 45-second 3-reference sequence following a bride and groom fleeing a monstrous four-legged alien through ruined streets into a sunlit wedding hall.",
+     "tags": [
+      "3-image reference",
+      "sci-fi chase",
+      "wedding contrast",
+      "45s sequence"
+     ]
+    },
+    "zh": {
+     "title": "末日废墟新郎新娘逃亡与金色礼堂",
+     "summary": "三张参考图锁定新娘、外星掠食怪与废墟街景，呈现45秒逃亡长镜头：新人穿过破败都市并关门抵御怪爪，反差切入金色阳光花海礼堂。",
+     "tags": [
+      "三图参考",
+      "科幻逃亡",
+      "冷暖反差",
+      "45秒长镜头"
+     ]
+    },
+    "zh-TW": {
+     "title": "末日廢墟新郎新娘逃亡與金色禮堂",
+     "summary": "三張參考圖鎖定新娘、外星掠食怪與廢墟街景，呈現45秒逃亡長鏡頭：新人穿過破敗都市並關門抵禦怪爪，反差切入金色陽光花海禮堂。",
+     "tags": [
+      "三圖參考",
+      "科幻逃亡",
+      "冷暖反差",
+      "45秒長鏡頭"
+     ]
+    },
+    "ko": {
+     "title": "종말 폐허 속 신랑 신부의 외계 괴수 탈출극",
+     "summary": "신부, 외계 괴수, 폐허 배경 레퍼런스를 유지한 채 괴수의 추격을 피해 무너진 도시를 달려 햇살 가득한 황금빛 예식장으로 들어서는 45초 시퀀스입니다.",
+     "tags": [
+      "다중 레퍼런스",
+      "SF 추격전",
+      "분위기 반전",
+      "45초 시퀀스"
+     ]
+    }
+   }
+  },
+  {
+   "id": "reference-65",
+   "category": "reference",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "reference-65.mp4"
+    ],
+    "poster": "reference-65.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "doctorwasif",
+    "url": "https://x.com/doctorwasif"
+   },
+   "sourceUrl": "https://x.com/doctorwasif/status/2135250246431101083",
+   "needsReference": true,
+   "preview": "Create a highly realistic, spontaneous 30-second smartphone video using the uploaded reference image as the exact character identity. Preserve her facial features, skin tone, brown eyes, eyebrows, lips, and long dark wavy hair consistently throughout. **Camera & Setting:** A",
+   "complete": false,
+   "prompt": "Create a highly realistic, spontaneous 30-second smartphone video using the uploaded reference image as the exact character identity. Preserve her facial features, skin tone, brown eyes, eyebrows, lips, and long dark wavy hair consistently throughout.\n\n**Camera & Setting:** A phone propped on a dresser at chest height, completely static with occasional tiny bumps. A modest, lived-in Indian middle-class bedroom in the afternoon, with warm natural window light, a spinning ceiling fan, faded floral curtains, clothes on a chair, and a steel water bottle. Authentic phone-camera quality with mild noise, compression, and flat HDR. No cinematic styling.\n\n**Character & Appearance:** Young woman in her early 20s wearing a faded rust-orange cotton kurti, sleeves rolled up, with her hair in a loose side braid. Minimal makeup, visible natural skin texture, and slightly dry, ashy patches on her forearms. Expressive, relaxed, and naturally playful.\n\n**Voice:** Native General American Gen Z accent, casual conversational delivery, natural vocal fry, spontaneous pauses, and expressive intonation. Accurate lip-sync throughout.\n\n**Scene & Dialogue:**\n\n- **0–6s:** Starts mid-action scratching her dry forearm, showing it to the camera with an annoyed expression: \"Okay, so winter has decided to turn my arms into a map. Like, I can see countries.\" She laughs.\n\n- **6–12s:** Rubs her elbow and wrist while complaining: \"I've tried the thick cream, the one that smells like a hospital, the coconut oil my mom keeps pushing... my skin just drinks it and goes, 'Is that all?'\" Shrugs and rolls her eyes.\n\n- **12–17s:** Reaches for something on the side table, accidentally knocks the water bottle, catches it, and mutters, \"Sorry, sorry.\" Picks up a small, plain white unbranded tube: \"Then my friend gave me this, and I was like, ugh, another one.\"\n\n- **17–24s:** Applies a little cream to her forearm, massages it in circular motions, then touches her arm to her cheek. Notices the softer, slightly dewy appearance and reacts with genuine surprise: \"Wait. Wait, wait. Feel that. It's, like, actually soft? What is this witchcraft?\" Laughs naturally.\n\n- **24–28.5s:** Leans closer and whispers playfully: \"Don't tell my cousin. She's gonna steal it.\" Smiles, waves, and says, \"Okay, bye!\"\n\n- **28.5–30s:** Reaches toward the phone to stop recording, suddenly looks away and says, \"Yeah, I'm coming!\" The video cuts off abruptly mid-motion.\n\n**Realism Details:** Natural blinking, breathing, facial micro-expressions, imperfect hand movements, occasional hair strands falling across her face, genuine reactions, uneven speech pacing, and spontaneous gestures. Maintain consistent facial identity and realistic body movement.\n\n**Audio:** Natural phone-mic recording with slight room echo, continuous ceiling-fan noise, faint street sounds, a distant pressure-cooker whistle, bottle clink, and cream-tube sounds. No music or voiceover.\n\n**Strict Constraints:** One continuous smartphone recording. No cuts, transitions, subtitles, beauty filters, artificial skin smoothing, exaggerated acting, cinematic grading, visible logos, or product text. The result must feel like an ordinary girl spontaneously filming a TikTok at home, never like a polished commercial.",
+   "text": {
+    "en": {
+     "title": "Candid Bedroom Skincare TikTok Smartphone POV",
+     "summary": "A raw 30-second static smartphone video of a young Indian woman in an everyday bedroom chatting naturally in Gen Z English while testing hand cream.",
+     "tags": [
+      "smartphone POV",
+      "UGC realism",
+      "Gen Z dialogue",
+      "reference lock"
+     ]
+    },
+    "zh": {
+     "title": "居家卧室手机前置纯素颜护手霜实测UGC",
+     "summary": "高度还原印度普通家庭卧室下午的手机固定机位自拍，无滤镜无美颜，主角用地道美式Z世代口语吐槽干燥皮肤并试用白管护手霜。",
+     "tags": [
+      "手机UGC",
+      "去电影感写实",
+      "英语口播",
+      "参考图锁脸"
+     ]
+    },
+    "zh-TW": {
+     "title": "居家臥室手機前置素顏護手霜實測UGC",
+     "summary": "高度還原印度一般家庭臥室下午的手機固定機位自拍，無濾鏡無美顏，主角以道地美式Z世代口語吐槽乾燥肌膚並試用白管護手霜。",
+     "tags": [
+      "手機UGC",
+      "去電影感寫實",
+      "英語口播",
+      "參考圖鎖臉"
+     ]
+    },
+    "ko": {
+     "title": "침실 스마트폰 고정 샷 리얼 스킨케어 브이로그",
+     "summary": "연출된 영화 느낌을 배제하고 인도 가정집 방에서 젠지 영어 말투로 건조한 팔에 크림을 바르며 수다를 떠는 30초 초현실 스마트폰 UGC 영상입니다.",
+     "tags": [
+      "스마트폰 UGC",
+      "초현실 리얼리즘",
+      "자연스러운 대사",
+      "캐릭터 고정"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-32",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-32.mp4"
+    ],
+    "poster": "action-32.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 30,
+   "ratio": "9:16",
+   "author": {
+    "name": "Aiwithmaha",
+    "url": "https://x.com/Aiwithmaha"
+   },
+   "sourceUrl": "https://x.com/Aiwithmaha/status/2119718595009884337",
+   "needsReference": false,
+   "preview": "Create an exactly 30-second ultra-realistic cinematic fantasy adventure video set in a beautiful enchanted forest during golden hour, featuring a handsome young man wearing a dark red shirt and a beautiful young woman with long dark hair wearing an elegant white dress. They are",
+   "complete": false,
+   "prompt": "Create an exactly 30-second ultra-realistic cinematic fantasy adventure video set in a beautiful enchanted forest during golden hour, featuring a handsome young man wearing a dark red shirt and a beautiful young woman with long dark hair wearing an elegant white dress. They are walking together peacefully when a giant terrifying black wolf with glowing red eyes suddenly appears from the dark forest. The wolf approaches them aggressively, and the man steps forward bravely, holding a glowing blue energy sword to protect the woman. Suddenly, the giant wolf attacks and breathes powerful flames toward them, but the man blocks the fire with a magical blue energy shield. The beautiful woman joins the battle and releases a powerful blue magical energy blast toward the monster. Show spectacular fire explosions, glowing sparks, dramatic slow-motion action and cinematic camera movements. The couple fights together and finally defeats the giant wolf, which falls to the ground. End with the man and woman standing together peacefully beside the defeated wolf under beautiful golden sunlight, maintaining consistent character faces, realistic movements and stunning cinematic visual effects throughout the entire video.",
+   "text": {
+    "en": {
+     "title": "Enchanted Forest Couple vs. Giant Flame Wolf",
+     "summary": "A 30-second golden-hour fantasy battle where a couple wields a blue energy sword, shield, and magic blast to defeat a red-eyed flame-breathing wolf.",
+     "tags": [
+      "fantasy battle",
+      "magic effects",
+      "golden hour",
+      "giant wolf"
+     ]
+    },
+    "zh": {
+     "title": "落日奇幻森林情侣合力斩杀喷火巨狼",
+     "summary": "金色黄昏奇幻森林中，红衣男子与白裙女子遭遇红眼喷火黑巨狼，两人施展蓝色光剑、能量盾与魔法冲击波默契击败巨兽。",
+     "tags": [
+      "奇幻打斗",
+      "魔法特效",
+      "黄金时刻",
+      "巨兽对战"
+     ]
+    },
+    "zh-TW": {
+     "title": "落日奇幻森林情侶合力斬殺噴火巨狼",
+     "summary": "金色黃昏奇幻森林中，紅衣男子與白裙女子遭遇紅眼噴火黑巨狼，兩人施展藍色光劍、能量盾與魔法衝擊波默契擊敗巨獸。",
+     "tags": [
+      "奇幻打鬥",
+      "魔法特效",
+      "黃金時刻",
+      "巨獸對戰"
+     ]
+    },
+    "ko": {
+     "title": "황금빛 마법 숲 커플 vs 화염 거대 늑대",
+     "summary": "노을 진 마법의 숲에서 붉은 눈의 거대 흑랑이 불을 뿜으며 습격하자, 남녀 커플이 푸른 에너지 검과 방패, 마법 폭발로 맞서 승리하는 30초 영상입니다.",
+     "tags": [
+      "판타지 액션",
+      "마법 VFX",
+      "골든아워",
+      "몬스터 전투"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-74",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-74.mp4"
+    ],
+    "poster": "animation-74.webp",
+    "width": 864,
+    "height": 496
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "AIwithWania",
+    "url": "https://x.com/AIwithWania"
+   },
+   "sourceUrl": "https://x.com/AIwithWania/status/2118618308580610086",
+   "needsReference": false,
+   "preview": "Create ultra-cinematic luxury fashion film featuring a confident, sophisticated woman arriving in a black luxury sedan in a modern metropolitan city. Scene 1 – The Grand Arrival (0–3s) Open with an elegant close-up of a woman's black high heels stepping out of a luxurious black",
+   "complete": false,
+   "prompt": "Create  ultra-cinematic luxury fashion film featuring a confident, sophisticated woman arriving in a black luxury sedan in a modern metropolitan city.\nScene 1 – The Grand Arrival (0–3s)\nOpen with an elegant close-up of a woman's black high heels stepping out of a luxurious black sedan onto a slightly wet city street. Capture the golden sunlight reflecting beautifully across the pavement. Transition into a wide cinematic shot as she gracefully exits the vehicle.\nScene 2 – Effortless Elegance (3–6s)\nShow her standing beside the open car door, dressed in a perfectly tailored black power suit. Her posture is confident and composed. Capture a beautiful side-profile shot with the warm sunset illuminating her silhouette. Her hair moves naturally with the gentle breeze.\nScene 3 – The City Runway (6–10s)\nFollow her walking through an upscale city street surrounded by elegant architectural buildings. Use smooth tracking shots, sophisticated camera movements and natural walking motion. Include a brief over-the-shoulder glance as she adjusts her sunglasses inside a luxurious hotel corridor.\nScene 4 – Main Character Energy (10–13s)\nCut to dramatic close-up portraits highlighting her confident expression, flowing hair and refined styling. Capture a powerful walking shot as her black blazer moves naturally with every step.\nScene 5 – The Paparazzi Moment (13–15s)\nEnd with her surrounded by photographers capturing her arrival. Camera flashes illuminate the scene as she remains effortlessly composed, looking directly ahead.\nVisual Direction\nAesthetic: High-end luxury fashion campaign.\nVisual quality: Photorealistic, cinematic 4K.\nLighting: Warm golden-hour sunlight with natural highlights.\nColor grading: Rich blacks, warm neutrals and sophisticated cinematic tones.\nCamera: Smooth tracking, close-up portraits, wide establishing shots and elegant transitions.\nCharacter consistency: Maintain exactly the same woman's facial features, hairstyle, outfit and body proportions throughout.\nMotion: Realistic walking, natural hair movement, believable fabric physics and fluid camera transitions.\nMood: Mysterious, powerful, expensive and effortlessly fashionable.\nImportant: No facial distortion, no character changes, no random outfit alterations, no unnatural body movements, no cartoon effects, and no unnecessary visual elements.",
+   "text": {
+    "en": {
+     "title": "Black Sedan Luxury Fashion Paparazzi Walk",
+     "summary": "A 15-second luxury fashion film following a woman in a tailored black power suit stepping from a sedan, walking city boulevards, and greeting flashes.",
+     "tags": [
+      "luxury fashion",
+      "city walk",
+      "power suit",
+      "golden hour"
+     ]
+    },
+    "zh": {
+     "title": "黑轿车高定西装女郎都市街拍大片",
+     "summary": "15秒高奢时装短片：高跟鞋踩湿路面下车，身穿黑色利落西装的女性在落日都市走廊穿行，最终在镁光灯闪烁的红毯氛围中定格。",
+     "tags": [
+      "高奢时装",
+      "都市街拍",
+      "黄金夕阳",
+      "气场短片"
+     ]
+    },
+    "zh-TW": {
+     "title": "黑轎車高訂西裝女郎都市街拍大片",
+     "summary": "15秒高奢時裝短片：高跟鞋踩濕路面下車，身穿黑色俐落西裝的女性在落日都市走廊穿行，最終在鎂光燈閃爍的氛圍中氣場定格。",
+     "tags": [
+      "高奢時裝",
+      "都市街拍",
+      "黃金夕陽",
+      "氣場短片"
+     ]
+    },
+    "ko": {
+     "title": "블랙 세단 럭셔리 패션 런웨이 & 파파라치 컷",
+     "summary": "고급 블랙 세단에서 내린 파워 수트 차림의 여성이 노을 지는 도심을 당당하게 걸어 나와 파파라치 플래시 세례를 받는 15초 하이패션 필름입니다.",
+     "tags": [
+      "럭셔리 패션",
+      "도시 워킹",
+      "파워 수트",
+      "골든아워"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-88",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-88.mp4"
+    ],
+    "poster": "product-88.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 13,
+   "ratio": "9:16",
+   "author": {
+    "name": "noorlewisx",
+    "url": "https://x.com/noorlewisx"
+   },
+   "sourceUrl": "https://x.com/noorlewisx/status/2118217361899782368",
+   "needsReference": false,
+   "preview": "A cinematic short video, realistic AI-generated style, 13 seconds. Scene 1 (0-2s): Rear view of a sleek white angular futuristic electric car (Cybertruck-inspired, sharp geometric design, black roof, thin taillights) stuck in heavy city traffic on a tree-lined European street.",
+   "complete": false,
+   "prompt": "A cinematic short video, realistic AI-generated style, 13 seconds.\nScene 1 (0-2s): Rear view of a sleek white angular futuristic electric car (Cybertruck-inspired, sharp geometric design, black roof, thin taillights) stuck in heavy city traffic on a tree-lined European street. Blue city bus on the left, ornate old buildings, green trees, overcast sky. License plate clearly reads “GI-777-GI”. Traffic is slow, cars packed.\nScene 2 (2-5s): Interior shot of the same car. A very muscular Black man with long wavy black hair, wearing a black tank top, black cargo shorts, black baseball cap, over-ear headphones, silver chain and bracelets. He is sitting in the white leather driver’s seat, looking at his phone with a calm expression. A paper coffee cup is in the cup holder. Steering wheel is white. Daylight coming from outside, city buildings visible through the window.\nScene 3 (5-8s): Cut back to exterior. The same white futuristic car suddenly accelerates hard, then lifts off the road vertically like a rocket. Massive thick white smoke trails shoot downward from the rear. The car shoots high into the sky, does a smooth loop in the air while leaving a big circular smoke ring, then continues flying. Background shows the city street below with other cars and the blue bus.\nScene 4 (8-13s): Back to interior while the car is flying. The muscular man is now laughing and enjoying the ride. He raises one hand to adjust his cap, other hand on the steering wheel. He is holding a roasted chicken leg in one hand. He looks happy and relaxed, body slightly bouncing from the flight. Bright sky visible through the windows.\nStyle: Hyper-realistic, cinematic lighting, smooth camera cuts, high detail, slight motion blur on fast movements, natural city atmosphere, no text overlays.",
+   "text": {
+    "en": {
+     "title": "Futuristic Electric Truck Vertical Rocket Takeoff",
+     "summary": "A sleek angular white electric truck stuck in European city traffic suddenly blasts vertically like a rocket, loops in the sky, and leaves its driver laughing.",
+     "tags": [
+      "futuristic EV",
+      "vertical takeoff",
+      "city surrealism",
+      "comedy"
+     ]
+    },
+    "zh": {
+     "title": "欧洲拥堵街头未来电卡垂直火箭升空",
+     "summary": "被堵在欧洲树荫街道的白色几何未来感电卡突然垂直喷烟升空，在空中画圈飞行，车内墨镜男士单手握鸡腿开怀大笑，反差喜剧感十足。",
+     "tags": [
+      "未来电车",
+      "火箭升空",
+      "脑洞特效",
+      "街头喜剧"
+     ]
+    },
+    "zh-TW": {
+     "title": "歐洲壅塞街頭未來電卡垂直火箭升空",
+     "summary": "被堵在歐洲樹蔭街道的白色幾何未來感電卡突然垂直噴煙升空，在空中畫圈飛行，車內男士在白皮座椅上邊吃雞腿邊開懷大笑，無厘頭喜劇感十足。",
+     "tags": [
+      "未來電車",
+      "火箭升空",
+      "無厘頭特效",
+      "街頭喜劇"
+     ]
+    },
+    "ko": {
+     "title": "유럽 도심 정체를 뚫고 수직 이륙하는 미래형 전기트럭",
+     "summary": "도심 교통체증에 갇힌 미래형 흰색 전기트럭이 갑자기 로켓처럼 수직 이륙해 하늘을 선회하고, 운전자가 통닭 다리를 든 채 호탕하게 웃는 초현실 영상입니다.",
+     "tags": [
+      "미래형 전기차",
+      "수직 이륙",
+      "초현실 코미디",
+      "유럽 도심"
+     ]
+    }
+   }
+  },
+  {
+   "id": "reference-66",
+   "category": "reference",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "reference-66.mp4"
+    ],
+    "poster": "reference-66.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 29,
+   "ratio": "16:9",
+   "author": {
+    "name": "Chaemate_",
+    "url": "https://x.com/Chaemate_"
+   },
+   "sourceUrl": "https://x.com/Chaemate_/status/2120407838677717383",
+   "needsReference": true,
+   "preview": "AUDIO INSTRUCTION (HIGHEST PRIORITY): Use ONLY the attached audio file \"song_part_1.mp3\" as the soundtrack for the entire video. Do NOT generate, compose, add, or replace any music, vocals, sound effects, ambience, or voiceover. No self-generated audio and no other song. The",
+   "complete": false,
+   "prompt": "AUDIO INSTRUCTION (HIGHEST PRIORITY): Use ONLY the attached audio file \"song_part_1.mp3\" as the soundtrack for the entire video. Do NOT generate, compose, add, or replace any music, vocals, sound effects, ambience, or voiceover. No self-generated audio and no other song. The video must play the attached track exactly as provided, from its first second, with all choreography, cuts, lighting pulses, and lip-sync timed precisely to its beat, tempo, and vocals.\n\n16:9 cinematic K-pop music video, 30 seconds, photorealistic, shot on a high-end cinema camera, 24fps. Start from the reference lineup image: seven-member girl group \"RUN IT BACK\" in V-formation on a dark glossy reflective stage with hot pink neon light bars, haze and chrome accents. Keep every member's exact face, hair, and outfit from the reference images throughout, with no changes to hair color, clothing, or proportions. All dancing is perfectly synchronized to the beat of the attached song, and mouths lip-sync naturally to the vocals of the attached song in the close-ups.\n\nMembers, left to right in the start frame: (1) red-pink twin pigtails, pink star varsity jacket, black pleated skirt; (2) platinum blonde bob, black and pink bomber, black cargo pants; (3) long pastel pink hair, chrome mini dress, pink boots; (4) CENTER, silver-lavender braided hair, black mesh top, pink pleated skirt, black platform boots; (5) long wavy brown hair, pink satin corset, black mini skirt, silver heels; (6) electric magenta curls, black crop top, black shorts, chrome knee pads; (7) black high ponytail, black and pink racer jacket, chrome skirt.\n\n0:00-0:05 SHOT 1, WIDE, V-FORMATION INTRO. Static wide shot, then a slow, smooth push-in. The group holds the pose for one beat, then on the first beat all seven snap their heads up and hit a crisp synchronized arm-wave sweeping left to right like a ripple. Neon bars pulse with the beat. Clean spacing between dancers, no overlapping limbs.\n\n0:05-0:10 SHOT 2, MEDIUM TRACKING. Smooth lateral dolly along the line. The group performs sharp hip-sway steps, then a coordinated step-touch. Members 1, 3, 5, 7 step forward while 2, 4, 6 step back, switching to a staggered zig-zag formation on the beat. Hands stay open and clear of faces.\n\n0:10-0:15 SHOT 3, LOW-ANGLE HERO SHOT. Camera low and wide, slow upward tilt. The group transitions into a diamond formation with member 4 at the front. Powerful synchronized stomp-and-point choreography, then a full-body wave rolling from member 1 to member 7. Hair and fabric move naturally with the motion.\n\n0:15-0:20 SHOT 4, INDIVIDUAL HIGHLIGHTS. Quick, clean cuts on the beat, each about one second: member 2 (blonde bob) delivers a confident smirk and a sharp shoulder-pop; member 6 (magenta curls) does a fierce hip-roll and power step; member 5 (brown hair) does an elegant slow turn; member 7 (ponytail) whips a controlled head-turn; member 3 (pink hair) gives a playful wink. All in medium close-up, one dancer per cut.\n\n0:20-0:26 SHOT 5, CHORUS CHOREOGRAPHY, WIDE ORBIT. Camera makes a slow, smooth half-orbit around the group. They return to a V-formation, then perform the signature chorus move: all seven step in unison, rotate in place on the beat, and throw a synchronized arm-punch toward camera, followed by a fast formation switch into two lines of three and four. Movements are precise, athletic, and perfectly synced.\n\n0:26-0:30 SHOT 6, FINAL POSE. Camera pulls back to a wide shot. The group slides into a tight, symmetrical power pose with member 4 centered in front, hands on hips, chins up, holding it as the light bars flash on the last beat, then a freeze on the final frame.\n\nSTAGE and LOOK: glossy black reflective floor with accurate reflections, hot pink and cool white neon lighting, subtle haze, light lens flares on beat hits, shallow depth of field on close-ups, cinematic color grade in pink, chrome, and deep black, high-end idol music video production quality.\n\nCONSISTENCY and QUALITY RULES: seven distinct people at all times, always exactly seven dancers; no extra people; no merging, duplicating, or swapping bodies; correct human anatomy with five fingers per hand; natural hand and foot movement; feet stay planted on the floor with no sliding; no morphing clothes or hair; smooth stable camera with no shaking; no text, subtitles, logos, or watermarks on screen. Final audio = the attached song_part_1.mp3 only.",
+   "text": {
+    "en": {
+     "title": "Seven-Member K-Pop Girl Group Stage MV",
+     "summary": "A 30-second audio-synced K-pop music video featuring seven reference-locked idols dancing in formation on a neon pink reflective chrome stage.",
+     "tags": [
+      "K-pop MV",
+      "audio-synced",
+      "7-member dance",
+      "neon stage"
+     ]
+    },
+    "zh": {
+     "title": "七人女团粉黑霓虹镜面舞台打歌MV",
+     "summary": "严格绑定自定义音频节拍与七名成员参考外貌，编排V字、菱形与双排走位及个人特写，打造高规格韩系女团镜面舞台MV。",
+     "tags": [
+      "韩团打歌MV",
+      "音频卡点",
+      "七人群舞",
+      "霓虹镜面舞台"
+     ]
+    },
+    "zh-TW": {
+     "title": "七人女團粉黑霓虹鏡面舞台打歌MV",
+     "summary": "嚴格綁定自訂音訊節拍與七名成員參考外貌，編排V字、菱形與雙排走位及個人特寫，打造高規格韓系女團鏡面舞台MV。",
+     "tags": [
+      "韓團打歌MV",
+      "音訊卡點",
+      "七人群舞",
+      "霓虹鏡面舞台"
+     ]
+    },
+    "ko": {
+     "title": "7인조 K-POP 걸그룹 네온 스테이지 뮤직비디오",
+     "summary": "첨부 음원 비트에 맞춰 7명의 참조 멤버가 V자, 다이아몬드 등 정교한 대형 전환과 클로즈업 퍼포먼스를 펼치는 30초 핑크 네온 무대 MV입니다.",
+     "tags": [
+      "K-POP 뮤비",
+      "오디오 싱크",
+      "7인 군무",
+      "네온 무대"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-75",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-75.mp4"
+    ],
+    "poster": "animation-75.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "JasanMillerAi",
+    "url": "https://x.com/JasanMillerAi"
+   },
+   "sourceUrl": "https://x.com/JasanMillerAi/status/2119822912446415221",
+   "needsReference": false,
+   "preview": "Cinematic fantasy epic battle a towering colossal dark demon lord in ornate black and purple glowing armor with glowing purple cracks landing heavily amid ancient ruined stone pillars and levitating rocks, facing a graceful blonde elven goddess wearing an elegant white flowing",
+   "complete": false,
+   "prompt": "Cinematic fantasy epic battle a towering colossal dark demon lord in ornate black and purple glowing armor with glowing purple cracks landing heavily amid ancient ruined stone pillars and levitating rocks, facing a graceful blonde elven goddess wearing an elegant white flowing dress the goddess summons glowing golden magic circles, rune symbols, and beams of light energy to fight the giant demon in a ruined mountain temple arena, dramatic lighting, epic cinematic atmosphere, high-end fantasy 3D animation style.",
+   "text": {
+    "en": {
+     "title": "Dark Demon Lord vs. Golden Elven Goddess",
+     "summary": "A 3D fantasy battle inside ruined mountain pillars as an armored purple-glowing demon lord clashes with an elven goddess casting golden runes.",
+     "tags": [
+      "3D fantasy",
+      "boss battle",
+      "magic runes",
+      "epic lighting"
+     ]
+    },
+    "zh": {
+     "title": "魔神领主与金辉精灵女神废墟神战",
+     "summary": "悬浮巨石与崩塌山巅神殿废墟中，身披紫纹黑甲的巨型魔神重重降临，与召唤金色法阵符文光束的白衣精灵女神展开史诗3D动画激战。",
+     "tags": [
+      "3D奇幻动画",
+      "神魔大战",
+      "金色法阵",
+      "史诗光影"
+     ]
+    },
+    "zh-TW": {
+     "title": "魔神領主與金輝精靈女神廢墟神戰",
+     "summary": "懸浮巨石與崩塌山巔神殿廢墟中，身披紫紋黑甲的巨型魔神重重降臨，與召喚金色法陣符文光束的白衣精靈女神展開史詩3D動畫激戰。",
+     "tags": [
+      "3D奇幻動畫",
+      "神魔大戰",
+      "金色法陣",
+      "史詩光影"
+     ]
+    },
+    "ko": {
+     "title": "어둠의 마왕 vs 황금 엘프 여신 판타지 대전",
+     "summary": "무너진 산속 고대 신전과 공중 부유석 사이에서 보랏빛 마왕과 황금빛 마법진을 소환하는 엘프 여신이 격돌하는 하이엔드 3D 판타지 전투입니다.",
+     "tags": [
+      "3D 판타지",
+      "보스 배틀",
+      "마법진",
+      "에픽 연출"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dialogue-29",
+   "category": "dialogue",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "dialogue-29.mp4"
+    ],
+    "poster": "dialogue-29.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "doctorwasif",
+    "url": "https://x.com/doctorwasif"
+   },
+   "sourceUrl": "https://x.com/doctorwasif/status/2118934466953712026",
+   "needsReference": false,
+   "preview": "Create a premium, ultra-realistic Korean romantic mystery K-drama scene set during a family dinner in a modern Seoul apartment. CHARACTER CONTINUITY: - Han Seo-yeon (26): Long wavy dark-brown hair, cream blouse, black midi skirt, delicate earrings. - Kang Min-jun (28): Neat",
+   "complete": false,
+   "prompt": "Create a premium, ultra-realistic Korean romantic mystery K-drama scene set during a family dinner in a modern Seoul apartment.\n\nCHARACTER CONTINUITY:\n\n- Han Seo-yeon (26): Long wavy dark-brown hair, cream blouse, black midi skirt, delicate earrings.\n- Kang Min-jun (28): Neat black hair, charcoal shirt, black trousers.\n- Mother: Late 50s, short dark hair, burgundy blouse.\n- Father: Early 60s, greying hair, navy sweater.\n- Sister: 24, long black hair, beige cardigan.\n\nMaintain identical faces, clothing, hairstyles, and appearances throughout.\n\n12-SHOT STORY:\n\n1. Wide shot: Family dinner around a table filled with traditional Korean dishes. Seo-yeon sits nervously beside Min-jun.\n2. Mother asks: \"두 사람은 언제 헤어졌니?\" (When did you two break up?)\n3. Min-jun calmly introduces her: \"제 전 여자친구예요.\" (She's my ex-girlfriend.) Seo-yeon freezes.\n4. Sister looks uncomfortable; father keeps eating; mother nods knowingly.\n5. Seo-yeon whispers: \"지금 뭐라고 했어?\" Min-jun replies: \"제발 그냥 맞춰 줘. 나중에 설명할게.\" (Please, just play along. I'll explain later.)\n6. Seo-yeon forces a smile and greets his mother: \"오랜만에 뵙겠습니다.\"\n7. Sister asks: \"언니, 이번에도 오빠랑 다시 만나는 거예요?\" (Are you getting back together again?)\n8. Mother places an old framed photograph on the table showing Min-jun and Seo-yeon together.\n9. Seo-yeon examines it and asks: \"이 사진… 언제 찍은 거예요?\" Min-jun looks down silently.\n10. Mother asks: \"이번에는 기억 못 하는 척하는 거니?\" (Are you pretending not to remember this time?)\n11. Terrified, Seo-yeon asks Min-jun: \"우리 전에 만난 적 있어?\" (Have we met before?) He says nothing.\n12. Extreme close-up of the photograph's back, revealing handwritten Korean: \"우리 결혼식 날.\" (Our wedding day.) Cut to black.\n\nCINEMATOGRAPHY & AUDIO:\nPremium K-drama cinematography, natural Korean dialogue and accurate lip-sync, realistic facial expressions, cinematic close-ups, subtle push-ins, warm apartment lighting, authentic dinner ambience, and soft piano gradually turning into suspenseful ambient music.\n\nMaintain consistent character appearances, dining-table positions, photograph continuity, and natural performances.\n\nENDING: Leave the audience questioning whether Seo-yeon has lost her memory or whether Min-jun and his family are hiding a disturbing secret.",
+   "text": {
+    "en": {
+     "title": "Seoul Family Dinner K-Drama Memory Twist",
+     "summary": "A tense 12-shot Korean romance mystery scene at a Seoul family dinner where a couple hides a secret past until a wedding photo back surfaces.",
+     "tags": [
+      "K-drama",
+      "Korean dialogue",
+      "mystery twist",
+      "12-shot story"
+     ]
+    },
+    "zh": {
+     "title": "首尔家庭晚餐韩剧悬疑记忆反转",
+     "summary": "首尔现代公寓餐桌上的12镜头韩剧悬疑桥段：男方当众称女主是前女友，家人却拿出合照反问她是否在装失忆，片尾照片背面揭晓结婚照悬念。",
+     "tags": [
+      "韩剧悬疑",
+      "韩语对白",
+      "12镜头叙事",
+      "情感反转"
+     ]
+    },
+    "zh-TW": {
+     "title": "首爾家庭晚餐韓劇懸疑記憶反轉",
+     "summary": "首爾現代公寓餐桌上的12鏡頭韓劇懸疑橋段：男方當眾稱女主是前女友，家人卻拿出合照反問她是否在裝失憶，片尾照片背面揭曉結婚照懸念。",
+     "tags": [
+      "韓劇懸疑",
+      "韓語對白",
+      "12鏡頭敘事",
+      "情感反轉"
+     ]
+    },
+    "ko": {
+     "title": "서울 가족 식사 자리의 미스터리 K-드라마 반전",
+     "summary": "한 식탁에 마주 앉은 연인과 가족 사이에서 기억 상실과 숨겨진 결혼사진의 비밀이 드러나는 12컷 구성의 긴장감 넘치는 한국 로맨스 미스터리 신입니다.",
+     "tags": [
+      "K-드라마",
+      "한국어 대사",
+      "미스터리 반전",
+      "12컷 구성"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-50",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-50.mp4"
+    ],
+    "poster": "cinematic-50.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "Aiwithmaha",
+    "url": "https://x.com/Aiwithmaha"
+   },
+   "sourceUrl": "https://x.com/Aiwithmaha/status/2117940947548090676",
+   "needsReference": false,
+   "preview": "Create a beautiful and realistic 30-second cinematic underwater adventure featuring a female scuba diver exploring a magical tropical ocean. The video should move at a slow, smooth and natural pace, allowing every scene to be clearly visible. She slowly swims through",
+   "complete": false,
+   "prompt": "Create a beautiful and realistic 30-second cinematic underwater adventure featuring a female scuba diver exploring a magical tropical ocean. The video should move at a slow, smooth and natural pace, allowing every scene to be clearly visible. She slowly swims through crystal-clear blue water, surrounded by colorful tropical fish, beautiful coral reefs, and glowing underwater plants. A giant sea turtle gently swims beside her while a friendly dolphin gracefully circles around her. She slowly reaches out her hand and touches the turtle's shell as sunlight shines through the ocean surface, creating magical light rays underwater. Suddenly, a beautiful manta ray glides peacefully above her, followed by a large group of colorful fish moving together. Show detailed underwater environments, realistic swimming movements, floating bubbles, and natural ocean lighting. Use slow cinematic camera movements, smooth scene transitions, ultra-realistic 4K visuals, and consistent character appearance throughout the entire 30-second video.",
+   "text": {
+    "en": {
+     "title": "Tropical Scuba Diver With Turtle & Manta Ray",
+     "summary": "A serene 30-second underwater exploration as a female scuba diver glides through sunlit reefs, gently touches a sea turtle, and watches a manta ray pass.",
+     "tags": [
+      "underwater",
+      "scuba diving",
+      "marine life",
+      "4K serene"
+     ]
+    },
+    "zh": {
+     "title": "澄澈热带海底潜水员与海龟蝠鲼漫游",
+     "summary": "30秒慢节奏水下奇遇：女潜水员在丁达尔阳光穿透的清澈珊瑚礁间优雅潜行，轻触海龟背甲并与海豚、巨型蝠鲼同游，光影气泡细腻自然。",
+     "tags": [
+      "海底摄影",
+      "深海潜水",
+      "海洋生物",
+      "丁达尔光线"
+     ]
+    },
+    "zh-TW": {
+     "title": "澄澈熱帶海底潛水員與海龜蝠鱝漫遊",
+     "summary": "30秒慢節奏水下奇遇：女潛水員在陽光穿透的清澈珊瑚礁間優雅潛行，輕觸海龜背甲並與海豚、巨型蝠鱝同游，光影氣泡細膩自然。",
+     "tags": [
+      "海底攝影",
+      "深海潛水",
+      "海洋生物",
+      "陽光光束"
+     ]
+    },
+    "ko": {
+     "title": "열대 바다 스쿠버 다이버와 바다거북·만타가오리",
+     "summary": "햇살이 스며드는 투명한 산호초 바닷속에서 여성 다이버가 바다거북을 조심스럽게 만지고 돌고래, 만타가오리와 함께 유영하는 30초 수중 영상입니다.",
+     "tags": [
+      "수중 촬영",
+      "스쿠버 다이빙",
+      "해양 생물",
+      "4K 힐링"
+     ]
+    }
+   }
+  },
+  {
+   "id": "reference-67",
+   "category": "reference",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "reference-67.mp4"
+    ],
+    "poster": "reference-67.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Xaroon_x",
+    "url": "https://x.com/Xaroon_x"
+   },
+   "sourceUrl": "https://x.com/Xaroon_x/status/2120098901697167519",
+   "needsReference": true,
+   "preview": "Create a hyper-realistic 15-second Hollywood action sequence inside a gritty retro-American industrial tavern. 16:9 widescreen, 4K, 60fps, HDR10+, authentic 35mm Kodak film texture, realistic lighting and intense close-quarters combat. CHARACTER REFERENCES: @image1 = Male",
+   "complete": false,
+   "prompt": "Create a hyper-realistic 15-second Hollywood action sequence inside a gritty retro-American industrial tavern. 16:9 widescreen, 4K, 60fps, HDR10+, authentic 35mm Kodak film texture, realistic lighting and intense close-quarters combat.\n\nCHARACTER REFERENCES:\n@image1 = Male protagonist. Preserve exact face, beard, hairstyle, skin tone and body proportions. Outfit: crisp white formal shirt, dark-gray pinstriped waistcoat, matching trousers, black bow tie, black fingerless gloves and matte-black formal leather shoes. No identity or wardrobe changes.\n\n@image2 = Female boss antagonist. Preserve her exact face, dark braided hair, charcoal-black combat suit, dark-red leather corset armor, torn shoulder sash, metal greaves and black tactical boots. She carries exactly one standard-sized Nepalese kukri.\n\n@image3 = Fixed tavern environment. Maintain dark wooden bar, leather booths, industrial metal supports, wooden tables, chairs, pendant lights, dusty windows and spacious combat floor.\n\nACTION TIMELINE:\n\n00:00–00:03: Male protagonist bursts into the tavern with an explosive spinning flying kick, knocking the first machete thug into a booth. Immediately performs two rapid leg-sweep and grappling takedowns against approaching attackers.\n\n00:03–00:06: Two steel-pipe attackers approach simultaneously. He performs an aerial flying scissor-takedown, throwing them in opposite directions into wooden furniture. Immediately blocks another pipe attack and throws the attacker against the bar.\n\n00:06–00:09: He ducks a machete strike, executes a powerful shoulder throw, evades the final steel-pipe attacker and topples him. The female boss suddenly emerges from the shadows, charging with her kukri.\n\n00:09–00:12: The boss launches a powerful overhead kukri attack. The protagonist narrowly dodges backward. The blade embeds into the wooden bar, splitting timber. He immediately grabs her legs and initiates a powerful 360-degree rotational throw.\n\n00:12–00:15: He releases the boss, sending her crashing into the thick wooden wall. The wall splinters violently. Camera tracks the impact before cutting to a dramatic close-up of the protagonist facing the remaining threat.\n\nCAMERA & PHYSICS: Dynamic low-angle tracking, fast handheld movement, cinematic wide shots and sharp close-ups. Realistic stunt choreography, believable inertia, solid physical impacts and practical destruction.\n\nSTRICT RULES: Maximum two enemies attack simultaneously. No phantom falls, clipping, overlapping bodies, teleportation, slow motion, floating movements or artificial effects. Preserve all character identities, clothing, weapons and environment. Every fall must result from visible physical contact.\n\nAUDIO: Original aggressive Hollywood action music, synchronized punches, metallic clashes, wood breaking, footsteps and heavy impact sounds. No dialogue, subtitles or watermarks.\n\nExactly 15 seconds. One continuous, relentless, photorealistic cinematic action sequence.",
+   "text": {
+    "en": {
+     "title": "Retro Tavern 15s Close-Quarters Brawl",
+     "summary": "A 3-reference 35mm film action sequence in a gritty tavern where a waistcoat-clad fighter counters pipe thugs and clashes with a kukri-wielding boss.",
+     "tags": [
+      "tavern brawl",
+      "3-image reference",
+      "35mm film",
+      "martial arts"
+     ]
+    },
+    "zh": {
+     "title": "复古工业风酒馆15秒近身格斗长镜头",
+     "summary": "三图锁定马甲男主、双刀反派女Boss与复古木质酒馆，15秒内密集呈现飞踢、过肩摔、劈砍木吧台与360度旋甩砸墙等硬核特技动作。",
+     "tags": [
+      "酒馆格斗",
+      "三图参考",
+      "35mm胶片感",
+      "近身肉搏"
+     ]
+    },
+    "zh-TW": {
+     "title": "復古工業風酒館15秒近身格鬥長鏡頭",
+     "summary": "三圖鎖定馬甲男主、彎刀反派女Boss與復古木質酒館，15秒內密集呈現飛踢、過肩摔、劈砍木吧台與360度旋甩砸牆等硬核特技動作。",
+     "tags": [
+      "酒館格鬥",
+      "三圖參考",
+      "35mm底片感",
+      "近身肉搏"
+     ]
+    },
+    "ko": {
+     "title": "레트로 선술집 15초 근접 격투 시퀀스",
+     "summary": "3장의 참조 이미지로 주인공, 여보스, 선술집 배경을 고정하고 35mm 필름 질감으로 날아차기, 업어치기, 회전 던지기까지 15초간 몰아치는 액션입니다.",
+     "tags": [
+      "선술집 난투",
+      "3중 레퍼런스",
+      "35mm 필름",
+      "스턴트 액션"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-89",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-89.mp4"
+    ],
+    "poster": "product-89.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 26,
+   "ratio": "16:9",
+   "author": {
+    "name": "codewithhajra",
+    "url": "https://x.com/codewithhajra"
+   },
+   "sourceUrl": "https://x.com/codewithhajra/status/2119668766841672041",
+   "needsReference": false,
+   "preview": "Begin with a cinematic aerial establishing shot of a luxurious black Mercedes convertible cruising along a winding Mediterranean coastal road. The turquoise sea sparkles under the afternoon sunlight. Palm trees and beautiful coastal cliffs pass in the background. Cut to an",
+   "complete": false,
+   "prompt": "Begin with a cinematic aerial establishing shot of a luxurious black Mercedes convertible cruising along a winding Mediterranean coastal road.\n\nThe turquoise sea sparkles under the afternoon sunlight. Palm trees and beautiful coastal cliffs pass in the background.\n\nCut to an interior passenger-side shot. The woman sits comfortably in the passenger seat, enjoying the breeze. Her skirt moves gently with the wind.\n\nThe handsome man drives with one hand on the steering wheel. He glances at her and smiles.\n\nShe notices him looking and gives him a playful smile.\n\nCamera: Smooth aerial tracking, followed by intimate 50mm interior shots, natural sunlight and beautiful depth of field.\n\nTHE LITTLE STOP (5–10 SECONDS)\n\nThe man notices a beautiful seaside viewpoint and gently slows down.\n\nCut to an elegant side shot as the black Mercedes pulls into a scenic coastal parking area overlooking the ocean.\n\nHe parks the car safely and switches off the engine.\n\nThe woman looks outside excitedly, smiles and reaches for the door handle.\n\nThe man steps out first, walks around the front of the car and opens the passenger door for her.\n\nShe laughs softly and steps out, adjusting her skirt as the coastal breeze catches her hair.\n\nThey exchange a sweet smile.\n\nCamera: Low-angle automotive shot, smooth movement around the car and cinematic couple entrance.\n\nWALKING BY THE SEA (10–16 SECONDS)\n\nTransition to a beautiful wide tracking shot of the couple walking together along a charming seaside pedestrian path.\n\nThe ocean is on one side, with a stone railing, coastal flowers and warm sunset light surrounding them.\n\nThe woman walks beside the man, holding his arm. He gently takes her hand.\n\nShe points toward the beautiful sunset over the water.\n\nHe looks where she points, then turns back toward her with a genuine smile.\n\nThey continue walking slowly, laughing and enjoying the moment.\n\nHer flowing polka-dot skirt moves naturally in the sea breeze.\n\nCamera: Side-tracking shot, cinematic 35mm lens, foreground flowers softly framing the couple and beautiful ocean bokeh.\n\nTHE SUNSET MOMENT (16–22 SECONDS)\n\nCut to an intimate cinematic shot at a beautiful seaside overlook.\n\nThe couple stops beside a stone railing, facing the ocean.\n\nThe sky is painted with beautiful shades of peach, pink, golden orange and lavender.\n\nThe woman rests her hands on the railing, admiring the sunset.\n\nThe man steps beside her, gently places his arm around her shoulders and looks at the horizon.\n\nShe turns toward him and smiles.\n\nHe gently brushes a loose strand of hair away from her face.\n\nThey share a quiet, affectionate moment while the sunlight softly illuminates their faces.\n\nCamera: Over-the-shoulder composition, close-up facial details, beautiful sunset backlighting and subtle lens flare.\n\nA MEMORY TO KEEP (22–26 SECONDS)\n\nThe woman takes a small vintage digital camera from her shoulder bag.\n\nShe turns toward the man and asks him to take a picture with her.\n\nHe takes the camera, holds it up and captures a photograph of them standing together against the glowing sunset.\n\nAfter taking the picture, he shows her the screen.\n\nShe laughs happily and leans her head gently against his shoulder.\n\nThey admire the beautiful photograph together.\n\nCamera: Close-up of the camera, their genuine expressions and a soft over-the-shoulder composition.\n\nTHE BEAUTIFUL GOODBYE (26–30 SECONDS)\n\nEnd with a breathtaking cinematic wide shot.\n\nThe man opens the passenger door for her again.\n\nBefore getting inside, she turns around, looks at the sunset one last time and smiles.\n\nHe stands beside her, holding her hand.\n\nThe camera slowly cranes upward and pulls away, revealing the beautiful black convertible, the winding coastal road, the endless ocean and the glowing sunset.\n\nENDING MOOD: A beautiful little escape, a sunset, and a memory they will never forget.",
+   "text": {
+    "en": {
+     "title": "Mediterranean Convertible Coastal Sunset Escape",
+     "summary": "A 30-second romantic road-trip film following a couple cruising a seaside highway in a black convertible, walking along cliffs, and taking sunset photos.",
+     "tags": [
+      "coastal road trip",
+      "convertible",
+      "romantic sunset",
+      "30s story"
+     ]
+    },
+    "zh": {
+     "title": "地中海黑敞篷跑车海岸日落浪漫旅拍",
+     "summary": "黑色敞篷跑车沿碧海悬崖公路驰骋，情侣下车沿花径漫步看海、用复古数码相机在桃橙粉紫晚霞前合影，呈现法式松弛浪漫氛围。",
+     "tags": [
+      "海滨公路",
+      "敞篷跑车",
+      "日落情侣",
+      "浪漫叙事"
+     ]
+    },
+    "zh-TW": {
+     "title": "地中海黑敞篷跑車海岸日落浪漫旅拍",
+     "summary": "黑色敞篷跑車沿碧海懸崖公路馳騁，情侶下車沿花徑漫步看海、用復古數位相機在粉橘晚霞前合影，呈現鬆弛浪漫的電影氛圍。",
+     "tags": [
+      "海濱公路",
+      "敞篷跑車",
+      "日落情侶",
+      "浪漫敘事"
+     ]
+    },
+    "ko": {
+     "title": "지중해 해안도로 블랙 오픈카 커플 노을 드라이브",
+     "summary": "지중해 해안도로를 달리는 블랙 컨버터블에서 내린 커플이 바닷가 산책로를 걷고 빈티지 디지털 카메라로 노을 사진을 남기는 30초 로맨틱 필름입니다.",
+     "tags": [
+      "해안 드라이브",
+      "컨버터블",
+      "노을 로맨스",
+      "커플 스토리"
+     ]
+    }
+   }
+  },
+  {
+   "id": "reference-69",
+   "category": "reference",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "reference-69.mp4"
+    ],
+    "poster": "reference-69.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "Xaroon_x",
+    "url": "https://x.com/Xaroon_x"
+   },
+   "sourceUrl": "https://x.com/Xaroon_x/status/2119073876311429532",
+   "needsReference": true,
+   "preview": "THE LAST ASCENSION — AZURE THUNDER Create a 30-second cinematic anime battle in 16:9 widescreen, with fluid animation, spectacular VFX, dynamic camera movements, and premium Japanese anime quality. REFERENCES: @image1 = Protagonist. Preserve his recognizable face, wavy brown",
+   "complete": false,
+   "prompt": "THE LAST ASCENSION — AZURE THUNDER\n\nCreate a 30-second cinematic anime battle in 16:9 widescreen, with fluid animation, spectacular VFX, dynamic camera movements, and premium Japanese anime quality.\n\nREFERENCES:\n@image1 = Protagonist. Preserve his recognizable face, wavy brown hair, beard, and athletic build. Dress him in dark navy-black battle armor with glowing blue details.\n@image2 = Two antagonists: Kaizen, a red-haired fire warrior in black-red armor; Ryujin, a silver-haired gravity master in black-purple armor.\n@image3 = Forgotten Sky Temple, a ruined floating arena surrounded by clouds, ancient pillars, and floating islands.\n\nSTORY & ACTION:\n\n0–5s: Establish the ancient sky temple. The protagonist faces both villains as fire and purple energy surround them.\n\n5–10s: Kaizen launches massive fire attacks while Ryujin manipulates gravity, trapping and throwing the hero across the arena.\n\n10–15s: The hero rises. Blue lightning erupts around his body as his Azure Thunder power awakens. His eyes glow electric blue.\n\n15–20s: He moves at incredible speed, dodging attacks and landing powerful lightning-charged punches on both enemies.\n\n20–25s: Both villains combine their powers into a massive fire-gravity blast. The hero counters with an enormous Azure Thunder energy beam, creating a spectacular explosion.\n\n25–30s: Smoke clears. Both villains lie defeated. The hero stands victorious amid blue lightning, with the camera slowly pushing toward his determined face.\n\nAUDIO: Epic orchestral anime soundtrack, powerful impact sounds, fire explosions, gravity distortion, electric crackling, and dramatic battle effects synchronized with every action.\n\nQUALITY: Consistent character designs, smooth fight choreography, expressive faces, detailed environments, cinematic lighting, intense effects, no flickering, no character morphing, no unwanted text or watermark. The protagonist must win.",
+   "text": {
+    "en": {
+     "title": "Azure Thunder Anime Floating Temple Battle",
+     "summary": "A 30-second 3-reference Japanese anime duel in a ruined floating sky temple as a lightning-powered hero clashes with fire and gravity villains.",
+     "tags": [
+      "anime battle",
+      "3-image reference",
+      "lightning VFX",
+      "sky temple"
+     ]
+    },
+    "zh": {
+     "title": "浮空古神殿苍蓝雷霆二对一动漫决战",
+     "summary": "三图参考锁定主角、火焰与重力双反派及浮空云海神殿，主角在绝境觉醒电光蓝雷霆之力，以超高速闪电拳与苍蓝光束逆转击败双敌。",
+     "tags": [
+      "日系动漫打戏",
+      "三图参考",
+      "雷电特效",
+      "浮空神殿"
+     ]
+    },
+    "zh-TW": {
+     "title": "浮空古神殿蒼藍雷霆二對一動漫決戰",
+     "summary": "三圖參考鎖定主角、火焰與重力雙反派及浮空雲海神殿，主角在絕境覺醒電光藍雷霆之力，以超高速閃電拳與蒼藍光束逆轉擊敗雙敵。",
+     "tags": [
+      "日系動漫打戲",
+      "三圖參考",
+      "雷電特效",
+      "浮空神殿"
+     ]
+    },
+    "ko": {
+     "title": "부유 하늘 신전 푸른 번개 애니메이션 2대1 배틀",
+     "summary": "주인공, 불·중력 빌런 2인조, 구름 위 신전 레퍼런스를 유지한 채 푸른 번개 각성과 초고속 콤보, 거대 에너지 빔 충돌을 그린 30초 애니 액션입니다.",
+     "tags": [
+      "애니 배틀",
+      "3중 레퍼런스",
+      "번개 이펙트",
+      "하늘 신전"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-34",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-34.mp4"
+    ],
+    "poster": "action-34.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "yourPlugAI",
+    "url": "https://x.com/yourPlugAI"
+   },
+   "sourceUrl": "https://x.com/yourPlugAI/status/2119085273304776971",
+   "needsReference": false,
+   "preview": "[ENGINE DIRECTIVE] Generate a continuous 30-second hyper-realistic, high-scale sci-fi mech action sequence at 60fps in 16:9 widescreen format. Style: Hollywood blockbuster sci-fi cinema (Pacific Rim scale meets extreme ballistics), rapid 2-to-3 second beats, extreme camera",
+   "complete": false,
+   "prompt": "[ENGINE DIRECTIVE]\nGenerate a continuous 30-second hyper-realistic, high-scale sci-fi mech action sequence at 60fps in 16:9 widescreen format. Style: Hollywood blockbuster sci-fi cinema (Pacific Rim scale meets extreme ballistics), rapid 2-to-3 second beats, extreme camera tracking velocity, 120fps macro impact pauses, violent kinetic physics, zero idle downtime. Maintain 100% strict visual consistency with provided asset sheets: \"Vanguard\" (40-foot dark tungsten bio-mechanical titan with single blue optic and 15-meter rail cannon) and \"Apex\" (40-foot dark bronze/black rival titan behind stone cover). Setting strictly follows \"Sun-Scorched Desert Badlands\".\n\n[AUDIO DIRECTIVE - PURE SFX / ZERO MUSIC]\n• SOUND DESIGN: Mechanical optic focus clicks, booming kinetic cannon roar, steam vent hiss, heavy brass shell impact clang, supersonic air shear, exploding granite shatter, screeching metal deformation, sub-bass impact drop, 500m sonic boom, and cooling metal ticks. NO BACKGROUND MUSIC.\n\n[TIMELINE BREAKDOWN]\n\n00:00 - 00:02 | STOP-SCROLLING HOOK: BINOCULAR TARGET LOCK\n• VISUAL: Extreme close-up inside a multi-lens binocular optic array.\n• ACTION: FRAME 0 HOOK. Reticles adjust instantly. Five miles across the sun-scorched desert, target locking graphics acquire Apex crouching behind a 10-foot granite fortress peak.\n• SOUND: Mechanical optic focus clicks, high-frequency radar sweep hum, deep desert wind.\n\n00:02 - 00:05 | HYDRAULIC RECOIL & FIRING IMPACT\n• VISUAL: Low-angle crash-zoom on Vanguard pulling the colossal rail trigger.\n• ACTION: The 15-meter Rail-Sniper Cannon fires—a violent concussive shockwave blasts surrounding sand dunes 100 feet outward in a circular wave. Hydraulic dampeners vent steam as Vanguard's massive arm absorbs the recoil.\n• SOUND: Booming kinetic cannon roar, sharp mechanical steam vent, heavy sub-bass crater THUD.\n\n00:05 - 00:08 | ARTILLERY CASING EJECT & HYPERSONIC TRAIL\n• VISUAL: Extreme macro angle tracking the ejecting casing and muzzle ignition.\n• ACTION: A glowing, red-hot bullet casing—the size of an artillery shell—ejects with a heavy clatter onto desert rock. A hypersonic plasma trail ignites from the muzzle, cutting through heat haze.\n• SOUND: Heavy brass-on-rock impact clang, sizzling heat hiss, low-frequency sonic hum.\n\n00:08 - 00:11 | HYPERSONIC TRAJECTORY & SPIRE SLICING\n• VISUAL: Tracking camera riding beside the massive sabot round at Mach 7.\n• ACTION: The round cuts through the air, shearing through a towering sandstone spire mid-flight, splitting the rock effortlessly in half while pushing a cone of compressed air and desert dust behind it.\n• SOUND: Whipping supersonic air-shear, crumbling rock detonation, rushing wind tunnel roar.\n\n00:11 - 00:14 | FIVE-MILE WHIP-ZOOM CLOSING GAP\n• VISUAL: Hyper-fast whip-zoom camera flight following projectile trajectory.\n• ACTION: The camera closes the 5-mile gap in seconds over sand dunes, canyon cracks, and ruined pillars directly toward the target zone.\n• SOUND: Rising pitch sonic whistle, rapid camera wind WHOOSH.\n\n00:14 - 00:17 | 120FPS GRANITE COVER PENETRATION\n• VISUAL: 120 FPS slow-motion macro shot on the stone fortress cover.\n• ACTION: The sniper round strikes the 10-foot granite cover behind which Apex hides. The stone wall instantly shatters into thousands of flying rock fragments as the heavy tungsten core punches clean through.\n• SOUND: Explosive stone shatter, high-velocity projectile impact RING.\n\n00:17 - 00:20 | FULL-CONTACT ARMOR DEFORMATION\n• VISUAL: Extreme macro close-up on Apex's bio-mechanical chest plating.\n• ACTION: The sabot round slams into Apex's outer chest armor. Heavy tungsten plates buckle under sheer kinetic force, showering sparks and pressurized hydraulic fluid outward as the projectile breaches the main chassis.\n• SOUND: Screeching metal deformation, explosive armor breach CRUNCH, deep sub-bass drop.\n\n00:20 - 00:23 | FULL OBLITERATION & RUBBLE BLAST\n• VISUAL: Close-up action shot capturing the destruction of the fortress pillar.\n• ACTION: The kinetic transfer of the round completely disintegrates Apex and the top half of the stone pillar, blowing heavy debris, gear, and metallic chassis components outward into desert air.\n• SOUND: Thunderous explosive blast, crushing metal tearing, falling rubble RATTLE.\n\n00:23 - 00:27 | 500-METER AERIAL SHOCKWAVE EXPANSION\n• VISUAL: High-altitude bird's-eye aerial view looking down at the desert floor.\n• ACTION: A massive, perfectly circular 360-degree kinetic shockwave expands 500 meters across the desert, blowing sand dunes and dust clouds outward from the impact site.\n• SOUND: Echoing atmospheric sonic boom, sweeping dust storm rumble.\n\n00:27 - 00:30 | HERO STANCE & DISTANT MUSHROOM DUST\n• VISUAL: Cinematic wide shot back on Vanguard five miles away under the desert sun.\n• ACTION: Vanguard lowers his smoking 15-meter rail cannon; heat haze shimmers around the barrel as a faint mushroom cloud of dust rises on the distant horizon. CUT TO BLACK at 00:30.\n• SOUND: Fading desert wind, cooling metal ticking, heavy mechanical breath exhale, total silence.",
+   "text": {
+    "en": {
+     "title": "Desert Bio-Mech Rail-Sniper 5-Mile Shot",
+     "summary": "A 30-second hyper-realistic Pacific-Rim-scale sci-fi sequence tracking a Mach-7 railgun shot from a desert titan across five miles to shatter an enemy mech.",
+     "tags": [
+      "sci-fi mech",
+      "railgun ballistics",
+      "desert badlands",
+      "60fps action"
+     ]
+    },
+    "zh": {
+     "title": "荒漠40英尺重型机甲五英里磁轨狙击",
+     "summary": "纯音效无配乐的30秒好莱坞科幻大片指令：跟踪7马赫磁轨穿甲弹跨越五英里荒漠劈开岩柱，120帧慢镜轰碎敌方机甲并掀起500米环形冲击波。",
+     "tags": [
+      "科幻机甲",
+      "磁轨狙击",
+      "纯音效大片",
+      "荒漠战场"
+     ]
+    },
+    "zh-TW": {
+     "title": "荒漠40英尺重型機甲五英里磁軌狙擊",
+     "summary": "純音效無配樂的30秒好萊塢科幻大片指令：追蹤7馬赫磁軌穿甲彈跨越五英里荒漠劈開岩柱，120格慢鏡轟碎敵方機甲並掀起500公尺環形衝擊波。",
+     "tags": [
+      "科幻機甲",
+      "磁軌狙擊",
+      "純音效大片",
+      "荒漠戰場"
+     ]
+    },
+    "ko": {
+     "title": "사막 거대 메카 5마일 레일건 저격 시퀀스",
+     "summary": "배경음악 없이 순수 음향 효과만으로 40피트 거대 메카가 발사한 마하 7 레일건 탄환이 바위를 뚫고 5마일 밖 적 메카를 분쇄하는 30초 60fps SF 액션입니다.",
+     "tags": [
+      "SF 메카",
+      "레일건 탄도",
+      "순수 SFX",
+      "사막 전장"
      ]
     }
    }

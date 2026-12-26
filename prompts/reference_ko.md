@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-331_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-357_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.5 on APIKO](https://img.shields.io/badge/Try_Seedance_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=model_try)
 [![Seedance 2.5 API docs](https://img.shields.io/badge/Seedance_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🖼️ 참조 이미지 · Awesome Seedance 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 54개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 61개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 업로드한 이미지를 캐릭터에 연결하고 이미지마다 무엇을 가져올지 적는 프롬프트.
 
@@ -74,9 +74,16 @@
 - [금문교 붕괴 오토바이 추격 점프](#reference-55)
 - [뉴욕 10대 명소 시네마틱 여행 다큐](#reference-58)
 - [빗속 마천루 잔상 초고속 구출 액션](#reference-60)
+- [포스트 아포칼립스 불타는 카타나 좀비 액션](#reference-62)
+- [뉴욕 맨해튼 야간 스트리트 대결](#reference-63)
+- [종말 폐허 속 신랑 신부의 외계 괴수 탈출극](#reference-64)
+- [침실 스마트폰 고정 샷 리얼 스킨케어 브이로그](#reference-65)
+- [7인조 K-POP 걸그룹 네온 스테이지 뮤직비디오](#reference-66)
+- [레트로 선술집 15초 근접 격투 시퀀스](#reference-67)
+- [부유 하늘 신전 푸른 번개 애니메이션 2대1 배틀](#reference-69)
 
 <a id="reference-01"></a>
-### 278. 이미지 14장과 오디오로 만든 뮤직비디오
+### 297. 이미지 14장과 오디오로 만든 뮤직비디오
 
 작성자 [@rahulnanda86](https://x.com/rahulnanda86) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-01#reference-01)** · [원본 게시물](https://x.com/rahulnanda86/status/2083355736479052209)
 
@@ -99,7 +106,7 @@ Use the uploaded 30-second audio as the only soundtrack. Make it a powerful dubs
 ```
 
 <a id="reference-02"></a>
-### 279. R2V 모드: 캐릭터만 가져오기
+### 298. R2V 모드: 캐릭터만 가져오기
 
 작성자 [@roco_kn_roco](https://x.com/roco_kn_roco) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-02#reference-02)** · [원본 게시물](https://x.com/roco_kn_roco/status/2083326860579274866)
 
@@ -116,7 +123,7 @@ https://github.com/user-attachments/assets/0a8a92de-67e0-4b93-98da-8ec656c598f0
 ```
 
 <a id="reference-03"></a>
-### 280. 이미지 한 장이 이전 참조를 모두 대체
+### 299. 이미지 한 장이 이전 참조를 모두 대체
 
 작성자 [@EHuanglu](https://x.com/EHuanglu) · 30초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-03#reference-03)** · [원본 게시물](https://x.com/ehuanglu/status/2083246033761694117)
 
@@ -165,7 +172,7 @@ Finish on the full stadium bowl: tens of thousands of people across every tier p
 ```
 
 <a id="reference-04"></a>
-### 281. 첫 프레임에 인물 고정
+### 300. 첫 프레임에 인물 고정
 
 작성자 [@adilinthewild](https://x.com/adilinthewild) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-04#reference-04)** · [원본 게시물](https://x.com/adilinthewild/status/2083120787737972851)
 
@@ -183,7 +190,7 @@ image_1 — straight black hair, white short-sleeve collared shirt, navy pleated
 ```
 
 <a id="reference-05"></a>
-### 282. 캐릭터 시트 두 장으로 얼굴·의상 고정
+### 301. 캐릭터 시트 두 장으로 얼굴·의상 고정
 
 작성자 [@VictorInFocus](https://x.com/VictorInFocus) · 78초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-05#reference-05)** · [원본 게시물](https://x.com/victorinfocus/status/2084074611751186713)
 
@@ -200,7 +207,7 @@ Preserve the exact identity and wardrobe of the male target @target_character_sh
 ```
 
 <a id="reference-06"></a>
-### 283. 만화 불독 대 실사 복서
+### 302. 만화 불독 대 실사 복서
 
 작성자 [@BaBELL81](https://x.com/BaBELL81) · 24초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-06#reference-06)** · [원본 게시물](https://x.com/babell81/status/2083562978730029228)
 
@@ -269,7 +276,7 @@ Final slightly high-angle wide shot. The referee brings the bulldog to the cente
 ```
 
 <a id="reference-07"></a>
-### 284. 참조 이미지는 인물 정체성만 제공
+### 303. 참조 이미지는 인물 정체성만 제공
 
 작성자 [@opener_ai](https://x.com/opener_ai) · 30초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-07#reference-07)** · [원본 게시물](https://x.com/opener_ai/status/2083542433078624470)
 
@@ -288,7 +295,7 @@ IDENTITY: @Image1 supplies identity only — face, long black hair, low-brim cap
 ```
 
 <a id="reference-08"></a>
-### 285. 원화는 고정, 움직일 부분만 애니메이션
+### 304. 원화는 고정, 움직일 부분만 애니메이션
 
 작성자 [@AiMeowing](https://x.com/AiMeowing) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-08#reference-08)** · [원본 게시물](https://x.com/aimeowing/status/2083516822054175096)
 
@@ -329,7 +336,7 @@ Now completely full, the dragons happily fly back through sunset clouds carrying
 ```
 
 <a id="reference-09"></a>
-### 286. 참조 18장으로 만든 사이버 무협 예고편
+### 305. 참조 18장으로 만든 사이버 무협 예고편
 
 작성자 [@TanLuAI](https://x.com/TanLuAI) · 24초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-09#reference-09)** · [원본 게시물](https://x.com/tanluai/status/2083384465611800985)
 
@@ -371,7 +378,7 @@ https://github.com/user-attachments/assets/6dd7d6b4-75ff-4632-bdd4-44de9a7bbc8a
 ```
 
 <a id="reference-10"></a>
-### 287. 고딕 롤리타 쌍둥이, 역할이 다른 참조 3장
+### 306. 고딕 롤리타 쌍둥이, 역할이 다른 참조 3장
 
 작성자 [@Vtuber7144](https://x.com/Vtuber7144) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-10#reference-10)** · [원본 게시물](https://x.com/vtuber7144/status/2083356844941246879)
 
@@ -448,7 +455,7 @@ Image1の構図の複製。壁の十字架、磔刑像、宗教記号。流血�
 ```
 
 <a id="reference-11"></a>
-### 288. 일러스트는 고정, 30초간의 움직임
+### 307. 일러스트는 고정, 30초간의 움직임
 
 작성자 [@AiMeowing](https://x.com/AiMeowing) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-11#reference-11)** · [원본 게시물](https://x.com/aimeowing/status/2083332412558172377)
 
@@ -497,7 +504,7 @@ A majestic vertical drone shot rises high into the sky. The flood forms beautifu
 ```
 
 <a id="reference-12"></a>
-### 289. 암흑 마도사 셀레스티아, 이미지1 기준
+### 308. 암흑 마도사 셀레스티아, 이미지1 기준
 
 작성자 [@kantakanta1233](https://x.com/kantakanta1233) · 30초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-12#reference-12)** · [원본 게시물](https://x.com/kantakanta1233/status/2083291892163506584)
 
@@ -633,7 +640,7 @@ SFX：
 ```
 
 <a id="reference-13"></a>
-### 290. 이미지 한 장으로 전사·갑옷·검 고정
+### 309. 이미지 한 장으로 전사·갑옷·검 고정
 
 작성자 [@CharaspowerAI](https://x.com/CharaspowerAI) · 20초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-13#reference-13)** · [원본 게시물](https://x.com/charaspowerai/status/2083251609115468147)
 
@@ -671,7 +678,7 @@ Ultra-premium fantasy fashion editorial, sensual but powerful warrior energy, im
 ```
 
 <a id="reference-14"></a>
-### 291. 캐릭터 참조 1장을 가상 인물로 재구성
+### 310. 캐릭터 참조 1장을 가상 인물로 재구성
 
 작성자 [@sailorv321](https://x.com/sailorv321) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-14#reference-14)** · [원본 게시물](https://x.com/sailorv321/status/2083129374786949560)
 
@@ -794,7 +801,7 @@ VFXは衣装カラーに合わせて、光の線や粒子が控えめに反応�
 ```
 
 <a id="reference-15"></a>
-### 292. 2000년대 캠코더로 담은 서울 골목 여름밤 산책
+### 311. 2000년대 캠코더로 담은 서울 골목 여름밤 산책
 
 작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-15#reference-15)** · [원본 게시물](https://x.com/AIwithkhan/status/2092971211169100048)
 
@@ -811,7 +818,7 @@ Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinar
 ```
 
 <a id="reference-16"></a>
-### 293. 폐허 해안 50초 4샷 혈투: 노다치 여전사 vs 불타는 망령
+### 312. 폐허 해안 50초 4샷 혈투: 노다치 여전사 vs 불타는 망령
 
 작성자 [@Viniai_](https://x.com/Viniai_) · 50초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-16#reference-16)** · [원본 게시물](https://x.com/Viniai_/status/2122916879824306422)
 
@@ -846,7 +853,7 @@ SOUND (premium, loud, crisp, full-range, never muffled): deep epic orchestral sc
 ```
 
 <a id="reference-18"></a>
-### 294. 고정 앵글 화면 밖 환복·타자 자막 데스크톱 인터랙티브 영상
+### 313. 고정 앵글 화면 밖 환복·타자 자막 데스크톱 인터랙티브 영상
 
 작성자 [@cnyzgkc](https://x.com/cnyzgkc) · 29초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-18#reference-18)** · [원본 게시물](https://x.com/cnyzgkc/status/2099029556434985065)
 
@@ -938,7 +945,7 @@ SINGLE CONTINUOUS SHOT（00:00-00:29）
 ```
 
 <a id="reference-19"></a>
-### 295. 세 개 참조로 만드는 틱톡 UGC 제품 리뷰 프롬프트 템플릿
+### 314. 세 개 참조로 만드는 틱톡 UGC 제품 리뷰 프롬프트 템플릿
 
 작성자 [@maxxmalist](https://x.com/maxxmalist) · 20초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-19#reference-19)** · [원본 게시물](https://x.com/maxxmalist/status/2118433993486205051)
 
@@ -1019,7 +1026,7 @@ MY VIDEO
 ```
 
 <a id="reference-20"></a>
-### 296. 심야 은행 ATM 로비 여주인공의 총기 제압 액션
+### 315. 심야 은행 ATM 로비 여주인공의 총기 제압 액션
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 29초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-20#reference-20)** · [원본 게시물](https://x.com/Just_sharon7/status/2124793660151603212)
 
@@ -1192,7 +1199,7 @@ FINAL SOUND: ATM confirmation beep followed by a dramatic bass hit.
 ```
 
 <a id="reference-21"></a>
-### 297. 끝 프레임 참조 3부작: 에메랄드 빛 수녀의 전기톱 천사 각성
+### 316. 끝 프레임 참조 3부작: 에메랄드 빛 수녀의 전기톱 천사 각성
 
 작성자 [@itsSaira_1](https://x.com/itsSaira_1) · 29초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-21#reference-21)** · [원본 게시물](https://x.com/itsSaira_1/status/2108049177259462719)
 
@@ -1229,7 +1236,7 @@ Negative prompt: cartoon, anime, low quality, blurry, face change, different per
 ```
 
 <a id="reference-22"></a>
-### 298. 안개 낀 폐허 도시에서 순록을 타고 맞서는 생존 액션
+### 317. 안개 낀 폐허 도시에서 순록을 타고 맞서는 생존 액션
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-22#reference-22)** · [원본 게시물](https://x.com/Xaroon_x/status/2120395099473322132)
 
@@ -1271,7 +1278,7 @@ Keep all characters, gear and locations consistent. Preserve @image1 identity ex
 ```
 
 <a id="reference-23"></a>
-### 299. 중력이 뒤집힌 맨해튼 마천루 사이 26초 옥상 추격전
+### 318. 중력이 뒤집힌 맨해튼 마천루 사이 26초 옥상 추격전
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 26초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-23#reference-23)** · [원본 게시물](https://x.com/Xaroon_x/status/2124806317655138351)
 
@@ -1298,7 +1305,7 @@ VISUAL DIRECTION: Photorealistic live-action cinematography, 4K, 24fps, 16:9 wid
 ```
 
 <a id="reference-24"></a>
-### 300. 구름 위 뾰족한 암봉 꼭대기 집으로 장 보러 올라가는 여인
+### 319. 구름 위 뾰족한 암봉 꼭대기 집으로 장 보러 올라가는 여인
 
 작성자 [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-24#reference-24)** · [원본 게시물](https://x.com/sophiaparkerr_/status/2107096810783461509)
 
@@ -1371,7 +1378,7 @@ Important: Keep the woman's identity perfectly consistent across every shot. No 
 ```
 
 <a id="reference-25"></a>
-### 301. 2000년대 캠코더로 담은 서울의 첫눈 맞이 홈비디오
+### 320. 2000년대 캠코더로 담은 서울의 첫눈 맞이 홈비디오
 
 작성자 [@nawalsehar](https://x.com/nawalsehar) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-25#reference-25)** · [원본 게시물](https://x.com/nawalsehar/status/2106251329085874184)
 
@@ -1400,7 +1407,7 @@ Negative prompt: inconsistent face, changing clothes, morphing, distorted hands,
 ```
 
 <a id="reference-26"></a>
-### 302. 빛나는 지팡이를 짚고 참조 시장을 걸어 노점에 앉는 인물
+### 321. 빛나는 지팡이를 짚고 참조 시장을 걸어 노점에 앉는 인물
 
 작성자 [@chrisfirst](https://x.com/chrisfirst) · 11초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-26#reference-26)** · [원본 게시물](https://x.com/chrisfirst/status/2084818925213065219)
 
@@ -1417,7 +1424,7 @@ We see [Reference Image] walking through a market inspired by [Reference Image] 
 ```
 
 <a id="reference-27"></a>
-### 303. 흐린 해변 눈물 참기 미세표정 연기
+### 322. 흐린 해변 눈물 참기 미세표정 연기
 
 작성자 [@PixelAigc](https://x.com/PixelAigc) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-27#reference-27)** · [원본 게시물](https://x.com/PixelAigc/status/2087325691918549391)
 
@@ -1438,7 +1445,7 @@ We see [Reference Image] walking through a market inspired by [Reference Image] 
 ```
 
 <a id="reference-28"></a>
-### 304. 폭우 속 일본 신사 금룡권 vs 그림자 발톱
+### 323. 폭우 속 일본 신사 금룡권 vs 그림자 발톱
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-28#reference-28)** · [원본 게시물](https://x.com/Xaroon_x/status/2126555812495806873)
 
@@ -1494,7 +1501,7 @@ FINAL PRIORITY: Exactly 30 seconds of continuous cinematic action. Two male figh
 ```
 
 <a id="reference-29"></a>
-### 305. 손끝으로 여는 흑백 만화 차원문
+### 324. 손끝으로 여는 흑백 만화 차원문
 
 작성자 [@AIwithSynthia](https://x.com/AIwithSynthia) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-29#reference-29)** · [원본 게시물](https://x.com/AIwithSynthia/status/2089188362490200313)
 
@@ -1509,7 +1516,7 @@ A vertical cinematic shot of a woman wearing a pink short skirt in an indoor roo
 ```
 
 <a id="reference-30"></a>
-### 306. 원테이크 고대 신전 함정 돌파 향수 탈취
+### 325. 원테이크 고대 신전 함정 돌파 향수 탈취
 
 작성자 [@john87445528](https://x.com/john87445528) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-30#reference-30)** · [원본 게시물](https://x.com/john87445528/status/2086993311395443011)
 
@@ -1531,7 +1538,7 @@ A vertical cinematic shot of a woman wearing a pink short skirt in an indoor roo
 ```
 
 <a id="reference-31"></a>
-### 307. 1980년대 일본 장애물 예능 진흙탕 추락
+### 326. 1980년대 일본 장애물 예능 진흙탕 추락
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-31#reference-31)** · [원본 게시물](https://x.com/Naiknelofar788/status/2088690280979718295)
 
@@ -1568,7 +1575,7 @@ Visual requirements: High-fidelity realistic live action, accurate rotating-log 
 ```
 
 <a id="reference-32"></a>
-### 308. 동일 인물 고정 하루 일상 매치컷 광고
+### 327. 동일 인물 고정 하루 일상 매치컷 광고
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-32#reference-32)** · [원본 게시물](https://x.com/mehvishs25/status/2087007129849012374)
 
@@ -1602,7 +1609,7 @@ Emotional tone: calm, productive, joyful, and satisfying, a complete day in the 
 ```
 
 <a id="reference-33"></a>
-### 309. 콰이어트 럭셔리 골드 사각 시계 캠페인
+### 328. 콰이어트 럭셔리 골드 사각 시계 캠페인
 
 작성자 [@codewithhajra](https://x.com/codewithhajra) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-33#reference-33)** · [원본 게시물](https://x.com/codewithhajra/status/2089547819103273211)
 
@@ -1643,7 +1650,7 @@ The watch must remain identical to the reference in every frame. Do not redesign
 ```
 
 <a id="reference-34"></a>
-### 310. 기원전 2500년 이집트 서기관 마감 대참사 코미디
+### 329. 기원전 2500년 이집트 서기관 마감 대참사 코미디
 
 작성자 [@restofart](https://x.com/restofart) · 154초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-34#reference-34)** · [원본 게시물](https://x.com/restofart/status/2088415143663218756)
 
@@ -1658,7 +1665,7 @@ REFERENCE-FIRST SHOT CONTRACT. A 6-second clip in multimodal reference mode. A s
 ```
 
 <a id="reference-35"></a>
-### 311. 1998년 하이틴 VHS 4개 장소 캠코더 몽타주
+### 330. 1998년 하이틴 VHS 4개 장소 캠코더 몽타주
 
 작성자 [@viperstudios4](https://x.com/viperstudios4) · 20초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-35#reference-35)** · [원본 게시물](https://x.com/viperstudios4/status/2089496531845980272)
 
@@ -1694,7 +1701,7 @@ REFERENCE-FIRST SHOT CONTRACT. A 6-second clip in multimodal reference mode. A s
 ```
 
 <a id="reference-36"></a>
-### 312. 2000년대 초반 서울 골목 DV 홈비디오
+### 331. 2000년대 초반 서울 골목 DV 홈비디오
 
 작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-36#reference-36)** · [원본 게시물](https://x.com/AIwithkhan/status/2105860239375638663)
 
@@ -1725,7 +1732,7 @@ Natural neighborhood audio only: footsteps, birds, distant traffic, children pla
 ```
 
 <a id="reference-37"></a>
-### 313. 거대 도시 향해 달리는 소년 FPV 원테이크
+### 332. 거대 도시 향해 달리는 소년 FPV 원테이크
 
 작성자 [@EianLu](https://x.com/EianLu) · 7초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-37#reference-37)** · [원본 게시물](https://x.com/EianLu/status/2124843353774735472)
 
@@ -1746,7 +1753,7 @@ Natural neighborhood audio only: footsteps, birds, distant traffic, children pla
 ```
 
 <a id="reference-38"></a>
-### 314. 피자 먹다 장난친 남편과 프라이팬 응징
+### 333. 피자 먹다 장난친 남편과 프라이팬 응징
 
 작성자 [@YourAlphaMom](https://x.com/YourAlphaMom) · 18초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-38#reference-38)** · [원본 게시물](https://x.com/YourAlphaMom/status/2131142850716762126)
 
@@ -1807,7 +1814,7 @@ Quiet room tone, faint indistinct television ambience, chewing, the little tap o
 ```
 
 <a id="reference-39"></a>
-### 315. 아늑한 한국 아파트 오후 원시 브이로그
+### 334. 아늑한 한국 아파트 오후 원시 브이로그
 
 작성자 [@doctorwasif](https://x.com/doctorwasif) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-39#reference-39)** · [원본 게시물](https://x.com/doctorwasif/status/2107824210899055039)
 
@@ -1836,7 +1843,7 @@ Natural movements and ambient sounds only: spray bottle, distant TV, fabric, nai
 ```
 
 <a id="reference-40"></a>
-### 316. 2003년 한국 첫 소개팅 준비 MiniDV 홈비디오
+### 335. 2003년 한국 첫 소개팅 준비 MiniDV 홈비디오
 
 작성자 [@doctorwasif](https://x.com/doctorwasif) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-40#reference-40)** · [원본 게시물](https://x.com/doctorwasif/status/2112049724396310833)
 
@@ -1875,7 +1882,7 @@ Mood: Charming, intimate, slightly clumsy, and genuinely human—like a real mem
 ```
 
 <a id="reference-41"></a>
-### 317. 튜닝 블랙 BMW 318i M40 럭셔리 패션 화보
+### 336. 튜닝 블랙 BMW 318i M40 럭셔리 패션 화보
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-41#reference-41)** · [원본 게시물](https://x.com/MissDelulu9/status/2122893591681085545)
 
@@ -1900,7 +1907,7 @@ Camera: Fast push-ins, tracking shots, low-angle orbits, overhead movements, whi
 ```
 
 <a id="reference-42"></a>
-### 318. 화이트 스튜디오 의자와 막대사탕 패션 릴스
+### 337. 화이트 스튜디오 의자와 막대사탕 패션 릴스
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-42#reference-42)** · [원본 게시물](https://x.com/MissDelulu9/status/2127976693298352393)
 
@@ -1935,7 +1942,7 @@ CAMERA & STYLE: Fast whip pans, motion blur, match cuts, Dutch angles, dynamic t
 ```
 
 <a id="reference-44"></a>
-### 319. 129 BPM 야간 도심 스트릿 댄스 안무
+### 338. 129 BPM 야간 도심 스트릿 댄스 안무
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 19초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-44#reference-44)** · [원본 게시물](https://x.com/MissDelulu9/status/2123258038459273373)
 
@@ -1974,7 +1981,7 @@ REALISM: Natural anatomy, realistic foot contact, balanced movements, natural br
 ```
 
 <a id="reference-45"></a>
-### 320. 한국 멀티플렉스 영화관 좀비 아웃브레이크
+### 339. 한국 멀티플렉스 영화관 좀비 아웃브레이크
 
 작성자 [@john_my07](https://x.com/john_my07) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-45#reference-45)** · [원본 게시물](https://x.com/john_my07/status/2125121857737388449)
 
@@ -2065,7 +2072,7 @@ Use immersive, realistic environmental audio only: muffled cinema screening ambi
 ```
 
 <a id="reference-46"></a>
-### 321. 황금빛 숲 레인저 궁수의 산적 격퇴 구출극
+### 340. 황금빛 숲 레인저 궁수의 산적 격퇴 구출극
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-46#reference-46)** · [원본 게시물](https://x.com/Xaroon_x/status/2123291707462807715)
 
@@ -2144,7 +2151,7 @@ Maintain exact character identities, costumes, weapons, bag and forest geography
 ```
 
 <a id="reference-48"></a>
-### 322. 2000년대 캠코더 테라스 아침 요가
+### 341. 2000년대 캠코더 테라스 아침 요가
 
 작성자 [@doctorwasif](https://x.com/doctorwasif) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-48#reference-48)** · [원본 게시물](https://x.com/doctorwasif/status/2122201520599122207)
 
@@ -2176,7 +2183,7 @@ Strictly avoid: Posing, commercial aesthetics, cinematic glamour, stabilization,
 ```
 
 <a id="reference-49"></a>
-### 323. 설산 정상 황금뿔 산양 판타지
+### 342. 설산 정상 황금뿔 산양 판타지
 
 작성자 [@codewithhajra](https://x.com/codewithhajra) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-49#reference-49)** · [원본 게시물](https://x.com/codewithhajra/status/2129953905542881622)
 
@@ -2197,7 +2204,7 @@ Use as the exact facial reference. Preserve her identity and natural facial feat
 ```
 
 <a id="reference-50"></a>
-### 324. 일본 10대 명소 시네마틱 여행 브이로그
+### 343. 일본 10대 명소 시네마틱 여행 브이로그
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-50#reference-50)** · [원본 게시물](https://x.com/Xaroon_x/status/2125167395849568292)
 
@@ -2235,7 +2242,7 @@ Exactly 30 seconds, 10 shots, 16:9.
 ```
 
 <a id="reference-51"></a>
-### 325. 시부야 그림자 괴수 카타나 액션
+### 344. 시부야 그림자 괴수 카타나 액션
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-51#reference-51)** · [원본 게시물](https://x.com/Xaroon_x/status/2125536475467120854)
 
@@ -2282,7 +2289,7 @@ NEGATIVE: Anime, cartoon, game graphics, plastic CGI, blurry faces, identity cha
 ```
 
 <a id="reference-52"></a>
-### 326. 아기 알파카와 오픈카 시골 드라이브
+### 345. 아기 알파카와 오픈카 시골 드라이브
 
 작성자 [@doctorwasif](https://x.com/doctorwasif) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-52#reference-52)** · [원본 게시물](https://x.com/doctorwasif/status/2125463931384909872)
 
@@ -2321,7 +2328,7 @@ No subtitles, text, logos, watermarks, reference sheets or duplicated subjects.
 ```
 
 <a id="reference-53"></a>
-### 327. 럭셔리 호텔 로비 암살자 격투 신
+### 346. 럭셔리 호텔 로비 암살자 격투 신
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-53#reference-53)** · [원본 게시물](https://x.com/Xaroon_x/status/2123060264694132917)
 
@@ -2388,7 +2395,7 @@ FINAL RESULT: One seamless 30-second photorealistic Hollywood assassin fight wit
 ```
 
 <a id="reference-54"></a>
-### 328. 빗속 누각 은빛·황금빛 검술 대결
+### 347. 빗속 누각 은빛·황금빛 검술 대결
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-54#reference-54)** · [원본 게시물](https://x.com/Xaroon_x/status/2121972843881881841)
 
@@ -2479,7 +2486,7 @@ FINAL WINNER: @image1 — THE PROTAGONIST.
 ```
 
 <a id="reference-55"></a>
-### 329. 금문교 붕괴 오토바이 추격 점프
+### 348. 금문교 붕괴 오토바이 추격 점프
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 28초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-55#reference-55)** · [원본 게시물](https://x.com/Xaroon_x/status/2121182211361619988)
 
@@ -2556,7 +2563,7 @@ FINAL DIRECTIVE: Maintain exact character identity, vehicle design, location con
 ```
 
 <a id="reference-58"></a>
-### 330. 뉴욕 10대 명소 시네마틱 여행 다큐
+### 349. 뉴욕 10대 명소 시네마틱 여행 다큐
 
 작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-58#reference-58)** · [원본 게시물](https://x.com/Xaroon_x/status/2122266663987155105)
 
@@ -2609,7 +2616,7 @@ Continuity: Same face, beard, hairstyle, clothing, backpack, accessories and bod
 ```
 
 <a id="reference-60"></a>
-### 331. 빗속 마천루 잔상 초고속 구출 액션
+### 350. 빗속 마천루 잔상 초고속 구출 액션
 
 작성자 [@ai_lifehack55](https://x.com/ai_lifehack55) · 48초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-60#reference-60)** · [원본 게시물](https://x.com/ai_lifehack55/status/2122163489083208143)
 
@@ -2752,6 +2759,472 @@ PHOTOREAL CINEMATIC ACTION。総尺15秒、アスペクト比1:1。夜の大都�
 
 [NEGATIVE]
 歌声・メロディのある音楽、文字・ロゴ・紋、別人の顔、口元を覆う布、血
+```
+
+<a id="reference-62"></a>
+### 351. 포스트 아포칼립스 불타는 카타나 좀비 액션
+
+작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 28초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-62#reference-62)** · [원본 게시물](https://x.com/Xaroon_x/status/2126263424292413621)
+
+참조 이미지의 캐릭터와 폐허 고속도로를 고정한 채, 주인공이 불붙은 카타나와 화려한 체술로 좀비 떼를 차례로 제압하는 30초 60fps 액션입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-62#reference-62"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-62.webp" width="560" alt="포스트 아포칼립스 불타는 카타나 좀비 액션 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a 30-second, 16:9, 4K photorealistic Hollywood action sequence at 60 FPS, featuring the exact protagonist from @image1 in the established post-apocalyptic environment of @image3.
+
+CHARACTER LOCK: Preserve the protagonist's exact face, hairstyle, beard, skin tone, and body proportions from @image1. He wears the same black hoodie, backwards cap, tan cargo shorts, and sneakers, carrying a katana. No identity changes.
+
+ENVIRONMENT: A devastated city highway with ruined skyscrapers, cracked asphalt, burning cars, a massive concrete overpass, drifting smoke, and golden dust haze.
+
+ENEMIES: Only tattered zombies. No female antagonist, no human warriors, and no additional characters.
+
+TIMELINE:
+
+00:00–00:06 — The protagonist draws his katana as zombies emerge from the smoke. He kicks the first zombie backward and cuts down the next one.
+
+00:06–00:12 — He performs a one-handed cartwheel, lands, and eliminates two approaching zombies with precise sword strikes. Each defeated zombie disintegrates into dark ash.
+
+00:12–00:18 — Near a massive concrete pillar, he ducks beneath a zombie's grasp, strikes it with his sword hilt, and kicks another into the pillar. He ignites his katana with roaring orange flames.
+
+00:18–00:24 — The protagonist charges through the remaining horde, defeating zombies one by one with controlled sword strikes. He leaps, lands on one knee, and unleashes a fiery X-shaped double slash that eliminates the final group.
+
+00:24–00:30 — He calmly walks through the drifting ash, cuts down the last surviving zombies individually, and finishes alone in the center of the ruined highway, holding his flaming katana.
+
+CAMERA & AUDIO: Cinematic wide shots, readable medium combat shots, controlled tracking, and dramatic close-ups. Maintain consistent screen direction and character identity. Heavy bass music synchronized with sword impacts, zombie growls, fire, and debris.
+
+FINAL CONTROL: Exactly 30 seconds. Preserve the same protagonist throughout. Every zombie must be visibly defeated individually. No female antagonist, no additional enemies, no character transformations, and no unrelated events.
+```
+
+<a id="reference-63"></a>
+### 352. 뉴욕 맨해튼 야간 스트리트 대결
+
+작성자 [@ZaraIrahh](https://x.com/ZaraIrahh) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-63#reference-63)** · [원본 게시물](https://x.com/ZaraIrahh/status/2119659069829189987)
+
+두 참조 인물의 외형과 의상을 유지한 채 네온 불빛이 비치는 맨해튼 거리에서 영어 대사, 군중 반응, 스피드 램핑이 어우러지는 30초 격투 시퀀스입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-63#reference-63"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-63.webp" width="560" alt="뉴욕 맨해튼 야간 스트리트 대결 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+JASON VS ZARA — THE NEW YORK STREET SHOWDOWN
+DURATION: EXACTLY 30 SECONDS
+ASPECT RATIO: 16:9 WIDESCREEN
+STYLE: Ultra-photorealistic live-action Hollywood action blockbuster, brutal realistic martial arts, cinematic nighttime street fight.
+
+CHARACTER IDENTITY LOCK
+
+JASON —  @image1 
+Preserve his exact facial identity, hairstyle, physique, skin tone, and tattoos.
+
+NEW OUTFIT:
+
+- Charcoal-black tailored three-piece suit.
+- Fitted black dress shirt.
+- Dark crimson tie.
+- Black polished leather shoes.
+- Luxury metallic wristwatch.
+- Tattooed arms visible.
+
+A tall, intimidating, muscular, mature mafia boss.
+
+ZARA —  @image2 
+Preserve her exact facial identity, hairstyle, physique, and skin tone.
+
+NEW OUTFIT:
+
+- Fitted black leather biker jacket.
+- Deep red crop top.
+- Black tactical cargo pants.
+- Black combat boots.
+- Long dark-brown hair.
+
+A beautiful, athletic, confident, fearless young woman.
+
+Never exchange identities or change their appearances and outfits throughout the video.
+
+ENVIRONMENT — NEW YORK CITY
+
+A crowded Manhattan street at nighttime.
+
+Authentic New York atmosphere featuring:
+
+- Towering illuminated skyscrapers.
+- Times Square-style giant LED billboards.
+- Yellow New York taxis.
+- American street signs and traffic lights.
+- Subway entrance and street-level storefronts.
+- Wet asphalt reflecting colorful neon lights.
+- Pedestrians walking along crowded sidewalks.
+- Street vendors and realistic urban architecture.
+
+A large crowd surrounds Jason and Zara. People record the fight on smartphones, shout, gasp, and move backward in shock.
+
+Authentic New York traffic, distant sirens, footsteps, conversations, and city ambience.
+
+ACTION SEQUENCE — EXACTLY 30 SECONDS
+
+00:00–00:04 | THE CONFRONTATION
+
+Wide cinematic establishing shot of a crowded Manhattan street.
+
+Jason adjusts his charcoal-black suit sleeve and confronts Zara.
+
+Camera pushes between pedestrians into an intense low-angle two-shot.
+
+JASON, deep intimidating English male voice:
+
+"Give up, sweetheart. You don't stand a chance."
+
+ZARA, confident English female voice:
+
+"An old man like you? Never!"
+
+00:04–00:09 | FIRST IMPACT
+
+Jason launches a powerful right-hand punch.
+
+Zara narrowly dodges, counters with a fast body punch, and delivers a spinning kick.
+
+Jason blocks with his forearm but gets pushed backward.
+
+Dynamic 90-degree overhead shot reveals their footwork and the crowd forming a circle.
+
+00:09–00:14 | SAVAGE CLOSE COMBAT
+
+Jason grabs Zara's arm.
+
+Zara escapes his grip, ducks beneath his next punch, and delivers two body strikes followed by a powerful kick to his abdomen.
+
+Jason stumbles backward into a metal street barrier.
+
+Descending 360-degree camera orbit, extreme facial close-ups, and brief realistic smartphone POV.
+
+00:14–00:19 | JASON'S RAGE
+
+Jason regains his balance, wipes his mouth, and charges furiously.
+
+JASON, explosive English male voice:
+
+"Damn you! TAKE THIS!"
+
+He unleashes heavy punches. Zara blocks, parries, and dodges.
+
+Ground-level high-speed tracking, vertical 3D orbit, and a brief 360-degree slow-motion near-miss punch.
+
+00:19–00:25 | THE FINAL COMBINATION
+
+Zara steps inside Jason's attack range.
+
+She delivers:
+
+1. A precise elbow strike to his torso.
+2. A rapid pivot.
+3. A low sweeping kick.
+4. A powerful spinning kick to his upper body.
+
+Jason loses his balance and crashes onto the wet Manhattan pavement.
+
+Dramatic diagonal camera dive follows the finishing kick.
+
+The crowd gasps and records the moment.
+
+00:25–00:30 | ZARA'S VICTORY
+
+Jason lies defeated on the pavement.
+
+Zara stands over him, breathing heavily.
+
+Camera slowly cranes upward and pushes into her face.
+
+ZARA, sarcastic and confident English female voice:
+
+"Is that all you've got, old geezer?"
+
+Zara gives him a dismissive look, turns away, and walks confidently through the shocked crowd.
+
+Jason remains defeated in the background.
+
+End exactly at 00:30 with a decisive cinematic cut to black.
+
+CAMERA AND EDITING
+
+Use sophisticated Hollywood action cinematography:
+
+- 90-degree overhead shots.
+- Descending 360-degree helix orbit.
+- Compressed telephoto skyscraper shots.
+- Bystander smartphone POV.
+- Brief CCTV surveillance perspective.
+- Storefront reflection shots.
+- Ground-level footwork tracking.
+- Vertical 3D orbit.
+- Opposing aerial spiral.
+- Diagonal dive following the finishing kick.
+- Dramatic crane ascent.
+
+Speed ramping:
+
+- 40% slow motion during near-miss punches.
+- 200% acceleration during rapid combinations.
+- Natural speed for heavy impacts.
+- Immediate return to real-time motion.
+
+Maintain realistic fighting physics, screen direction, and spatial continuity.
+
+AUDIO
+
+All dialogue must be in natural English.
+
+Jason: deep, mature, slightly raspy male voice with controlled intimidation that turns into explosive anger.
+
+Zara: confident, sharp, natural young adult female voice with sarcastic delivery.
+
+Perfect English lip synchronization.
+
+Include realistic punches, kicks, clothing friction, breathing, shoes scraping against wet asphalt, crowd reactions, New York traffic, and distant sirens.
+
+No Japanese speech or Japanese voiceover.
+
+VISUAL QUALITY
+
+Ultra-photorealistic live-action cinematography, authentic human anatomy, realistic martial arts, natural skin texture, visible pores, realistic hair physics, accurate fabric simulation, wet pavement reflections, cinematic nighttime lighting, and natural motion blur.
+
+STRICT NEGATIVE PROMPT
+
+No animation, cartoons, video game appearance, fantasy powers, supernatural effects, wire-fu, floating bodies, impossible acrobatics, distorted anatomy, extra fingers, duplicated characters, face morphing, identity drift, wardrobe changes, original outfits, incorrect tattoos, character swapping, teleportation, disappearing pedestrians, frozen crowd, unnatural expressions, flickering, jitter, ghosting, visual glitches, Japanese dialogue, Japanese voiceover, subtitles, watermarks, or audio distortion.
+
+FINAL REQUIREMENT
+
+One coherent, spectacular, exactly 30-second, 16:9 photorealistic Hollywood action sequence.
+
+JASON ( @image1 ) must fight ZARA ( @image2 ) on a realistic nighttime New York City street.
+
+Both characters must maintain their exact reference identities and new outfits.
+
+All dialogue must be in English.
+
+Jason must visibly lose. Zara must clearly win.
+
+End precisely at 00:30 with a cinematic cut to black.
+```
+
+<a id="reference-64"></a>
+### 353. 종말 폐허 속 신랑 신부의 외계 괴수 탈출극
+
+작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 41초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-64#reference-64)** · [원본 게시물](https://x.com/Xaroon_x/status/2119667461016703214)
+
+신부, 외계 괴수, 폐허 배경 레퍼런스를 유지한 채 괴수의 추격을 피해 무너진 도시를 달려 햇살 가득한 황금빛 예식장으로 들어서는 45초 시퀀스입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-64#reference-64"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-64.webp" width="560" alt="종말 폐허 속 신랑 신부의 외계 괴수 탈출극 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+THE END OF EVERYTHING — A BEAUTIFUL NIGHT
+
+ENGINE: Create one continuous 45-second, 16:9 photorealistic Hollywood video for Seedance 2.5. @image1 = bride identity; preserve exact face, hair and body. @image2 = alien. @image3 = environment.
+
+CHARACTERS: Bride wears a white lace wedding gown, long veil and pearl earrings; dress becomes dusty and torn. Groom wears a dusty black wedding suit, white shirt and loosened tie. Alien: huge four-legged charcoal predator with armored skull, black eyes, sharp teeth, hooked claws and segmented tail.
+
+ENVIRONMENT: Ruined commercial streets, broken shops, abandoned cars, smoke, debris, shattered-glass building, lobby, staircase, corridor and wooden double doors. Final wedding hall has a crystal chandelier, white roses, marble floor and golden sunlight.
+
+AUDIO: Dreamy upbeat original indie-pop contrasts with creature roars, footsteps, explosions, glass breaking, impacts and door sounds.
+
+45-SECOND TIMELINE:
+
+00–03: Wide ruined-city reveal; alien appears; bride runs.
+03–06: Bride sprints through alley, creature chasing.
+06–09: Creature leaps over debris; bride narrowly escapes.
+09–12: Groom runs through another street, chased by alien.
+12–15: He grabs white roses from an abandoned flower shop.
+15–18: He races onward, dodging a wrecked car.
+18–21: At intersection, bride and groom spot each other.
+21–24: Groom gives her flowers and takes her hand.
+24–27: They run together as creatures pursue.
+27–30: They burst through shattered glass doors into lobby.
+30–33: They race upstairs; creature lunges behind them.
+33–36: Couple rushes toward heavy wooden double doors.
+36–39: Alien claw enters the gap; they slam doors and lock brass latch.
+39–42: They collapse against doors; groom embraces bride.
+42–45: Camera pulls back, revealing the beautiful golden wedding hall, chandelier, white floral aisle and sunlight. Couple smile with relief.
+
+CONTINUITY: Preserve @image1 identity, consistent groom, alien, wardrobe, bouquet and location. Realistic physics, movement and impacts. Cold gray apocalypse contrasts with warm golden sanctuary. No dialogue, subtitles or watermark.
+```
+
+<a id="reference-65"></a>
+### 354. 침실 스마트폰 고정 샷 리얼 스킨케어 브이로그
+
+작성자 [@doctorwasif](https://x.com/doctorwasif) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-65#reference-65)** · [원본 게시물](https://x.com/doctorwasif/status/2135250246431101083)
+
+연출된 영화 느낌을 배제하고 인도 가정집 방에서 젠지 영어 말투로 건조한 팔에 크림을 바르며 수다를 떠는 30초 초현실 스마트폰 UGC 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-65#reference-65"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-65.webp" width="560" alt="침실 스마트폰 고정 샷 리얼 스킨케어 브이로그 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a highly realistic, spontaneous 30-second smartphone video using the uploaded reference image as the exact character identity. Preserve her facial features, skin tone, brown eyes, eyebrows, lips, and long dark wavy hair consistently throughout.
+
+**Camera & Setting:** A phone propped on a dresser at chest height, completely static with occasional tiny bumps. A modest, lived-in Indian middle-class bedroom in the afternoon, with warm natural window light, a spinning ceiling fan, faded floral curtains, clothes on a chair, and a steel water bottle. Authentic phone-camera quality with mild noise, compression, and flat HDR. No cinematic styling.
+
+**Character & Appearance:** Young woman in her early 20s wearing a faded rust-orange cotton kurti, sleeves rolled up, with her hair in a loose side braid. Minimal makeup, visible natural skin texture, and slightly dry, ashy patches on her forearms. Expressive, relaxed, and naturally playful.
+
+**Voice:** Native General American Gen Z accent, casual conversational delivery, natural vocal fry, spontaneous pauses, and expressive intonation. Accurate lip-sync throughout.
+
+**Scene & Dialogue:**
+
+- **0–6s:** Starts mid-action scratching her dry forearm, showing it to the camera with an annoyed expression: "Okay, so winter has decided to turn my arms into a map. Like, I can see countries." She laughs.
+
+- **6–12s:** Rubs her elbow and wrist while complaining: "I've tried the thick cream, the one that smells like a hospital, the coconut oil my mom keeps pushing... my skin just drinks it and goes, 'Is that all?'" Shrugs and rolls her eyes.
+
+- **12–17s:** Reaches for something on the side table, accidentally knocks the water bottle, catches it, and mutters, "Sorry, sorry." Picks up a small, plain white unbranded tube: "Then my friend gave me this, and I was like, ugh, another one."
+
+- **17–24s:** Applies a little cream to her forearm, massages it in circular motions, then touches her arm to her cheek. Notices the softer, slightly dewy appearance and reacts with genuine surprise: "Wait. Wait, wait. Feel that. It's, like, actually soft? What is this witchcraft?" Laughs naturally.
+
+- **24–28.5s:** Leans closer and whispers playfully: "Don't tell my cousin. She's gonna steal it." Smiles, waves, and says, "Okay, bye!"
+
+- **28.5–30s:** Reaches toward the phone to stop recording, suddenly looks away and says, "Yeah, I'm coming!" The video cuts off abruptly mid-motion.
+
+**Realism Details:** Natural blinking, breathing, facial micro-expressions, imperfect hand movements, occasional hair strands falling across her face, genuine reactions, uneven speech pacing, and spontaneous gestures. Maintain consistent facial identity and realistic body movement.
+
+**Audio:** Natural phone-mic recording with slight room echo, continuous ceiling-fan noise, faint street sounds, a distant pressure-cooker whistle, bottle clink, and cream-tube sounds. No music or voiceover.
+
+**Strict Constraints:** One continuous smartphone recording. No cuts, transitions, subtitles, beauty filters, artificial skin smoothing, exaggerated acting, cinematic grading, visible logos, or product text. The result must feel like an ordinary girl spontaneously filming a TikTok at home, never like a polished commercial.
+```
+
+<a id="reference-66"></a>
+### 355. 7인조 K-POP 걸그룹 네온 스테이지 뮤직비디오
+
+작성자 [@Chaemate_](https://x.com/Chaemate_) · 29초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-66#reference-66)** · [원본 게시물](https://x.com/Chaemate_/status/2120407838677717383)
+
+첨부 음원 비트에 맞춰 7명의 참조 멤버가 V자, 다이아몬드 등 정교한 대형 전환과 클로즈업 퍼포먼스를 펼치는 30초 핑크 네온 무대 MV입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-66#reference-66"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-66.webp" width="560" alt="7인조 K-POP 걸그룹 네온 스테이지 뮤직비디오 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+AUDIO INSTRUCTION (HIGHEST PRIORITY): Use ONLY the attached audio file "song_part_1.mp3" as the soundtrack for the entire video. Do NOT generate, compose, add, or replace any music, vocals, sound effects, ambience, or voiceover. No self-generated audio and no other song. The video must play the attached track exactly as provided, from its first second, with all choreography, cuts, lighting pulses, and lip-sync timed precisely to its beat, tempo, and vocals.
+
+16:9 cinematic K-pop music video, 30 seconds, photorealistic, shot on a high-end cinema camera, 24fps. Start from the reference lineup image: seven-member girl group "RUN IT BACK" in V-formation on a dark glossy reflective stage with hot pink neon light bars, haze and chrome accents. Keep every member's exact face, hair, and outfit from the reference images throughout, with no changes to hair color, clothing, or proportions. All dancing is perfectly synchronized to the beat of the attached song, and mouths lip-sync naturally to the vocals of the attached song in the close-ups.
+
+Members, left to right in the start frame: (1) red-pink twin pigtails, pink star varsity jacket, black pleated skirt; (2) platinum blonde bob, black and pink bomber, black cargo pants; (3) long pastel pink hair, chrome mini dress, pink boots; (4) CENTER, silver-lavender braided hair, black mesh top, pink pleated skirt, black platform boots; (5) long wavy brown hair, pink satin corset, black mini skirt, silver heels; (6) electric magenta curls, black crop top, black shorts, chrome knee pads; (7) black high ponytail, black and pink racer jacket, chrome skirt.
+
+0:00-0:05 SHOT 1, WIDE, V-FORMATION INTRO. Static wide shot, then a slow, smooth push-in. The group holds the pose for one beat, then on the first beat all seven snap their heads up and hit a crisp synchronized arm-wave sweeping left to right like a ripple. Neon bars pulse with the beat. Clean spacing between dancers, no overlapping limbs.
+
+0:05-0:10 SHOT 2, MEDIUM TRACKING. Smooth lateral dolly along the line. The group performs sharp hip-sway steps, then a coordinated step-touch. Members 1, 3, 5, 7 step forward while 2, 4, 6 step back, switching to a staggered zig-zag formation on the beat. Hands stay open and clear of faces.
+
+0:10-0:15 SHOT 3, LOW-ANGLE HERO SHOT. Camera low and wide, slow upward tilt. The group transitions into a diamond formation with member 4 at the front. Powerful synchronized stomp-and-point choreography, then a full-body wave rolling from member 1 to member 7. Hair and fabric move naturally with the motion.
+
+0:15-0:20 SHOT 4, INDIVIDUAL HIGHLIGHTS. Quick, clean cuts on the beat, each about one second: member 2 (blonde bob) delivers a confident smirk and a sharp shoulder-pop; member 6 (magenta curls) does a fierce hip-roll and power step; member 5 (brown hair) does an elegant slow turn; member 7 (ponytail) whips a controlled head-turn; member 3 (pink hair) gives a playful wink. All in medium close-up, one dancer per cut.
+
+0:20-0:26 SHOT 5, CHORUS CHOREOGRAPHY, WIDE ORBIT. Camera makes a slow, smooth half-orbit around the group. They return to a V-formation, then perform the signature chorus move: all seven step in unison, rotate in place on the beat, and throw a synchronized arm-punch toward camera, followed by a fast formation switch into two lines of three and four. Movements are precise, athletic, and perfectly synced.
+
+0:26-0:30 SHOT 6, FINAL POSE. Camera pulls back to a wide shot. The group slides into a tight, symmetrical power pose with member 4 centered in front, hands on hips, chins up, holding it as the light bars flash on the last beat, then a freeze on the final frame.
+
+STAGE and LOOK: glossy black reflective floor with accurate reflections, hot pink and cool white neon lighting, subtle haze, light lens flares on beat hits, shallow depth of field on close-ups, cinematic color grade in pink, chrome, and deep black, high-end idol music video production quality.
+
+CONSISTENCY and QUALITY RULES: seven distinct people at all times, always exactly seven dancers; no extra people; no merging, duplicating, or swapping bodies; correct human anatomy with five fingers per hand; natural hand and foot movement; feet stay planted on the floor with no sliding; no morphing clothes or hair; smooth stable camera with no shaking; no text, subtitles, logos, or watermarks on screen. Final audio = the attached song_part_1.mp3 only.
+```
+
+<a id="reference-67"></a>
+### 356. 레트로 선술집 15초 근접 격투 시퀀스
+
+작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-67#reference-67)** · [원본 게시물](https://x.com/Xaroon_x/status/2120098901697167519)
+
+3장의 참조 이미지로 주인공, 여보스, 선술집 배경을 고정하고 35mm 필름 질감으로 날아차기, 업어치기, 회전 던지기까지 15초간 몰아치는 액션입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-67#reference-67"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-67.webp" width="560" alt="레트로 선술집 15초 근접 격투 시퀀스 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a hyper-realistic 15-second Hollywood action sequence inside a gritty retro-American industrial tavern. 16:9 widescreen, 4K, 60fps, HDR10+, authentic 35mm Kodak film texture, realistic lighting and intense close-quarters combat.
+
+CHARACTER REFERENCES:
+@image1 = Male protagonist. Preserve exact face, beard, hairstyle, skin tone and body proportions. Outfit: crisp white formal shirt, dark-gray pinstriped waistcoat, matching trousers, black bow tie, black fingerless gloves and matte-black formal leather shoes. No identity or wardrobe changes.
+
+@image2 = Female boss antagonist. Preserve her exact face, dark braided hair, charcoal-black combat suit, dark-red leather corset armor, torn shoulder sash, metal greaves and black tactical boots. She carries exactly one standard-sized Nepalese kukri.
+
+@image3 = Fixed tavern environment. Maintain dark wooden bar, leather booths, industrial metal supports, wooden tables, chairs, pendant lights, dusty windows and spacious combat floor.
+
+ACTION TIMELINE:
+
+00:00–00:03: Male protagonist bursts into the tavern with an explosive spinning flying kick, knocking the first machete thug into a booth. Immediately performs two rapid leg-sweep and grappling takedowns against approaching attackers.
+
+00:03–00:06: Two steel-pipe attackers approach simultaneously. He performs an aerial flying scissor-takedown, throwing them in opposite directions into wooden furniture. Immediately blocks another pipe attack and throws the attacker against the bar.
+
+00:06–00:09: He ducks a machete strike, executes a powerful shoulder throw, evades the final steel-pipe attacker and topples him. The female boss suddenly emerges from the shadows, charging with her kukri.
+
+00:09–00:12: The boss launches a powerful overhead kukri attack. The protagonist narrowly dodges backward. The blade embeds into the wooden bar, splitting timber. He immediately grabs her legs and initiates a powerful 360-degree rotational throw.
+
+00:12–00:15: He releases the boss, sending her crashing into the thick wooden wall. The wall splinters violently. Camera tracks the impact before cutting to a dramatic close-up of the protagonist facing the remaining threat.
+
+CAMERA & PHYSICS: Dynamic low-angle tracking, fast handheld movement, cinematic wide shots and sharp close-ups. Realistic stunt choreography, believable inertia, solid physical impacts and practical destruction.
+
+STRICT RULES: Maximum two enemies attack simultaneously. No phantom falls, clipping, overlapping bodies, teleportation, slow motion, floating movements or artificial effects. Preserve all character identities, clothing, weapons and environment. Every fall must result from visible physical contact.
+
+AUDIO: Original aggressive Hollywood action music, synchronized punches, metallic clashes, wood breaking, footsteps and heavy impact sounds. No dialogue, subtitles or watermarks.
+
+Exactly 15 seconds. One continuous, relentless, photorealistic cinematic action sequence.
+```
+
+<a id="reference-69"></a>
+### 357. 부유 하늘 신전 푸른 번개 애니메이션 2대1 배틀
+
+작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-69#reference-69)** · [원본 게시물](https://x.com/Xaroon_x/status/2119073876311429532)
+
+주인공, 불·중력 빌런 2인조, 구름 위 신전 레퍼런스를 유지한 채 푸른 번개 각성과 초고속 콤보, 거대 에너지 빔 충돌을 그린 30초 애니 액션입니다.
+
+<a href="https://apiko.app/ko/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.5-prompts&utm_content=reference-69#reference-69"><img src="https://media.apiko.app/prompts/seedance-2-5-prompts/reference-69.webp" width="560" alt="부유 하늘 신전 푸른 번개 애니메이션 2대1 배틀 – Seedance 2.5"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+THE LAST ASCENSION — AZURE THUNDER
+
+Create a 30-second cinematic anime battle in 16:9 widescreen, with fluid animation, spectacular VFX, dynamic camera movements, and premium Japanese anime quality.
+
+REFERENCES:
+@image1 = Protagonist. Preserve his recognizable face, wavy brown hair, beard, and athletic build. Dress him in dark navy-black battle armor with glowing blue details.
+@image2 = Two antagonists: Kaizen, a red-haired fire warrior in black-red armor; Ryujin, a silver-haired gravity master in black-purple armor.
+@image3 = Forgotten Sky Temple, a ruined floating arena surrounded by clouds, ancient pillars, and floating islands.
+
+STORY & ACTION:
+
+0–5s: Establish the ancient sky temple. The protagonist faces both villains as fire and purple energy surround them.
+
+5–10s: Kaizen launches massive fire attacks while Ryujin manipulates gravity, trapping and throwing the hero across the arena.
+
+10–15s: The hero rises. Blue lightning erupts around his body as his Azure Thunder power awakens. His eyes glow electric blue.
+
+15–20s: He moves at incredible speed, dodging attacks and landing powerful lightning-charged punches on both enemies.
+
+20–25s: Both villains combine their powers into a massive fire-gravity blast. The hero counters with an enormous Azure Thunder energy beam, creating a spectacular explosion.
+
+25–30s: Smoke clears. Both villains lie defeated. The hero stands victorious amid blue lightning, with the camera slowly pushing toward his determined face.
+
+AUDIO: Epic orchestral anime soundtrack, powerful impact sounds, fire explosions, gravity distortion, electric crackling, and dramatic battle effects synchronized with every action.
+
+QUALITY: Consistent character designs, smooth fight choreography, expressive faces, detailed environments, cinematic lighting, intense effects, no flickering, no character morphing, no unwanted text or watermark. The protagonist must win.
 ```
 
 [← README로 돌아가기](../README_ko.md)
